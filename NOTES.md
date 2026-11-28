@@ -10,8 +10,10 @@ Regeln: Nur diese Datei ändern, maximal 40 Zeilen, Veraltetes streichen. Dateie
 - Deploy: GitHub Action ruft Cloudflare-Deploy-Hook bei jedem Push auf main.
 - .wrenfell-passwort.txt auf Kevins Freigabe in den Papierkorb (Passwort liegt als Pages-Secret SITE_PASSWORD).
 - Heft 51 (2026-11-28) erschienen.
+- 2026-11-28: Kapitel 5 „WWE“ (Petrol, `wwe`) in Seite, Archiv und Routine-Prompt (Cloud-Trigger + .claude/news-routine-prompt.md); erstes WWE-Heft ab 29.11.
 
 ## Offen
+- Erstes Heft mit WWE-Kapitel prüfen (Quellenqualität, Bilder, Zähler `wwe` im Archiv).
 - Mobile Ansicht der Projektkarten und der Cover-Reihe ungeprüft.
 - Kevin entscheidet: Passwort in 1Password sichern, Projekt aus iCloud nach ~/Projekte umziehen.
 
