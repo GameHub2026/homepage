@@ -4,9 +4,10 @@ const Heft = (() => {
     ki: { name: "KI & Technologie", short: "KI" },
     gaming: { name: "Gaming", short: "Gaming" },
     film: { name: "Filme & Serien", short: "Film" },
-    geschichte: { name: "Geschichte", short: "Geschichte" }
+    geschichte: { name: "Geschichte", short: "Geschichte" },
+    wwe: { name: "WWE", short: "WWE" }
   };
-  const ORDER = ["ki", "gaming", "film", "geschichte"];
+  const ORDER = ["ki", "gaming", "film", "geschichte", "wwe"];
 
   const esc = (s = "") => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const pad = (n, l = 2) => String(n).padStart(l, "0");
