@@ -9,8 +9,7 @@ Regeln: Nur diese Datei ändern, maximal 40 Zeilen, Veraltetes streichen. Dateie
 - Regal "Spiele ich gerade" liest live aus GameHub (read-only D1-Binding), Fallback data/spiele.json.
 - Deploy: GitHub Action ruft Cloudflare-Deploy-Hook bei jedem Push auf main.
 - .wrenfell-passwort.txt auf Kevins Freigabe in den Papierkorb (Passwort liegt als Pages-Secret SITE_PASSWORD).
-- Heft 52 (2026-11-29) erschienen, erstes Heft mit WWE-Kapitel (4 Meldungen, Zähler `wwe` im Index).
-- 2026-11-28: Kapitel 5 „WWE“ (Petrol, `wwe`) in Seite, Archiv und Routine-Prompt (Cloud-Trigger + .claude/news-routine-prompt.md); erstes WWE-Heft ab 29.11.
+- Heft 52 (2026-11-29) erschienen, erstes mit Kapitel 5 „WWE“ (Petrol, `wwe`; Routine-Prompt in .claude/news-routine-prompt.md).
 
 ## Offen
 - Archivansicht mit Zähler `wwe` im Browser ungeprüft.
