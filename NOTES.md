@@ -9,11 +9,11 @@ Regeln: Nur diese Datei ändern, maximal 40 Zeilen, Veraltetes streichen. Dateie
 - Regal "Spiele ich gerade" liest live aus GameHub (read-only D1-Binding), Fallback data/spiele.json.
 - Deploy: GitHub Action ruft Cloudflare-Deploy-Hook bei jedem Push auf main.
 - .wrenfell-passwort.txt auf Kevins Freigabe in den Papierkorb (Passwort liegt als Pages-Secret SITE_PASSWORD).
-- Heft 51 (2026-11-28) erschienen.
+- Heft 52 (2026-11-29) erschienen, erstes Heft mit WWE-Kapitel (4 Meldungen, Zähler `wwe` im Index).
 - 2026-11-28: Kapitel 5 „WWE“ (Petrol, `wwe`) in Seite, Archiv und Routine-Prompt (Cloud-Trigger + .claude/news-routine-prompt.md); erstes WWE-Heft ab 29.11.
 
 ## Offen
-- Erstes Heft mit WWE-Kapitel prüfen (Quellenqualität, Bilder, Zähler `wwe` im Archiv).
+- Archivansicht mit Zähler `wwe` im Browser ungeprüft.
 - Mobile Ansicht der Projektkarten und der Cover-Reihe ungeprüft.
 - Kevin entscheidet: Passwort in 1Password sichern, Projekt aus iCloud nach ~/Projekte umziehen.
 
@@ -30,6 +30,7 @@ Regeln: Nur diese Datei ändern, maximal 40 Zeilen, Veraltetes streichen. Dateie
 - Trailer-Links: YouTube-Embeds in Artikeln sind oft Fremdkanäle (JoBlo); Kanal per youtube.com/oembed prüfen, offiziellen Kanal über YouTube-Suche finden.
 - Riemann-Beweis lief 2× (zuletzt Heft 50 „Neu zu“), Rockstar-Gewerkschaft: Abstimmung verloren (Heft 50), offen nur noch Arbeitsgerichtsurteil. Silksong „Sea of Sorrow“ (11.12.) und Thanksgiving-Kinokasse liefen in Heft 51 als „Neu zu“, danach nur mit echten Neuigkeiten.
 - GI-og bei GTA-6-Analysen oft Logo (gta-6-logo-outline); ein anderer GI-Artikel zum selben Thema hatte Spielszene. heise-iX-Aufmacher (z. B. aufmacher_github_actions_…) sind wiederverwendete Symbolbilder. Ars-og aus alten Uploads (z. B. 2025/08/intel-card) = Standardbild.
+- WWE: Ergebnisse am besten aus PWTorch-Keller-Report (per curl lesbar), dazu Fightful/Wrestling Inc/Cageside; wwe.com-RSS liefert HTML, CBS-Artikeltext per curl nicht lesbar. Wrestling-Inc-og zeigt teils andere Person (Triple H bei Reed-Meldung), vorher ansehen. Smithsonian per curl/WebFetch 403, Guardian-RSS 403. Bronson Reed (†, Heft 52) nur mit Neuem wieder.
 - Texte: Highlight nie mit öffnendem „ beginnen lassen, wenn im Body davor ein Satzteil steht.
 
 ## Entscheidungen
