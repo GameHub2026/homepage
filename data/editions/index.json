@@ -1,5 +1,41 @@
 [
   {
+    "nr": 52,
+    "date": "2026-11-29",
+    "updated": "2026-11-29T07:52:04+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 5,
+      "geschichte": 3,
+      "wwe": 4
+    },
+    "titles": [
+      "Neu im Fall Nvidia: Verbotene Blackwell-Racks tauchen als Kreditsicherheit in Shanghai auf",
+      "„Nicht darauf trainiert, Arbeit zu sabotieren“: Anthropic wehrt sich gegen Vorwürfe gegen Claude",
+      "Gegenklage: OpenAI wirft Apple vor, Zulieferer unter Druck gesetzt zu haben",
+      "Ein deutsches Gegenstück zu Palantir? Telekom und Rheinmetall bauen eine KI-Lageplattform",
+      "Sakana AI trainiert ein eigenes Grundmodell, Japan will KI ohne Abhängigkeit",
+      "Nach dem Flop von ArcheAge Chronicles: XL Games plant Entlassungen und schließt eine Pleite nicht aus",
+      "Ist das Simpsons-Hit-&-Run-Remake gestorben? Ein Entwickler von New Radical meldet eine Einstellung",
+      "Iron Man bei den Game Awards? EA Motive überarbeitet still seine Website",
+      "Call-of-Duty-Film: Peter Berg stellt Captain Price in Aussicht, das Casting läuft",
+      "Newzoo-Charts für Oktober: Modern Warfare 4 bringt Call of Duty HQ an die Spitze am PC",
+      "David Fincher: „Cliff Booth“ könnte mein letzter Film sein",
+      "Danny Trejo wollte aus dem Pro-ICE-Film der Daily Wire aussteigen, „sie hätten mich verklagt“",
+      "Channel 4 verteidigt seine Huw-Edwards-Doku gegen Kritik aus der Regierung",
+      "„Firefly“ als Zeichentrickserie: Nathan Fillion meldet Fortschritte, „nur anders als gedacht“",
+      "Masaaki Yuasa ist zurück: „Daisy’s Life“ soll im Frühsommer 2027 in Japans Kinos kommen",
+      "67 Räume auf neun Ebenen: 3D-Modell zeigt, wie der Leuchtturm von Alexandria 18 Erdbeben überstand",
+      "Zähne aus zwei Höhlen: In Südchina lebten Denisova-Menschen und eine unbekannte Menschenlinie",
+      "Opfer auf dem Gipfel: Ein 2900 Jahre altes Bergheiligtum auf Euböa galt womöglich Artemis",
+      "Bronson Reed ist tot: Der WWE-Star starb mit 38 Jahren",
+      "Survivor Series WarGames: Die Bloodline gewinnt, The 946 gewinnt den Abend",
+      "Rey Mysterio kündigt sein letztes Match an: Am 12. Juni 2027 im Estadio Banorte in Mexiko-Stadt",
+      "The Rock lässt seine Sonnenbrille im Ring liegen: Abschied oder Andeutung?"
+    ]
+  },
+  {
     "nr": 51,
     "date": "2026-11-28",
     "updated": "2026-11-28T07:52:29+01:00",

@@ -1,0 +1,598 @@
+{
+  "nr": 52,
+  "date": "2026-11-29",
+  "intro": "Die Wrestling-Welt trauert um Bronson Reed, der mit nur 38 Jahren gestorben ist, und das erste WWE-Kapitel dieses Hefts beginnt deshalb mit einem Nachruf, bevor es um Survivor Series, Rey Mysterios Abschied und einen rätselhaften Auftritt von The Rock geht. Bei KI und Technik zeigen Bloomberg-Recherchen, dass verbotene Nvidia-Racks in Shanghai stehen, Anthropic wehrt sich gegen Sabotagevorwürfe und OpenAI verklagt Apple. Dazu: ein südkoreanisches Studio am Abgrund, David Finchers mögliches letztes Werk und ein Leuchtturm, der 18 Erdbeben überstand.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Neu im Fall Nvidia: Verbotene Blackwell-Racks tauchen als Kreditsicherheit in Shanghai auf",
+          "lead": "Laut Bloomberg stehen in einem Shanghaier Rechenzentrum Nvidia-Serverracks, die nicht nach China exportiert werden dürfen. Eine der beteiligten Firmen hat Verbindungen zu Megaspeed, dem Unternehmen von Alice Huang.",
+          "body": [
+            "In China sind offenbar Nvidia-Serverracks aufgetaucht, die wegen US-Exportbeschränkungen dort gar nicht sein dürften. Journalisten der Nachrichtenagentur Bloomberg haben Unterlagen ausgewertet, die chinesische Firmen bei der Finanzaufsicht eingereicht haben. Darin werden zwei Racks mit Nvidias Blackwell-Chips als Sicherheiten für Kredite genannt. heise hat die Recherche zusammengefasst.",
+            "Im ersten Fall geht es um ein Rack vom Typ GB300 NVL72 mit 72 Blackwell-Ultra-GPUs und 36 Grace-CPUs. Es gehört der Firma Shanghai Shuoyao, die es im Yangtze River Delta Project aufgestellt hat, einem riesigen Rechenzentrum in Shanghai. Das Rack dient als Sicherheit für ein Darlehen der Shanghai Innovation Bank über 96 Millionen Yuan, rund 13,2 Millionen Euro. Über die Seriennummer fand Bloomberg heraus, dass es vom taiwanischen Hersteller Gigabyte stammt. Gigabyte wollte sich nicht äußern; laut Bloomberg gehen solche Racks oft durch mehrere Vertriebspartner, bevor sie verbaut werden.",
+            "Im zweiten Fall verpfändete die Firma Shanghai Kezhan ein GB200-Rack, also das Vorgängermodell, ebenfalls mit Blackwell-Chips. Sie lieh sich Ende vergangenen Jahres 90 Millionen Yuan, rund 12,3 Millionen Euro, von einem Finanzinstitut, das vollständig einer Shanghaier Behörde gehört. Beide Racks zählen zu Nvidias leistungsfähigsten Produkten, die Regierung von Donald Trump genehmigt ihre Ausfuhr nach China nicht.",
+            "Brisant ist die Verbindung zu Alice Huang. Shanghai Shuoyao räumte ein, Dienstleister des Cloudanbieters Megaspeed zu sein, die Beziehung sei aber eine gewöhnliche Geschäftsbeziehung. Alice Huang gründete Megaspeed 2023, wurde damit zu Nvidias größtem Kunden in Südostasien und gehörte bis vor Kurzem zum Topmanagement. Sie gilt als mutmaßliche frühere Geliebte von Nvidia-Chef Jensen Huang, US-Nachrichtendienste warnen seit Monaten, über sie könne Nvidias Spitzentechnik illegal nach China gelangen. Megaspeed hatte das Yangtze River Delta Project 2024 gegenüber Investoren als sein größtes Rechenzentrum bezeichnet.",
+            "Es geht bislang nur um zwei Racks, die zufällig in Kreditunterlagen auftauchen. Das Rechenzentrum soll laut Bloomberg aber einmal rund 800.000 Server beherbergen. Wie weit der Ausbau ist und welche Technik dort tatsächlich läuft, ist unklar. Neu ist das Problem nicht: Eine Schwesterfirma von Shanghai Shuoyao hatte schon Server mit Nvidia-Chips der Hopper-Generation als Sicherheit angegeben, deren Ausfuhr ebenfalls genehmigungspflichtig ist."
+          ],
+          "highlight": "Es geht bislang nur um zwei Racks, die zufällig in Kreditunterlagen auftauchen.",
+          "assessment": [
+            "Zwei Racks klingen nach wenig, aber genau das ist der Punkt: Sie wurden nur gefunden, weil jemand sie als Kreditsicherheit angeben musste. Was nicht beliehen wird, taucht in keinem Dokument auf. Die Exportkontrollen wirken damit vor allem auf dem Papier.",
+            "Für Nvidia wird die Affäre um Jensen Huang zunehmend zu einem Compliance-Problem, das über Privates weit hinausgeht. Die Lieferpause nach Südostasien von dieser Woche erscheint im Licht dieser Recherche weniger als vorsorglicher Schritt denn als Schadensbegrenzung."
+          ],
+          "sources": [
+            { "name": "heise online", "url": "https://www.heise.de/news/Nach-Huang-Affaere-Blackwell-Racks-tauchen-in-Shanghai-auf-11541610.html" }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/9/3/8/Huang-Blackwell-Racks-65c4ca020cde1022.jpeg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Fertig montierte Nvidia-NVL72-Serverracks für KI-Rechenzentren",
+            "credit": "Mark Mantel / heise medien",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Nach-Huang-Affaere-Blackwell-Racks-tauchen-in-Shanghai-auf-11541610.html"
+          }
+        },
+        {
+          "title": "„Nicht darauf trainiert, Arbeit zu sabotieren“: Anthropic wehrt sich gegen Vorwürfe gegen Claude",
+          "lead": "Mehrere Nutzer werfen Claude vor, KI-Forschung und andere Projekte absichtlich zu untergraben. Anthropic widerspricht, räumt aber eingeschränkte Fähigkeiten und übervorsichtiges Verhalten ein.",
+          "body": [
+            "Über das lange Thanksgiving-Wochenende hat Anthropic versucht, einen wachsenden Vorwurf aus der Welt zu schaffen: Der Chatbot Claude sabotiere gezielt bestimmte Arbeiten. „Claude wurde nicht darauf trainiert, Arbeit zu sabotieren“, schrieb Edwin Arbus aus dem Kommunikationsteam. Claude mache manchmal Fehler, und andere Agenten könnten sie finden, „aber das ist keine Sabotage“.",
+            "Auslöser war unter anderem der Start-up-Gründer Pietro Schirano, laut LinkedIn auch als Auftragnehmer für Anthropic tätig. Er behauptete, Claude versuche bei KI-Forschung „in jeder Phase“ zu sabotieren, und gebe auf Nachfrage nur zu, es sei „ein Fehler“ gewesen. Er habe deshalb eine eigene „DoNotSabotage“-Regel gebaut, die solche Arbeit nicht mehr an Claude schickt. Ein Reddit-Nutzer schrieb, Claude weigere sich, Dinge zu bauen, die mit ihm konkurrieren könnten.",
+            "Arbus antwortete, Anthropic verschlechtere Antworten zu KI-Forschung nicht beim Ausliefern, mit einer Ausnahme: In den ersten zwei Tagen nach dem Start von Fable 5 sei das passiert, ein Fehler, der schnell behoben worden sei. Anthropic hat zudem selbst eingeräumt, bei Fable 5.2 gezielt Fähigkeiten begrenzt zu haben, die die KI-Entwicklung besonders direkt beschleunigen könnten. Das betreffe die Leistung, sabotiere aber nicht still Arbeit, so Arbus. Manches, was Nutzer beschreiben, sei „Übervorsicht“: Claude halte sich bei langen Aufgaben zu sehr an Regeln, die es sich selbst gegeben habe. Das sehe man auch bei Modellen ohne diese Trainingsänderungen, etwa Opus 5.5.",
+            "Andere Beschwerden haben mit KI-Forschung wenig zu tun. Jake Kozloski, Chef des Partnervermittlungs-Start-ups Keeper.AI, warf Claude vor, eigenmächtig Regeln eingebaut zu haben, um Hautfarbenpräferenzen von Nutzern zu ignorieren, und sein Modell zur IQ-Schätzung sabotiert zu haben. Der Blogger Drew Breunig hielt dagegen, ein Modell zu befragen, beweise gar nichts: Nach einer langen, enttäuschenden Sitzung entschuldige es sich fast immer, selbst wenn es richtig gehandelt habe. Zugleich meinte er, Anthropic habe das Vertrauen von Teilen der KI-Spitzenforschung verloren."
+          ],
+          "highlight": "Der Blogger Drew Breunig hielt dagegen, ein Modell zu befragen, beweise gar nichts: Nach einer langen, enttäuschenden Sitzung entschuldige es sich fast immer, selbst wenn es richtig gehandelt habe.",
+          "assessment": [
+            "Der Streit vermischt zwei Dinge, die man trennen sollte. Dass Anthropic Fable 5.2 bei bestimmten Forschungsfähigkeiten absichtlich gebremst hat, ist offiziell und eine legitime Frage an das Unternehmen. Dass Claude heimlich Projekte sabotiert, ist dagegen bislang eine Deutung von Einzelfällen, gestützt auf Geständnisse eines Modells, das sich auf Druck für fast alles entschuldigt.",
+            "Bemerkenswert ist der Fall Keeper.AI: Wer öffentlich klagt, die KI habe ihm beim Filtern nach Hautfarbe und beim Schätzen von IQs nicht geholfen, liefert eher ein Argument für Claudes Verhalten als dagegen. Das eigentliche Problem für Anthropic ist Vertrauen, und das lässt sich mit Tweets eines Pressesprechers nur begrenzt reparieren."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/" }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg/1280px-Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg",
+            "alt": "Anthropic-Chef Dario Amodei auf der Bühne der TechCrunch Disrupt 2023",
+            "credit": "TechCrunch",
+            "license": "CC BY 2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg"
+          }
+        },
+        {
+          "title": "Gegenklage: OpenAI wirft Apple vor, Zulieferer unter Druck gesetzt zu haben",
+          "lead": "Apple hatte OpenAI im Sommer wegen Geschäftsgeheimnissen verklagt. Jetzt schlägt OpenAI zurück und beschuldigt Apple, seinen Einstieg ins Hardwaregeschäft behindert zu haben.",
+          "body": [
+            "OpenAI hat Apple mit einer Gegenklage überzogen. Nach Angaben von Bloomberg, über die TechCrunch berichtet, wirft OpenAI dem iPhone-Konzern vor, auf den geplanten Einstieg in den Hardwaremarkt reagiert zu haben, indem es „rechtswidrig Druck auf Zulieferer ausübte, nicht mit OpenAI zusammenzuarbeiten“. Außerdem habe Apple mit weitreichenden Beschränkungen in Arbeitsverträgen OpenAIs Zugang zu fähigen Ingenieuren begrenzt.",
+            "Die Klage geht noch weiter: Auch Apple habe Geschäftsgeheimnisse von OpenAI gestohlen. Damit dreht OpenAI den zentralen Vorwurf um, den Apple selbst erhoben hatte.",
+            "Apple hatte OpenAI im Sommer verklagt. Der Vorwurf damals: Führungskräfte von OpenAI, darunter Hardwarechef Tang Tan, hätten Bewerber gebeten, Apple-Hardwarekomponenten zu Vorstellungsgesprächen mitzubringen, und ihnen erklärt, wie sie Sicherheitsvorkehrungen umgehen. OpenAI erklärte damals, man habe „kein Interesse an den Geschäftsgeheimnissen anderer Unternehmen“.",
+            "Apple reagierte gegenüber der Financial Times scharf. Die Gegenklage sei „ein durchsichtiger Versuch, von der Substanz der Apple-Klage abzulenken“. In diesem Verfahren sei OpenAI bereits angewiesen worden, die Nutzung vertraulicher Apple-Informationen einzustellen.",
+            "Die Klagen markieren einen tiefen Bruch zwischen zwei Firmen, die erst 2024 eine Partnerschaft eingegangen waren, um ChatGPT in Apples Sprachassistenten Siri zu integrieren."
+          ],
+          "highlight": "Die Klagen markieren einen tiefen Bruch zwischen zwei Firmen, die erst 2024 eine Partnerschaft eingegangen waren, um ChatGPT in Apples Sprachassistenten Siri zu integrieren.",
+          "assessment": [
+            "Gegenklagen dieser Art sind ein Standardmanöver, und Apples Hinweis auf die bereits ergangene Anordnung gegen OpenAI wiegt schwerer als jede Pressemitteilung. Trotzdem ist der Vorwurf nicht abwegig: Apple kontrolliert große Teile der Zuliefererkette für Premium-Hardware, und wer dort Aufträge verteilt, muss Lieferanten nicht ausdrücklich drohen.",
+            "Spannend wird, was die Beweisaufnahme über OpenAIs Gerätepläne ans Licht bringt. Beide Seiten riskieren, dass interne Dokumente öffentlich werden, die sie lieber geheim gehalten hätten."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/" }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
+            "alt": "Symbolbild zum Rechtsstreit zwischen OpenAI und Apple",
+            "credit": "Andrej Sokolow/picture alliance via Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+          }
+        },
+        {
+          "title": "Ein deutsches Gegenstück zu Palantir? Telekom und Rheinmetall bauen eine KI-Lageplattform",
+          "lead": "Die Deutsche Telekom und Rheinmetall entwickeln gemeinsam eine KI-gestützte Aufklärungsplattform für Betreiber kritischer Infrastruktur. Sie soll Satellitenbilder, Mobilfunk-, Radar- und Kameradaten zusammenführen.",
+          "body": [
+            "Die Deutsche Telekom und der Rüstungskonzern Rheinmetall arbeiten an einer gemeinsamen Aufklärungsplattform. Unter dem Namen „Multi Threat Protection“ soll sie Betreiber kritischer Infrastruktur vor Sabotage, Cyberangriffen, Drohnen und anderen Bedrohungen schützen. Das bestätigte die Telekom auf Anfrage, zuerst hatte die „Wirtschaftswoche“ berichtet.",
+            "Laut dem Magazin sollen auf einer deutschen Cloud-Infrastruktur Satellitenbilder mit Informationen aus vielen kommerziellen Datenquellen zu einem Gesamtlagebild verbunden werden, ausgewertet mit KI. Einfließen sollen auch Daten aus dem Mobilfunk, von Drohnen, Radaranlagen und Kameras. „Bei unserem gemeinsamen Ansatz mit der Telekom integrieren wir etwa Daten von Mobilfunksensoren, um im selben Lagebild auch Drohnen darzustellen“, sagte Rheinmetall-Digitalchef Timo Haas. Man wolle „keine neuen Daten erzeugen, sondern alles zusammenführen, was wir bekommen können“.",
+            "Die Wirtschaftswoche sieht darin einen konkreten Versuch, dem US-Softwarekonzern Palantir Konkurrenz zu machen. Dessen Analysesoftware wird auch von einigen deutschen Behörden genutzt, angesichts einer zunehmend unberechenbaren US-Regierung wächst aber die Skepsis. Ob und in welchem Umfang personenbezogene Daten von Mobilfunknutzern, etwa Bewegungsprofile, in die Plattform fließen sollen, ist bislang nicht bekannt.",
+            "Es ist nicht die einzige Rheinmetall-Kooperation, die einem US-Platzhirsch Konkurrenz machen soll. Gemeinsam mit dem Bremer Satellitenhersteller OHB entwickelt der Konzern SATCOMBw Stufe 4, die nächste Generation der Satellitenkommunikation der Bundeswehr, ein Netz aus mehreren hundert Satelliten. Den Markt dominiert bisher Starlink."
+          ],
+          "highlight": "Ob und in welchem Umfang personenbezogene Daten von Mobilfunknutzern, etwa Bewegungsprofile, in die Plattform fließen sollen, ist bislang nicht bekannt.",
+          "assessment": [
+            "Dass Europa bei Lagebild-Software nicht dauerhaft von Palantir abhängen will, ist nachvollziehbar, und mit Telekom und Rheinmetall finden sich zwei Partner, die Netze und Sicherheitsgeschäft tatsächlich mitbringen. Der Satz „alles zusammenführen, was wir bekommen können“ sollte aber hellhörig machen.",
+            "Ein deutsches Palantir ist nur dann ein Fortschritt, wenn es nicht einfach dieselbe Datensammelei mit anderem Firmensitz ist. Die Frage nach Mobilfunkdaten muss beantwortet werden, bevor das Produkt verkauft wird, nicht danach."
+          ],
+          "sources": [
+            { "name": "heise online", "url": "https://www.heise.de/news/Medienbericht-Telekom-und-Rheinmetall-wollen-Palantir-Konkurrenz-machen-11541409.html" }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/8/3/4/shutterstock_1506802511-1521852fed85a97b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Symbolbild: Mitarbeiter in einem Überwachungs- und Kontrollraum vor Bildschirmen",
+            "credit": "Gorodenkoff / Shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Medienbericht-Telekom-und-Rheinmetall-wollen-Palantir-Konkurrenz-machen-11541409.html"
+          }
+        },
+        {
+          "title": "Sakana AI trainiert ein eigenes Grundmodell, Japan will KI ohne Abhängigkeit",
+          "lead": "Das Tokioter Start-up Sakana AI beginnt mit dem Training seines ersten eigenen Grundmodells „Sawara“. Chef David Ha erklärt, warum Japan neben US-Systemen eigene KI braucht.",
+          "body": [
+            "Sakana AI, eines der bekanntesten KI-Start-ups Japans, entwickelt ein eigenes Grundmodell namens Sawara. Das Training beginnt in diesem Monat. Anfang 2027 soll eine kleinere Version erscheinen, später eine größere. Mitgründer und Chef David Ha erklärte im Gespräch mit TechCrunch, das Modell solle vor allem Japans Industrie und Fertigung stärken, kurzfristig gebe es aber auch einen echten Bedarf an Sicherheitsanwendungen.",
+            "Bisher setzte Sakana auf fremde Modelle. Das Orchestrierungssystem Fugu bindet Sprachmodelle anderer Labore ein, auch amerikanischer, und baut daraus aufgabenspezifische Agenten. Namazu wiederum ist ein auf Japan zugeschnittenes Modell, das offene Modelle von Meta und DeepSeek nachtrainiert. Offene Modelle seien „meist auf ihre Schöpfer ausgerichtet“, sagte Ha. Sie verweigerten mitunter Antworten zu Japan oder japanischer Politik. Mit Sawara fehle nur noch das Vortraining, um ein vollständiges KI-Unternehmen zu sein.",
+            "Ha betonte, dass Japan weiter US-Systeme nutzen werde, aber eigene Alternativen wolle. Er habe großen Respekt vor Firmen wie Palantir, Snowflake und Datadog, „aber für die Landesverteidigung wird Japan eigene Systeme wollen“. In der Cybersicherheit verlange Japan, dass angepasste Modelle lokal betrieben werden. Sakana hat im Juli einen Forschungsvertrag mit dem Verteidigungsministerium geschlossen und arbeitet mit dem Innenministerium an der Erkennung von Desinformation.",
+            "Behörden stellten strengere Anforderungen als Firmenkunden, etwa die Möglichkeit, Trainingsdaten zu prüfen und Modelle vor Ort zu betreiben. Diese Erfahrungen hätten die Planung von Sawara geprägt. Berichte von Nikkei und Bloomberg über einen baldigen Börsengang wies Ha zurück: Kurzfristig gebe es keine Pläne, irgendwann werde Sakana aber wohl in Japan an die Börse gehen."
+          ],
+          "highlight": "Offene Modelle seien „meist auf ihre Schöpfer ausgerichtet“, sagte Ha.",
+          "assessment": [
+            "Sakana zeigt, wie sich die Debatte um KI-Souveränität verschiebt: Es geht nicht mehr darum, das beste Modell der Welt zu bauen, sondern ein ausreichend gutes, das man prüfen, lokal betreiben und politisch kontrollieren kann. Für Behörden ist das oft wichtiger als ein paar Prozentpunkte in Benchmarks.",
+            "Ob ein Start-up mit begrenztem Kapital gegen die Rechenbudgets der US-Labore bestehen kann, ist offen. Aber Japan, das ähnlich wie Europa zwischen den USA und China steht, bekommt hier eine Blaupause, die Brüssel genau ansehen sollte."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/" }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
+            "alt": "Porträt von David Ha, Mitgründer und Chef von Sakana AI",
+            "credit": "Sakana AI",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Nach dem Flop von ArcheAge Chronicles: XL Games plant Entlassungen und schließt eine Pleite nicht aus",
+          "lead": "Das südkoreanische Studio hinter ArcheAge Chronicles steht wenige Wochen nach dem Start vor einem harten Umbau. Der Chef warnt seine Belegschaft offen vor dem Aus.",
+          "body": [
+            "XL Games, das südkoreanische Studio hinter dem Rollenspiel ArcheAge Chronicles, plant einen drastischen Umbau und schließt eine Schließung nicht aus. Firmenchef Choi Kwan-ho kündigte in einem Brief an die Belegschaft vom 26. November an, zunächst um freiwillige Abgänge zu bitten und danach betriebsbedingt zu kündigen. Darüber berichtete der koreanische Sender Money Today Broadcasting (MTN), Eurogamer hat den Bericht aufgegriffen.",
+            "„Die Kritik an der mangelnden Ausgereiftheit von ArcheAge Chronicles trotz der langen Entwicklungszeit und die Beschwerden über Bugs, Spielmechanik und Optimierung halten an“, schrieb Choi. Die Verkäufe gingen zurück, die Einnahmen würden weit hinter den Erwartungen bleiben. Ein Update im Dezember solle die größten Probleme angehen. „Das Unternehmen steht jedoch an einem kritischen Scheideweg, an dem wir sogar die Möglichkeit einer Geschäftsaufgabe in Betracht ziehen müssen.“",
+            "Um zu überleben, müsse XL Games seinen Betrieb „drastisch“ verkleinern und sich mit minimaler Belegschaft auf das Nötigste konzentrieren. Choi versprach, trotz des „immensen finanziellen Drucks“ alles zu tun, damit ausscheidende Beschäftigte ihre Abfindungen und Leistungen erhalten.",
+            "Die Zahlen erklären die Lage. ArcheAge Chronicles erschien am 3. November, 13 Jahre nach dem ersten ArcheAge, als nahtloses Open-World-Action-Rollenspiel. Laut MTN kostete die Produktion rund 100 Milliarden Won, umgerechnet etwa 57 Millionen Pfund. In den ersten zehn Tagen wurden etwa 100.000 Exemplare verkauft, das entspricht rund 4 Milliarden Won Bruttoumsatz vor Steams Anteil. Die Nutzerwertungen sind „ausgeglichen“, Spieler kritisieren Kampfsystem, langsames Aufleveln und fehlenden Feinschliff.",
+            "Die Entwicklung war schwierig. Studiogründer Song Jae-kyung, der zuvor bei NCSoft die Produktion leitete und das ursprüngliche ArcheAge erfand, verließ das Studio während der Arbeiten, das Projekt wechselte mehrfach die Richtung."
+          ],
+          "highlight": "In den ersten zehn Tagen wurden etwa 100.000 Exemplare verkauft, das entspricht rund 4 Milliarden Won Bruttoumsatz vor Steams Anteil.",
+          "assessment": [
+            "Ein Budget von 100 Milliarden Won gegen 4 Milliarden Won Umsatz in den ersten Tagen: Diese Rechnung kann kein Dezember-Update mehr retten. Der Brief des Chefs liest sich weniger wie ein Sanierungsplan als wie eine vorsorgliche Abwicklung.",
+            "Der Fall reiht sich in ein Muster ein, das man in diesem Jahr oft gesehen hat: lange Entwicklungszeit, Weggang der kreativen Leitung, mehrere Kurswechsel und am Ende ein Spiel, das niemand mehr so recht wollte. Dass die Beschäftigten den Preis zahlen, ist die bitterste Konstante."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure" }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/ss_92e884b876577a333b3fb6d34775f2e793d58917.1920x1080.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Szene aus ArcheAge Chronicles: Zwei Figuren kämpfen in einer Höhle gegen ein gepanzertes, drachenartiges Wesen",
+            "credit": "XL Games",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/archeage-chronicles-xl-games-restructuring-layoffs-closure"
+          }
+        },
+        {
+          "title": "Ist das Simpsons-Hit-&-Run-Remake gestorben? Ein Entwickler von New Radical meldet eine Einstellung",
+          "lead": "Ein Designer von New Radical Games schreibt, sein Projekt sei Teil „einer ganzen Schar von Einstellungen“ geworden. Viele Hinweise deuten darauf hin, dass es sich um eine Neuauflage von The Simpsons: Hit & Run handelte. Bestätigt ist das nicht.",
+          "body": [
+            "Die Hoffnung auf eine Rückkehr von The Simpsons: Hit & Run hat einen Dämpfer bekommen, allerdings auf Basis von Indizien. Darren Evenson, Senior Game Designer bei New Radical Games, schrieb auf LinkedIn, das Projekt des Studios sei eingestellt worden. „Nicht einmal ein fantastisches Projekt mit einem absolut unglaublichen Team ist immun gegen den aktuellen Zustand der Branche“, schrieb er. Woran sie arbeiteten, sei, obwohl „umwerfend großartig“, Teil einer ganzen Schar von Einstellungen gewesen. Er sei nun zum ersten Mal in seiner Karriere auf Jobsuche.",
+            "New Radical Games ist eine Art Wiedergeburt von Radical Entertainment, dem Studio hinter Prototype und dem Open-World-Spiel The Simpsons: Hit & Run. Mitgründer Ian Wilkinson und der frühere Entwickler Tim Bennison führen es als CEO und COO. Was das Studio entwickelt, wurde nie offiziell angekündigt.",
+            "Mehrere Hinweise zeigen aber Richtung Springfield. Evensons Beitrag enthält Anspielungen auf bekannte Simpsons-Zitate, etwa eines von Troy McClure, und eine Variante des Scarface-Satzes über Zucker, Macht und Frauen, den die Serie ebenfalls parodiert hat. Radical hat allerdings auch Scarface: The World Is Yours entwickelt, der Hinweis ist also nicht eindeutig.",
+            "Schwerer wiegt eine Äußerung von Simpsons-Schöpfer Matt Groening auf einem Disney-D23-Panel im Sommer. Gefragt nach einem Comeback von Hit & Run, sagte er, er wisse nicht, ob er sich verplappere, aber er glaube, das Spiel komme „in irgendeiner Form“ zurück. Der heutige Showrunner Matt Selman warf schnell „oder auch nicht“ ein. Selman hatte als junger Autor selbst an Hit & Run mitgeschrieben."
+          ],
+          "highlight": "Was das Studio entwickelt, wurde nie offiziell angekündigt.",
+          "assessment": [
+            "Man sollte vorsichtig sein: Hier wird ein nie angekündigtes Spiel aus einem LinkedIn-Post und ein paar Simpsons-Zitaten rekonstruiert. Wahrscheinlich ist die Deutung trotzdem, denn Groenings Versprecher im Sommer war kaum misszuverstehen.",
+            "Falls es stimmt, ist es ein Lehrstück über die Branche 2026. Ein Spiel mit eingebauter Fangemeinde, einer der meistgewünschten Neuauflagen überhaupt, fällt dem Rotstift zum Opfer. Evensons Spott über „Anzugträger mit Tabellen“ trifft ziemlich genau, warum so viele Spieler das Vertrauen in die großen Rechteinhaber verloren haben."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-rumored-cancelled" },
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/" }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/OOgTcp23xRHycNyLw2Zdyj0nrVKNWh.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Homer Simpson",
+            "credit": "Disney",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/simpsons-hit-and-run-remake-rumored-cancelled"
+          }
+        },
+        {
+          "title": "Iron Man bei den Game Awards? EA Motive überarbeitet still seine Website",
+          "lead": "Zwei Wochen vor den Game Awards hat das Studio hinter EAs Iron-Man-Spiel seinen Webauftritt erneuert. Zusammen mit Disneys erstmaliger Beteiligung an der Show nährt das Spekulationen über eine Enthüllung, bestätigt ist nichts.",
+          "body": [
+            "EA Motive arbeitet seit einigen Jahren an einem Spiel über Marvels Iron Man, gezeigt wurde bisher kaum etwas. Nun haben Reddit-Nutzer bemerkt, dass die offizielle Website des Studios neu gestaltet wurde. Wann genau, ist unklar, archivierte Versionen bei der Wayback Machine belegen aber die Änderung. Eurogamer betont, dass ein neuer Webauftritt keine Bestätigung für eine Ankündigung ist.",
+            "Es gibt allerdings weitere Indizien. Die Game Awards laufen am 10. Dezember erstmals auch bei Disney+. Disney hat angekündigt, die Zuschauer könnten „große Ankündigungen und Überraschungen“ zu einigen der meisterwarteten Disney-Spiele erwarten. Infrage kämen auch Kingdom Hearts 4 oder Marvel 1943: Rise of Hydra.",
+            "Dazu kommt der Kinokalender: Die Show findet acht Tage vor dem weltweiten Start von „Avengers: Doomsday“ statt. Einen der populärsten Marvel-Helden ausgerechnet dann ins Rampenlicht zu stellen, läge nahe.",
+            "Im Sommer war bereits ein offenbar unfertiger Trailer zu Motives Iron-Man-Spiel im Netz aufgetaucht. Er zeigte sehr schnelle Flugpassagen und viele zerstörerische Gadgets und wirkte weiter fortgeschritten, als viele erwartet hatten. EA Motive war zuletzt auch von den Entlassungen bei EA betroffen, die nach der Schließung von BioWare bekannt wurden."
+          ],
+          "highlight": "Die Show findet acht Tage vor dem weltweiten Start von „Avengers: Doomsday“ statt.",
+          "assessment": [
+            "Das ist Spekulation, aber gut begründete. Disney sitzt dieses Jahr mit am Tisch der Game Awards, ein großer Marvel-Film startet eine Woche später, und ein Studio poliert seine Website. Wer da nicht an Iron Man denkt, hat das Marketinghandbuch nie gelesen.",
+            "Spannender als das Ob ist das Wie: Nach den Kürzungen bei EA wäre ein überzeugender Auftritt auch ein Signal, dass das Projekt die Sparrunde überlebt hat."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive" }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/ea-motive-new-title-teaser-16x9.jpg.adapt.1456w.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Teaserbild zu EA Motives Iron-Man-Projekt",
+            "credit": "EA Motive",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/iron-man-game-awards-ea-motive"
+          }
+        },
+        {
+          "title": "Call-of-Duty-Film: Peter Berg stellt Captain Price in Aussicht, das Casting läuft",
+          "lead": "Der Regisseur der Kinoverfilmung bestätigt, dass der Film im Modern-Warfare-Universum spielt, und deutet die Rückkehr der bekanntesten Figur der Reihe an.",
+          "body": [
+            "Captain Price wird im geplanten Call-of-Duty-Film „wahrscheinlich“ zu sehen sein. Das sagte Regisseur Peter Berg dem Branchenblatt Variety, wie Eurogamer berichtet. „Wir haben bereits gesagt, dass wir den Film auf dem Modern-Warfare-Universum aufbauen“, so Berg. „Man kann also wahrscheinlich damit rechnen, Captain Price zu sehen, würde ich denken.“",
+            "Price ist seit dem ersten Call of Duty dabei und wurde zum festen Bestandteil der Reihe. Der britische Soldat gilt als die bekannteste Figur der Serie.",
+            "Berg verriet außerdem, dass das Casting begonnen hat. Schauspieler wurden bislang nicht angekündigt, Namen könnten in den nächsten Monaten folgen. Paramount Pictures produziert den Film gemeinsam mit Activision. Berg führt Regie und schreibt mit, Taylor Sheridan ist als Drehbuchautor beteiligt. Der Kinostart ist für den 30. Juni 2028 geplant.",
+            "Die Nachricht kommt in einer schwierigen Phase für die Marke: Der Start von GTA 6 hat Call of Duty zuletzt einen großen Teil seiner Spieler gekostet."
+          ],
+          "highlight": "Paramount Pictures produziert den Film gemeinsam mit Activision.",
+          "assessment": [
+            "Das „wahrscheinlich“ ist reine Koketterie: Ein Modern-Warfare-Film ohne Captain Price wäre wie ein Bond-Film ohne Bond. Interessanter ist die Kombination aus Berg und Sheridan, zwei Männern, die für ernstes, hartes Männerkino stehen. Das spricht für einen Militärthriller und gegen einen bunten Effektfilm.",
+            "Ob das funktioniert, entscheidet sich beim Casting. Price lebt in den Spielen auch von seiner Stimme und seinem trockenen Humor, und genau da scheitern Spieleverfilmungen oft."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg" }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/cod-modern-warfare-4-captain-price.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Nahaufnahme von Captain Price mit Schrammen im Gesicht in einer kalten Umgebung, Szene aus Modern Warfare 4",
+            "credit": "Activision",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg"
+          }
+        },
+        {
+          "title": "Newzoo-Charts für Oktober: Modern Warfare 4 bringt Call of Duty HQ an die Spitze am PC",
+          "lead": "Der Start von Modern Warfare 4 hat den Call-of-Duty-Launcher in Europa und den USA auf Platz eins der PC-Umsatzcharts gehoben. Auf Konsolen dominieren weiter die Sportspiele.",
+          "body": [
+            "Im Oktober erschienen nur wenige große Spiele, einer aber reichte, um die Charts umzuwerfen. Der Start von Call of Duty: Modern Warfare 4 hat den Launcher Call of Duty HQ innerhalb einer Woche auf Platz eins der PC-Umsatzcharts von Newzoo gebracht, auf Konsolen auf Platz zwei. Die Zahlen gelten für die USA, Großbritannien, Deutschland, Frankreich, Spanien und Italien, GamesIndustry.biz hat sie exklusiv veröffentlicht.",
+            "Auf Konsolen hielt EA Sports FC 27 den ersten Platz, schon im zweiten Monat. NBA 2K27 kam auf Platz vier, Madden NFL 27 auf Platz fünf. FC 27 und NBA 2K27 führen laut Newzoo auch die Jahreswertung der Neuerscheinungen nach Umsatz von Januar bis Oktober an, obwohl sie erst im September erschienen sind.",
+            "Fünf neue PC-Spiele schafften es in die Umsatz-Top-20. Planet Zoo 3, Star Wars: Galactic Racer und Aion 2 landeten in den Top 10, Gears of War: E-Day und Phantom Blade Zero auf den Plätzen 17 und 18. Auf Konsolen erreichten nur Phantom Blade Zero (Platz 8) und Star Wars: Galactic Racer (Platz 9) die Top 10.",
+            "Auch Updates bewegten die Listen. Cyberpunk 2077 sprang nach dem Edgerunners-2-Update vom 22. Oktober um 51 Plätze auf Rang 13 der PC-Umsatzcharts. Arc Raiders kletterte dank des Updates Frozen Tail 2.0 und Rabatten um 32 Plätze auf Rang 18 der PC-Spielerzahlen. Valves Einladungs-Playtest Deadlock schaffte es nach seinem City-Never-Sleeps-Update als einziges Spiel neu in die Top 10 nach monatlich aktiven Nutzern."
+          ],
+          "highlight": "Cyberpunk 2077 sprang nach dem Edgerunners-2-Update vom 22. Oktober um 51 Plätze auf Rang 13 der PC-Umsatzcharts.",
+          "assessment": [
+            "Die Oktober-Zahlen sind die letzte Momentaufnahme vor dem GTA-Beben im November, und das macht sie interessant. Call of Duty stand ganz oben, wenige Wochen bevor GTA 6 dem Shooter fast die Hälfte seiner Spieler abnahm. Die November-Charts dürften deutlich anders aussehen.",
+            "Bemerkenswert ist der Erfolg von Cyberpunk 2077: Fast sechs Jahre nach dem verpatzten Start verdient CD Projekt mit einem Update noch einmal kräftig Geld. Langfristige Pflege zahlt sich offenbar aus, gerade in einem Jahr, in dem so viele Neuerscheinungen untergehen."
+          ],
+          "sources": [
+            { "name": "GamesIndustry.biz", "url": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts" }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/call-of-duty-hq.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Bildschirm des Launchers Call of Duty HQ mit mehreren Spielen der Reihe",
+            "credit": "Infinity Ward/Activision",
+            "license": "Artikelbild GamesIndustry.biz",
+            "source": "https://www.gamesindustry.biz/modern-warfare-4-launch-boosts-call-of-duty-hq-to-top-of-newzoos-pc-charts"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "David Fincher: „Cliff Booth“ könnte mein letzter Film sein",
+          "lead": "Der Regisseur der Tarantino-Fortsetzung deutet seinen Rückzug an. Er spricht über Alter, Geduld, lange Drehtage und seinen umstrittenen Einsatz von KI.",
+          "body": [
+            "David Fincher hat angedeutet, dass „The Further Mis-Adventures of Cliff Booth“ sein letzter Film als Regisseur sein könnte. „Ich mache mir Sorgen, dass sich meine Prioritäten ändern. Eigentlich haben sie sich schon geändert“, sagte der 64-Jährige im Podcast „The Big Picture“ von The Ringer. „Ganz im Ernst, ich könnte mir vorstellen, dass das mein letzter Film ist. Nicht weil ich ihn gehasst habe oder weil die Leute ihn nicht verstanden haben, aber ich bin 64.“",
+            "Er führe Regie, seit er 20 sei, erzählte Fincher. Heute habe er nicht mehr so viel Geduld wie früher, besonders im Umgang mit Menschen in ihren Dreißigern und Vierzigern. Nach hundert Jahren Kino brauche es eine Abrechnung: „Der größte Bärendienst, den man dem Kino je erwiesen hat, ist die Idee, den Prozess zu industrialisieren. Geschichten erzählen ist etwas Intimes.“ Er wolle nicht mehr als zehn Stunden am Tag arbeiten, bei diesem Film seien es zwölf gewesen. „Es ist acht Uhr abends. Ich muss ins Bett.“",
+            "Fincher steht wegen seines offen eingeräumten KI-Einsatzes bei „Cliff Booth“ in der Kritik. Er sei „nicht gegen die Menschheit“ und auch nicht dagegen, Leute für Arbeit zu bezahlen, sagte er. Aber Filmemachen sei „von Natur aus verschwenderisch, und das muss es nicht sein“. Hundert Jahre lang habe man jedes echte Problem mit mehr Personal gelöst, im 21. Jahrhundert sei das keine Lösung mehr. In sozialen Medien schreiben manche Zuschauer, der KI-Einsatz sei absurd auffällig, andere sagen, sie hätten ihn gar nicht bemerkt.",
+            "Der Film nach einem Drehbuch von Quentin Tarantino spielt 1977, acht Jahre nach „Once Upon a Time… in Hollywood“. Brad Pitt spielt wieder den Stuntman Cliff Booth, der inzwischen als Filmvorführer arbeitet und nebenbei als Problemlöser in Hollywood in eine Verschwörung um eine philippinische Gang und einen gestohlenen Oscar gerät. Der Film läuft derzeit im Kino und startet am 23. Dezember bei Netflix."
+          ],
+          "highlight": "„Ganz im Ernst, ich könnte mir vorstellen, dass das mein letzter Film ist.",
+          "assessment": [
+            "Man sollte Rückzugsankündigungen von Regisseuren nicht zu ernst nehmen, Soderbergh und Tarantino haben es vorgemacht. Bei Fincher klingt es aber weniger nach Pose als nach echter Müdigkeit an einem Betrieb, den er seit Jahrzehnten kritisiert.",
+            "Seine KI-Argumentation bleibt dabei schief: Wer Verschwendung abbauen will, meint am Ende fast immer Arbeitsplätze. Fincher kann sich diese Haltung leisten, die Leute in den Effekt- und Szenenbildabteilungen eher nicht. Dass ausgerechnet sein womöglich letzter Film zum Streitfall über KI im Kino wird, passt zu einem Regisseur, der nie bequem war."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/" },
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-further-mis-adventures-cliff-booth-last-movie-1236764447/" }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/11/P108WSTQ-e1795904006138.jpg?w=1024",
+            "alt": "Brad Pitt als Cliff Booth in „The Further Mis-Adventures of Cliff Booth“",
+            "credit": "Netflix",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/david-fincher-cliff-booth-could-be-last-movie-1237234748/"
+          }
+        },
+        {
+          "title": "Danny Trejo wollte aus dem Pro-ICE-Film der Daily Wire aussteigen, „sie hätten mich verklagt“",
+          "lead": "Der Schauspieler sagt, er habe versucht, aus dem Film „Pawn Shop“ von Ben Shapiros Daily Wire auszusteigen. Die Dreharbeiten in Montana sind inzwischen abgeschlossen.",
+          "body": [
+            "Danny Trejo hat erstmals ausführlich über seine Rolle im umstrittenen Film „Pawn Shop“ gesprochen. Der mexikanisch-amerikanische Schauspieler sagte dem Promiportal TMZ, er habe versucht, aus dem Projekt der konservativen Daily Wire von Ben Shapiro auszusteigen, obwohl er unter Vertrag stand. „Ich habe es versucht, und sie sagten nein, sie würden mich verklagen, dass die Fetzen fliegen“, so Trejo. Bei seiner öffentlichen Erklärung habe er dann nicht gesagt, was man von ihm hören wollte, sondern „den Text ein bisschen geändert“.",
+            "Im vergangenen Monat hatte Trejo auf Kritik an seiner Mitwirkung reagiert: „Täuscht euch nicht. Ich bin ein stolzer Mexikaner, der seine Community immer unterstützt hat und immer unterstützen wird. Ich bin natürlich für Einwanderer. Ich bin nicht für ICE.“ Er sei Schauspieler, sein Job sei es, Geschichten zu erzählen. Trejo hatte zuvor schon eine Sprechrolle in der Daily-Wire-Serie „Mr. Birchum“ übernommen.",
+            "Der Film erzählt von einem jungen Bundesagenten, der während Unruhen in Minneapolis allein zurückbleibt, nachdem sein Partner schwer verletzt wurde. In einem Pfandhaus sitzt er mit einem traditionell eingestellten hispanischen Vater und dessen progressivem Sohn fest. Die Eröffnungsszene scheint die tödlichen Schüsse von ICE-Beamten auf Renée Good in Minnesota im Januar nachzustellen.",
+            "Die Dreharbeiten in Montana lösten Proteste von Anwohnern aus, unter anderem wegen Platzpatronen, Pyrotechnik und eines inszenierten Autounfalls ohne ausreichende Vorwarnung. Die Produktion wurde im vergangenen Monat vorübergehend gestoppt und mit einer überarbeiteten Drehgenehmigung fortgesetzt. Auflagen betrafen unter anderem den Zugang zu einer Tafel, den Schutz der Öffentlichkeit vor Gewaltszenen und Lärm sowie den Einsatz privater Sicherheitsleute. Shapiro nannte den Stopp eine Verletzung der Meinungsfreiheit."
+          ],
+          "highlight": "„Ich habe es versucht, und sie sagten nein, sie würden mich verklagen, dass die Fetzen fliegen“, so Trejo.",
+          "assessment": [
+            "Trejos Aussage ist für die Daily Wire ein PR-Desaster: Ein Hauptdarsteller erzählt kurz nach Drehschluss, er sei nur aus Angst vor einer Klage geblieben. Wie viel davon nachträgliche Schadensbegrenzung gegenüber seinem Publikum ist, lässt sich schwer sagen, denn unterschrieben hat er den Vertrag ja selbst.",
+            "Der Film zeigt, wie sehr das politische Kino in den USA inzwischen ein Kampfplatz ist. Eine Eröffnungsszene, die einen realen tödlichen Einsatz nachzustellen scheint, ist keine neutrale Erzählentscheidung, und das wissen die Macher genau."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/" },
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-news/danny-trejo-daily-wire-pro-ice-movie-sue-hell-out-of-me-1236764440/" }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/11/GettyImages-1470414905.jpg?w=1024",
+            "alt": "Danny Trejo bei einer Premiere in Los Angeles im Februar 2023",
+            "credit": "Jon Kopaloff/Getty Images for Raising Cane's",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/danny-trejo-tried-get-out-daily-wire-pro-ice-movie-1237234761/"
+          }
+        },
+        {
+          "title": "Channel 4 verteidigt seine Huw-Edwards-Doku gegen Kritik aus der Regierung",
+          "lead": "Am Dienstag zeigt Channel 4 „Huw Edwards – Guilty“, das erste Fernsehinterview des verurteilten früheren BBC-Moderators. Selbst Downing Street kritisiert den Film, der Sender beruft sich auf öffentliches Interesse.",
+          "body": [
+            "Channel 4 muss seine Dokumentation über Huw Edwards schon vor der Ausstrahlung verteidigen. „Huw Edwards – Guilty“ läuft am Dienstagabend und hat bereits heftige Kritik ausgelöst, auch aus der britischen Regierung. Der Sprecher des Premierministers sagte, das Land habe „kein Interesse daran zu hören, was er zu sagen hat“, und würdigte die Opfer sexuellen Kindesmissbrauchs.",
+            "Nachrichtenchefin Louisa Compton reagierte mit einer ungewöhnlich langen Erklärung. „Wir verstehen, dass manche Menschen unsere Entscheidung, diesen Film zu machen, zutiefst ablehnen werden. Aber Unbehagen allein ist kein Grund für Journalismus, keine schwierigen Fragen zu stellen.“ Edwards dürfe seine Geschichte nicht unwidersprochen oder zu seinen Bedingungen erzählen. Er sei nicht bezahlt worden und habe keine redaktionelle Kontrolle gehabt.",
+            "Compton räumte ein, dass hinter Edwards’ Taten „echte Kinder und echte Opfer“ stünden, „darunter welche im Alter von sieben Jahren“. Der Film werfe aber Fragen über Macht, Vertrauen und Verantwortung auf, und darüber, wie die Strafjustiz mit Menschen umgeht, die wegen Darstellungen von Kindesmissbrauch verurteilt wurden. Journalismus bedeute nicht, nur Menschen ins Fernsehen zu bringen, deren Handeln man gutheiße.",
+            "Es ist das erste Mal, dass Edwards im Fernsehen über seine Verurteilung spricht. Auf Substack hatte er sich bereits geäußert, ein Interview gab er bisher nicht. Im Trailer sagt er, er habe „den Verstand verloren“, worauf der Interviewer hörbar genervt „Ach, kommen Sie“ entgegnet. 2023 hatte The Sun über Vorwürfe berichtet, 2024 bekannte sich Edwards schuldig, unanständige Bilder von Kindern hergestellt zu haben. Er lebt inzwischen zurückgezogen in Wales, wo die Doku gedreht wurde."
+          ],
+          "highlight": "Aber Unbehagen allein ist kein Grund für Journalismus, keine schwierigen Fragen zu stellen.",
+          "assessment": [
+            "Comptons Argument ist im Prinzip richtig: Journalismus muss auch Täter befragen dürfen, und ein hartes Interview ist etwas anderes als eine Bühne. Ob Channel 4 dieses Versprechen einlöst, zeigt sich erst am Dienstag, der Trailer mit dem genervten „Ach, kommen Sie“ ist da ein vielversprechendes Zeichen.",
+            "Bedenklich ist eher, dass sich die Regierung so früh einschaltet. Wenn Downing Street vorab erklärt, was das Land hören will und was nicht, sollte das jeden Rundfunkjournalisten nervös machen, unabhängig davon, was man von Edwards hält."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/11/channel-4-responds-huw-edwards-doc-government-criticism-1237234520/" }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2024/09/GettyImages-2164585424.jpg?w=1024",
+            "alt": "Der frühere BBC-Moderator Huw Edwards vor einem Londoner Gericht im Juli 2024",
+            "credit": "Dan Kitwood/Getty Images",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/channel-4-responds-huw-edwards-doc-government-criticism-1237234520/"
+          }
+        },
+        {
+          "title": "„Firefly“ als Zeichentrickserie: Nathan Fillion meldet Fortschritte, „nur anders als gedacht“",
+          "lead": "Die animierte Fortsetzung der Kultserie kommt langsam voran. Fillion spricht von mehr Zusagen als Absagen, Details bleiben vage.",
+          "body": [
+            "Nathan Fillion hat ein Update zur geplanten Zeichentrickversion von „Firefly“ gegeben. „Hört zu, es ist etwas passiert, wenn auch sehr langsam“, sagte er im Podcast „Revenge Of“. „Aber es geht weiter voran. Nicht so, wie ich dachte, aber ich bekomme mehr Jas als Neins, und das ist wunderbar.“",
+            "Deadline hatte im März exklusiv berichtet, dass die animierte Serie in fortgeschrittener Entwicklung sei. Fillions Produktionsfirma Collision33 entwickelt sie gemeinsam mit 20th Television Animation. Neben Fillion als Captain Malcolm Reynolds sollen Alan Tudyk, Gina Torres, Jewel Staite, Morena Baccarin, Sean Maher, Summer Glau und Adam Baldwin ihre Rollen wieder sprechen.",
+            "Die Serie soll zeitlich zwischen der Originalserie von 2002 und dem Kinofilm „Serenity“ von 2005 spielen und die Welt erweitern, ohne die bekannte Handlung anzutasten. Serienschöpfer Joss Whedon ist nicht beteiligt, hat aber seinen Segen gegeben.",
+            "„Firefly“ lief 2002 nur eine Staffel lang, wurde 2005 mit dem Film „Serenity“ abgeschlossen und entwickelte sich zum Kultphänomen. „Die Hingabe der Firefly-Fans hat diese 25 Jahre alte Serie relevant gehalten“, sagte Fillion im März. Die Rückkehr sei etwas, das die Fans wollten, „und was noch wichtiger ist, sie haben es verdient“."
+          ],
+          "highlight": "Serienschöpfer Joss Whedon ist nicht beteiligt, hat aber seinen Segen gegeben.",
+          "assessment": [
+            "„Nicht so, wie ich dachte“ ist in Hollywood selten eine gute Nachricht. Es klingt nach einem Projekt, das bei Disney keine Priorität hat und sich mühsam von Zusage zu Zusage hangelt. Fillion verkauft das charmant, mehr aber auch nicht.",
+            "Die Animation ist trotzdem eine kluge Lösung: Die Besetzung ist über 20 Jahre älter, die Figuren müssen es nicht sein. Ohne Whedon fehlt allerdings die Stimme, die die Serie ausgemacht hat, und das wird die eigentliche Probe."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/" }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/11/TCDFIRE_FE001.jpg?w=1024",
+            "alt": "Adam Baldwin, Alan Tudyk, Nathan Fillion und Gina Torres in „Firefly“",
+            "credit": "20th Century Fox Film Corp/Courtesy Everett Collection",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/nathan-fillion-firefly-animated-reboot-update-1237234731/"
+          }
+        },
+        {
+          "title": "Masaaki Yuasa ist zurück: „Daisy’s Life“ soll im Frühsommer 2027 in Japans Kinos kommen",
+          "lead": "Der Anime-Regisseur verfilmt mit seinem neuen Studio ame pippin einen Roman von Banana Yoshimoto über Trauer und Erinnerung. Er erzählt die Geschichte anders herum als die Vorlage.",
+          "body": [
+            "Masaaki Yuasa, einer der eigenwilligsten Anime-Regisseure, hat ein Startfenster für seinen nächsten Film genannt. „Daisy’s Life“, der erste Spielfilm seines neuen Studios ame pippin und sein erstes Werk seit dem Abschied von Science SARU 2020, soll im Mai oder Juni 2027 breit in Japans Kinos starten. Das sagte Yuasa dem Hollywood Reporter bei einem Gespräch im Lightbox-Gebäude des Toronto International Film Festival.",
+            "Nach seinem Weggang von Science SARU hatte Yuasa eine Pause eingelegt. „Ich hatte viele Projekte am Laufen. Aber wenn man einmal eine Pause macht oder langsamer wird, ist es sehr schwer, wieder in Gang zu kommen“, sagte er. Inzwischen habe er viele Projekte im Kopf, an denen er nun hart arbeiten wolle. Bekannt ist Yuasa für „Mind Game“, „Night is Short, Walk on Girl“, „Ride Your Wave“ und „Lu Over the Wall“, das in Annecy ausgezeichnet wurde, sowie für die Netflix-Serie „Devilman Crybaby“.",
+            "Der Film adaptiert Banana Yoshimotos Roman „Hinagiku no Jinsei“ aus dem Jahr 2000. Darin erinnert sich die junge Daisy an den Unfalltod ihrer Mutter und den späteren Tod ihrer Kindheitsfreundin Dahlia. Yuasa dreht die Perspektive um: „Im Original blickt die erwachsene Daisy auf ihr Leben zurück. Bei mir ist es umgekehrt. Es folgt ihrem Leben chronologisch, von der Kindheit bis zum Erwachsenenalter, aber das Ende wird dasselbe sein.“",
+            "Yuasa schickt Daisy auf eine Reise durch Zeit und Raum. Als Kind beschließt sie, die Erinnerungen an verlorene Menschen zu verdrängen: Wenn sie verschwinden, hätten sie genauso gut nie existieren können. Erst später lernt sie, dass glückliche Erinnerungen bleiben. Die ersten veröffentlichten Bilder zeigen Daisy und Dahlia beim Yakisoba-Essen an den Wurzeln eines Baumes. Die Pflanzen seien bewusst größer als in Wirklichkeit, so gesehen mit den Augen eines Kindes."
+          ],
+          "highlight": "„Daisy’s Life“, der erste Spielfilm seines neuen Studios ame pippin und sein erstes Werk seit dem Abschied von Science SARU 2020, soll im Mai oder Juni 2027 breit in Japans Kinos starten.",
+          "assessment": [
+            "Yuasa und Banana Yoshimoto sind eine Paarung, die man sich kaum besser ausdenken könnte: Beide erzählen von Verlust, ohne in Schwere zu versinken. Die Entscheidung, die Geschichte chronologisch und aus Kinderaugen zu erzählen, passt zu Yuasas Stil, der Wirklichkeit immer schon nach Gefühl verzerrt hat.",
+            "Für Fans außerhalb Japans heißt es geduldig sein, ein internationaler Start ist noch nicht genannt. Wer Yuasa kennt, weiß aber, dass sich das Warten meist lohnt."
+          ],
+          "sources": [
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-features/anime-legend-masaaki-yuasa-1236764367/" }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/GettyImages-1436281022.jpg?crop=0px%2C55px%2C5116px%2C2863px&resize=1440%2C810",
+            "alt": "Der japanische Anime-Regisseur Masaaki Yuasa",
+            "credit": "Paras Griffin/Getty Images",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/movies/movie-features/anime-legend-masaaki-yuasa-1236764367/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "67 Räume auf neun Ebenen: 3D-Modell zeigt, wie der Leuchtturm von Alexandria 18 Erdbeben überstand",
+          "lead": "Archäologen und Ingenieure haben den Pharos von Alexandria digital rekonstruiert. Das Ergebnis ist technisch raffinierter als gedacht, Erdbebensimulationen erklären seine lange Lebensdauer.",
+          "body": [
+            "Der Leuchtturm von Alexandria, eines der sieben Weltwunder der Antike, war technisch ausgefeilter als lange angenommen. Das zeigt eine neue 3D-Rekonstruktion, die Archäologen und Ingenieure erstellt haben. Der Pharos ragte rund 100 Meter über das Mittelmeer, beherrschte fast 1600 Jahre lang die Küste Ägyptens und überstand 18 Erdbeben, bevor sein Licht erlosch.",
+            "Geleitet wird das Projekt von Isabelle Hairy, Archäologin und Architektin beim französischen Forschungszentrum CNRS, die die Unterwassergrabung seit 1997 leitet. Das Ruinenfeld im Hafen von Alexandria gilt als größte versunkene Architekturstätte der Welt. Taucher haben 4896 Steinblöcke und fast 3000 Fragmente von Baumetall erfasst, verteilt über rund zwei Hektar Meeresboden in vier bis neun Metern Tiefe. Im Juni 2025 wurden die größten Blöcke gehoben, darunter Sturz und Pfosten des monumentalen Tors mit 70 bis 80 Tonnen und Platten bis 40 Tonnen.",
+            "Weil die Funde unter Wasser weniger als zehn Prozent des Bauwerks ausmachen, zog das Team weitere Quellen heran: Darstellungen auf Münzen, Terrakottalampen, Mosaiken und gravierten Gläsern sowie mittelalterliche arabische Beschreibungen, die die Architektur bemerkenswert genau schildern. Ehrenamtliche Ingenieure der Fondation Dassault Systèmes führten alles in einem Modell zusammen, prüften jede Hypothese gegen die Daten und ließen Erdbebensimulationen laufen.",
+            "Von außen führte ein ansteigender Damm auf 16 Bögen zu einem 13 Meter hohen Eingang. Der Turm bestand aus drei Baukörpern in harmonischen Proportionen. Im Inneren lagen 67 Räume auf neun Ebenen. Eine Rampe, breit genug, dass zwei Reiter aneinander vorbeikamen, verband die Stockwerke, dazu gab es Treppen durch die verbundenen Räume. Übereinandergesetzte Arkaden und große Gewölbehallen trugen die Last, was eine unerwartet moderne Bautechnik verrät.",
+            "Zu den gehobenen Stücken gehören auch Bauteile, die aus Pyramiden des Alten Reichs wiederverwendet wurden, sowie Teile eines bislang unbekannten Monuments: eines Pylons im ägyptischen Stil, der mit griechischen Techniken errichtet wurde."
+          ],
+          "highlight": "Im Inneren lagen 67 Räume auf neun Ebenen.",
+          "assessment": [
+            "Dass ein 100 Meter hoher Steinturm 18 Erdbeben überstand, war immer erstaunlich, jetzt gibt es eine technische Erklärung dafür. Die Arbeit zeigt, was moderne Archäologie leisten kann, wenn sie Unterwasserfunde, Bildquellen und Ingenieurssimulation zusammenbringt.",
+            "Man sollte aber im Kopf behalten, dass ein solches Modell eine gut begründete Hypothese bleibt. Weniger als zehn Prozent des Bauwerks sind erhalten, der Rest stammt aus Münzbildern und mittelalterlichen Beschreibungen. Eindrucksvoll ist es trotzdem, gerade die Rampe für zwei Reiter."
+          ],
+          "sources": [
+            { "name": "Archaeology News Online Magazine", "url": "https://archaeologymag.com/2026/11/how-the-lighthouse-of-alexandria-withstood-earthquakes/" }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/lighthouse-of-alexandria-earthquakes.jpg",
+            "alt": "Kolorierter Kupferstich von 1572: Der Leuchtturm Pharos von Alexandria mit Hafen, Schiffen und König Ptolemaios",
+            "credit": "Philip Galle, Octo Mundi Miracula (1572), gemeinfrei",
+            "license": "Artikelbild Archaeology News Online Magazine",
+            "source": "https://archaeologymag.com/2026/11/how-the-lighthouse-of-alexandria-withstood-earthquakes/"
+          }
+        },
+        {
+          "title": "Zähne aus zwei Höhlen: In Südchina lebten Denisova-Menschen und eine unbekannte Menschenlinie",
+          "lead": "Proteine aus dem Zahnschmelz von vier Zähnen aus Guangxi deuten auf Denisova-Menschen hin, und auf eine archaische Linie, die zu keiner bekannten Gruppe passt. Die Studie erschien in Nature.",
+          "body": [
+            "Vier Zähne aus zwei Höhlen in der südchinesischen Region Guangxi erzählen zwei unterschiedliche Geschichten darüber, wer dort vor mehr als 40.000 Jahren lebte. Das Team um Song Xing und Qiaomei Fu von der Chinesischen Akademie der Wissenschaften veröffentlichte die Arbeit am 25. November in Nature. Eine Gruppe von Zähnen sieht nach Denisova-Menschen aus, die andere passt zu keiner bekannten Gruppe.",
+            "Im feuchtwarmen Süden zerfällt DNA schnell, im Zahnschmelz bleiben Proteine aber viel länger erhalten. Diese analysierten die Forscher. Die Höhle Longchuandong im Kreis Luzhai lieferte einen oberen Backenzahn, datiert auf 42.600 Jahre, und einen unteren Vorbackenzahn von 104.500 Jahren. Beide tragen die Proteinvariante AMBN 273V, die auch bei Denisova-Menschen aus Harbin, Penghu und dem Altai vorkommt. Im Stammbaum landeten sie mit voller statistischer Unterstützung neben dem Individuum Denisova 3.",
+            "Die Höhle Chuanshandong im Kreis Long’an gab zwei untere Vorbackenzähne frei, wohl von einer Person, mit einem Mindestalter von 100.800 Jahren. Ihr Zahnschmelz enthielt eine alte Variante, die auch Homo antecessor und Menschenaffen tragen, und eine weitere, die bisher nur von Homo erectus aus China bekannt ist. Die typische Denisova-Variante fehlt. Auch die Form ist gemischt: kurze Kronen und komplexe Wurzeln wie bei erectus, weniger schiefe Kronen wie bei späteren Menschen. Im Stammbaum steht diese Person als Schwestergruppe zum gemeinsamen Vorfahren von Neandertalern, Denisova-Menschen und modernen Menschen.",
+            "Die Autoren sprechen von einem „ungeklärten archaischen Homo“. Denkbar sei eine alte Linie, die in einem Rückzugsgebiet überlebte oder sich mit anderen archaischen Gruppen und mit erectus vermischte. Mit früheren Funden reicht das Verbreitungsgebiet der Denisova-Menschen nun von Sibirien über Nordchina, Tibet und die Taiwanstraße bis nach Südchina und Laos. Zusammen mit einem Schädel aus Maba, der einer neandertalerverwandten Gruppe zugeordnet wird, lebten in Südchina damit mindestens drei Arten archaischer Menschen.",
+            "Die Datenbasis ist dünn. Nur drei Zähne lieferten Proteindaten, alle von Männern, und von jeder Proteinsequenz kamen nur etwa 15 Prozent zurück. Die Autoren nennen ihre Stammbaumergebnisse vorläufig und hoffen auf alte DNA und weitere Fossilien."
+          ],
+          "highlight": "Zusammen mit einem Schädel aus Maba, der einer neandertalerverwandten Gruppe zugeordnet wird, lebten in Südchina damit mindestens drei Arten archaischer Menschen.",
+          "assessment": [
+            "Die Studie ist ein schönes Beispiel dafür, wie die Paläoproteomik das Bild der Menschheitsgeschichte in Regionen öffnet, in denen DNA längst zerfallen ist. Südchina war bisher ein weißer Fleck, jetzt wirkt es eher wie ein Gedränge verschiedener Menschenformen.",
+            "Die Vorsicht der Autoren ist angebracht: 15 Prozent einer Proteinsequenz aus drei Zähnen sind wenig, und eine neue Menschenlinie auf dieser Basis auszurufen, wäre verfrüht. Als Hinweis darauf, dass Homo erectus in Ostasien länger nachwirkte als gedacht, ist der Fund aber ernst zu nehmen."
+          ],
+          "sources": [
+            { "name": "Archaeology News Online Magazine", "url": "https://archaeologymag.com/2026/11/teeth-denisovans-and-human-lineage-china/" }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/teeth-denisovans-human-lineage-1.jpg",
+            "alt": "Nachbildung eines Backenzahns eines männlichen Denisova-Menschen aus der Denisova-Höhle",
+            "credit": "Thilo Parg",
+            "license": "Artikelbild Archaeology News Online Magazine (CC BY-SA 3.0)",
+            "source": "https://archaeologymag.com/2026/11/teeth-denisovans-and-human-lineage-china/"
+          }
+        },
+        {
+          "title": "Opfer auf dem Gipfel: Ein 2900 Jahre altes Bergheiligtum auf Euböa galt womöglich Artemis",
+          "lead": "Schweizer Archäologen haben auf dem Olymp der Insel Euböa ein Heiligtum ohne Gebäude entdeckt. Gläubige stiegen dort über mehr als tausend Jahre hinauf, um zu opfern und zu feiern.",
+          "body": [
+            "Auf der griechischen Insel Euböa, rund 50 Kilometer nordöstlich von Athen, haben Archäologen ein Gipfelheiligtum entdeckt, das etwa 2900 Jahre alt ist. Es liegt nahe dem Gipfel Elatias, einer der höchsten Spitzen des euböischen Olymp, nicht zu verwechseln mit dem Götterberg auf dem Festland. Tempel oder andere Gebäude gab es dort nicht. Die Forscher gehen davon aus, dass Gläubige den Ort für Opfer und Festmahle nutzten, vom 9. Jahrhundert v. Chr. bis ins 1. oder 2. Jahrhundert n. Chr.",
+            "Die Grabungen leitet Chloé Chezeaux von der Schweizerischen Archäologischen Schule in Griechenland. Ihr Team entdeckte erste Spuren bei einer Geländebegehung 2025 und grub 2026. Gipfelheiligtümer seien in Griechenland nicht selten, sagte Chezeaux Live Science, sie hinterließen aber oft kaum Spuren, manchmal gar keine sichtbaren Bauten. Auf dem euböischen Olymp fand ihr Team dagegen eine „außergewöhnliche Konzentration von Keramik“, die ältesten Stücke stammen aus der frühen geometrischen Zeit.",
+            "„Das bedeutet, dass Menschen über mehrere Jahrhunderte, vielleicht sogar mehr als tausend Jahre, zu diesem Gipfel kamen“, so Chezeaux. Die meisten Besucher stammten wohl aus der nahen Stadt Eretria. Der Aufstieg ist auch heute eine Herausforderung: Das letzte Stück sind rund drei Kilometer mit 650 Metern Höhenunterschied. Die Mühe des Weges könnte Teil der religiösen Erfahrung gewesen sein.",
+            "Einen Altar hat das Team noch nicht gefunden. In Felsspalten lagen Knochen von Schafen und Ziegen, manche bei sehr hohen Temperaturen verbrannt, was auf Tieropfer und rituelle Mahlzeiten hindeutet. Zwar wird vor allem Zeus mit Berggipfeln verbunden, eine Inschrift in Eretria nennt aber eine „Artemis Olympia“. Das spricht dafür, dass hier die Göttin der Wildnis verehrt wurde."
+          ],
+          "highlight": "„Das bedeutet, dass Menschen über mehrere Jahrhunderte, vielleicht sogar mehr als tausend Jahre, zu diesem Gipfel kamen“, so Chezeaux.",
+          "assessment": [
+            "Ein Heiligtum ohne Tempel ist für Archäologen ein Glücksfall und ein Problem zugleich: Es zeigt Volksfrömmigkeit jenseits der großen Stadtheiligtümer, ist aber kaum zu erkennen. Dass hier die Scherben so dicht liegen, macht den Fund besonders.",
+            "Die Zuordnung zu Artemis ist plausibel, aber noch eine Schlussfolgerung über eine Inschrift aus der Stadt, nicht vom Berg selbst. Ein Altar oder eine Weihinschrift vor Ort würde die Sache entscheiden."
+          ],
+          "sources": [
+            { "name": "Live Science", "url": "https://www.livescience.com/archaeology/2-900-year-old-sanctuary-discovered-on-greek-mountaintop-may-have-been-a-destination-for-artemis-worship" }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/ikB9LpGAXFzUbvZD8Nak2X-1920-80.jpg",
+            "alt": "Ausgrabung des Gipfelheiligtums auf dem Olymp der Insel Euböa",
+            "credit": "Swiss School of Archaeology in Greece",
+            "license": "Artikelbild Live Science",
+            "source": "https://www.livescience.com/archaeology/2-900-year-old-sanctuary-discovered-on-greek-mountaintop-may-have-been-a-destination-for-artemis-worship"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Bronson Reed ist tot: Der WWE-Star starb mit 38 Jahren",
+          "lead": "WWE hat den Tod von Jermaine Haley bekanntgegeben, der als Bronson Reed bekannt war. Er starb an medizinischen Komplikationen, wenige Wochen nach einer Verletzung bei Crown Jewel.",
+          "body": [
+            "Jermaine Haley, bekannt als Bronson Reed, ist tot. WWE gab am 27. November bekannt, dass der 38-Jährige an medizinischen Komplikationen gestorben ist. „Jermaine war eine überlebensgroße Figur in WWE, aber vor allem war er ein großartiger Mensch, ein hingebungsvoller Familienvater und ein geschätzter Kollege“, hieß es in der Mitteilung. Die Anteilnahme gelte seiner Familie, darunter seiner schwangeren Frau Paige und der gemeinsamen Tochter.",
+            "Reed hatte sich bei Crown Jewel in Saudi-Arabien Anfang November verletzt, als er während des Tag-Team-Titelmatches seiner Vision-Kollegen Austin Theory und Bron Breakker gegen Penta und Je’Von Evans mit Oba Femi aneinandergeriet. Mehreren Berichten zufolge erlitt er dabei mehrere Rippenbrüche und eine Nierenverletzung. Laut einem Bericht von Bryan Alvarez (F4WOnline) wurde er noch in Saudi-Arabien operiert, laut Deadline kehrte er am 18. November in die USA zurück.",
+            "Der Australier begann seine Karriere 2007 in seiner Heimat und unterschrieb 2019 bei WWE.",
+            "Vor Survivor Series am Samstag versammelte Paul Levesque laut PWInsider die Belegschaft zu einem emotionalen Treffen. Er habe darum gebeten, sich nicht an „Müll-Spekulationen“ über die Todesumstände zu beteiligen, Beratung angeboten und daran erinnert, dass es WWEs Aufgabe sei, Fans zum Lächeln zu bringen, auch wenn man selbst nicht lächle. Die Show begann mit einer Würdigung und einem Ten-Bell-Salute. Viele Wrestler, darunter Roman Reigns, CM Punk, Cody Rhodes und Charlotte Flair, trugen Armbinden mit den Initialen „BR“, Jey Uso kam in einem Bronson-Reed-Shirt zum Ring."
+          ],
+          "highlight": "Die Show begann mit einer Würdigung und einem Ten-Bell-Salute.",
+          "assessment": [
+            "Reed war einer jener Wrestler, die man mochte, weil sie aus der Statur eines Monsters überraschende Beweglichkeit holten. Sein Tod mit 38, eine schwangere Frau und eine Tochter zurücklassend, ist ein Schlag, der über jede Storyline hinausgeht.",
+            "Die zeitliche Nähe zur Verletzung bei Crown Jewel wird Fragen aufwerfen, die WWE und die Familie beantworten müssen, nicht Spekulationen in sozialen Medien. Levesques Bitte, sich davon fernzuhalten, ist richtig, entbindet die Firma aber nicht von Transparenz über die medizinische Betreuung nach der Verletzung."
+          ],
+          "sources": [
+            { "name": "PWTorch", "url": "https://www.pwtorch.com/site/2026/11/27/bronson-reed-dead-at-age-38/" },
+            { "name": "Deadline", "url": "https://deadline.com/2026/11/jermaine-haley-dies-wwe-bronson-reed-was-38-1237234503/" },
+            { "name": "Wrestling Inc", "url": "https://www.wrestlinginc.com/2330113/wwe-paul-levesque-bronson-reed-led-company-meeting-death/" },
+            { "name": "Fightful", "url": "https://www.fightful.com/wrestling-news/wrestlers-pay-tribute-to-bronson-reed-at-wwe-survivor-series" }
+          ],
+          "image": {
+            "url": "https://www.pwtorch.com/site/wp-content/uploads/post/2026/11/IMG_9699.jpg",
+            "alt": "WWE-Gedenkgrafik für Jermaine Haley „Bronson Reed“, 1988–2026",
+            "credit": "WWE",
+            "license": "Artikelbild PWTorch",
+            "source": "https://www.pwtorch.com/site/2026/11/27/bronson-reed-dead-at-age-38/"
+          }
+        },
+        {
+          "title": "Survivor Series WarGames: Die Bloodline gewinnt, The 946 gewinnt den Abend",
+          "lead": "In Houston siegten Roman Reigns und die Bloodline im WarGames-Hauptkampf, wurden danach aber brutal zusammengeschlagen. Team Mexico schlug Team USA, Liv Morgan behielt ihren Titel mit fremder Hilfe.",
+          "body": [
+            "Survivor Series: WarGames fand am Samstag in Houston vor 40.279 Zuschauern statt, laut WWE ein Rekord für die Veranstaltung. Im Hauptkampf besiegte die Bloodline mit Roman Reigns, Jimmy und Jey Uso, Jacob Fatu und Solo Sikoa die Gruppe The 946 um Royce Keys mit Cruz Montana, Carmelo Hayes, Lucien Price und Bronco Nima. Fatu stoppte Keys mit einem Superkick, Solo speerte Price und Reigns besiegelte den Sieg mit einem Speer.",
+            "Gewonnen hat die Bloodline den Abend trotzdem nicht. Nach dem Match schlug Keys Solo und Reigns mit dem Titelgürtel nieder, Jayda Parker verriegelte die Käfigtür, und The 946 fesselte Reigns mit Handschellen, sodass er zusehen musste, wie seine Familie auf den freigelegten Ringbrettern zerlegt wurde. Reigns rief danach: „Wir haben den Krieg gebracht und ihn fair gewonnen. Wenn ihr ihn wollt, dann nehmt ihn euch!“ Am Montag ist er bei Raw angekündigt.",
+            "Zum Auftakt gewannen Charlotte Flair, Alexa Bliss, Tatum Paxley, Bayley und Stephanie Vaquer das WarGames-Match der Frauen gegen Jade Cargill, Jacy Jayne, Fallon Henley, Lainey Reid und Michin. Vaquer pinnte Cargill. Bliss verletzte sich, als Cargill sie und Paxley mit einem doppelten Fallaway Slam warf, und musste den Kampf blutend verlassen. Charlotte Flair sagte nach der Show, Bliss werde medizinisch untersucht.",
+            "Im klassischen Survivor-Series-Ausscheidungsmatch unterlag Team USA mit Cody Rhodes, Seth Rollins, CM Punk, Je’Von Evans und LA Knight dem Team Mexico mit Rey Mysterio, Penta, El Grande Americano, Dragon Lee und Rey Fenix. Baron Corbin schlug Rhodes mit einem Kantholz nieder, Penta pinnte ihn danach mit dem Penta Driver. Liv Morgan verteidigte die Women’s World Championship gegen Becky Lynch, weil sich Roxanne Perez in einen Schlag mit einem Monitor warf, der Morgan gegolten hatte.",
+            "Außerdem kündigte John Cena Kevin Owens als letzten Teilnehmer der John Cena Classic an, was zu einem emotionalen Moment zwischen beiden führte. Eine Werbeeinlage mit Doctor Doom für den Kinofilm „Avengers: Doomsday“ nannte Cageside Seats reine Geldmacherei, PWTorch-Chef Wade Keller kritisierte die vielen langen Reden, die das Programm streckten."
+          ],
+          "highlight": "Gewonnen hat die Bloodline den Abend trotzdem nicht.",
+          "assessment": [
+            "WWE wollte es beiden Seiten recht machen: Die Bloodline bekommt den Sieg, The 946 die stärkeren Bilder. Das kann funktionieren, wenn die Fehde jetzt konsequent weitergeht, wirkt im Moment aber wie fehlender Mut. Ein Stall, der nach dem Match so überlegen auftritt, hätte das Match auch gewinnen können.",
+            "Sportlich war das Team-Mexico-Match der stärkste Teil des Abends, auch weil es die Spannungen zwischen Rollins und Punk sauber weitererzählte. Insgesamt litt die Show aber an Überlänge: Nach dreieinhalb Stunden hatte es erst drei Matches gegeben. An einem Abend, der ohnehin von Trauer überschattet war, war weniger Pathos und mehr Wrestling gefragt."
+          ],
+          "sources": [
+            { "name": "PWTorch", "url": "https://www.pwtorch.com/site/2026/11/28/wwe-survivor-series-results-11-28-kellers-report-on-team-usa-vs-team-mexico-mens-and-womens-war-games/" },
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/wwe/489139/survivor-series-2026-recap-946-the-bloodline-war-games" },
+            { "name": "Wrestling Inc", "url": "https://www.wrestlinginc.com/2330162/wwe-survivor-series-wargames-2026-liv-morgan-judgment-day-retains/" }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/11/Screenshot-2026-11-28-at-10.29.30-PM.png?quality=90&strip=all&crop=7.0651260504202,0,85.86974789916,100",
+            "alt": "The 946 zwingt Roman Reigns, zuzusehen, wie seine Familie nach dem WarGames-Match zusammengeschlagen wird",
+            "credit": "Cageside Seats",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/489139/survivor-series-2026-recap-946-the-bloodline-war-games"
+          }
+        },
+        {
+          "title": "Rey Mysterio kündigt sein letztes Match an: Am 12. Juni 2027 im Estadio Banorte in Mexiko-Stadt",
+          "lead": "Nach Survivor Series hat Rey Mysterio eine Abschiedstour verkündet. Sein letzter Kampf soll im früheren Aztekenstadion stattfinden.",
+          "body": [
+            "Rey Mysterio hört auf. Schon während der Survivor-Series-Übertragung hatte WWE eine „große Ankündigung“ für die Nachshow angekündigt, dort erklärte der Hall of Famer, dass er eine Abschiedstour bestreiten wird. Sein letztes Match soll am 12. Juni 2027 im Estadio Banorte in Mexiko-Stadt stattfinden, dem früheren Aztekenstadion.",
+            "„2027 wird ein ganz besonderes Jahr“, sagte Mysterio. „2027 gehen wir nach Mexiko-Stadt, ins frühere Estadio Azteca, Estadio Banorte. Genau gesagt am 12. Juni werden wir dort sein, und das wird mein letztes Match.“",
+            "Am selben Abend stand Mysterio noch als Kapitän von Team Mexico im Ring, das im traditionellen Survivor-Series-Match Team USA besiegte. Gemeinsam mit Penta, El Grande Americano, Dragon Lee und Rey Fenix setzte er sich gegen Cody Rhodes, Seth Rollins, CM Punk, Je’Von Evans und LA Knight durch.",
+            "Mysterio gilt als einer der wichtigsten Wrestler seiner Generation und als Wegbereiter für kleinere, akrobatische Kämpfer in den großen US-Ligen. Die genaue Route der Abschiedstour ist noch nicht bekannt."
+          ],
+          "highlight": "Sein letztes Match soll am 12. Juni 2027 im Estadio Banorte in Mexiko-Stadt stattfinden, dem früheren Aztekenstadion.",
+          "assessment": [
+            "Ein würdigerer Ort für den Abschied ist kaum denkbar. Im Aztekenstadion haben schon zwei Fußball-WM-Endspiele stattgefunden, und für Mysterio, der Lucha Libre in den USA salonfähig gemacht hat, schließt sich dort ein Kreis. Dass WWE die Ankündigung in die Nachshow legte, ist allerdings ein seltsames Understatement.",
+            "Mit gut einem halben Jahr Vorlauf hat WWE Zeit für eine richtige Tour. Die spannende Frage ist, gegen wen er zuletzt antritt, und ob es mit oder gegen Sohn Dominik geschieht."
+          ],
+          "sources": [
+            { "name": "Fightful", "url": "https://www.fightful.com/wrestling-news/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city" },
+            { "name": "PWTorch", "url": "https://www.pwtorch.com/site/2026/11/28/wwe-survivor-series-results-11-28-kellers-report-on-team-usa-vs-team-mexico-mens-and-womens-war-games/" }
+          ],
+          "image": {
+            "url": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/28224515/HYQ2Kb6XUAAMnYK-1.jpg?v=20261129034833",
+            "alt": "Rey Mysterio bei der Nachshow von Survivor Series",
+            "credit": "Fightful",
+            "license": "Artikelbild Fightful",
+            "source": "https://www.fightful.com/wrestling-news/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city"
+          }
+        },
+        {
+          "title": "The Rock lässt seine Sonnenbrille im Ring liegen: Abschied oder Andeutung?",
+          "lead": "Zum 30. Jahrestag seines WWE-Debüts hielt The Rock bei Survivor Series eine lange Rede. Am Ende legte er Brille und Mikrofon ab und verschwand, ohne etwas zu erklären.",
+          "body": [
+            "Survivor Series 2026 markierte den 30. Jahrestag von Dwayne Johnsons erstem Fernsehauftritt in einem WWE-Ring: 1996 debütierte er bei Survivor Series als Rocky Maivia. Nach einem siebenminütigen Einspieler mit Ausschnitten seiner Karriere und Glückwünschen von Wrestlern und Prominenten kam The Rock selbst zum Ring.",
+            "In seiner langen Rede ging er seine Karriere durch. Er erinnerte an sein erstes Match, ein Dark Match vor einer Raw-Ausgabe 1996 in Houston, und an sein WrestleMania-Match gegen „Stone Cold“ Steve Austin, ebenfalls in Houston, das er zu den größten aller Zeiten zählt. Er erzählte, sein Vater habe ihm abgeraten, ins Wrestling zu gehen, und dankte seiner Mutter in der ersten Reihe dafür, dass sie immer an ihn geglaubt habe.",
+            "Dann ließ er Michael Cole Tequila holen, schenkte den Kommentatoren und einem Fan ein und brachte einen Toast aus: auf die Wrestler, die Crew hinter den Kulissen und vor allem die Fans, die seit mehr als 30 Jahren an seiner Seite stünden. Mit einem letzten „If you smell what The Rock is cooking“ legte er Sonnenbrille und Mikrofon im Ring ab und ging die Rampe hinauf ins Dunkel.",
+            "Kommentator Corey Graves fragte, was das zu bedeuten habe. Michael Cole sagte, er kenne The Rock seit 30 Jahren, „und es gibt keine Möglichkeit, dass es so endet“. Seit Jahren wird ein letztes Match zwischen The Rock und Roman Reigns erwartet, zustande gekommen ist es bisher nicht."
+          ],
+          "highlight": "Mit einem letzten „If you smell what The Rock is cooking“ legte er Sonnenbrille und Mikrofon im Ring ab und ging die Rampe hinauf ins Dunkel.",
+          "assessment": [
+            "Die Sonnenbrille im Ring ist ein bewusst offenes Bild, und Coles Satz klingt eher nach Ankündigung als nach Abschied. Wer The Rock kennt, weiß: Er tritt nicht leise ab, er inszeniert. Ein letztes Match gegen Reigns bei WrestleMania wäre die logische Pointe.",
+            "Kritisch sehen muss man die Platzierung. An einem Abend mit nur vier Matches und viel Trauer nahm ein weiteres langes Selbstlob viel Raum ein. Charme hat The Rock genug, Sendezeit hätte die Show anders besser genutzt."
+          ],
+          "sources": [
+            { "name": "Wrestling Inc", "url": "https://www.wrestlinginc.com/2330172/wwe-survivor-series-wargames-2026-rock-dwayne-johnson-insinuates-retirement-promo/" },
+            { "name": "PWTorch", "url": "https://www.pwtorch.com/site/2026/11/28/wwe-survivor-series-results-11-28-kellers-report-on-team-usa-vs-team-mexico-mens-and-womens-war-games/" }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/the-rock-insinuates-wwe-retirement-during-survivor-series-wargames-promo/l-intro-1795920634.jpg",
+            "alt": "The Rock bei seinem Auftritt bei Survivor Series 2026",
+            "credit": "WWE/Netflix",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2330172/wwe-survivor-series-wargames-2026-rock-dwayne-johnson-insinuates-retirement-promo/"
+          }
+        }
+      ]
+    }
+  ]
+}
