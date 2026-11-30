@@ -1,0 +1,679 @@
+{
+  "nr": 53,
+  "date": "2026-11-30",
+  "intro": "Starlink im Iran-Krieg, Jensen Huang vor dem Kongress und ein Datenleck bei RuneScape: Der Montag beginnt mit Fragen nach Verantwortung, bei SpaceX, Nvidia, Jagex und auch bei WWE, wo man ein KI-Gedenkvideo für Bronson Reed laut einem Bericht intern bereut. Im Kino floppt Disneys „Hexed“, während Fincher erzählt, warum DiCaprio bei „Cliff Booth“ fehlt. Und heute vor 500 Jahren starb Giovanni dalle Bande Nere, Florenz erinnert mit einem Studientag an den Medici-Condottiere.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Starlink im Iran-Krieg: Washington Post berichtet von iranischen Drohnenangriffen über Musks Netz, SpaceX dementiert scharf",
+          "lead": "Laut einem geheimen US-Militärbericht soll der Iran Starlink genutzt haben, um Angriffe auf US-Truppen zu steuern. SpaceX nennt die Geschichte „patently false“ und verlangt eine Entschuldigung.",
+          "body": [
+            "Die Washington Post berichtet unter Berufung auf mehrere anonyme Quellen, dass das iranische Militär nach dem Angriff der USA und Israels im Frühjahr auch das Satelliteninternet Starlink eingesetzt hat. Ein als geheim eingestufter Bericht, der im Sommer Verteidigungsminister Pete Hegseth vorgelegt worden sein soll, kommt demnach zu dem Schluss, dass Teheran auf Starlink auswich, nachdem US-Angriffe die herkömmlichen Kommunikationswege getroffen hatten. Unter anderem sollen damit Drohnenoperationen gesteuert worden sein.",
+            "Der Bericht steht im Zusammenhang mit einem der verlustreichsten Tage des Krieges: Am 1. März wurden bei einem iranischen Drohnenangriff auf einen US-Stützpunkt in Port Shuaiba in Kuwait sechs US-Soldaten getötet. Unmittelbar danach habe SpaceX die Verifikationspflichten verschärft. Terminals, die bei mehr als 160 km/h genutzt werden, mussten erst nach einer Ausweisprüfung freigeschaltet werden, die Nutzung wurde teurer, und das Programm für indirekte Wiederverkäufer wurde ausgesetzt.",
+            "Elon Musk soll laut Post „außer sich vor Wut“ gewesen sein, als er davon erfuhr. Geärgert habe ihn aber auch, dass das US-Militär für die Steuerung von Einwegdrohnen einen günstigeren Tarif der Militärvariante Starshield nutzte, der eigentlich für Bodeneinsätze gedacht ist; der vorgesehene Tarif liege fünfmal so hoch. SpaceX weist das alles zurück. Man habe „weder intern noch vom Pentagon“ Hinweise, dass iranische Streitkräfte Starlink genutzt hätten, „weil es nie passiert ist“. Die Zeitung solle den Artikel zurückziehen und sich entschuldigen. Ein Pentagon-Sprecher sagte, ihm sei ein solcher Bericht nicht bekannt.",
+            "Politisch ist die Sache damit nicht erledigt. Präsident Trump sagte am Wochenende auf Nachfrage, es sei möglich, dass der Iran Starlink genutzt habe, bestätigte es aber nicht. Der Demokrat Jim Himes, der im Januar voraussichtlich den Vorsitz des Geheimdienstausschusses im Repräsentantenhaus übernimmt, sagte bei CNN, das stehe „auf der Liste der Dinge, für die SpaceX Rede und Antwort stehen muss“. Er erinnerte auch an die Ukraine, wo SpaceX vergangenen Monat offenbar die Starshield-Nutzung gedrosselt hatte: „Ukrainer sind gestorben“, sagte Himes.",
+            "Hinter dem Streit steckt ein echtes Dilemma. Im Iran ist Starlink offiziell verboten, SpaceX hatte den Dienst zu Jahresbeginn aber kostenlos gemacht, um Regimegegnern trotz Internetsperren Zugang zu verschaffen; Schätzungen zufolge gibt es Zehntausende Terminals im Land. In der Ukraine schnitt SpaceX russische Nutzer ab, indem es nur von Kiew verifizierte Konten freischaltete. Im Iran fehlt eine solche Instanz. Schaltet SpaceX ab, verlieren auch Oppositionelle ihren Zugang, lässt es den Dienst offen, kann das Regime beschlagnahmte Terminals nutzen."
+          ],
+          "highlight": "Schaltet SpaceX ab, verlieren auch Oppositionelle ihren Zugang, lässt es den Dienst offen, kann das Regime beschlagnahmte Terminals nutzen.",
+          "assessment": [
+            "Wer am Ende recht hat, lässt sich von außen nicht entscheiden: anonyme Quellen und ein angeblich geheimer Bericht gegen ein kategorisches Dementi und ein Pentagon, das nichts davon wissen will. Auffällig ist aber, dass SpaceX laut Post gleich nach dem Angriff in Kuwait die Regeln verschärft hat. Unternehmen reagieren selten so schnell auf etwas, das „nie passiert ist“.",
+            "Der eigentliche Punkt geht über diesen Fall hinaus. Ein privates Unternehmen entscheidet inzwischen in mehreren Kriegen gleichzeitig, wer kommunizieren kann und wer nicht, und das nach eigenen Regeln. Dass Himes nun Antworten verlangt, ist überfällig. Ein Ausschuss, der wissen will, warum ein Konzern über Leben und Tod an mehreren Fronten mitentscheidet, dürfte 2027 einiges zu tun haben."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Irans-Militaer-hat-angeblich-Starlink-fuer-Angriffe-auf-US-Truppen-benutzt-11541964.html"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/1/1/5/shutterstock_2505254143-dd899dfd9e0f6503.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Ein Starlink-Terminal in einem schwarzen Transportkoffer mit Starlink-Logo",
+            "credit": "Karolis Kavolelis / Shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Irans-Militaer-hat-angeblich-Starlink-fuer-Angriffe-auf-US-Truppen-benutzt-11541964.html"
+          }
+        },
+        {
+          "title": "Jensen Huang muss vor den Kongress: Erst hinter verschlossenen Türen, dann öffentlich vor dem Senat",
+          "lead": "Der wieder eingesetzte Nvidia-Chef wird diese Woche von beiden Kammern befragt. Es geht um seine Beziehung zu einer mutmaßlichen chinesischen Spionin und um Chips, die über Zwischenhändler nach China gelangt sein könnten.",
+          "body": [
+            "Nvidia-Chef Jensen Huang soll in dieser Woche vor beiden Kammern des US-Kongresses aussagen. Wie The Verge berichtet, befragen ihn am Dienstag Mitglieder dreier Ausschüsse des Repräsentantenhauses, darunter der Geheimdienst- und der Auswärtige Ausschuss, in einer nicht öffentlichen Sitzung. Am Mittwoch muss Nvidias Chefjurist Tim Teter ebenfalls hinter verschlossenen Türen Fragen ausgewählter Ausschüsse beantworten.",
+            "Am Donnerstag folgt dann der öffentliche Teil: Huang tritt vor den Bankenausschuss des Senats. Erwartet werden harte Fragen zu zwei Komplexen. Zum einen zu seiner Beziehung zu Alice Huang, die als mutmaßliche chinesische Spionin gilt. Zum anderen zum Verkauf von Chips an Zwischenhändler, die diese möglicherweise nach China geschmuggelt haben.",
+            "Die Anhörungen sind der vorläufige Höhepunkt einer Affäre, die Nvidia seit Wochen erschüttert. Huang war zeitweise abgesetzt und später wieder als CEO und Präsident eingesetzt worden. Erst am Wochenende war bekannt geworden, dass exportbeschränkte Blackwell-Racks in Shanghai als Kreditsicherheit aufgetaucht sind, und Nvidia hatte zuvor Serverlieferungen nach Südostasien gestoppt.",
+            "Laut The Verge ist nicht zu erwarten, dass das Thema nach dieser Woche erledigt ist. Die Demokraten im Repräsentantenhaus und Senats-Minderheitsführer Chuck Schumer haben deutlich gemacht, dass sie Huang nicht so leicht davonkommen lassen wollen. Aber auch Republikaner äußern Zweifel an seiner Rückkehr an die Konzernspitze und an einer angeblichen Druckkampagne von Präsident Trump, die seine Wiedereinsetzung bewirkt haben soll."
+          ],
+          "highlight": "Aber auch Republikaner äußern Zweifel an seiner Rückkehr an die Konzernspitze und an einer angeblichen Druckkampagne von Präsident Trump, die seine Wiedereinsetzung bewirkt haben soll.",
+          "assessment": [
+            "Für Nvidia ist das die gefährlichste Woche seit Beginn des KI-Booms. Der Konzern, an dessen Chips die halbe KI-Branche hängt, hängt selbst an einem Gründer, der sich nun parteiübergreifend rechtfertigen muss, und das in einer Frage, die in Washington zuverlässig alle eint: China.",
+            "Entscheidend wird der Donnerstag. Hinter verschlossenen Türen lässt sich vieles erklären, vor laufenden Kameras im Senat nicht. Wenn Huang dort ausweicht, dürfte der Ruf nach strengeren Exportkontrollen und nach personellen Konsequenzen lauter werden, egal, wie viel Rückendeckung er aus dem Weißen Haus hat."
+          ],
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0%2C11.076427579259%2C100%2C77.847144841482&w=1200",
+            "alt": "Porträt von Nvidia-Chef Jensen Huang vor dunklem Hintergrund",
+            "credit": "The Verge",
+            "license": "Artikelbild The Verge",
+            "source": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+          }
+        },
+        {
+          "title": "Vibe-Coding-Start-up Rocket macht dicht, nachdem Investoren eine Finanzierungsrunde abbliesen",
+          "lead": "Der indische Konkurrent von Lovable und Replit stellt zum 31. Dezember den Betrieb ein. Offiziell wegen der schweren Erkrankung des Gründers, ein Medienbericht nennt Ungereimtheiten bei den Umsatzzahlen.",
+          "body": [
+            "Rocket, ein KI-Start-up aus Gujarat, das mit Werkzeugen für sogenanntes Vibe Coding gegen Lovable und Replit antrat, schließt Ende Dezember. In einer E-Mail an die Nutzer kündigte das Unternehmen an, den Dienst am 31. Dezember einzustellen, und bat darum, Code und Daten bis dahin herunterzuladen. Neue Abos werden nicht mehr verkauft, auf der Website erscheint beim Kaufversuch ein Hinweis auf das Ende.",
+            "Ein Sprecher sagte TechCrunch, Investoren hätten eine geplante Finanzierungsrunde abgesagt, nachdem Mitgründer und CEO Vishal Virani Ende September einen „beinahe tödlichen medizinischen Vorfall“ erlitten habe und mit einer schweren Herzerkrankung diagnostiziert worden sei. Zu diesem Zeitpunkt habe Rocket nur noch Geld für „ein paar Monate“ gehabt. Ohne Virani habe man die nächste Version der Plattform nicht entwickeln können.",
+            "Rocket war 2021 als DhiWise gegründet worden und hatte sich vergangenes Jahr neu erfunden. Drei Monate nach dem Beta-Start der Vibe-Coding-Plattform sammelte das Unternehmen 15 Millionen Dollar in einer Seed-Runde ein, angeführt von Salesforce Ventures, mit Accel und Together Fund. Virani sprach damals von mehr als 400.000 Nutzern und 4,5 Millionen Dollar wiederkehrendem Jahresumsatz und peilte innerhalb eines Jahres 60 bis 70 Millionen an.",
+            "Das indische Wirtschaftsmedium Moneycontrol berichtete vergangene Woche eine andere Version. Rocket habe 40 bis 50 Millionen Dollar bei einer Bewertung von rund 500 Millionen gesucht und Investoren einen Jahresumsatz von etwa 60 Millionen präsentiert. Die Finanzprüfung habe aber nur einen einstelligen Millionenbetrag ergeben, dazu Unstimmigkeiten bei Marketingausgaben und Zahlungen an Lieferanten. Rocket bestreitet das: Die Umsätze seien nach Branchenstandard ausgewiesen, es gebe „keine Abweichung“. Die Prüfung durch EY sei wegen Viranis Erkrankung nur nicht abgeschlossen worden. Konkrete Zahlen nannte das Unternehmen nicht.",
+            "Eine externe Agentur soll nun im Auftrag der Investoren die Abwicklung überwachen und die Verbindlichkeiten prüfen. Man wolle schließen, solange man seinen Verpflichtungen noch nachkommen könne, so der Sprecher."
+          ],
+          "highlight": "Die Finanzprüfung habe aber nur einen einstelligen Millionenbetrag ergeben, dazu Unstimmigkeiten bei Marketingausgaben und Zahlungen an Lieferanten.",
+          "assessment": [
+            "Die Erkrankung des Gründers ist tragisch, erklärt aber nicht, warum ein Unternehmen mit angeblich 60 Millionen Dollar Jahresumsatz nach zwei Monaten pleite ist. Dass Rocket die Moneycontrol-Vorwürfe bestreitet, aber keine eigene Zahl nennt, spricht für sich.",
+            "Der Fall passt in ein Muster: Im Vibe-Coding-Markt wurden Wachstumskennzahlen gefeiert, die oft eher Hochrechnungen aus einem guten Monat waren als belastbare Umsätze. Wenn bei der Due Diligence genauer hingeschaut wird, bleibt davon manchmal wenig übrig. Rocket dürfte nicht das letzte Start-up dieser Art sein, das daran scheitert."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/11/rocket-shutdown-notice.jpg",
+            "alt": "Screenshot der Rocket-Website mit dem Hinweis auf die Abwicklung und das Download-Datum 31. Dezember 2026",
+            "credit": "Jagmeet Singh / TechCrunch",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+          }
+        },
+        {
+          "title": "Samsung will auf der CES einen humanoiden Roboter zeigen, mit Händen als Verkaufsargument",
+          "lead": "Laut Reuters wurde der Prototyp in dieser Woche dem Vorstand vorgeführt. Vor allem die Greiffähigkeiten der Hände sollen überzeugt haben.",
+          "body": [
+            "Samsung Electronics will auf der Technikmesse CES Anfang Januar in Las Vegas den Prototyp eines humanoiden Roboters vorstellen. Das berichtet Reuters unter Berufung auf eine anonyme Quelle, heise hat die Meldung aufgegriffen. Der Roboter soll in dieser Woche dem Vorstand vorgeführt worden sein, und vor allem die Greifmöglichkeiten der mechanischen Hände sollen dabei überzeugt haben.",
+            "Das ist der entscheidende Punkt bei humanoiden Robotern. Gegenstände verschiedenster Art mit der Flexibilität und Vorsicht einer menschlichen Hand zu benutzen, gilt als eine der wichtigsten Fähigkeiten überhaupt. Erst wenn die Maschinen das beherrschen, können sie etwa im Haushalt eine echte Hilfe sein. Genau dafür sind Samsungs Roboter gedacht: als Assistenz im Haushalt und für Menschen mit Einschränkungen, wie der Leiter von Samsungs Roboterlabor, Kris Hauser, bereits im September sagte.",
+            "Samsung hat das Thema organisatorisch hochgezogen. Im Juli gründete der Konzern die Abteilung „Robotics eXperience“ (RX), die direkt dem Vorstand unterstellt ist. Geleitet wird sie von Lee Dongkun, der früher die Robotersparte von Hyundai Motor führte. Hyundai hatte 2021 Boston Dynamics übernommen.",
+            "Daneben hat Samsung in den vergangenen Jahren stark in das koreanische Unternehmen Rainbow Robotics investiert und hält dort inzwischen die größten Anteile. Rainbow stellte 2024 den RB-Y1 vor, der nur oberhalb der Hüfte humanoid ist und sich auf Rädern bewegt. Roboter hat Samsung auf der CES schon mehrfach gezeigt, diesmal soll das Gerät aber deutlich ambitionierter ausfallen."
+          ],
+          "highlight": "Erst wenn die Maschinen das beherrschen, können sie etwa im Haushalt eine echte Hilfe sein.",
+          "assessment": [
+            "Samsung hat auf der CES schon öfter Roboter gezeigt, die vor allem Messeattraktion waren. Insofern ist Skepsis angebracht, bis es Preis und Termin gibt.",
+            "Diesmal ist der Rahmen aber ein anderer: eigene Abteilung direkt unter dem Vorstand, ein Chef mit Boston-Dynamics-Nähe, Mehrheitsanteile an einem Roboterhersteller. Das sieht nach ernsthafter Strategie aus und weniger nach PR. Dass ausgerechnet die Hände betont werden, ist klug, denn dort trennt sich derzeit Showeffekt von Nutzen."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Bericht-Samsung-will-humanoiden-Roboter-auf-der-CES-zeigen-11541880.html"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/0/7/3/Rainbow-Robot-e805f107976e03f1.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Der fahrbare Roboter RB-Y1 von Rainbow Robotics mit zwei Greifarmen",
+            "credit": "Rainbow Robotics / Screenshot: heise medien",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Bericht-Samsung-will-humanoiden-Roboter-auf-der-CES-zeigen-11541880.html"
+          }
+        },
+        {
+          "title": "Kamerabrillen unerwünscht: Österreich verbannt Smart Glasses aus Schulen, deutsche Kliniken ziehen nach",
+          "lead": "Ab dem Sommersemester sind KI-Brillen mit Kamera an Österreichs Schulen verboten, auch für Lehrkräfte. In Deutschland untersagen immer mehr Krankenhäuser die Geräte.",
+          "body": [
+            "Österreichs Bildungsminister Christoph Wiederkehr (Neos) verbannt Smart Glasses aus den Schulen. „Smartbrillen haben an unseren Schulen nichts verloren“, sagte er der Kronen-Zeitung. Ab dem kommenden Sommersemester, also je nach Bundesland Anfang bis Mitte Februar nach den Semesterferien, sind die Brillen und „vergleichbare körpernah getragene Aufnahmegeräte“ an Schulen verboten. Das gilt auch für Lehrkräfte. Ausgenommen sind nur medizinische Sehhilfen und behinderungsbedingt notwendige Assistenzgeräte.",
+            "Anlass sind Berichte aus dem Schulalltag: Schüler wollen keine Referate mehr halten, auf Toiletten geht die Angst vor heimlichen Aufnahmen um, manche Pausenaufsichten meiden das Blickfeld von Brillenträgern. Für Aufsehen sorgte ein Wiener Schüler, der seine Brille trotz schulinternen Verbots trug und dafür einen Verweis bekam. Das Bundesverwaltungsgericht hob die Entscheidung auf, weil nicht bewiesen sei, dass er tatsächlich heimlich gefilmt habe. Mit dem landesweiten Verbot ist diese Lücke geschlossen.",
+            "Auch in Deutschland wächst der Widerstand, vor allem in Krankenhäusern. Die Asklepios-Gruppe untersagt betriebsbereite Smart Glasses seit August grundsätzlich in ihren Einrichtungen. „Jede Patientin und jeder Patient muss sich bei uns frei von der Sorge vor unbemerkten Aufzeichnungen aufhalten können“, sagt Asklepios-Chef Joachim Gemmel. Das BG Klinikum Hamburg und das Karl-Olga-Krankenhaus in Stuttgart haben ähnliche Regeln, eine Hausarztpraxis bei Wismar hängte schon im März einen Aushang auf.",
+            "Das Argument, eine Statusleuchte zeige laufende Aufnahmen an, lässt Asklepios nicht gelten: Solche Leuchten könnten übersehen oder abgeklebt werden. Gleichzeitig gibt es eine Gruppe, für die die Brillen ein echter Gewinn sind. Blinde und sehbehinderte Menschen lassen sich damit Texte vorlesen oder ihre Umgebung beschreiben. Die Teilhabeberaterin Karina Henseleit kritisiert, die Berichterstattung über Probleme führe zu Anfeindungen gegen Menschen, die die Brillen als Hilfsmittel nutzen. Hamburgs Datenschutzbeauftragter Thomas Fuchs sieht in solchen Fällen ein mögliches berechtigtes Interesse, warnt aber davor, die Ausnahme zum Hauptargument für Metas Kamerabrillen zu machen."
+          ],
+          "highlight": "„Smartbrillen haben an unseren Schulen nichts verloren“, sagte er der Kronen-Zeitung.",
+          "assessment": [
+            "Das österreichische Verbot ist folgerichtig. Ein Klassenzimmer funktioniert nur, wenn sich niemand ständig fragen muss, ob gerade gefilmt wird, und genau diese Gewissheit nehmen Kamerabrillen weg, ob sie nun aufnehmen oder nicht.",
+            "Bemerkenswert ist, wie schnell sich die Debatte dreht. Vor einem Jahr galten die Brillen noch als nächster großer Gadget-Trend, jetzt entstehen Hausordnungen in Kliniken, Schwimmbädern und Schulen. Die Hersteller haben das Problem selbst verursacht, weil sie die Kamera so unauffällig wie möglich gemacht haben. Die Ausnahmen für Sehbehinderte zeigen, dass es auch anders geht: klare Regeln statt Generalverdacht."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Oesterrreich-verbietet-Smart-Glasses-in-Schulen-11541876.html"
+            },
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Kliniken-schraenken-zunehmend-smarte-Kamerabrillen-ein-11541702.html"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/0/7/1/shutterstock_2397215569-1d86dbbfb56eb2ef.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Eine Ray-Ban-Meta-Brille mit Kameralinse am Rahmen",
+            "credit": "Tada Images / Shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Oesterrreich-verbietet-Smart-Glasses-in-Schulen-11541876.html"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Datenleck bei RuneScape: Jagex bestätigt Angriff, Millionen Spieler sollen ihr Passwort ändern",
+          "lead": "Nach einem Einbruch in die Systeme von Jagex sind E-Mail-Adressen von Spielern abgeflossen, womöglich auch gehashte Passwörter und Authenticator-Daten. Beide RuneScape-Spiele waren am Samstag offline.",
+          "body": [
+            "Die Login-Server von RuneScape und Old School RuneScape gingen am Samstag, dem 28. November, vom Netz. Inzwischen hat Entwickler Jagex bestätigt, dass das eine Vorsichtsmaßnahme war, nachdem „unbefugter Zugriff auf einige unserer Systeme“ entdeckt worden war. Die Lage sei unter Kontrolle, beide Spiele laufen wieder.",
+            "Betroffen sind laut The Verge Millionen Spieler. Jagex bestätigte, dass E-Mail-Adressen „offengelegt“ wurden. Möglicherweise abgeflossen sind außerdem gehashte Passwörter und Informationen zu Authenticator-Tokens. Spieldaten, Zahlungsinformationen oder andere sensible Daten seien nach ersten Untersuchungen nicht betroffen. Man habe eine umfassende Untersuchung eingeleitet und die Sicherheitsvorkehrungen verstärkt.",
+            "Jagex rät allen Spielern, ihr Passwort so schnell wie möglich zu ändern, ebenso bei allen anderen Konten, die dasselbe oder ein ähnliches Passwort mit derselben E-Mail-Adresse nutzen. Alle Authenticator-Tokens wurden zurückgesetzt: Beim nächsten Login kommt ein Bestätigungscode per E-Mail, danach muss die Zwei-Faktor-App auf der RuneScape-Website neu eingerichtet werden. Dazu warnt das Studio vor Phishing-Versuchen, die nach solchen Lecks fast immer folgen.",
+            "Als Entschädigung für die Ausfallzeit prüft Jagex eine „Make Good“-Aktion, Details sollen im Laufe der Woche folgen. Für das Studio kommt der Vorfall zur Unzeit: Die Neuauflage RuneScape: Reignited wurde nach massiver Spielerkritik weniger als zwei Wochen nach ihrer Ankündigung wieder eingestellt, und ein Trailer mit generativer KI hatte zuvor schon für Ärger gesorgt."
+          ],
+          "highlight": "Jagex rät allen Spielern, ihr Passwort so schnell wie möglich zu ändern, ebenso bei allen anderen Konten, die dasselbe oder ein ähnliches Passwort mit derselben E-Mail-Adresse nutzen.",
+          "assessment": [
+            "Die gute Nachricht: Gehashte Passwörter sind kein Klartext, und Zahlungsdaten sind offenbar nicht betroffen. Die schlechte: Bei einem über zwanzig Jahre alten MMO mit vielen Altkonten ist die Wahrscheinlichkeit hoch, dass ein Teil der Hashes mit schwachen Verfahren oder schwachen Passwörtern geknackt wird. Wer sein RuneScape-Passwort von 2008 noch anderswo nutzt, sollte heute handeln.",
+            "Dass Jagex alle Authenticator-Tokens zurücksetzt, ist konsequent und spricht dafür, dass das Studio den Vorfall ernst nimmt. Für ein Unternehmen, das gerade mit Reignited und dem KI-Trailer Vertrauen verspielt hat, ist schnelle und offene Kommunikation hier das Mindeste."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1045947/runescape-breach"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/Old_School_RuneScape_Sailing_6.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Ein rotes Boot mit Froschflagge segelt in Old School RuneScape an Ape Atoll vorbei",
+            "credit": "Jagex",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap"
+          }
+        },
+        {
+          "title": "Echter Piratenschatz: Ubisoft vergräbt Gold und einen Kristallschädel für 500.000 Dollar in der Karibik",
+          "lead": "Zum Erfolg von Assassin's Creed Black Flag Resynced startet eine internationale Schatzsuche. Wer die Rätsel löst und den genauen Ort einreicht, gewinnt die Truhe.",
+          "body": [
+            "Ubisoft hat irgendwo in der Karibik eine echte Schatztruhe vergraben. „Gold & Crystal – The Lost Treasure of Edward Kenway“ heißt die internationale Schatzsuche, die das Unternehmen gemeinsam mit dem Veranstalter Unsolved Hunts zu Assassin's Creed Black Flag Resynced organisiert. Sie läuft seit dem 24. November, Teilnehmer müssen eine Reihe von Rätseln lösen, um den Fundort zu bestimmen.",
+            "In der Truhe liegen Goldmünzen im Wert von 350.000 Dollar, geprägt bei Bordeaux von VeraValor in Zusammenarbeit mit dem Edelmetallhändler AuCoffre. Dazu kommt ein Kristallschädel im Wert von 150.000 Dollar, den der französische Steinschneider Hervé Obligi aus einem einzigen Kristallblock geschnitten und mit einem mexikanischen Feueropal besetzt hat.",
+            "Teilnehmen können Erwachsene in berechtigten Ländern, der Einstieg kostet 34,99 Pfund. Dafür gibt es Zugang zu allen Rätseln und dieselbe Gewinnchance wie für alle anderen. Sammlereditionen kosten bis zu 199,99 Pfund und enthalten Zubehör und Spiele, sollen aber ausdrücklich keinen Vorteil bringen. Gewinnen kann nur, wer den exakten Ort ermittelt und beim Veranstalter einreicht; die Lösungen sind bei der Gerichtsvollzieherkanzlei Grassin & Associés hinterlegt.",
+            "Die Aktion folgt auf einen der größten Erfolge des Jahres für Ubisoft. Black Flag Resynced übertraf die eigenen Erwartungen und verkaufte sich in nur zwei Wochen mehr als 3,5 Millionen Mal. Zugleich hatte Ubisoft zuletzt erklärt, dass derzeit keine weiteren Assassin's-Creed-Remakes aktiv entwickelt werden."
+          ],
+          "highlight": "In der Truhe liegen Goldmünzen im Wert von 350.000 Dollar, geprägt bei Bordeaux von VeraValor in Zusammenarbeit mit dem Edelmetallhändler AuCoffre.",
+          "assessment": [
+            "Eine hübsche Idee, die gut zu Black Flag passt, und deutlich charmanter als der übliche Rabatt zum Jubiläum. Man sollte sich aber klarmachen, was das ist: ein kostenpflichtiges Rätselspiel mit einem einzigen Hauptgewinn. Bei 34,99 Pfund Einsatz muss nur eine überschaubare Zahl von Teilnehmern mitmachen, damit sich die Truhe selbst bezahlt.",
+            "Für Ubisoft ist es vor allem Marketing für ein Spiel, das ohnehin läuft, und ein Signal, dass der Konzern in schwierigen Zeiten wenigstens bei seiner stärksten Marke wieder etwas Abenteuerlust zeigt."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/black-flag-resynced-screen-crop-sowrd-1.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Szene aus Assassin's Creed Black Flag Resynced mit Edward Kenway und gezogenem Säbel",
+            "credit": "Ubisoft",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000"
+          }
+        },
+        {
+          "title": "Aufnahmen aufgetaucht: So sah offenbar „Orca“ aus, EAs eingestelltes Open-World-Star-Wars",
+          "lead": "Ein rund dreiminütiges Gameplay-Konzept zeigt einen Han-Solo-artigen Schurken in Deckungsgefechten. EA hat sich nicht geäußert, die Echtheit ist unbestätigt.",
+          "body": [
+            "Im Subreddit „Gaming Leaks and Rumours“ ist ein etwa dreiminütiger Clip aufgetaucht, der Orca zeigen soll, ein eingestelltes Open-World-Star-Wars-Spiel von EA. Zu sehen ist ein Star-Wars-Schurke mit grau-weißen Platzhalter-Modellen in Third-Person-Deckungsgefechten und Nahkampf. Der Clip hat bereits vollständige Sprachaufnahmen und eine Musik, die stark nach Star Wars klingt. Wie PC Gamer anmerkt, wirkt das Ganze sehr nach Han Solo, mit einer kräftigen Portion Nathan Drake.",
+            "Die Geschichte hinter Orca ist eine der verworrensten bei EA. Ursprünglich arbeitete Visceral Games unter der Uncharted-Autorin Amy Hennig an einem linearen Star-Wars-Spiel mit dem Codenamen Ragtag. Nach der Schließung von Visceral sollte EA Vancouver daraus ein Open-World-Projekt machen und dabei viel der bestehenden Arbeit wiederverwenden. Das war Orca.",
+            "Doch auch Orca wurde gestrichen. EA wollte Berichten zufolge lieber etwas Kleineres, das zum Start von PS5 und Xbox Series X/S Ende 2020 fertig sein konnte. EA Vancouver wechselte daraufhin zu einem Battlefront-Ableger mit dem Codenamen Viking, der ebenfalls eingestellt wurde, als absehbar war, dass er das Startfenster verpassen würde.",
+            "EA hat die Aufnahmen nicht kommentiert, ihre Echtheit ist nicht bestätigt. Viele Nutzer im Reddit-Thread zogen Parallelen zu Ubisofts Star Wars Outlaws, das 2024 schließlich doch ein Schurken-Abenteuer im Star-Wars-Universum lieferte."
+          ],
+          "highlight": "Doch auch Orca wurde gestrichen.",
+          "assessment": [
+            "Solche Leaks sind vor allem Archäologie: Man sieht, was hätte sein können, und versteht besser, wie viel Arbeit in Projekten steckt, die nie erscheinen. Ragtag, Orca, Viking, drei Anläufe, null Spiele, das ist die Bilanz einer Phase, in der EA seine Star-Wars-Lizenz eher verwaltet als genutzt hat.",
+            "Bitter ist der Clip vor allem für Fans von Amy Hennig. Ihr eigenes Star-Wars-Spiel ist nie erschienen, und was davon in Orca weiterlebte, verschwand ebenfalls. Dass Ubisoft Jahre später genau die Fantasie vom Star-Wars-Schurken umsetzte, zeigt, dass die Idee nie das Problem war."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/Screenshot-2026-11-29-at-15.22.30.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Zwei Platzhalterfiguren in einer grauen Trümmerlandschaft, eine kniet, die andere hält eine schwere Waffe",
+            "credit": "EA",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/star-wars-orca-leaked-footage-ea-cancelled-ragtag"
+          }
+        },
+        {
+          "title": "Supermassive arbeitet an einem neuen Psycho-Horrorspiel, vermutlich für eine bekannte Reihe",
+          "lead": "Eine Stellenanzeige verrät ein unangekündigtes Projekt mit einem großen Publisher. Die Beschreibung deutet auf ein Spiel ohne Worte, mit Schleichen und 2,5D-Elementen hin.",
+          "body": [
+            "Supermassive Games sucht für sein Studio in Guildford einen Design Director, der die Spielerfahrung eines „unangekündigten Psycho-Horror-Abenteuers“ verantworten soll. Das geht aus einer Stellenanzeige auf GameJobs hervor, auf die zuerst Insider Gaming aufmerksam wurde. Das Spiel entstehe „in Partnerschaft mit einem großen globalen Publisher“, welcher, verrät die Anzeige nicht.",
+            "Die Beschreibung ist aufschlussreich. Jede Mechanik, jedes Rätsel und jede Begegnung soll einem Ton aus „Furcht, Verletzlichkeit und Unbehagen“ dienen, Atmosphäre, Umgebung und Spiel sollen die Geschichte tragen. Gesucht wird jemand für „Fortbewegung, Schleichen, Umgebungsrätsel und Set-Piece-Begegnungen“, der „wortlose Kommunikation“ vertritt: Spieler sollen Ziele, Bedrohungen und Geschichte allein über Raum, Animation, Licht und Klang verstehen.",
+            "Die Anzeige spricht davon, das Spiel „den etablierten Säulen und dem Ton der Reihe“ treu zu halten, und nennt Erfahrung mit einer etablierten Marke oder Fortsetzung als Pluspunkt. Ebenfalls erwünscht sind Kenntnisse in Unreal Engine, 2,5D- oder Side-Scrolling-Design sowie „KI-gesteuerten Bedrohungs- und Verfolgungsbegegnungen“. Der neue Director soll ein kleines, wachsendes Team leiten.",
+            "Supermassive hat Erfahrung mit fremden Reihen: Das Studio entwickelte Little Nightmares 3 und übernahm damit die Serie von Tarsier Studios. Dazu kommen mehrere Teile der Dark Pictures Anthology und der VR-Ableger Until Dawn: Rush of Blood. Das Jahr war für das Studio hart. Im August kündigte es bis zu 75 Entlassungen an, am Ende hatten mehr als 70 Beschäftigte das Unternehmen verlassen. Bereits im Juli 2025 hatte es bis zu 36 Stellen gestrichen."
+          ],
+          "highlight": "Gesucht wird jemand für „Fortbewegung, Schleichen, Umgebungsrätsel und Set-Piece-Begegnungen“, der „wortlose Kommunikation“ vertritt: Spieler sollen Ziele, Bedrohungen und Geschichte allein über Raum, Animation, Licht und Klang verstehen.",
+          "assessment": [
+            "Wortlos, 2,5D, Schleichen, Verfolger, eine etablierte Reihe und ein großer Publisher: Das liest sich fast wie eine Beschreibung von Little Nightmares. Ein weiterer Teil mit Bandai Namco wäre die naheliegende Erklärung, bestätigt ist aber nichts, und Supermassive könnte genauso an einer anderen Lizenz arbeiten.",
+            "Wichtiger ist das Signal für das Studio selbst. Nach zwei Entlassungswellen braucht Supermassive Projekte mit sicherer Finanzierung, und Auftragsarbeit für eine bekannte Marke ist genau das. Dass das Team erst wachsen soll, zeigt aber auch, dass bis zu einer Ankündigung noch einige Zeit vergehen dürfte."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/directive-8020-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Eine Figur in einem Raumhelm mit Glasvisier blickt besorgt, Szene aus Supermassives Directive 8020",
+            "credit": "Supermassive",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing"
+          }
+        },
+        {
+          "title": "MindsEye-Klage: YouTuber CyberBoi fürchtet, sein Haus zu verlieren, selbst wenn er gewinnt",
+          "lead": "Das insolvente Studio Build a Rocket Boy verklagt Kritiker als angebliche „Saboteure“ seines gefloppten Spiels. Einer von ihnen wehrt sich jetzt öffentlich.",
+          "body": [
+            "Der britische YouTuber CyberBoi bestreitet „kategorisch“ die Vorwürfe von Build a Rocket Boy (BARB), er sei Teil einer Kampagne gewesen, die MindsEye sabotieren sollte. In einer Stellungnahme schreibt er zugleich: „Selbst wenn ich gewinne, sieht es so aus, als würde ich dadurch mein Haus verlieren.“",
+            "BARB, gegründet vom früheren Rockstar- und GTA-Produzenten Leslie Benzies, ist inzwischen mit 61,7 Millionen Pfund Schulden in der Insolvenzverwaltung. Allein beim chinesischen Konzern NetEase stehen rund 36,5 Millionen Pfund aus. Das Studio wirft mehreren „Saboteuren“ vor, den Erfolg von MindsEye mit einer angeblich eine Million Euro teuren Schmutzkampagne untergraben zu haben. Die Insolvenzverwalter führen Klagen gegen sie als eine Möglichkeit auf, Geld für die Gläubiger zurückzuholen. Co-CEO Mark Gerhard hatte intern CyberBoi und Ritual Network als Verantwortliche benannt.",
+            "Laut CyberBoi erwirkte BARB im August in einer nicht öffentlichen Anhörung, zu der er nicht anwesend war, einen Gerichtsbeschluss. Dieser verpflichtete ihn, Vertretern des Studios zwei Tage lang Zutritt zu seiner Wohnung zu gewähren, wo alle seine elektronischen Geräte kopiert wurden. Am 26. und 27. November wurde verhandelt, ob das Material an ihn zurückgeht oder bis zu einem möglichen Prozess bei externen IT-Experten bleibt. Ein Urteil erwartet er erst im Januar.",
+            "Ein Teil der ursprünglichen Vorwürfe habe darauf beruht, dass er über die Bildraten des Spiels gesprochen habe, so CyberBoi. Gerhard habe behauptet, er müsse interne Dokumente gesehen haben, weil diese Informationen vertraulich gewesen seien. BARBs Anwälte hätten in den vergangenen drei Monaten Beweise zurückgezogen. Er sei besorgt, dass das Studio Investoren bitte, einen Fall auf Grundlage falscher Behauptungen zu finanzieren, gegen jemanden, der ohnehin kein Geld habe. BARB und Ritual Network reagierten nicht auf Anfragen von Eurogamer."
+          ],
+          "highlight": "Dieser verpflichtete ihn, Vertretern des Studios zwei Tage lang Zutritt zu seiner Wohnung zu gewähren, wo alle seine elektronischen Geräte kopiert wurden.",
+          "assessment": [
+            "Wir kennen hier nur eine Seite, und CyberBoi hat ein Interesse daran, sich als Opfer darzustellen. Trotzdem ist der Fall beunruhigend. Dass ein Studio einen Kritiker, der über Bildraten berichtet hat, mit einer Durchsuchung seiner Wohnung überziehen kann, sollte jeden nervös machen, der über Spiele schreibt oder spricht.",
+            "Dass ein paar YouTuber ein Großprojekt mit über 60 Millionen Pfund Schulden zu Fall gebracht haben sollen, ist schwer zu glauben. Ein insolventes Studio, das seine Gläubiger mit Klagen gegen Kritiker zu befriedigen versucht, schreibt die Schuld um. Selbst wenn CyberBoi gewinnt, ist der abschreckende Effekt schon erreicht."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/MindsEye-cover-art-showing-two-male-characters-with-their-backs-to-each-other-holding-guns-as-drones-fly-around-them.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "MindsEye-Titelbild: zwei Männer Rücken an Rücken mit Waffen, umgeben von Drohnen",
+            "credit": "Build A Rocket Boy",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/cyberboi-build-a-rocket-boy-mindseye-lawsuit-home"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Box-Office-Bilanz: „Hexed“ wird zum nächsten Flop für Disneys Originalanimation",
+          "lead": "Mit 57 Millionen Dollar weltweit zum Start bei 200 Millionen Budget ist Disneys Hexenfilm abgeschlagen. Panem führt weiter, „Focker In-Law“ liegt knapp vor Disney.",
+          "body": [
+            "Die endgültigen Zahlen vom Thanksgiving-Wochenende bestätigen, was sich am Freitag abzeichnete: Disneys „Hexed“ ist ein Flop. Der Animationsfilm spielte über die fünf Feiertage in Nordamerika 32 Millionen Dollar ein, am Wochenende allein 20 Millionen. Dazu kamen 25 Millionen aus 50 Auslandsmärkten, weltweit also 57 Millionen. Laut Deadline kostete der Film 200 Millionen Dollar, ohne die weltweiten Marketingkosten.",
+            "Damit lag „Hexed“ auch hinter der Komödie „Focker In-Law“ von Universal und Paramount, die global mit 60,5 Millionen startete: 39,5 Millionen in Nordamerika, 21 Millionen im Ausland. Die Fortsetzung kostete netto 90 Millionen, die sich beide Studios teilen. Deadline sieht das Problem von „Hexed“ im Marketing: Die Geschichte um eine Hexe, die ihre Kräfte zurückgewinnen muss, sei kein Aufhänger gewesen, „das haben wir schon gesehen“.",
+            "An der Spitze blieb „Die Tribute von Panem: Sunrise on the Reaping“ mit 138 Millionen Dollar am zweiten globalen Wochenende, 83,5 Millionen davon aus fünf Tagen in Nordamerika. Mit 419,18 Millionen weltweit hat der Film bereits das Gesamtergebnis von „Die Tribute von Panem: The Ballad of Songbirds & Snakes“ (393,9 Millionen) übertroffen. In Deutschland führte er mit 4 Millionen Dollar am zweiten Wochenende und 14 Millionen insgesamt die Charts an.",
+            "IndieWire ordnet „Hexed“ in eine Serie ein. Disneys Fortsetzungen laufen glänzend, „Toy Story 5“ spielte in diesem Sommer fast 1,15 Milliarden Dollar ein. Neue Figuren aber zünden kaum: „Elio“ kam 2025 auf 154,3 Millionen weltweit, „Wish“ 2023 auf 255 Millionen, „Strange World“ 2022 auf 73,6 Millionen. Positive Ausnahmen waren nur „Hoppers“ (389,7 Millionen) und „Elemental“ (knapp 500 Millionen). Ausgerechnet Thanksgiving ist für Disneys Originale zur Falle geworden: „Strange World“, „Wish“ und jetzt „Hexed“ starteten alle an diesem Wochenende."
+          ],
+          "highlight": "Ausgerechnet Thanksgiving ist für Disneys Originale zur Falle geworden: „Strange World“, „Wish“ und jetzt „Hexed“ starteten alle an diesem Wochenende.",
+          "assessment": [
+            "Das Problem ist inzwischen strukturell. Disney kann mit Fortsetzungen Milliarden einspielen, mit neuen Stoffen aber kaum seine Kosten decken. Bei 200 Millionen Budget muss ein Film weit mehr als das Doppelte einspielen, „Hexed“ wird davon nicht einmal in die Nähe kommen.",
+            "Die Konsequenz liegt nahe, und sie ist unschön: Noch mehr Sequels, noch weniger Risiko. Klüger wäre, was IndieWire andeutet, nämlich Originale billiger zu produzieren und nicht ausgerechnet gegen die stärkste Familienkonkurrenz des Jahres zu starten. Ohne neue Figuren gehen Disney irgendwann die Marken für die Fortsetzungen aus."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899/"
+            },
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/"
+            }
+          ],
+          "image": {
+            "url": "https://www.indiewire.com/wp-content/uploads/2026/11/MCDHEXE_WD016.jpg?w=650",
+            "alt": "Szene aus Disneys Animationsfilm „Hexed“ mit Queen Celeste",
+            "credit": "Walt Disney Co. / Courtesy Everett Collection",
+            "license": "Artikelbild IndieWire",
+            "source": "https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/"
+          }
+        },
+        {
+          "title": "Sam Heughan spielt in „The Hunt for Gollum“ einen der letzten Waldmenschen des Düsterwalds",
+          "lead": "Die Dreharbeiten sind beendet, doch Warner Bros. verkündet weiter Besetzungen. Der „Outlander“-Star übernimmt die Rolle des Berric.",
+          "body": [
+            "Die Dreharbeiten zu Warner Bros.' „Der Herr der Ringe: The Hunt for Gollum“ sind zwar abgeschlossen, doch Regisseur Andy Serkis und das Studio verkünden weiterhin Besetzungen. Neu dabei ist Sam Heughan, bekannt aus „Outlander“. Er spielt Berric, einen der letzten Waldmenschen des Düsterwalds.",
+            "In Tolkiens Welt sind die Waldmenschen eine Gruppe von Nordmännern, die sich im Düsterwald niedergelassen haben und dort ständig gegen Orks, Wölfe und Gesetzlose kämpfen. Der Düsterwald ist der unheimliche Wald aus „Der Hobbit“, in dem die Zwerge von Riesenspinnen gefangen und von Bilbo befreit werden, und zugleich die Heimat der Waldelben.",
+            "Warner Bros. veröffentlichte dazu ein Video mit einem Standbild von Heughan in seiner Rolle. Aus dem Off spricht der Schauspieler: „Wir sind alles, was übrig ist, die letzten Waldmenschen des Düsterwalds.“",
+            "Der Film vereint bekannte Figuren aus Mittelerde: Ian McKellen als Gandalf, Elijah Wood als Frodo und Lee Pace als Thranduil. Neu angekündigt wurden unter anderem Anya Taylor-Joy, Kate Winslet, Jamie Dornan und Leo Woodall. Serkis führt Regie und spielt erneut Gollum. Die Handlung, großteils aus Tolkiens Anmerkungen entwickelt, spielt zwischen „Der Hobbit“ und „Die Gefährten“ und folgt Aragorns Jagd auf Gollum, bevor dieser Sauron verraten kann, wo der Eine Ring ist. Kinostart ist weltweit am 17. Dezember 2027."
+          ],
+          "highlight": "Er spielt Berric, einen der letzten Waldmenschen des Düsterwalds.",
+          "assessment": [
+            "Heughan ist eine naheliegende Wahl: Nach Jahren als schottischer Highlander in „Outlander“ bringt er genau die raue, erdige Präsenz mit, die man sich für einen Waldmenschen vorstellt. Und er zieht ein großes, treues Fernsehpublikum mit.",
+            "Interessanter ist die Strategie dahinter. Warner verteilt die Besetzungen bewusst über Monate, jede Ankündigung mit kurzem Video und Zitat. Das hält den Film über ein Jahr vor dem Start im Gespräch. Dass der Düsterwald so prominent wird, deutet darauf hin, dass Aragorns Jagd einen großen Teil dort spielt, wo Tolkien selbst nur wenig erzählt hat. Genau da liegt Chance und Risiko des Projekts."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/sam-heughan-cast-in-lotr-hunt-for-gollum-1237235079/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/01/Sam-Heughan-e1768824845872.jpg?w=1024",
+            "alt": "Schauspieler Sam Heughan",
+            "credit": "Gilbert Flores / PMC via Getty Images",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/sam-heughan-cast-in-lotr-hunt-for-gollum-1237235079/"
+          }
+        },
+        {
+          "title": "„Leo, wir brauchen dich für 12 Tage im Fatsuit“: Warum DiCaprio bei „Cliff Booth“ absagte",
+          "lead": "David Fincher erzählt, wie Rick Dalton aus dem Drehbuch verschwand. Derweil startete der Film in IMAX mit 4,16 Millionen Dollar, und die Frage ist, ob Netflix Geld liegen ließ.",
+          "body": [
+            "Im Sequel „The Further Mis-Adventures of Cliff Booth“ bekommt Brad Pitts Stuntman die Hauptrolle, sein Freund Rick Dalton fehlt dagegen. Regisseur David Fincher erklärte im Gespräch mit der britischen GQ, warum: Leonardo DiCaprio wollte den „pummeligen heimkehrenden Krieger“ nicht spielen. „Die erste Fassung des Drehbuchs hatte Rick drin“, sagte Fincher, etwa drei Szenen, eher 30 Seiten. Danach werde er „im Grunde Obi-Wan Kenobi“, eine Art Geist in weiteren Szenen.",
+            "„Es war alles gut und lustig“, so Fincher. „Aber wenn man es herunterbrach, hieß es: ‚Leo, wir brauchen dich für 12 Tage, um ein Polster zu tragen.‘“ DiCaprio habe gesagt, er setze diesmal aus. Quentin Tarantino, der das Drehbuch schrieb, habe nur geantwortet: „Hab ich mir gedacht.“ Die 30 Seiten seien danach recht leicht verschwunden. Wie Rick Dalton ursprünglich angelegt war, kann man bald nachlesen: Tarantinos Roman „The Adventures of Cliff Booth“ erscheint am 8. Dezember bei HarperCollins. Margot Robbie hat als Sharon Tate dagegen einen kurzen Auftritt in einem Werbespot für Red Apple Cigarettes.",
+            "Der Film spielt 1977, acht Jahre nach „Once Upon a Time… in Hollywood“. Cliff Booth arbeitet inzwischen als Filmvorführer und nebenbei als Problemlöser in Hollywood und gerät in eine Verschwörung um eine philippinische Gang und einen gestohlenen Oscar.",
+            "An den Kinokassen startete der Film in einer exklusiven zweiwöchigen IMAX-Auswertung in 252 Kinos mit 2,6 Millionen Dollar am Wochenende und 4,16 Millionen über fünf Tage. Weltweit kam er in IMAX auf 5,6 Millionen. Die Kinoketten Regal und Cinemark weigerten sich laut IndieWire, ihn in ihren IMAX-Sälen zu zeigen, weil er nur zwei Wochen läuft. Am 23. Dezember erscheint er bei Netflix. IndieWire fragt, warum Netflix einem Film mit Pitt, Tarantino-Drehbuch und guten Kritiken einen so lustlosen Kinostart gibt, während Greta Gerwigs „Narnia: The Magician's Nephew“ im Februar als erste breite Kinoauswertung des Streamers mindestens 45 Tage laufen soll."
+          ],
+          "highlight": "„Aber wenn man es herunterbrach, hieß es: ‚Leo, wir brauchen dich für 12 Tage, um ein Polster zu tragen.‘“",
+          "assessment": [
+            "Die DiCaprio-Anekdote ist hübsch und sagt viel über das Projekt: Tarantino hat es geschrieben, aber Fincher dreht, und Fincher schneidet weg, was nicht trägt. Ein ironischer Gastauftritt mit Fatsuit hätte das Sequel stärker an das Original gebunden, als es Fincher offenbar wollte.",
+            "Die Kinozahlen sind auf wenigen Leinwänden ordentlich, aber sie zeigen auch, wie halbherzig Netflix mit dem Kino umgeht. Man nutzt freie IMAX-Termine, weil „Narnia“ verschoben wurde, und lässt den Film dann nach zwei Wochen wieder verschwinden. Wer Fincher und Pitt im Kino sehen will, muss sich beeilen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/david-fincher-why-leonardo-dicaprio-turned-down-cliff-booth-1237234962/"
+            },
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/news/box-office/cliff-booth-box-office-imax-release-did-netflix-mess-up-1235231368/"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/11/MCDONUP_EC175.jpg?w=1024",
+            "alt": "Leonardo DiCaprio und Brad Pitt in „Once Upon a Time… in Hollywood“ (2019)",
+            "credit": "Andrew Cooper / Columbia Pictures / Courtesy Everett Collection",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/david-fincher-why-leonardo-dicaprio-turned-down-cliff-booth-1237234962/"
+          }
+        },
+        {
+          "title": "Vor den Gotham Awards: Hamaguchis „All of a Sudden“ startet auf zwei Leinwänden, „Elsinore“ wächst",
+          "lead": "Japans Oscar-Beitrag spielte in New York 45.400 Dollar in fünf Tagen ein. Heute Abend eröffnen die Gotham Awards die Preissaison der unabhängigen Filme.",
+          "body": [
+            "Ryūsuke Hamaguchis „All of a Sudden“, Japans Beitrag für den Oscar als bester internationaler Film, ist beim Verleih Neon in den USA gestartet. Der Film lief zunächst nur auf zwei Leinwänden in New York, im Film Forum und im Film at Lincoln Center, und spielte 34.500 Dollar am Wochenende und 45.400 Dollar über die fünf Feiertage ein. Die Laufzeit von dreieinhalb Stunden begrenzte die Zahl der Vorstellungen.",
+            "Neon plant einen langsamen Aufbau über die Feiertage und eine Ausweitung im Januar, mit Blick auf die Oscar-Nominierungen am 21. Januar. Die Shortlists, auch die für den internationalen Film, werden am 15. Dezember bekannt gegeben. Hamaguchis „Drive My Car“ war 2021 ähnlich auf zwei Leinwänden gestartet und kam am Ende auf 2,3 Millionen Dollar in den USA, eine Nominierung als bester Film und den Oscar als bester internationaler Film.",
+            "„All of a Sudden“ ist für vier Gotham Awards nominiert, die heute Abend in New York vergeben werden. Sie gelten als Auftakt der Preissaison für unabhängige Filme. Ebenfalls im Rennen ist Andrew Scott in der Kategorie beste Hauptrolle für „Elsinore“ von Simon Stone. Der Film von Focus Features sprang am zweiten Wochenende von sechs auf 135 Kinos und spielte 500.000 Dollar in drei Tagen ein, insgesamt mehr als eine Million. Kommendes Wochenende soll er in 500 Kinos laufen.",
+            "Im unabhängigen Kino lief es insgesamt gut: Jordan Firstmans „Club Kid“ von A24 kam in der vierten Woche auf 1.087 Leinwänden auf 2,4 Millionen Dollar über fünf Tage und steht bei 6,2 Millionen. „Godzilla Minus Zero“ hat mit 57,9 Millionen Dollar „Godzilla Minus One“ und „Das Leben ist schön“ überholt und ist nun der zweiterfolgreichste fremdsprachige Realfilm in den USA, hinter „Tiger and Dragon“ mit 128 Millionen."
+          ],
+          "highlight": "Hamaguchis „Drive My Car“ war 2021 ähnlich auf zwei Leinwänden gestartet und kam am Ende auf 2,3 Millionen Dollar in den USA, eine Nominierung als bester Film und den Oscar als bester internationaler Film.",
+          "assessment": [
+            "Hamaguchi folgt dem Drehbuch, das schon bei „Drive My Car“ funktioniert hat: winziger Start, gute Kritiken, Mundpropaganda und Preise. Dreieinhalb Stunden sind allerdings eine höhere Hürde als drei, und Neon wird viel Geduld brauchen.",
+            "Bemerkenswert ist „Godzilla Minus Zero“. Dass ein japanischer Monsterfilm in den USA inzwischen mehr einspielt als „Das Leben ist schön“, zeigt, wie sehr sich das Publikum für nicht englischsprachige Filme geöffnet hat, zumindest wenn ein Riesenmonster dabei ist."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/05/All-of-a-Sudden-01.jpeg?w=1024",
+            "alt": "Szene aus Ryūsuke Hamaguchis Film „All of a Sudden“",
+            "credit": "Neon",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/indie-film-box-office-all-of-a-sudden-elsinore-1237234934/"
+          }
+        },
+        {
+          "title": "John Wayne Airport soll seinen Namen verlieren: Orange County stimmt am Dienstag ab",
+          "lead": "Nach dem Streit um Waynes Aufnahme in die Hall of Fame des Bezirks will der Vorsitzende des Aufsichtsgremiums den Flughafen wieder „Orange County Airport“ nennen. Waynes Sohn reagiert enttäuscht.",
+          "body": [
+            "Wenige Wochen nachdem das Board of Supervisors von Orange County in Kalifornien entschieden hat, John Wayne nicht in die Hall of Fame des Bezirks aufzunehmen, steht nun der Flughafen zur Debatte. Auf der Tagesordnung für Dienstag steht ein Antrag von Board-Chef Doug Chaffee (Demokrat), dem John Wayne Airport bei Irvine seinen früheren Namen Orange County Airport zurückzugeben. Der Flughafen trägt den Namen des Schauspielers seit fast 50 Jahren.",
+            "Es ist Chaffees zweiter Anlauf, seine Chancen gelten diesmal aber als deutlich besser. Die Abstimmung über die Hall of Fame am 17. November war mit 2:2 ausgegangen, Chaffee hatte sich enthalten. Supervisor Katrina Foley (Demokratin) kündigte an, die Umbenennung zu unterstützen: Amerika habe im November „laut gesagt, wofür wir stehen“, es sei „wohl der perfekte Zeitpunkt“. Chaffee selbst begründet den Vorstoß vor allem wirtschaftlich: Der Flughafen solle weltweit mit Orange County verbunden werden, „nicht mit einer Einzelperson“.",
+            "Hintergrund ist vor allem ein Playboy-Interview von 1971, in dem Wayne sagte, er glaube „an die Vorherrschaft der Weißen, bis die Schwarzen zu Verantwortung erzogen sind“, und erklärte, es sei nicht falsch gewesen, den Ureinwohnern das Land wegzunehmen. Der republikanische Supervisor Don Wagner verteidigte Wayne: Dessen Vermächtnis finde man nicht in einem Playboy-Artikel, ihn als Rassisten zu bezeichnen, sei angesichts seiner Biografie übertrieben.",
+            "Ethan Wayne, der jüngste Sohn des Schauspielers, der den offiziellen X-Account seines Vaters betreibt, schrieb am Sonntag, die Familie sei „enttäuscht“. „Das Vermächtnis meines Vaters hing nie vom Namen eines Flughafens ab“, so Wayne. Die Familie werde sein Leben unabhängig von der Entscheidung weiter feiern. Der Flughafen war 1979, im Todesjahr des Schauspielers, nach dem Einwohner von Newport Beach benannt worden; 1982 kam eine Bronzestatue dazu. Ob auch sie weichen soll, ist offen."
+          ],
+          "highlight": "„Das Vermächtnis meines Vaters hing nie vom Namen eines Flughafens ab“, so Wayne.",
+          "assessment": [
+            "Der Fall zeigt, wie sich die Erinnerung an Hollywoods Goldene Ära verschiebt. Wayne war 1979 der beliebteste Star des Landes, heute ist sein Name für viele vor allem mit diesem Interview verbunden, und Orange County ist politisch längst nicht mehr das konservative Bollwerk von damals.",
+            "Ethan Waynes Reaktion ist bemerkenswert gelassen und vermutlich klug. Die Filme, von „The Searchers“ bis „True Grit“, bleiben ohnehin, egal, wie ein Flughafen heißt. Die Frage, ob man einen öffentlichen Ort nach jemandem benennen sollte, der so etwas gesagt hat, ist eine andere als die, ob man seine Filme noch schauen darf."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/john-wayne-name-removed-from-airport-1237234999/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2022/11/MBDSEAR_EC007.jpg?w=1024",
+            "alt": "John Wayne in „Der schwarze Falke“ (The Searchers, 1956)",
+            "credit": "Everett Collection",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/john-wayne-name-removed-from-airport-1237234999/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "Kuppelgrab an der Autobahntrasse: Auf Euböa taucht ein 3200 Jahre altes mykenisches Tholos-Grab auf",
+          "lead": "Beim Bau einer Umgehungsstraße bei Psachna haben Archäologen ein großes Bienenkorbgrab aus der späten Bronzezeit freigelegt. Die Grabkammer ist noch versiegelt.",
+          "body": [
+            "Beim Bau der Umgehungsstraße zwischen Chalkida und Psachna auf der griechischen Insel Euböa ist ein Kuppelgrab aus mykenischer Zeit zum Vorschein gekommen. Archäologen der Ephorie für Altertümer Euböas haben es auf der Trasse entdeckt, die Zeitung Ta Nea datiert es auf etwa 1200 v. Chr., also das Ende der späten Bronzezeit. Die Grabung läuft weiter.",
+            "Es handelt sich um einen Tholos, eine runde Steinkammer mit bienenkorbförmigem Gewölbe. Die Erbauer setzten die Wände in Steinringen auf, von denen jeder ein Stück weiter zur Mitte ragte als der darunter. Meist wurden solche Gräber mit Erde überdeckt, sodass ein Hügel in der Landschaft entstand. In Psachna sind bisher der Dromos, der lange Zugang, und das Stomion, der Eingang zur Kammer, freigelegt. Die Kammer selbst ist noch verschlossen, niemand weiß, wer darin liegt und wie viele Bestattungen es gibt.",
+            "Viel von dem, was bisher über die Bedeutung gesagt wurde, stammt von einem Politiker. Der örtliche Abgeordnete Thanasis Zempilis besuchte die Grabung am 23. November und sprach vom 126. Tholos-Grab in Griechenland, das seiner Größe nach zu den 20 größten zählen dürfte. Er nannte es zudem ein Königsgrab. Eine Stellungnahme der Ephorie oder des Kulturministeriums gibt es bisher nicht, Maße wurden nicht veröffentlicht, Funde aus dem Inneren nicht gemeldet. Das griechische Portal eReportaz betont, „königlich“ sei eine Schätzung des hohen Rangs, kein bestätigter König.",
+            "Zum Vergleich: Das sogenannte Schatzhaus des Atreus in Mykene, das größte der dortigen neun Tholoi, hat eine Kammer von 14,5 Metern Durchmesser, der innere Türsturz wiegt geschätzt 120 Tonnen. Solche Gräber waren meist der Oberschicht vorbehalten, und Orte mit Tholoi waren in der Regel Machtzentren. In Psachna gab es zwar Spuren prähistorischer Siedlung, aber nie ein Monumentalgrab. Euböa wird in dieser Zeit mit den Abanten verbunden, die Homer unter den Griechen vor Troja aufführt.",
+            "Für die Straße ist der Fund ein Problem. Die Planer erwägen, die Trasse über eine Brücke über das Grab zu führen oder sie ganz zu verlegen. Erst die Öffnung der Kammer wird zeigen, wann das Grab errichtet wurde, wie lange es genutzt wurde und ob Grabräuber schneller waren. In Mykene wurden sämtliche Tholoi geplündert."
+          ],
+          "highlight": "Die Kammer selbst ist noch verschlossen, niemand weiß, wer darin liegt und wie viele Bestattungen es gibt.",
+          "assessment": [
+            "Ein versiegeltes mykenisches Kuppelgrab ist in Griechenland selten, und schon die Größe spricht für eine bedeutende lokale Elite auf Euböa. Allerdings sollte man das Wort „Königsgrab“ vorerst mit Vorsicht genießen. Es stammt von einem Abgeordneten, nicht von den Archäologen, und ohne Maße und Funde ist es nicht mehr als eine Hoffnung.",
+            "Spannend wird der Moment, in dem die Kammer geöffnet wird. Ist sie unberührt, wäre das ein Glücksfall, denn ausgeraubte Tholoi verraten wenig über ihre Besitzer. Dass die Straße womöglich umgeplant wird, ist ein gutes Zeichen dafür, wie ernst die Behörden den Fund nehmen."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology News Online Magazine",
+              "url": "https://archaeologymag.com/2026/11/huge-mycenaean-tomb-found-on-euboea/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/mycenaean-tomb-on-euboea.jpg",
+            "alt": "Zum Vergleich: der Zugang zum Schatzhaus des Atreus in Mykene, nicht das neu entdeckte Grab auf Euböa",
+            "credit": "George E. Koronaios, CC0 1.0",
+            "license": "Artikelbild Archaeology News Online Magazine",
+            "source": "https://archaeologymag.com/2026/11/huge-mycenaean-tomb-found-on-euboea/"
+          }
+        },
+        {
+          "title": "Vor 500 Jahren starb Giovanni dalle Bande Nere: Florenz ehrt den Medici-Condottiere, seine Rüstung wird restauriert",
+          "lead": "Heute widmen das Museo Stibbert und die Medici-Kapellen dem Söldnerführer einen Studientag. Im Mittelpunkt stehen seine sterblichen Überreste, seine Rüstung und seine Freundschaft mit Pietro Aretino.",
+          "body": [
+            "Zum 500. Todestag von Giovanni dalle Bande Nere veranstaltet Florenz heute, am 30. November, einen Tag mit Vorträgen und Musik. Er findet im Museo Stibbert und im Museo delle Cappelle Medicee statt, wo der Condottiere aus dem Haus Medici begraben liegt. Organisiert wird er vom Museo Stibbert gemeinsam mit den Gallerie dell'Accademia und den Musei del Bargello. Der Titel lautet „Chiaro e glorioso nel mestier de l'armi“, berühmt und ruhmreich im Waffenhandwerk.",
+            "Am Vormittag geht es um das, was in seinem Grab gefunden wurde. Der Paläopathologe Gino Fornaciari, früher Professor für Medizingeschichte in Pisa, und Riccardo Franci, Kurator des Museo Stibbert, sprechen über die materiellen Zeugnisse der Bestattung. Einer der Höhepunkte ist die Vorstellung eines Restaurierungsprojekts für Giovannis Rüstung. Sie war 1946 aus seinem Grab geholt worden und wird seitdem mit weiteren Fundstücken im Museo Stibbert aufbewahrt. Restauratoren des Istituto Centrale per il Restauro in Rom stellen das Vorhaben vor, die Arbeiten beginnen 2027, damit die Rüstung in den letzten Monaten des Gedenkjahres wieder zu sehen ist.",
+            "Am Nachmittag sprechen Maurizio Arfaioli und Marcello Simonetta vom Medici Archive Project über Giovannis militärische Taktik. Danach stellen Marco Merlo vom Museo delle Armi Marzoli und Martina Becattini vom Museo Stibbert neue Thesen zu den Porträts des Condottiere vor, also zu der Frage, wie er wirklich aussah.",
+            "Am Abend wechselt die Veranstaltung in die Medici-Kapellen, an sein Grab. Dort spricht Paolo Procaccioli von der Universität der Tuscia über Pietro Aretino, Giovannis Freund und Vertrauten, der ihn in seinen letzten Augenblicken begleitete. Anhand von Aretinos Briefen zeichnet er nach, wie der Schriftsteller nach Giovannis Tod dessen Bild als Renaissance-Helden prägte. Zum Abschluss spielt ein Ensemble des Florentiner Konservatoriums Luigi Cherubini auf historischen Instrumenten Werke von Heinrich Isaac, William Byrd, Andrea Falconieri und anderen, ausgewählt zum Thema Krieg und Schlacht."
+          ],
+          "highlight": "Anhand von Aretinos Briefen zeichnet er nach, wie der Schriftsteller nach Giovannis Tod dessen Bild als Renaissance-Helden prägte.",
+          "assessment": [
+            "Giovanni dalle Bande Nere ist eine der faszinierendsten Figuren der italienischen Renaissance: ein Medici, der nicht als Bankier oder Papst in Erinnerung blieb, sondern als Söldnerführer, nach dessen „schwarzen Banden“ er bis heute benannt ist. Sein Sohn Cosimo wurde später der erste Großherzog der Toskana.",
+            "Der Tag zeigt schön, wie Geschichtsschreibung entsteht. Ein Teil dessen, was wir über Giovanni zu wissen glauben, verdanken wir Pietro Aretino, einem Freund mit spitzer Feder und eigenem Interesse an Heldenlegenden. Dass Forscher jetzt Knochen, Rüstung und Porträts gegen diese Legende halten, ist der richtige Weg, um aus dem Mythos wieder einen Menschen zu machen."
+          ],
+          "sources": [
+            {
+              "name": "Finestre sull'Arte",
+              "url": "https://www.finestresullarte.info/attualita/giovanni-dalle-bande-nere-firenze-giornata-studi-musica-per-500-anni-dalla-morte"
+            }
+          ],
+          "image": {
+            "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/museo-delle-cappelle-medicee-cappella-dei-principi-cover.jpg",
+            "alt": "Die prunkvolle Cappella dei Principi in den Medici-Kapellen in Florenz",
+            "credit": "Galleria dell'Accademia di Firenze e Musei del Bargello",
+            "license": "Artikelbild Finestre sull'Arte",
+            "source": "https://www.finestresullarte.info/attualita/giovanni-dalle-bande-nere-firenze-giornata-studi-musica-per-500-anni-dalla-morte"
+          }
+        },
+        {
+          "title": "Tempel für die Ahnen: In Tuwa dokumentieren Forscher alttürkische Gedenkanlagen mit Steinstatuen",
+          "lead": "Russische Archäologen haben in vier Bezirken der Republik Tuwa Anlagen aus der Zeit der Türk-Khaganate neu erfasst. Die Statuen zeigen detailliert, wie die Menschen vor 1300 Jahren aussahen.",
+          "body": [
+            "Forscher des Instituts für die Geschichte der materiellen Kultur der Russischen Akademie der Wissenschaften haben in der Republik Tuwa in Südsibirien Gedenkanlagen aus der Zeit der Türk-Khaganate dokumentiert, datiert ins 6. bis 8. Jahrhundert. Die Teams arbeiteten in den Bezirken Mongun-Taiga und Ovyur im Süden sowie Chaa-Khol und Ulug-Khem in der Mitte der Region. An jedem Fundort stand eine alttürkische Steinstatue, und jede gehörte zu einer viel größeren Anlage zu Ehren der Ahnen.",
+            "Der Archäologe Alexander Grach hatte die Denkmäler Tuwas schon in den 1950er-Jahren untersucht, viele Orte mussten aber neu aufgesucht und genau verortet werden. Anders als damals betrachten die Forscher die Statuen nicht mehr als Einzelfunde, sondern zusammen mit den Strukturen um sie herum. Die Anlagen bestehen aus rechteckigen Steineinfassungen, menschengestaltigen Statuen und Reihen aufrechter Steine, den Balbalen. Sie liegen auf hohen Flussufern und in landschaftlich auffälligen Tälern, die Einfassungen reihen sich von Nord nach Süd.",
+            "In der Mitte der Ostseite jeder Einfassung stand ein hoher Stein, oft als Mensch gestaltet, mal als ganze Figur, mal als Büste, mal nur als Gesicht. Von dort liefen Balbal-Reihen nach Osten, zur aufgehenden Sonne, manchmal Dutzende Steine über Hunderte Meter. Die leitende Forscherin Marina Kilunovskaya sieht darin echte Tempel, verbunden mit dem Ahnenkult und dem Kult des Himmels. Dass frühere Forscher die Statuen getrennt von den Anlagen untersucht haben, nennt sie die größte Lücke.",
+            "Die Statuen sind reich an Details: dicke Augenbrauen, Schnurrbärte mit hochgezwirbelten Enden, teils Bärte, große schräge Augen mit strengem Blick. Sie tragen Kaftane, Mäntel, Pelze, Hüte und Gürtel mit Schnallen und Metallbeschlägen, dazu Säbel, Dolche, Wetzsteine, Beutel und Gefäße. Manche dieser Gegenstände haben Entsprechungen im traditionellen Alltag der heutigen Tuwiner. Neben sorgfältig gearbeiteten Skulpturen stehen in denselben Anlagen auch einfache, schematische Bilder. Die Forscher schließen daraus, dass neben Meistern auch gewöhnliche Menschen Steine setzten, um den Ritus zu pflegen. Gegraben wurde diesmal nicht, alle Anlagen stehen inzwischen unter staatlichem Schutz."
+          ],
+          "highlight": "Die leitende Forscherin Marina Kilunovskaya sieht darin echte Tempel, verbunden mit dem Ahnenkult und dem Kult des Himmels.",
+          "assessment": [
+            "Kein spektakulärer Einzelfund, aber ein wichtiger Perspektivwechsel. Steinstatuen der Alttürken stehen in vielen Museen als Einzelstücke, ihr eigentlicher Sinn ergibt sich erst im Zusammenhang: die Ausrichtung nach Osten, die langen Steinreihen, die wiederholten Besuche über Jahre.",
+            "Dass die Figuren sogar Alltagsgegenstände zeigen, die es bei heutigen Tuwinern noch gibt, macht sie zu einem seltenen Fenster in eine Welt, die kaum schriftliche Spuren hinterlassen hat. Die Unterschutzstellung kommt gerade rechtzeitig, denn solche Anlagen in abgelegenen Tälern sind leicht zu beschädigen und schwer zu überwachen."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology News Online Magazine",
+              "url": "https://archaeologymag.com/2026/11/turkic-memorial-complexes-with-statues-in-tuva/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/turkic-complexes-with-statues-tuva.jpg",
+            "alt": "Alttürkische Steinstatue mit eingemeißelten Gesichtszügen in Tuwa",
+            "credit": "IHMC RAS",
+            "license": "Artikelbild Archaeology News Online Magazine",
+            "source": "https://archaeologymag.com/2026/11/turkic-memorial-complexes-with-statues-in-tuva/"
+          }
+        },
+        {
+          "title": "Nach fast 20 Jahren: Giambolognas Grabkapelle in Florenz ist fertig restauriert",
+          "lead": "Die Cappella della Madonna del Soccorso in der Basilika Santissima Annunziata, die der Bildhauer für sich und die flämischen Künstler in Florenz anlegte, erstrahlt wieder vollständig.",
+          "body": [
+            "In der Florentiner Basilika Santissima Annunziata ist die Restaurierung der Cappella della Madonna del Soccorso abgeschlossen, besser bekannt als Cappella del Giambologna. Die Arbeiten hatten 2008 begonnen und umfassten Skulpturen, den Marmoraltar, Gemälde und Steindekorationen. Möglich wurde das vor allem durch die Stiftung Friends of Florence, die mehrere Etappen finanzierte.",
+            "Giambologna, der aus Flandern stammende Bildhauer der Medici, hatte die Kapelle als eigenes Grabmal und als Begräbnisstätte für die flämischen Künstler in Florenz angelegt. Er erhielt den Raum im Chorumgang der Basilika durch einen Vertrag mit dem Konvent vom 4. Dezember 1594, zuvor gehörte er der Familie Dolci. Er entwarf die Architektur und schuf das Bronzeprogramm, darunter das große Kruzifix auf einem Kreuz aus Zypressenholz und sechs Bronzereliefs mit der Passion Christi. An den Wänden hängen Werke von Giovan Battista Paggi, Jacopo Ligozzi und Domenico Cresti, genannt Passignano, die Kuppel malte Bernardino Poccetti aus.",
+            "Eingeweiht wurde die Kapelle zu Weihnachten 1598. Giambologna starb 1608 und wurde am 14. August, einen Tag nach seinem Tod, hier beigesetzt. Die Grabinschrift erinnert auch an die Bestimmung des Ortes für die flämischen Künstler, was ihn zu einem gemeinschaftlichen Denkmal macht. Ein Gegenstück findet sich in derselben Kirche: die Cappella di San Luca, die Kapelle der Maler, die mit der Gründung der Accademia del Disegno verbunden ist.",
+            "Die Restaurierung zog sich in Etappen: 2008 und 2009 Kuppel und Zwickel, deren Farben unter Ruß verschwunden waren, 2010 und 2011 das Kruzifix, 2013 die Bronzereliefs, 2016 die Tafel der Madonna del Soccorso. Zuletzt folgten Skulpturen, Altar, Paggis „Geburt Christi“, die Lünetten und die Verkleidung aus Pietra serena. Die Arbeiten liefen unter Leitung der Stadt Florenz und Aufsicht der Denkmalbehörde und erforderten Spezialisten für Leinwand, Holztafeln, Fresken, Bronze, Marmor und Stein."
+          ],
+          "highlight": "Giambologna, der aus Flandern stammende Bildhauer der Medici, hatte die Kapelle als eigenes Grabmal und als Begräbnisstätte für die flämischen Künstler in Florenz angelegt.",
+          "assessment": [
+            "Zwanzig Jahre für eine Kapelle klingt lang, ist aber bei einem Raum, in dem Bronze, Marmor, Fresken und Tafelbilder auf engem Raum zusammenkommen, eher die Regel als die Ausnahme. Das Ergebnis ist, dass man die Kapelle zum ersten Mal seit Jahrzehnten als Ganzes sehen kann, so wie Giambologna sie gedacht hat.",
+            "Schön ist der Gedanke dahinter: Der berühmteste Bildhauer im Florenz seiner Zeit baute sich kein reines Denkmal, sondern eine Grabstätte für seine Landsleute. Das erzählt viel über die Künstlergemeinschaften der Spätrenaissance und darüber, wie fremd und doch zu Hause sich ein Flame in Florenz fühlen konnte."
+          ],
+          "sources": [
+            {
+              "name": "Finestre sull'Arte",
+              "url": "https://www.finestresullarte.info/attualita/completato-dopo-quasi-venti-anni-restauro-cappella-del-giambologna-basilica-santissima-annunziata-firenze"
+            }
+          ],
+          "image": {
+            "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/cappella-del-giambologna-restaurata-1.jpeg",
+            "alt": "Die restaurierte Cappella del Giambologna in der Basilika Santissima Annunziata in Florenz",
+            "credit": "Friends of Florence",
+            "license": "Artikelbild Finestre sull'Arte",
+            "source": "https://www.finestresullarte.info/attualita/completato-dopo-quasi-venti-anni-restauro-cappella-del-giambologna-basilica-santissima-annunziata-firenze"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Bronson Reeds Gedenkvideo mit KI-Stimme: WWE bedauert laut Bericht den Fehlgriff und bessert bei Survivor Series nach",
+          "lead": "Das Tribute-Video bei SmackDown am Freitag nutzte nach einem Bericht von Bryan Alvarez eine KI-Erzählstimme. Am Samstag ehrte WWE den verstorbenen Star deutlich würdiger.",
+          "body": [
+            "Nach dem Tod von Jermaine „Bronson Reed“ Haley gab es zwei Wellen von Würdigungen durch WWE: eine am Freitagabend bei der vorab aufgezeichneten SmackDown-Ausgabe, eine zweite am Samstag rund um Survivor Series. Die erste sorgte für Ärger. Viele Fans hatten den Eindruck, das Gedenkvideo sei von einer KI-Stimme gesprochen worden.",
+            "Bryan Alvarez berichtete in Wrestling Observer Live, seine Quellen bei WWE hätten bestätigt, dass es tatsächlich eine KI-Erzählstimme war. Die meisten im Unternehmen bedauerten das, so der Bericht. Wegen des Thanksgiving-Feiertags und der Hausshows rund um Survivor Series sei das Personal knapp gewesen, und man habe die Wahl gesehen zwischen einem Video mit KI-Stimme oder gar keinem Video für Reed in der SmackDown-Ausgabe vom 27. November. Eine offizielle Bestätigung von WWE gibt es nicht.",
+            "Am Samstag, mit mehr Vorbereitungszeit, fiel die Würdigung deutlich besser aus. In der Vorberichterstattung „Survivor Series Countdown“ sprach Joe Tessitore einen Rückblick auf Reeds Karriere, den Cageside Seats als „exzellent“ bezeichnet. Seine Kollegen Corey Graves, Big E und Peter Rosenberg erzählten von ihren persönlichen Beziehungen zu Reed, und Chief Content Officer Paul „Triple H“ Levesque sprach über die Bedeutung des Australiers für das Geschäft. Michael Cole leitete die Großveranstaltung anschließend mit einem Ten-Bell-Salute ein.",
+            "Cageside Seats kritisiert zudem, wie WWE die Todesursache kommuniziert hat, nämlich nur als „medizinische Komplikationen“. Die Seite erwartet, dass es um Reeds Tod noch weitere, schwierigere Diskussionen geben wird, will diese aber erst führen, wenn mehr Informationen vorliegen."
+          ],
+          "highlight": "Bryan Alvarez berichtete in Wrestling Observer Live, seine Quellen bei WWE hätten bestätigt, dass es tatsächlich eine KI-Erzählstimme war.",
+          "assessment": [
+            "Wenn der Bericht stimmt, ist das einer der instinktlosesten Momente der jüngeren WWE-Geschichte. Ein Unternehmen, das Milliarden mit Netflix umsetzt, lässt den Nachruf auf einen eigenen Star von einer Maschine sprechen, weil gerade Feiertag ist. Dass „keine Würdigung“ als einzige Alternative galt, glaubt man kaum: Michael Cole hätte zwei Minuten gebraucht.",
+            "Immerhin hat WWE am Samstag gezeigt, dass es besser geht. Tessitores Video, die persönlichen Worte der Kommentatoren und der Ten-Bell-Salute waren angemessen. Der Freitag bleibt trotzdem hängen, und er passt zu einer Branche, die KI gerade überall dort einsetzt, wo menschliche Wärme eigentlich der Kern der Sache ist."
+          ],
+          "sources": [
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/489255/wwe-criticized-ai-bronson-reed-tribute-friday-smackdown-improved-sat-survivor-series-video-pre-show-triple-h-remembrance"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/11/gettyimages-2307306372.jpg?quality=90&strip=all&crop=0%2C10.728590535142%2C100%2C78.542818929716&w=1200",
+            "alt": "WWE gedenkt bei Survivor Series im Daikin Park in Houston Jermaine Haley alias Bronson Reed, sein Bild auf der Großleinwand",
+            "credit": "Getty Images",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/489255/wwe-criticized-ai-bronson-reed-tribute-friday-smackdown-improved-sat-survivor-series-video-pre-show-triple-h-remembrance"
+          }
+        },
+        {
+          "title": "Alexa Bliss meldet sich nach Verletzung in WarGames: „Es geht mir gut“",
+          "lead": "Die frischgebackene Tag-Team-Championesse musste im Frauen-WarGames-Match bei Survivor Series ausscheiden. Jetzt gibt sie auf Instagram Entwarnung.",
+          "body": [
+            "Survivor Series in Houston begann am Samstag mit dem WarGames-Match der Frauen, und darin kam es zu einem Zwischenfall. Jade Cargill warf Alexa Bliss und Tatum Paxley über ihren Kopf, dabei landete Paxley hart auf Bliss' Gesicht. Bliss war so stark verletzt, dass sie aus dem Ring gebracht wurde und das Match nicht fortsetzen konnte.",
+            "Lange gab es kaum Informationen. Ihre Teamkolleginnen Charlotte Flair und Bayley sagten in der Post-Show nur, Bliss werde von den Ärzten untersucht und versorgt. Nun hat sich Bliss selbst in ihren Instagram-Storys gemeldet und erklärt, es gehe ihr gut.",
+            "„Danke an alle für die Nachrichten und an die, die nach mir geschaut haben“, schreibt sie. Sie dankt der Umkleide, den Frauen im Match, die „weitergemacht und absolut abgeliefert“ hätten, und entschuldigt sich, dass sie das Match nicht beenden konnte. Die anderen hätten ihr das Gefühl gegeben, geliebt zu werden, als sie verletzt und „so niedergeschlagen“ gewesen sei. Zum Schluss dankt sie WWE, dem medizinischen Team und „Ryan, der nie von meiner Seite gewichen ist“.",
+            "Wie schwer die Verletzung ist, hat weder Bliss noch WWE gesagt. Für das Unternehmen ist das relevant: Bliss hatte erst in der vergangenen Woche bei SmackDown gemeinsam mit Paxley die Tag-Team-Titel gewonnen. Cageside Seats rechnet damit, dass WWE das Thema bald aufgreifen muss."
+          ],
+          "highlight": "Nun hat sich Bliss selbst in ihren Instagram-Storys gemeldet und erklärt, es gehe ihr gut.",
+          "assessment": [
+            "„Es geht mir gut“ ist nicht dasselbe wie „ich bin einsatzbereit“. Dass weder Bliss noch WWE etwas zur Art der Verletzung sagen, lässt offen, ob sie bei den nächsten Shows antreten kann. Eine Landung aufs Gesicht kann von einer Prellung bis zur Gehirnerschütterung alles sein.",
+            "Sportlich ist das ärgerlich, weil die neuen Champions gerade erst zusammengefunden haben. Wenn Bliss länger ausfällt, muss WWE entweder die Titel umschreiben oder eine Pause erklären. Die Raw-Ausgabe heute Nacht und SmackDown am Freitag dürften Klarheit bringen."
+          ],
+          "sources": [
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/489300/alexa-bliss-injury-war-games-wwe-survivor-series-2026-update-instagram-stories"
+            },
+            {
+              "name": "Fightful",
+              "url": "https://www.fightful.com/wrestling-news/alexa-bliss-provides-update-following-injury-at-wwe-survivor-series"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/11/gettyimages-2307307892.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "alt": "Alexa Bliss mit Titelgürtel beim Einmarsch bei Survivor Series",
+            "credit": "Getty Images",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/489300/alexa-bliss-injury-war-games-wwe-survivor-series-2026-update-instagram-stories"
+          }
+        },
+        {
+          "title": "Neu zu The Rock: Laut Meltzer keine Pläne für WrestleMania 43, laut Alvarez glaubt intern niemand an den Rücktritt",
+          "lead": "Nach der Sonnenbrillen-Geste bei Survivor Series widersprechen sich die beiden bekanntesten Insider. Klar ist nur: Eine Entscheidung gibt es noch nicht.",
+          "body": [
+            "The Rock hatte bei Survivor Series am Samstag den Eindruck erweckt, er könnte mit dem Wrestling endgültig abschließen; seine im Ring zurückgelassene Sonnenbrille wurde als Abschiedsgeste gedeutet. Zwei Tage später gibt es dazu zwei unterschiedliche Berichte, beide unbestätigt.",
+            "Dave Meltzer sagte in Wrestling Observer Radio und wiederholte im Daily Update, dass es zumindest Stand jetzt keine Pläne für einen Auftritt von The Rock bei WrestleMania 43 in Saudi-Arabien gebe. Sollte er es sich anders überlegen, würden „Pläne für ihn gemacht“.",
+            "Bryan Alvarez hingegen hat nach eigenen Angaben von Leuten innerhalb von WWE gehört, dass man dort nicht an einen Rücktritt glaubt. Die Annahme sei weiterhin, dass The Rock im kommenden Jahr bei WrestleMania dabei ist.",
+            "Cageside Seats fasst den Stand so zusammen: Es gibt offenbar weiterhin keinen festen Plan, aber selbst im Unternehmen glaubt man nicht, dass er wirklich fertig ist. In früheren Gerüchterunden war unter anderem ein Match zwischen The Rock und Roman Reigns bei WrestleMania im Gespräch, außerdem hieß es, Triple H sei bei der kreativen Planung rund um The Rock außen vor."
+          ],
+          "highlight": "Bryan Alvarez hingegen hat nach eigenen Angaben von Leuten innerhalb von WWE gehört, dass man dort nicht an einen Rücktritt glaubt.",
+          "assessment": [
+            "Beide Berichte schließen sich weniger aus, als es klingt. „Keine Pläne“ heißt bei The Rock nur, dass er noch nicht zugesagt hat, und dass intern niemand an einen echten Rücktritt glaubt, ist bei seiner Vorgeschichte naheliegend. Der Mann ist Schauspieler, Produzent und TKO-Vorstand, er entscheidet spät und nach eigenem Kalender.",
+            "Die Sonnenbrille war genau das, was The Rock am besten kann: eine Geste, die alles offenlässt und alle reden lässt. Ernst nehmen sollte man einen Abschied erst, wenn er ihn ausspricht. Bis dahin ist WrestleMania 43 mit ihm wahrscheinlicher als ohne ihn."
+          ],
+          "sources": [
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/rumor-round-up/489306/rumor-roundup-nov-30-2026-the-rock-wwe-status-cody-rhodes-heel-turn-roman-reigns-vs-royce-keys"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/11/gettyimages-2307324888.jpg?quality=90&strip=all&crop=0%2C10.75214828329%2C100%2C78.49570343342&w=1200",
+            "alt": "The Rock steht bei Survivor Series auf den Ringseilen und reckt die Faust in die Höhe",
+            "credit": "Getty Images",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/rumor-round-up/489306/rumor-roundup-nov-30-2026-the-rock-wwe-status-cody-rhodes-heel-turn-roman-reigns-vs-royce-keys"
+          }
+        }
+      ]
+    }
+  ]
+}

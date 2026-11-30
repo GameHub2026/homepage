@@ -1,5 +1,41 @@
 [
   {
+    "nr": 53,
+    "date": "2026-11-30",
+    "updated": "2026-11-30T07:52:24+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 5,
+      "geschichte": 4,
+      "wwe": 3
+    },
+    "titles": [
+      "Starlink im Iran-Krieg: Washington Post berichtet von iranischen Drohnenangriffen über Musks Netz, SpaceX dementiert scharf",
+      "Jensen Huang muss vor den Kongress: Erst hinter verschlossenen Türen, dann öffentlich vor dem Senat",
+      "Vibe-Coding-Start-up Rocket macht dicht, nachdem Investoren eine Finanzierungsrunde abbliesen",
+      "Samsung will auf der CES einen humanoiden Roboter zeigen, mit Händen als Verkaufsargument",
+      "Kamerabrillen unerwünscht: Österreich verbannt Smart Glasses aus Schulen, deutsche Kliniken ziehen nach",
+      "Datenleck bei RuneScape: Jagex bestätigt Angriff, Millionen Spieler sollen ihr Passwort ändern",
+      "Echter Piratenschatz: Ubisoft vergräbt Gold und einen Kristallschädel für 500.000 Dollar in der Karibik",
+      "Aufnahmen aufgetaucht: So sah offenbar „Orca“ aus, EAs eingestelltes Open-World-Star-Wars",
+      "Supermassive arbeitet an einem neuen Psycho-Horrorspiel, vermutlich für eine bekannte Reihe",
+      "MindsEye-Klage: YouTuber CyberBoi fürchtet, sein Haus zu verlieren, selbst wenn er gewinnt",
+      "Box-Office-Bilanz: „Hexed“ wird zum nächsten Flop für Disneys Originalanimation",
+      "Sam Heughan spielt in „The Hunt for Gollum“ einen der letzten Waldmenschen des Düsterwalds",
+      "„Leo, wir brauchen dich für 12 Tage im Fatsuit“: Warum DiCaprio bei „Cliff Booth“ absagte",
+      "Vor den Gotham Awards: Hamaguchis „All of a Sudden“ startet auf zwei Leinwänden, „Elsinore“ wächst",
+      "John Wayne Airport soll seinen Namen verlieren: Orange County stimmt am Dienstag ab",
+      "Kuppelgrab an der Autobahntrasse: Auf Euböa taucht ein 3200 Jahre altes mykenisches Tholos-Grab auf",
+      "Vor 500 Jahren starb Giovanni dalle Bande Nere: Florenz ehrt den Medici-Condottiere, seine Rüstung wird restauriert",
+      "Tempel für die Ahnen: In Tuwa dokumentieren Forscher alttürkische Gedenkanlagen mit Steinstatuen",
+      "Nach fast 20 Jahren: Giambolognas Grabkapelle in Florenz ist fertig restauriert",
+      "Bronson Reeds Gedenkvideo mit KI-Stimme: WWE bedauert laut Bericht den Fehlgriff und bessert bei Survivor Series nach",
+      "Alexa Bliss meldet sich nach Verletzung in WarGames: „Es geht mir gut“",
+      "Neu zu The Rock: Laut Meltzer keine Pläne für WrestleMania 43, laut Alvarez glaubt intern niemand an den Rücktritt"
+    ]
+  },
+  {
     "nr": 52,
     "date": "2026-11-29",
     "updated": "2026-11-29T07:52:04+01:00",
