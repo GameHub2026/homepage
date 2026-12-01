@@ -1,5 +1,40 @@
 [
   {
+    "nr": 54,
+    "date": "2026-12-01",
+    "updated": "2026-12-01T07:50:13+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 4,
+      "film": 5,
+      "geschichte": 4,
+      "wwe": 3
+    },
+    "titles": [
+      "Sechs Wochen Aufschub: Anthropic verschiebt das Training seines nächsten Modells, OpenAI zieht mit einem eigenen Appell nach",
+      "Panik um ein Krypto-Papier: Anthropic hat Post-Quanten-Verfahren nur auf dem Papier geschwächt",
+      "Großbritannien: Angriff auf das Renten- und Sozialministerium war laut Premier Burnham „KI-gestützt“",
+      "Neu im Fall Nvidia: Der Aufsichtsrat erwägt laut Semafor einen Umbau, Huang muss heute vor den Kongress",
+      "Google rudert zurück: Suchverlauf und KI-Training werden entkoppelt",
+      "Zu viele Spiele: Valve sagt das Steam Next Fest im Februar ab",
+      "Insolvenzantrag in Berlin: Yager, das Studio hinter „Spec Ops: The Line“, ist pleite",
+      "Erstmals ein Spiele-Soundtrack auf Platz eins: „GTA 6: The Album“ führt die Billboard 200 an",
+      "Todd Howard bestätigt: „The Elder Scrolls 6: Sentinel“ spielt in Hammerfell, der Großteil des Studios arbeitet daran",
+      "Gotham Awards: „The Invite“ gewinnt, und die Jury konnte sich in vier Kategorien nicht entscheiden",
+      "Erster Trailer zu „Star Wars: Starfighter“: Ryan Gosling als großmäuliger Pilot auf der Flucht",
+      "Sturm über Los Angeles: Die Weltpremiere von „Dune: Part Three“ wird um einen Tag verschoben",
+      "Nach dem Aus bei Warner Bros.: Michael De Luca und Pamela Abdy gründen eine Produktionsfirma bei Netflix",
+      "Doch nicht der letzte Film? Tarantino rückt von seiner Zehn-Filme-Grenze ab",
+      "8500 Jahre alt: In Ägyptens Westlicher Wüste liegt eine der größten prähistorischen Siedlungen der Region",
+      "Pfahlbauten mit Brücken und Werkstatt: Am Dojransee in Nordmazedonien tauchen bronzezeitliche Häuser auf",
+      "KI als Archivdetektiv: OpenAIs neues Modell findet in 20 Minuten den Zeichner eines Skizzenbuchs von 1808",
+      "Pompeji öffnet die Baustelle: Ab Donnerstag lässt sich die Restaurierung der Nekropole an der Porta Nocera live verfolgen",
+      "Raw nach Survivor Series: The 946 zerlegen Roman Reigns, Mysterios Abschiedstour beginnt am 4. Januar",
+      "John Cena Classic: Cody Rhodes trifft auf Zilla Fatu, Liv Morgan auf NXT-Meisterin Kelani Jordan",
+      "147,5 Millionen Dollar: Gericht genehmigt Vergleich, der die WWE-Aktionärsklage beendet"
+    ]
+  },
+  {
     "nr": 53,
     "date": "2026-11-30",
     "updated": "2026-11-30T07:52:24+01:00",

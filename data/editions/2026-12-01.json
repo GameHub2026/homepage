@@ -1,0 +1,655 @@
+{
+  "nr": 54,
+  "date": "2026-12-01",
+  "intro": "Anthropic verschiebt sein nächstes Modell und fordert ein Tempolimit für KI, OpenAI zieht nach, und ein Krypto-Papier sorgt für ein Wochenende voller Panik. Valve sagt das Steam Next Fest ab, das Berliner Studio Yager ist insolvent, und „Star Wars: Starfighter“ zeigt seinen ersten Trailer. Dazu eine 8500 Jahre alte Wüstensiedlung in Ägypten und eine Raw, die mit einem Überfall auf Roman Reigns endet.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Sechs Wochen Aufschub: Anthropic verschiebt das Training seines nächsten Modells, OpenAI zieht mit einem eigenen Appell nach",
+          "lead": "Anthropic-Chef Dario Amodei hat den Start des Vortrainings für das nächste große Modell von November auf Januar verlegt und fordert zugleich Gesetze, die das Tempo an der KI-Spitze bremsen. Wenige Stunden später veröffentlichten Sam Altman und Greg Brockman einen Text in ähnlichem Geist, aber ohne Details.",
+          "body": [
+            "In einem neuen Essay hat Dario Amodei am Montag bekanntgegeben, dass Anthropic das Vortraining seines nächsten Modells um mindestens sechs Wochen verschiebt, von November auf Januar. Die Zeit soll genutzt werden, um die Sicherheit rund um die Modellgewichte und die Qualität des Alignments zu verbessern. Laut Amodei gab es keinen konkreten Sicherheitsvorfall als Auslöser; die Firma wolle sich an einem „höheren Maßstab“ messen lassen. Mehr als 100 technische Beschäftigte aus Reinforcement Learning, Vortraining und Inferenz, also aus den Teams, die die Spitze vorantreiben, wechseln dafür in Projekte zu Alignment, Sicherheit, Überwachung und Schutzmechanismen.",
+            "Konkret will Anthropic in der Pause Schwachstellen finden und schließen, stark abgeschottete Rechencluster für das Training und den Betrieb sensibler Modelle einrichten, RL-Umgebungen und Trainingsdaten bereinigen und Software von Drittanbietern durch eigene ersetzen. Kleinere interne Forschung läuft weiter; damit lasse sich laut Amodei ein Teil, aber „bei Weitem nicht alles“ des Rückstands aufholen.",
+            "Politisch geht der Essay weiter als die Verschiebung. Amodei wiederholt seine Forderung nach Gesetzen, die Training oder Einsatz von Modellen ab bestimmten Fähigkeitsschwellen verbieten, solange Sicherheit nicht mithält. Überwachen soll das eine Behörde wie CAISSI, dazu kommen Pflichtprüfungen durch Staat oder Dritte und eingebettete Prüfer mit mitarbeiterähnlichem Zugang. Neu ist ein „Tempolimit“ gegen vollständige rekursive Selbstverbesserung: Ein deutlich stärkeres Modell soll 60 bis 90 Tage lang nicht dazu verwendet werden dürfen, die nächste Generation zu verbessern. Anthropic selbst verpflichtet sich als „Experiment“ zu einer Wartezeit von 14 Tagen.",
+            "Kritik kam prompt. Andrew Yoon von der Organisation CivAI nannte sowohl die 14 Tage als auch die 60 bis 90 Tage „zu schnell“. Charlie Bullock von LawAI erinnerte daran, dass Anthropic in der Vergangenheit gegen strenge Sicherheitsgesetze lobbyiert habe, etwa gegen Teile des kalifornischen SB 1047. Wenige Wochen zuvor hatte der unabhängige Prüfer METR berichtet, Anthropics Fähigkeitsfortschritt habe sich binnen eines Jahres fast verdoppelt, vor allem weil die Firma ihre eigene KI einsetzt; die meisten Belege dazu hatte Anthropic geschwärzt.",
+            "Ein paar Stunden nach Amodeis Essay legten OpenAI-Chef Sam Altman und Präsident Greg Brockman einen eigenen Blogbeitrag vor. Sie schlagen „sich entwickelnde Grenzen“ dafür vor, wie klug Superintelligenz im Verhältnis zu Menschen werden darf, und wollen Firmen verpflichten, ausreichende Schutzmaßnahmen je Fähigkeitsstufe nachzuweisen. Als Messgröße bringen sie die Perplexität ins Spiel. Auch OpenAI verweist auf eine eigene Pause: Im September habe man Training und Evaluierung der stärksten Modelle gestoppt. Anders als bei Anthropic folgte diese Pause aber auf eine Reihe von Sicherheitsvorfällen, und Mechanismen zur Durchsetzung ihrer Grenzen nennen Altman und Brockman nicht."
+          ],
+          "highlight": "Neu ist ein „Tempolimit“ gegen vollständige rekursive Selbstverbesserung: Ein deutlich stärkeres Modell soll 60 bis 90 Tage lang nicht dazu verwendet werden dürfen, die nächste Generation zu verbessern.",
+          "assessment": [
+            "Sechs Wochen klingen nach wenig, sind im aktuellen Wettrennen aber ein echtes Opfer, zumal Anthropic gerade an die Börse gegangen ist. Ernst zu nehmen ist vor allem die Umschichtung von über 100 Leuten; das kostet mehr als ein schönes Essay. Trotzdem bleibt der Abstand zwischen Forderung und Selbstverpflichtung auffällig: 60 bis 90 Tage für alle per Gesetz, 14 Tage für sich selbst als Versuch.",
+            "Interessant ist, dass das Thema Selbstverbesserung jetzt in der Chefetage beider großer Labore angekommen ist. OpenAI liefert dazu allerdings eher eine Stimmung als einen Plan. Wer keine Durchsetzung vorschlägt, verpflichtet sich zu nichts. Am Ende entscheidet sich die Glaubwürdigkeit beider Firmen daran, wie sie sich verhalten, wenn ein Gesetz mit echten Zähnen auf dem Tisch liegt."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+            },
+            {
+              "name": "TechCrunch (OpenAI)",
+              "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
+            "alt": "Anthropic-Chef Dario Amodei an der Nasdaq-Börse",
+            "credit": "Getty Images",
+            "license": "Artikelbild Ars Technica",
+            "source": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+          }
+        },
+        {
+          "title": "Panik um ein Krypto-Papier: Anthropic hat Post-Quanten-Verfahren nur auf dem Papier geschwächt",
+          "lead": "Ein Wochenende lang spekulierte die KI-Szene, Anthropics KI habe RSA geknackt. Die am Montag veröffentlichten Arbeiten zeigen etwas deutlich Kleineres: einen theoretischen Angriff auf Post-Quanten-Verfahren, der bei realen Schlüsselgrößen keine Rolle spielt.",
+          "body": [
+            "Auslöser war ein kryptischer Beitrag auf X: Der Anthropic-Ingenieur Steve Weis postete in der Nacht auf Sonntag nur die Worte „Cryptography Incident Review Group“ und einen Link auf eine karge Website. Dort war eine Gruppe von Kryptografen aus Einrichtungen wie Stanford, MIT und IBM Research aufgeführt, deren Ziel es sei, mit Fortschritten im Fach umzugehen, einschließlich der Frage, wie man einen „Bruch“ heutiger Verschlüsselung offenlegt. Schon zuvor hatte der Quanteninformatiker Scott Aaronson über Gerüchte geschrieben, KI-Labore säßen auf „Bomben für die Kryptografie“; Nature griff das an Thanksgiving auf.",
+            "Den Rest des Wochenendes wurde wild spekuliert, Anthropic habe eine Schwachstelle in RSA-2048 gefunden, einem der Grundpfeiler heutiger IT-Sicherheit. Die Papiere, die Anthropic am Montagabend auf GitHub veröffentlichte, betreffen aber gar nicht RSA, sondern die Post-Quanten-Verfahren ML-KEM und ML-DSA, die die US-Standardbehörde NIST 2024 als Schutz gegen künftige Quantencomputer verabschiedet hat. Anthropic schreibt selbst: Die Ergebnisse haben „keine praktischen, realen Auswirkungen auf heutige Sicherheitssysteme“.",
+            "Im Kern geht es laut heise darum, dass die Sicherheit bestimmter gitterbasierter Verfahren beim Skalieren langsamer wächst als bisher angenommen. Angriffe könnten also asymptotisch schneller werden, allerdings erst bei Schlüsselgrößen weit jenseits dessen, was in der Praxis verwendet wird. Die Review-Gruppe aus 21 Fachleuten, die die Ergebnisse am 16. November vorab bekam und zwei Wochen prüfen konnte, nennt das Ausmaß des Angriffs „galaktisch“. Zudem greife der Vorteil nur, wenn ein bestimmter Strukturparameter wächst, den ML-KEM und ML-DSA gerade fest auf 256 halten.",
+            "Die Gruppe empfiehlt deshalb ausdrücklich, den Umstieg auf Post-Quanten-Kryptografie fortzusetzen. Die eigentliche Bedeutung liege darin, dass sich der Angriff absehbar verbessern lassen dürfte. Sie fordert KI-Labore auf, mit der Kryptografie-Gemeinde zusammenzuarbeiten und offenzulegen, was sie versucht haben, welche Verfahren standhielten und wie viel Aufwand sie jeweils betrieben. Der MIT-Kryptograf Vinod Vaikuntanathan schrieb, die Sicherheit der Kryptografie habe bisher vor allem darauf beruht, dass Menschen an ihr gescheitert seien; ihre Zukunft könne nicht allein von der Hoffnung abhängen, dass die Annahmen auch KI überstehen."
+          ],
+          "highlight": "Anthropic schreibt selbst: Die Ergebnisse haben „keine praktischen, realen Auswirkungen auf heutige Sicherheitssysteme“.",
+          "assessment": [
+            "Entwarnung, aber keine Entspannung. Dass ein KI-Labor überhaupt mathematische Resultate gegen frisch standardisierte Verfahren liefert und dafür eine eigene Prüfgruppe zusammenruft, ist der eigentliche Einschnitt. Die Kryptografie verliert ihren bequemsten Sicherheitsbeleg, nämlich dass sich viele kluge Menschen lange vergeblich die Zähne ausgebissen haben.",
+            "Die Kommunikation war dagegen ein Lehrstück, wie man es nicht macht: ein rätselhafter Post am Wochenende, eine leere Website, dann zwei Tage Panik. Für ein Thema, bei dem Banken und Behörden mitlesen, sollte ein Labor dieser Größe eine geordnetere Offenlegung hinbekommen."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Anthropic-knackt-Post-Quanten-Verschluesselung-nur-auf-dem-Papier-11543704.html"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/0/0/2/shutterstock_2290388447-c52a7de28d728ba4.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Symbolbild zu Verschlüsselung und Datensicherheit",
+            "credit": "MeshCube / Shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Anthropic-knackt-Post-Quanten-Verschluesselung-nur-auf-dem-Papier-11543704.html"
+          }
+        },
+        {
+          "title": "Großbritannien: Angriff auf das Renten- und Sozialministerium war laut Premier Burnham „KI-gestützt“",
+          "lead": "Das britische Ministerium für Arbeit und Renten hat nach einem Cyberangriff viele Dienste vom Netz genommen. Premierminister Andy Burnham sagt, Tempo und Art des Angriffs deuteten auf KI-Werkzeuge hin.",
+          "body": [
+            "Das Department for Work and Pensions (DWP), das Sozialleistungen und staatliche Renten für Millionen Menschen in Großbritannien auszahlt, hat am Donnerstag viele seiner öffentlich erreichbaren Systeme abgeschaltet, nachdem es einen Angriff bemerkt hatte. Am Montag äußerte sich Premierminister Andy Burnham vor einem parlamentarischen Aufsichtsausschuss in London: „Es war ein ernster Vorfall.“ Geschwindigkeit und Art der Aktivitäten zeigten, dass dies ein durch KI-Werkzeuge ermöglichter Angriff gewesen sei.",
+            "Man sei auf ein solches Szenario vorbereitet gewesen, ein eingeübter Plan sei angelaufen, und die Dienste seien vorsorglich abgeschaltet worden, sagte Burnham. Es gebe bislang „keine Hinweise“, dass persönliche Daten gestohlen wurden. Laufende Zahlungen würden weiter geleistet, neue Anträge seien aber weiterhin gestört. Die Wiederherstellung der Systeme läuft.",
+            "Laut TechCrunch ist es einer der breitesten KI-bezogenen Angriffe auf die britische Zentralregierung, seit frei verfügbare KI-Werkzeuge für Penetrationstests in diesem Jahr breit im Umlauf sind. Erst vergangene Woche hatte die Cybersicherheitsbehörde der Regierung gewarnt, Open-Source-Werkzeuge wie Artex und Cairn legten jahrzehntelange Versäumnisse offen, weil Angreifer damit einfache Lücken wie schwache Passwörter in hohem Tempo ausnutzen. Solche Angriffe seien zwar „laut“, also wenig verdeckt, aber gerade wegen ihrer Geschwindigkeit schwer abzuwehren.",
+            "Burnham kündigte an, Großbritannien werde seinen kommenden G20-Vorsitz nutzen, um KI-Sicherheit ins Zentrum der Gespräche im nächsten Jahr zu stellen. Er warnte, die Welt nähere sich mit Systemen, die sich ohne menschliche Kontrolle selbst weiterbauen könnten, einem „gefährlichen Kipppunkt“; Menschen müssten immer die Kontrolle über KI-Systeme behalten."
+          ],
+          "highlight": "Geschwindigkeit und Art der Aktivitäten zeigten, dass dies ein durch KI-Werkzeuge ermöglichter Angriff gewesen sei.",
+          "assessment": [
+            "Das ist die Sorte KI-Risiko, die nicht nach Science-Fiction klingt, sondern nach Montagmorgen in einer Behörde: Kein genialer Superhacker, sondern Werkzeuge, die alte Schlampereien im Akkord finden. Passend dazu meldet heise am selben Tag den Ausfall der Deutschlandticket-App mit Hinweisen auf eine Cyberattacke. Die Lehre ist unspektakulär und teuer: Grundhygiene bei Passwörtern und Patches wird zur Pflicht, weil Angreifer jetzt in Maschinengeschwindigkeit danach suchen.",
+            "Bemerkenswert ist auch, wie schnell ein Premier den Bogen zur rekursiven Selbstverbesserung schlägt. Das Vokabular aus Amodeis Essay ist binnen Stunden in der Regierungserklärung angekommen."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/11/dwp-parliament-burnham.jpg?resize=1200,762",
+            "alt": "Premierminister Andy Burnham vor dem Parlamentsausschuss",
+            "credit": "U.K. Parliament (Livestream)",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+          }
+        },
+        {
+          "title": "Neu im Fall Nvidia: Der Aufsichtsrat erwägt laut Semafor einen Umbau, Huang muss heute vor den Kongress",
+          "lead": "Nach der Absetzung und schnellen Wiedereinsetzung von Jensen Huang steht nun Nvidias Board selbst in der Kritik. Laut einem Bericht von Semafor wird eine Erweiterung oder ein Austausch von Mitgliedern erwogen.",
+          "body": [
+            "Vor rund zwei Wochen hatte Nvidias Aufsichtsrat Mitgründer und CEO Jensen Huang abgesetzt, nachdem dieser mehrere außereheliche Affären eingeräumt hatte. Vergangene Woche nahm das Gremium die Entscheidung unter Druck aus dem Weißen Haus zurück. Nun erwägt Nvidia laut Semafor „weitreichende Änderungen“ am Board. Der Wirtschaftsjournalist Rohan Goswami schrieb unter Berufung auf Quellen im Unternehmen, es gehe darum, Mitglieder hinzuzunehmen oder auszutauschen, als Reaktion auf die Kritik am Umgang mit Huangs Absetzung, Rückkehr und Affäre.",
+            "Das Board hat derzeit zehn Mitglieder. Einige, etwa der Vorsitzende Harvey Jones, sitzen seit dem Börsengang 1993 darin. Das Gremium gilt seit Langem als sehr nachgiebig gegenüber Huang und hat nicht einmal einen Nachfolgeplan; Huang selbst sagte nach seiner Rückkehr, das Unternehmen brauche keinen. Laut Semafor ist noch unklar, wen man aufnehmen würde, ein formeller Prozess sei nicht gestartet. Erschwerend kommt hinzu, dass das Board Huangs Verbindungen zu einer früheren Megaspeed-Managerin weiterhin untersucht.",
+            "Im Zentrum des Skandals steht Huangs Beziehung zu Alice Huang, die zuvor bei Megaspeed arbeitete. Der wichtige Nvidia-Kunde soll Chips illegal nach China umgeleitet haben und wird vom US-Justizministerium untersucht; Megaspeed bestreitet das. Kritiker befürchten, Huang könnte Informationen an die chinesische Regierung weitergegeben haben. Die Trump-Regierung erklärte, Huangs Wiedereinsetzung sei kein Sicherheitsrisiko.",
+            "Am Montag kündigte Nvidia zudem an, seine Kontrollen für nationale Sicherheit und Exporte auszubauen, mit neuen Stellen und Nachverfolgungspflichten. Am heutigen Dienstag muss Huang hinter verschlossenen Türen vor den Auswärtigen Ausschuss des Repräsentantenhauses, am Donnerstag folgt eine öffentliche Anhörung im Bankenausschuss des Senats."
+          ],
+          "highlight": "Das Gremium gilt seit Langem als sehr nachgiebig gegenüber Huang und hat nicht einmal einen Nachfolgeplan; Huang selbst sagte nach seiner Rückkehr, das Unternehmen brauche keinen.",
+          "assessment": [
+            "Ein Board ohne Nachfolgeplan für den wertvollsten Chipkonzern der Welt ist schon für sich ein Governance-Witz. Dass es erst Huang feuert und dann auf politischen Druck zurückrudert, macht die Sache schlimmer: Es hat damit sowohl seine Unabhängigkeit als auch seine Urteilskraft in Frage gestellt.",
+            "Der Zeitpunkt der Meldung ist kein Zufall. Wer am Dienstag und Donnerstag vor dem Kongress sitzt, braucht vorher etwas, das nach Aufräumen aussieht. Ob daraus mehr wird als Kosmetik, zeigt sich erst, wenn tatsächlich neue, unabhängige Köpfe einziehen."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2219673294.jpg?resize=1200,750",
+            "alt": "Nvidia-Chef Jensen Huang bei einem Vortrag vor Serverschränken",
+            "credit": "Chesnot / Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+          }
+        },
+        {
+          "title": "Google rudert zurück: Suchverlauf und KI-Training werden entkoppelt",
+          "lead": "Wer seinen Google-Suchverlauf behalten wollte, musste bisher hinnehmen, dass Google damit seine KI trainiert. Jetzt kündigt der Konzern eine eigene Einstellung an, mit der sich das KI-Training getrennt abschalten lässt.",
+          "body": [
+            "Anfang des Jahres hatte Google angekündigt, seine KI-Modelle mit dem Suchverlauf der Nutzerinnen und Nutzer zu trainieren. Betroffen war die Aktivität in Diensten wie Google-Suche, Maps, Shopping, Flights, Hotels, News und Übersetzer. Wer das nicht wollte, musste den Suchverlauf komplett abschalten. Eine Möglichkeit zum Widerspruch gab es zwar, aber nicht als eigenständige Option. Es war eine Alles-oder-nichts-Entscheidung.",
+            "Am Montag kündigte Google in einem kurzen Blogbeitrag an, beides zu entkoppeln. „Mit diesem Update können Sie Ihren Suchverlauf aktiviert lassen und gleichzeitig verhindern, dass Ihre zukünftigen Aktivitäten in den Suchdiensten (einschließlich Google-Suche, Maps und Shopping) zum Training generativer KI-Modelle verwendet werden“, heißt es dort. Die Einstellung soll in den kommenden Monaten weltweit eingeführt werden. Für die Gemini-App hatte Google bereits Mitte November ähnliche Datenschutzeinstellungen eingeführt. Mit der neuen Einstellung können die Nutzer ihren Suchverlauf weiter speichern, ohne Google damit automatisch das KI-Training zu erlauben.",
+            "Einen Grund für den Sinneswandel nannte Google nicht. Die Regel war aber von Beginn an umstritten. Organisationen wie die Electronic Frontier Foundation und die Consumer Federation of America kritisierten, dass der Schutz der eigenen Daten einseitig den Verbrauchern aufgebürdet werde. Hinzu kommt ein möglicher Rechtsstreit: Ende August kündigte die US-Verbraucherschutzkanzlei Migliaccio & Rathod eine Untersuchung an, ob Bilder, Dateien, Audioaufnahmen und Videos von Google-Nutzern ohne klare Einwilligung für das KI-Training verwendet wurden."
+          ],
+          "highlight": "Mit der neuen Einstellung können die Nutzer ihren Suchverlauf weiter speichern, ohne Google damit automatisch das KI-Training zu erlauben.",
+          "assessment": [
+            "Das ist ein Rückzug, wie man ihn sich öfter wünscht, auch wenn er wohl eher der Anwaltskanzlei als der Einsicht geschuldet ist. Eine Wahl zwischen nützlicher Funktion und Datenspende war von Anfang an eine Zumutung.",
+            "Der Haken steckt im Kleingedruckten: Die Option gilt für „zukünftige“ Aktivitäten. Was seit Jahresbeginn schon ins Training geflossen ist, bleibt drin. Und „in den kommenden Monaten“ ist bei Google ein dehnbarer Begriff."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Google-rnimmt-Abstand-von-umstrittener-Richtlinie-zum-KI-Training-11543621.html"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/9/6/1/shutterstock_1612871302-a3a22aedd8d40353.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Symbolbild zu Google",
+            "credit": "DenPhotos/Shutterstock",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Google-rnimmt-Abstand-von-umstrittener-Richtlinie-zum-KI-Training-11543621.html"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Zu viele Spiele: Valve sagt das Steam Next Fest im Februar ab",
+          "lead": "Valve streicht die nächste Ausgabe seines großen Demo-Festivals. Die Prüfung neuer Spiele kommt mit der Flut an Einreichungen nicht mehr hinterher, und die Spur führt zu KI-Werkzeugen.",
+          "body": [
+            "Valve hat das Steam Next Fest abgesagt, das für Februar 2027 geplant war. Als Grund nennt das Unternehmen den „jüngsten erheblichen Anstieg an Spielen“, die auf Steam erscheinen, und die Verzögerungen, die das im üblichen Prüfprozess verursacht. Eigentlich soll eine Prüfung drei bis fünf Werktage dauern; Indie-Entwickler klagen seit Wochen, dass es teils mehrere Wochen werden. Rund um ein Next Fest verschärfe sich das Problem, weil dann besonders viele Demos rechtzeitig geprüft werden wollen. Vor allem Neulinge auf Steam warten derzeit länger als üblich auf die Freischaltung.",
+            "Valve will die Zeit nutzen, um Verbesserungen fertigzustellen, die bis Februar nicht bereit wären. Dazu gehören Änderungen am Einreichungsprozess, mit denen Entwickler Probleme selbst lösen können, ohne auf eine Prüfung zu warten, und zusätzliches Personal für die Prüfungen. Das nächste Next Fest soll wie geplant im Juni stattfinden, mit einer überarbeiteten Empfehlungslogik, die „ein bemessenes Maß an Zufall“ enthält, damit auch unbekannte Demos nach oben gespült werden.",
+            "KI erwähnt Valve mit keinem Wort, sie ist aber der Elefant im Raum. Laut Ars Technica hat ein Reddit-Nutzer ausgezählt, dass gut 40 Prozent der Steam-Neuerscheinungen 2026 eine selbst angegebene KI-Kennzeichnung tragen, bei den Oktober-Releases fast 50 Prozent. Laut SteamDB stieg die Zahl der Veröffentlichungen von rund 2000 im Oktober 2025 auf 3765 im Oktober 2026. Das Next Fest im Oktober zählte 7240 Demos, 65 Prozent mehr als die Juni-Ausgabe, die selbst schon ein Rekord war. Über 30 Prozent davon trugen eine KI-Angabe, allerdings überwiegend außerhalb der 100 beliebtesten.",
+            "Valve ist nicht allein. Die Decompilation-Community decomp.dev hat im vergangenen Monat aufgegeben, weil KI aus einer mühsamen Handarbeit ein „hohles Zahlenspiel“ gemacht habe, wie Betreuer Luke Street schrieb."
+          ],
+          "highlight": "Laut SteamDB stieg die Zahl der Veröffentlichungen von rund 2000 im Oktober 2025 auf 3765 im Oktober 2026.",
+          "assessment": [
+            "Das ist ein Wendepunkt, der sich lange angekündigt hat: Die Plattform, die am meisten vom offenen Zugang profitiert, kommt mit dem Volumen nicht mehr klar. Für kleine Studios ist das bitter, denn das Next Fest war für viele die wichtigste Bühne vor dem Release, und ihre Pläne für Februar sind jetzt Makulatur.",
+            "Dass Valve das Wort KI meidet, ist verständlich, macht die Sache aber nicht ehrlicher. Mehr Personal und ein bisschen Zufall im Algorithmus lösen das Grundproblem nicht. Früher oder später wird Steam über höhere Hürden für Einreichungen reden müssen, und das trifft dann wieder genau die Kleinen."
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/e8jCoYqUXMMJctHQpS8jNd-1920-80.jpg",
+            "alt": "Werbegrafik zum Steam Next Fest",
+            "credit": "Valve",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/software/ai/valve-cancels-steam-next-fest-planned-for-february-because-of-substantial-increase-in-games-on-the-platform-makes-no-mention-of-where-theyre-all-coming-from/"
+          }
+        },
+        {
+          "title": "Insolvenzantrag in Berlin: Yager, das Studio hinter „Spec Ops: The Line“, ist pleite",
+          "lead": "Einer der größten und traditionsreichsten Spieleentwickler Deutschlands steckt im vorläufigen Insolvenzverfahren. Die Tencent-Tochter arbeitete zuletzt an „Dune: Awakening“ mit.",
+          "body": [
+            "Das Amtsgericht Charlottenburg hat dem Eigenantrag der Yager Development GmbH entsprochen und zum 26. November ein vorläufiges Insolvenzverfahren angeordnet, wie GamesWirtschaft berichtet. Zum vorläufigen Insolvenzverwalter wurde der Berliner Rechtsanwalt Christian Otto bestellt. Betroffen ist die Muttergesellschaft; die Publishing-Tochter Yager Interactive GmbH besteht seit 2011 als eigene Firma.",
+            "Yager wurde 1999 von Timo Ullmann, Philipp Schellbach, Uwe Beneke, Mathias Wiese und Roman Golka gegründet. Berühmt wurde das Studio 2012 mit dem Shooter „Spec Ops: The Line“ für 2K Games, der für seine Auseinandersetzung mit Kriegsgräueln bis heute gefeiert wird. Danach arbeitete Yager drei Jahre an „Dead Island 2“, bis Publisher Deep Silver das Projekt 2015 wegen unterschiedlicher Vorstellungen abzog.",
+            "Es folgten das Weltraumspiel „Dreadnought“ und der eigene Online-Shooter „The Cycle: Frontier“, der 2023 als „wirtschaftlich nicht tragfähig“ eingestellt wurde. Seitdem lebte Yager vor allem von Auftragsarbeit, etwa für „Outriders“ und das gescheiterte „Hyenas“. Seit 2022 arbeitete das Studio laut GamesWirtschaft an „Dune: Awakening“ von Funcom mit, das ebenfalls zu Tencent gehört. Funcom hatte im Oktober Entlassungen angekündigt und konzentriert sich nur noch auf „Dune: Awakening“ und „Conan Exiles“.",
+            "Tencent stieg im Februar 2020 bei Yager ein und hält seit 2021 die Mehrheit. Am Sitz in Kreuzberg arbeiten nach jüngsten Erhebungen etwa 80 Menschen; zwischenzeitlich waren es rund 150."
+          ],
+          "highlight": "Seitdem lebte Yager vor allem von Auftragsarbeit, etwa für „Outriders“ und das gescheiterte „Hyenas“.",
+          "assessment": [
+            "Ein trauriger Tag für die deutsche Spielebranche. Yager stand für das seltene Kunststück, aus Berlin heraus ein international beachtetes Spiel mit echtem künstlerischen Anspruch zu machen. Danach ging es fast nur noch bergab: ein verlorenes Prestigeprojekt, ein gescheiterter Live-Service-Versuch, dann das Dasein als Zulieferer.",
+            "Genau das macht die Insolvenz so lehrreich. Wer als Co-Entwickler am Tropf eines Konzerns hängt, ist verloren, sobald der Konzern bei sich selbst spart. Dass Funcom im Oktober kürzte und Yager wenige Wochen später Insolvenz anmeldet, dürfte kein Zufall sein."
+          ],
+          "sources": [
+            {
+              "name": "GamesWirtschaft",
+              "url": "https://www.gameswirtschaft.de/wirtschaft/yager-insolvenzantrag-berlin-301126/"
+            },
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/spec-ops-the-line-dev-yager-files-for-bankruptcy"
+            }
+          ],
+          "image": {
+            "url": "https://live.staticflickr.com/8299/7775906636_6bb9cc41e6_b.jpg",
+            "alt": "Ein Yager-Entwickler hält auf der GDC Europe 2012 einen Vortrag über die Effekte von „Spec Ops: The Line“",
+            "credit": "Official GDC",
+            "license": "CC BY 2.0",
+            "source": "https://www.flickr.com/photos/46982319@N06/7775906636"
+          }
+        },
+        {
+          "title": "Erstmals ein Spiele-Soundtrack auf Platz eins: „GTA 6: The Album“ führt die Billboard 200 an",
+          "lead": "Der Soundtrack zu Grand Theft Auto 6 ist auf Platz eins der wichtigsten US-Albumcharts eingestiegen. Bisher hatte es kein Spielealbum auch nur in die Top 20 geschafft.",
+          "body": [
+            "„Grand Theft Auto 6: The Album“ ist auf Platz eins der Billboard 200 eingestiegen. Laut Billboard, das sich auf Daten von Luminate stützt, kam das Album in der Woche bis zum 26. November in den USA auf 165.000 Album-Äquivalente. Keine Spielemusik hatte je eine stärkere Woche, und kein Soundtrack mit vielen Künstlern war so stark seit „A Star Is Born“ im Jahr 2018 mit 231.000 Einheiten.",
+            "85.000 Einheiten entfielen auf echte Verkäufe, was auch Platz eins der Top Album Sales bedeutet; 78.000 kamen aus dem Streaming, umgerechnet 80,8 Millionen Abrufe. Allein 57.000 Exemplare waren Vinyl, auch dank elf verschiedener Plattenvarianten. Laut Billboard hat kein Soundtrack mit mehreren Künstlern seit Beginn der elektronischen Erfassung 1991 in einer Woche mehr Vinyl verkauft.",
+            "Alle Stücke sind bislang unveröffentlicht und kommen im Spiel vor, unter anderem von Lana Del Rey, Dua Lipa, Future, Travis Scott, SZA und Morgan Wallen. Die Standardausgabe mit 34 Titeln erschien am 20. November, eine Deluxe-Fassung mit 23 weiteren Stücken am 23. November.",
+            "Zum Vergleich: Nur drei andere Spiele-Soundtracks schafften es überhaupt in die Top 50 der Billboard 200, nämlich „Clair Obscur: Expedition 33“ (Platz 29 im Februar), „BTS World“ (Platz 26 im Jahr 2019) und „Halo 4“ (Platz 50 im Jahr 2012). Zugleich ist es der erste Soundtrack überhaupt an der Spitze seit dem Album zu „KPop Demon Hunters“ im Oktober 2025."
+          ],
+          "highlight": "Keine Spielemusik hatte je eine stärkere Woche, und kein Soundtrack mit vielen Künstlern war so stark seit „A Star Is Born“ im Jahr 2018 mit 231.000 Einheiten.",
+          "assessment": [
+            "Man sollte den Rekord richtig einordnen: Das ist weniger ein Sieg der Spielemusik als ein Sieg von Rockstars Kuratierung. Exklusive neue Songs von Weltstars, dazu ein Vinyl-Sammeltrieb mit elf Varianten, das ist eher Popalbum mit Spiel als Score mit Pop.",
+            "Trotzdem zeigt es, welche kulturelle Wucht GTA 6 gerade entfaltet. Das Spiel diktiert nicht nur die Spielzeit von Konsolenbesitzern, sondern jetzt auch die Albumcharts. Für die Musikindustrie dürfte das ein Signal sein, Spiele künftig als ernsthafte Veröffentlichungsbühne zu behandeln."
+          ],
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/Jason_and_Lucia_08.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Jason und Lucia, die Hauptfiguren von Grand Theft Auto 6",
+            "credit": "Rockstar Games",
+            "license": "Artikelbild GamesIndustry.biz",
+            "source": "https://www.gamesindustry.biz/grand-theft-auto-6-soundtrack-becomes-first-game-album-to-top-the-billboard-200"
+          }
+        },
+        {
+          "title": "Todd Howard bestätigt: „The Elder Scrolls 6: Sentinel“ spielt in Hammerfell, der Großteil des Studios arbeitet daran",
+          "lead": "In einem Interview mit der Washington Post hat Bethesdas Chefentwickler erstmals ausdrücklich bestätigt, wo das nächste Elder Scrolls spielt. Zum Termin sagt er weiterhin nichts.",
+          "body": [
+            "Dass „The Elder Scrolls 6: Sentinel“ in der Wüstenregion Hammerfell spielt, galt lange als sicher, offiziell bestätigt war es aber nie. Jetzt sagte Todd Howard der Washington Post: „Wir wissen schon sehr, sehr, sehr lange, dass es Hammerfell ist, und was das Spiel sein soll, die Themen und die Geschichte. Wir beginnen immer mit der Welt.“ Bisher stützte sich die Annahme vor allem auf eine Figur im Namens-Trailer, Yazar, den Mottenpriester der Hochkönigin Iradne von Hammerfell.",
+            "Zum Stand der Entwicklung sagte Howard, der Großteil der Bethesda Game Studios arbeite inzwischen an dem Spiel, es sei der Hauptfokus. „Wir arbeiten jeden Tag daran“, man erschaffe viel davon „in wirklich gutem Tempo“ und spiele das Spiel täglich. Zu Erscheinungstermin und Plattformen äußerte er sich nicht: „Das Einzige, was ich sagen kann: Wir sind da, wo wir geplant hatten. Wir sind sehr zufrieden damit, wie es aussieht.“",
+            "Offen bleibt, ob das Spiel auch das benachbarte High Rock umfasst. Beide Regionen waren schon in „Daggerfall“ verbunden, und die Bucht Iliac Bay vor der Stadt Sentinel liegt genau dazwischen. Die Gemeinde ist gespalten; Eurogamer verweist auf einen Hinweis aus „Starfield“, der beide Regionen zusammen zeigte.",
+            "Angekündigt wurde das Spiel 2018 auf der E3, der Name Sentinel erst Anfang November 2026. Eurogamer rechnet nicht mit einem Erscheinen vor 2028, wenn Microsoft seine nächste Xbox-Generation mit dem Projektnamen Helix starten will, und erinnert daran, dass auch „The Witcher 4“ für 2028 geplant ist. Mehr könnte es bei den Game Awards am 10. Dezember geben."
+          ],
+          "highlight": "Zum Stand der Entwicklung sagte Howard, der Großteil der Bethesda Game Studios arbeite inzwischen an dem Spiel, es sei der Hauptfokus.",
+          "assessment": [
+            "„Wir sind da, wo wir geplant hatten“ ist ein Satz, den man nach acht Jahren seit der ersten Ankündigung nur mit Augenzwinkern lesen kann. Dass erst jetzt der Großteil des Studios dran sitzt, erklärt aber, warum es so lange still war: „Starfield“ hatte Vorrang.",
+            "Die Hammerfell-Bestätigung ist für Fans eher Formsache. Spannender ist die Plattformfrage, denn wenn Sentinel eines der Zugpferde für Microsofts nächste Konsole wird, dürfte sich das Warten noch eine ganze Weile hinziehen."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map"
+            },
+            {
+              "name": "VGC",
+              "url": "https://www.videogameschronicle.com/news/todd-howard-says-the-elder-scrolls-6-sentinels-progress-is-where-we-planned-to-be-with-most-of-the-studio-now-on-it/"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/es-6-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Titelbild zu The Elder Scrolls 6: Sentinel mit Wüste, Bergen und Stadtsilhouette",
+            "credit": "Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/bethesda-elder-scrolls-6-sentinel-region-map"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Gotham Awards: „The Invite“ gewinnt, und die Jury konnte sich in vier Kategorien nicht entscheiden",
+          "lead": "A24s Sexkomödie „The Invite“ von und mit Olivia Wilde ist bei den 36. Gotham Film Awards als bester Film ausgezeichnet worden. In vier Kategorien gab es Gleichstand, unter anderem bei Regie und beiden Schauspielpreisen.",
+          "body": [
+            "Die Gotham Film Awards, die erste wichtige Station der Preissaison für unabhängige Filme, wurden am Montagabend in der Cipriani Wall Street in Manhattan vergeben. Bester Film wurde „The Invite“ von A24, inszeniert von Olivia Wilde, die auch mitspielt, neben Seth Rogen, Penélope Cruz und Edward Norton. Gleichstände gab es bei der Regie, beim internationalen Film und in beiden Schauspielkategorien.",
+            "Den Preis für die beste Hauptrolle teilen sich John Malkovich für Searchlights „Wild Horse Nine“ von Martin McDonagh und Julianne Moore für A24s „The Debut“. Die Regie-Auszeichnung ging gleich doppelt: an Andrey Zvyagintsev für den russischen Thriller „Minotaur“ und an Jane Schoenbrun für „Teenage Sex and Death at Camp Miasma“, beide im Verleih von Mubi. Die Nebenrollenpreise gingen an Penélope Cruz für „The Invite“ und Tom Courtenay für das britisch-amerikanische Drama „Queen at Sea“.",
+            "Auch beim internationalen Film gab es zwei Sieger, beide Oscar-Einreichungen ihrer Länder: das südkoreanische Drama „Possible Love“ von Netflix und „Ben'Imana“ aus Ruanda. „Possible Love“ gewann zusätzlich das Originaldrehbuch für Lee Chang-dong und Oh Jung-mi und ist damit neben „The Invite“ der einzige doppelte Gewinner. Das adaptierte Drehbuch ging an Chuko Esiri für Neons „Clarissa“.",
+            "Der Publikumspreis kehrte nach sechs Jahren zurück und ging an Spaniens Oscar-Beitrag „La Bola Negra“ bei Netflix. Netflix holte damit insgesamt drei Gothams und war der erfolgreichste Verleih. Eine Überraschung gab es beim Dokumentarfilm: Kino Lorbers „A Fox Under a Pink Moon“ setzte sich gegen prominentere Titel wie „You Can See Everything“ und „Once Upon a Time in Harlem“ durch."
+          ],
+          "highlight": "Den Preis für die beste Hauptrolle teilen sich John Malkovich für Searchlights „Wild Horse Nine“ von Martin McDonagh und Julianne Moore für A24s „The Debut“.",
+          "assessment": [
+            "Vier Gleichstände an einem Abend wirken wie eine Jury, die niemandem wehtun wollte. Für die Oscar-Saison ist das Ergebnis trotzdem nützlich: Malkovich und Moore bekommen Rückenwind, und „The Invite“ hat sich vom Geheimtipp zur ernsthaften Größe gemausert.",
+            "Bemerkenswert ist, wie stark Netflix im Independent-Feld inzwischen mitmischt. Drei Preise, darunter das internationale Kino und das Publikum, zeigen, dass der Streamer im Preiszirkus längst nicht mehr nur mit Großproduktionen antritt."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/11/the-gothams-2026-film-awards-winners-list.jpg?w=1024",
+            "alt": "Szenenbilder aus „The Debut“, „The Invite“ und „Wild Horse Nine“",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/gotham-awards-2026-winners-list-1237235527/"
+          }
+        },
+        {
+          "title": "Erster Trailer zu „Star Wars: Starfighter“: Ryan Gosling als großmäuliger Pilot auf der Flucht",
+          "lead": "Lucasfilm hat den ersten Teaser zu Shawn Levys „Star Wars: Starfighter“ veröffentlicht. Ryan Gosling spielt einen Einzelgänger, der ein womöglich machtsensitives Kind beschützen soll. Kinostart in den USA ist am 28. Mai 2027.",
+          "body": [
+            "Ryan Gosling spielt in „Star Wars: Starfighter“ den draufgängerischen Piloten Kade Auberon. Der erste Teaser zeigt ihn in Spelunken am Rand der Galaxis, auf der Flucht vor den Behörden und bei einer Art außerirdischem Käfigkampf. „Sector Patrol hat ein Kopfgeld auf dich ausgesetzt“, bekommt er zu hören. „Ich bin eben gefragte Ware“, antwortet er in bester Han-Solo-Manier.",
+            "Regie führt Shawn Levy, der seit Jahren kein Geheimnis daraus macht, dass er unbedingt einen Star-Wars-Film drehen wollte. Der Film spielt fünf Jahre nach „Der Aufstieg Skywalkers“ in der Zeit des Wiederaufbaus nach dem Fall der Ersten Ordnung. Er ist nicht zu verwechseln mit Sharmeen Obaid-Chinoys geplantem Film über dieselbe Epoche. Goslings Figur soll einen Jungen vor Bösewichten schützen; „Meine Mutter hat mich geschickt, dich zu finden“, sagt das Kind im Trailer.",
+            "Neben Gosling spielen Flynn Gray, Matt Smith, Mia Goth, Aaron Pierre, Simon Bird, Jamael Westman, Daniel Ings und Amy Adams. Disney bringt den Film am 28. Mai 2027 in die US-Kinos.",
+            "Für Lucasfilm steht viel auf dem Spiel. IndieWire erinnert daran, dass „The Mandalorian & Grogu“ im vergangenen Sommer neben „Solo“ zu den wenigen echten Flops der Reihe zählte und Star Wars im Kino zuletzt vor allem durch angekündigte, aber nie gedrehte Projekte auffiel, etwa von Patty Jenkins und Taika Waititi."
+          ],
+          "highlight": "Der Film spielt fünf Jahre nach „Der Aufstieg Skywalkers“ in der Zeit des Wiederaufbaus nach dem Fall der Ersten Ordnung.",
+          "assessment": [
+            "Der Teaser macht vieles richtig, was Star Wars zuletzt vergessen hatte: ein Star mit Charisma, schmutzige Orte, Humor, der nicht nach Nostalgie-Checkliste klingt. Gosling als zynischer Beschützer eines Kindes ist allerdings auch eine Formel, die man aus „The Mandalorian“ sehr gut kennt.",
+            "Ob das reicht, die Kinomarke zu retten, entscheidet sich im Mai. Ein originelles Abenteuer abseits der Skywalker-Saga ist jedenfalls der richtige Ansatz, und mit Levy steht jemand am Steuer, der Publikumsfilme kann."
+          ],
+          "sources": [
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/news/trailers/star-wars-starfighter-first-trailer-ryan-gosling-1235188796/"
+            },
+            {
+              "name": "Trailer: Star Wars: Starfighter",
+              "url": "https://www.youtube.com/watch?v=-2--8j4JRcI"
+            }
+          ],
+          "image": {
+            "url": "https://www.indiewire.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-12.06.38-PM.png?w=650",
+            "alt": "Szene aus dem Trailer zu „Star Wars: Starfighter“",
+            "credit": "Lucasfilm (Screenshot)",
+            "license": "Artikelbild IndieWire",
+            "source": "https://www.indiewire.com/news/trailers/star-wars-starfighter-first-trailer-ryan-gosling-1235188796/"
+          }
+        },
+        {
+          "title": "Sturm über Los Angeles: Die Weltpremiere von „Dune: Part Three“ wird um einen Tag verschoben",
+          "lead": "Wegen eines Pazifik-Zyklons und Flutwarnungen hat Warner Bros. die Weltpremiere von Denis Villeneuves „Dune: Part Three“ im TCL Chinese Theatre von Dienstag auf Mittwoch verlegt. Für Südkalifornien gelten Flutwarnungen.",
+          "body": [
+            "Eigentlich sollte „Dune: Part Three“ am Dienstag im TCL Chinese Theatre in Hollywood Weltpremiere feiern. Wegen der Unwettervorhersage hat Warner Bros. die Veranstaltung auf Mittwoch, den 2. Dezember, verschoben. „Aufgrund der Vorhersage für schweres Wetter in Los Angeles und in Absprache mit der Stadt verschieben wir die Weltpremiere um einen Tag“, heißt es in einer E-Mail des Eventteams. Die Sicherheit von Gästen, Darstellern und Mitarbeitern habe Vorrang.",
+            "Los Angeles erlebt gerade ungewöhnliche Tage: Nach einem starken Erdbeben mit Dutzenden Nachbeben am Wochenende sagt der Nationale Wetterdienst einen Pazifik-Zyklon voraus, der von Los Angeles bis San Diego über mehrere Tage 5 bis 10 Zentimeter Regen bringen soll, in den Bergen sogar 12 bis 25 Zentimeter. Es droht Hochwasser über mehrere Tage.",
+            "Bei der Premiere am Mittwoch werden laut Deadline alle Stars erwartet, darunter Zendaya, Timothée Chalamet, Robert Pattinson, Anya Taylor-Joy, Jason Momoa, Javier Bardem, Florence Pugh, Rebecca Ferguson und Josh Brolin.",
+            "Der Film startet am 18. Dezember, am selben Wochenende wie Marvels „Avengers: Doomsday“. Vor Thanksgiving sahen die Prognosen für „Dune: Part Three“ einen Start von 75 bis 80 Millionen Dollar in Nordamerika, für „Avengers: Doomsday“ mehr als 270 Millionen. Villeneuve hatte sich „zutiefst enttäuscht“ über das Duell gezeigt."
+          ],
+          "highlight": "Wegen der Unwettervorhersage hat Warner Bros. die Veranstaltung auf Mittwoch, den 2. Dezember, verschoben.",
+          "assessment": [
+            "Ein Tag Verschiebung ist kein Drama, aber die Bilder passen: Ein Wüstenepos, dessen roter Teppich wegen Regen ausfällt. Ernster ist die Lage in der Stadt selbst, wenn nach einem Erdbeben auch noch Flut droht.",
+            "Für den Film zählt ohnehin der 18. Dezember. Gegen „Doomsday“ wird „Dune“ den Startrekord nicht gewinnen, muss es aber auch nicht. Villeneuves Filme leben von langen Laufzeiten in den Kinos, und genau darauf dürfte Warner setzen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/dune-part-three-world-premiere-postponed-weather-1237235610/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/07/rev-1-DUN3-T2-0063_High_Res_JPEG.jpeg?w=1024",
+            "alt": "Jason Momoa als Duncan Idaho in „Dune: Part Three“",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/dune-part-three-world-premiere-postponed-weather-1237235610/"
+          }
+        },
+        {
+          "title": "Nach dem Aus bei Warner Bros.: Michael De Luca und Pamela Abdy gründen eine Produktionsfirma bei Netflix",
+          "lead": "Die früheren Filmchefs von Warner Bros. haben eine neue Heimat. Bei Netflix sollen sie eine eigene Produktionsfirma aufbauen, die fünf Filme im Jahr herausbringt.",
+          "body": [
+            "Michael De Luca und Pamela Abdy, bis vor Kurzem Chefs der Warner Bros. Motion Picture Group, gründen bei Netflix eine noch unbenannte Produktionsfirma. Sie soll fünf Filme pro Jahr produzieren, in allen Größen, Genres und Budgets. Die beiden berichten an Peter Rice. Den Posten des kürzlich abgelösten Netflix-Filmchefs Dan Lin übernehmen sie aber nicht, obwohl darüber spekuliert worden war; ob und wie Rice diese Stelle neu besetzt, ist offen.",
+            "Ihre Zeit bei Warner war ein Wechselbad. 2025 setzten sie auf mutige Filme wie „Weapons“ und „Sinners“, die an der Kinokasse funktionierten, und auf „One Battle After Another“, der bei den Oscars als bester Film gewann. 2026 dagegen war laut IndieWire ein Desaster: Fast jeder Warner-Film verlor Geld, darunter „The Bride!“, „Practical Magic 2“, „The End of Oak Street“, „The Cat in the Hat“ und vor allem „Digger“, der Hunderte Millionen Dollar verlor, gerade als Skydance das Studio übernahm. Quellen schätzen die Verluste des Jahrgangs auf fast 800 Millionen Dollar; De Luca und Abdy gehörten zu den Ersten, die gehen mussten.",
+            "Vor Warner leiteten die beiden MGM, bevor es an Amazon ging; „Project Hail Mary“ geht auf sie zurück. Sie gelten als gut vernetzt in der Kreativszene und als Leute mit gutem Geschmack. Netflix könnte das helfen, seinen Ruf bei Filmemachern zu reparieren, der unter Lins Sparkurs gelitten hatte. In einem Memo schrieb Rice, die Liste ihrer Filme zeige, dass Kreativität immer riskant sei und großer Erfolg oft aus Originalität entstehe: „Das Glück ist mit den Mutigen.“"
+          ],
+          "highlight": "Quellen schätzen die Verluste des Jahrgangs auf fast 800 Millionen Dollar; De Luca und Abdy gehörten zu den Ersten, die gehen mussten.",
+          "assessment": [
+            "Für Netflix ist das ein kluger, günstiger Zug. Die beiden bringen Kontakte zu Regisseuren mit, die der Streamer zuletzt verprellt hat, und bei Netflix fällt ein künstlerischer Fehlschlag nicht so brutal auf wie an einem Kinowochenende.",
+            "Für De Luca und Abdy ist es eine Art Rehabilitierung. Ihre Bilanz zeigt, wie nah Oscar-Triumph und Milliardenloch beieinanderliegen, wenn man auf Originalität setzt. Bei Netflix dürfen sie genau das weiter tun, nur mit kleinerem Einsatz pro Film."
+          ],
+          "sources": [
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/news/breaking-news/michael-de-luca-pamela-abdy-land-at-netflix-rocky-warner-bros-run-1235231585/"
+            }
+          ],
+          "image": {
+            "url": "https://www.indiewire.com/wp-content/uploads/2025/03/GettyImages-2174562281.jpg?w=650",
+            "alt": "Pamela Abdy und Michael De Luca bei einer Gala in Beverly Hills",
+            "credit": "Getty Images",
+            "license": "Artikelbild IndieWire",
+            "source": "https://www.indiewire.com/news/breaking-news/michael-de-luca-pamela-abdy-land-at-netflix-rocky-warner-bros-run-1235231585/"
+          }
+        },
+        {
+          "title": "Doch nicht der letzte Film? Tarantino rückt von seiner Zehn-Filme-Grenze ab",
+          "lead": "Quentin Tarantino hat jahrelang angekündigt, nach seinem zehnten Film aufzuhören. Jetzt räumt er ein, dass er sich da selbst in eine Ecke manövriert hat.",
+          "body": [
+            "In einem Gespräch, das Netflix am Montag veröffentlichte, sprach Tarantino mit David Fincher und Brad Pitt über „The Further Mis-Adventures of Cliff Booth“, für den er das Drehbuch schrieb, den aber Fincher inszenierte. Dabei ging es auch um sein berühmtes Versprechen, nach zehn Filmen Schluss zu machen. „Das habe ich mir selbst eingebrockt“, sagte Tarantino. „Ich weiß gar nicht mehr so sehr, ob es eine Grenze bei zehn Filmen ist, sondern eher, dass ich jetzt einfach nicht weiß, wann es einen elften geben wird.“",
+            "Als er vor zwölf Jahren damit anfing, habe er manche Dinge anders gesehen. Er habe keine „Altmännerfilme“ machen und kein abgehalfterter Rockstar werden wollen, und er habe Filmografien gesehen, die lückenhaft wurden. „Jetzt bin ich 63, also werde ich ab jetzt offiziell Altmännerfilme machen, egal was ich tue“, sagte er. „Und inzwischen klingt der Altmännerfilm gar nicht mehr so schlecht. Nicht so schlimm wie mit 49.“",
+            "Zu seiner Entscheidung, „Cliff Booth“ nicht selbst zu drehen, sagte Tarantino: „Ich liebe dieses Drehbuch, aber ich wäre wieder über denselben Boden gegangen. Das hat mich nicht begeistert. Bei diesem letzten Film muss ich wieder nicht wissen, was ich tue. Ich muss auf unbekanntem Terrain sein.“ Fincher hatte vergangene Woche angedeutet, „Cliff Booth“ könnte sein eigener letzter Film sein."
+          ],
+          "highlight": "„Jetzt bin ich 63, also werde ich ab jetzt offiziell Altmännerfilme machen, egal was ich tue“, sagte er.",
+          "assessment": [
+            "Wer hätte es gedacht: Ein Regisseur, der das Kino so liebt wie Tarantino, hört doch nicht einfach auf, weil eine selbst gesetzte Zahl erreicht ist. Die Zehn war immer mehr Marketing und Selbstdisziplin als echte Regel.",
+            "Interessant ist die Begründung. Tarantino fürchtet nicht mehr das Alter, sondern die Wiederholung. Wenn sein nächster Film tatsächlich Neuland wird, ist das eine bessere Nachricht als jedes Abschiedsversprechen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2025/08/P10LF08.jpg?w=1024",
+            "alt": "Quentin Tarantino im Smoking vor einem roten Vorhang",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/11/quentin-tarantino-last-film-admission-1237236331/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "8500 Jahre alt: In Ägyptens Westlicher Wüste liegt eine der größten prähistorischen Siedlungen der Region",
+          "lead": "Ein ägyptisch-italienisches Team hat auf dem Rajah-Plateau nahe der Oase Farafra Steinbauten, Feuerstellen und große Mengen Steinwerkzeuge freigelegt. Die Funde deuten auf eine große, organisierte Gemeinschaft statt eines kurzen Lagers.",
+          "body": [
+            "Die Fundstelle liegt auf dem Rajah-Plateau am Ostrand der Farafra-Senke und stammt aus der Mitte des Holozäns, vor rund 8500 Jahren. Sie gehört zum Farafra Oasis Prehistoric Project, das gemeinsam mit Ägyptens Oberstem Rat für Altertümer arbeitet. Die als „Site 1“ bezeichnete Stelle umfasst Steinstrukturen, Feuergruben und dichte Ansammlungen von Steinwerkzeugen.",
+            "Wie die Funde um die Feuerstellen verteilt sind, legt nahe, dass hier alltägliche Hausarbeit stattfand: Essen zubereiten, Werkzeuge herstellen, sich ums Feuer versammeln. Größe und Ordnung der Anlage zeigen, dass Familien über viele Jahre immer wieder hierher zurückkehrten. Das spricht für einen Schritt zu dauerhafterem Leben in der Wüste.",
+            "Entscheidend war das Wasser. Geowissenschaftler im Team fanden flache Senken und Ablagerungen früherer Seen; die Gegend war damals deutlich feuchter als heute. Zugleich gab es vor Ort Stein für Bauten und Werkzeuge. Vor der Expedition 2023 hatte niemand das Plateau untersucht. Die Saison 2025 brachte Vermessungen, Grabungsschnitte und die Auswertung der Funde.",
+            "Datiert ist die Siedlung bislang nur über Vergleiche mit Funden aus dem Wadi al-Abyad in Farafra sowie den Oasen Dachla und Charga; das Team betrachtet das Alter ausdrücklich als vorläufig. Antikenminister Sherif Fathy sagte, der Fund helfe zu verstehen, wie sich frühe Ägypter an den Klimawandel anpassten, als die Sahara immer trockener wurde. Missionsleiter Giulio Lucarini und Barbara Barich kündigten weitere Forschung an."
+          ],
+          "highlight": "Größe und Ordnung der Anlage zeigen, dass Familien über viele Jahre immer wieder hierher zurückkehrten.",
+          "assessment": [
+            "Solche Fundplätze sind wichtig, weil sie eine Lücke füllen: Lange bevor das Niltal zur Kornkammer wurde, lebten Menschen in einer grünen Sahara, und ihr Rückzug vor der Wüste ist ein Schlüssel zur Entstehung des pharaonischen Ägypten.",
+            "Vorsicht ist trotzdem angebracht. Ohne naturwissenschaftliche Datierung bleibt das Alter eine gut begründete Schätzung, und „eine der größten“ ist bei einem kaum erforschten Gebiet eine Momentaufnahme. Spannend wird, was die Radiokarbon-Daten sagen."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology Magazine (archaeologymag.com)",
+              "url": "https://archaeologymag.com/2026/11/8500-year-old-settlement-in-egypts-western-desert/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/prehistoric-settlement-egypts-desert-1.jpg",
+            "alt": "Prähistorische Steinstrukturen auf dem Rajah-Plateau in der Westlichen Wüste Ägyptens",
+            "credit": "Ägyptisches Ministerium für Tourismus und Altertümer",
+            "license": "Artikelbild archaeologymag.com",
+            "source": "https://archaeologymag.com/2026/11/8500-year-old-settlement-in-egypts-western-desert/"
+          }
+        },
+        {
+          "title": "Pfahlbauten mit Brücken und Werkstatt: Am Dojransee in Nordmazedonien tauchen bronzezeitliche Häuser auf",
+          "lead": "In der Siedlung Mrdaja am Südende des Dojransees haben Archäologen Spuren von drei Pfahlbauten freigelegt, verbunden durch Holzbrücken. Waffenfunde deuten darauf hin, dass der Ort angegriffen wurde.",
+          "body": [
+            "Wie Archaeology unter Berufung auf La Brújula Verde berichtet, stießen Forscher in Mrdaja, einer antiken Siedlung am Südende des Dojransees in Nordmazedonien, auf die Überreste dreier bronzezeitlicher Gebäude, die auf Holzpfählen standen. Laut Zoran Rujak vom Museum und Institut für Denkmalschutz in Strumica waren die drei Häuser durch Holzbrücken und Stege miteinander verbunden.",
+            "Eines der Gebäude war eine Metallwerkstatt: Dort lagen Bronzewerkzeuge und Gussformen für Doppeläxte. Die Wände waren mit Lehm verputzt und mit runden Reliefs verziert, umgeben von konzentrischen Ringen und gekrönt von einem Spiralfries. Spuren von Zinnober deuten laut Rujak darauf hin, dass die Fassade rot bemalt war.",
+            "Verstreut über das Gelände fanden sich Waffen unterschiedlicher Herkunft: ein mykenisches Stichschwert, eine Streitaxt im Stil des Karpatenraums, eine Doppelaxt vom Typ des nahen Dorfes Kilindir und eine blattförmige Lanzenspitze. Rujak schließt daraus, dass die Siedlung womöglich angegriffen wurde."
+          ],
+          "highlight": "Eines der Gebäude war eine Metallwerkstatt: Dort lagen Bronzewerkzeuge und Gussformen für Doppeläxte.",
+          "assessment": [
+            "Ein mykenisches Schwert und eine Axt aus dem Karpatenraum am selben Ort, das zeigt, wie vernetzt der Balkan in der Bronzezeit war. Der Dojransee lag an einer Kreuzung zwischen der Ägäis und dem Inneren des Kontinents.",
+            "Die Angriffsthese ist reizvoll, aber noch dünn: Verstreute Waffen können vieles bedeuten. Die rot bemalte Werkstatt mit Spiralfries ist dagegen schon jetzt ein schönes Detail, das zeigt, dass Handwerk hier auch Repräsentation war."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology",
+              "url": "https://archaeology.org/news/2026/11/30/bronze-age-buildings-excavated-in-macedonia/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeology.org/wp-content/uploads/2026/11/News-20261130-North-Macedonia-Mrdaja-Excavation.jpg",
+            "alt": "Schwert und weitere Waffen aus der Grabung in Mrdaja",
+            "credit": "Archaeology Magazine",
+            "license": "Artikelbild Archaeology",
+            "source": "https://archaeology.org/news/2026/11/30/bronze-age-buildings-excavated-in-macedonia/"
+          }
+        },
+        {
+          "title": "KI als Archivdetektiv: OpenAIs neues Modell findet in 20 Minuten den Zeichner eines Skizzenbuchs von 1808",
+          "lead": "Ein kanadischer Historiker ließ ein noch unveröffentlichtes OpenAI-Modell auf Quellen aus der Zeit des Pelzhandels los. Es identifizierte den unbekannten Künstler eines Skizzenbuchs von den Großen Seen, und der Historiker konnte den Fund bestätigen.",
+          "body": [
+            "Mark Humphries, Professor an der Wilfrid Laurier University in Waterloo, arbeitet seit Jahren mit Sprachmodellen, unter anderem bei der Digitalisierung von zehn Millionen Seiten Akten aus dem Ersten Weltkrieg. Mit Vorabzugang zu „ChatGPT 6.2 Astra“ testete er das Modell mit offenen Fragen zu Quellen aus der Zeit des kanadischen Pelzhandels. Oft lieferte es nur vorsichtige Vermutungen über Urheber.",
+            "Bei einem Skizzenbuch, das Ansichten entlang der Großen Seen aus dem Jahr 1808 zeigt, gelang dem Modell in 20 Minuten ein Treffer: Es nannte als wahrscheinlichen Künstler einen wenig bekannten französischen Adligen, den Vicomte de Chabot. Der Schlüssel war eine Fußnote in einer Doktorarbeit von 2014 über Flüchtlinge vor der Französischen Revolution. Sie verwies auf de Chabots Tagebücher, die in zwei Archiven lagen, Historikern aber weitgehend unbekannt waren. Humphries prüfte die Tagebücher und fand einen Eintrag, in dem de Chabot das Zeichnen eines der Bilder genau beschreibt.",
+            "„Pelzhandelshistoriker, kanadische Historiker würden so etwas nie lesen“, sagte Humphries TechCrunch über die Dissertation. Die KI habe Hinweise trianguliert, die in völlig verschiedenen Forschungsfeldern verstreut lagen. Der Fund sei bedeutend, wenn auch nicht karriereentscheidend. „Das sieht sehr danach aus, wo die Mathematik vor elf Monaten stand“, sagte er. „Das fasziniert mich gerade am meisten und macht mir, ehrlich gesagt, Angst.“",
+            "Die eigentliche Interpretation sieht Humphries weiterhin beim Menschen. „Astra brauchte 20 Minuten, um das zu finden, und ich brauchte wohl drei volle Arbeitstage, um es so aufzuschreiben, wie ich wollte.“ Er beschäftige so viele Doktoranden wie vor der KI, die nun anspruchsvollere Quellenarbeit leisteten statt bloßer Transkription, und rechne damit, auch in fünf Jahren noch Bücher zu schreiben."
+          ],
+          "highlight": "Der Schlüssel war eine Fußnote in einer Doktorarbeit von 2014 über Flüchtlinge vor der Französischen Revolution.",
+          "assessment": [
+            "Das ist ein kleiner Fund mit großer Signalwirkung. Die Stärke liegt nicht im Lesen alter Handschriften, sondern im Querverbinden von Wissen, das in getrennten Fachwelten steckt. Genau dort stoßen menschliche Historiker an Grenzen, weil niemand alle Fußnoten aller Nachbardisziplinen kennt.",
+            "Wichtig ist, dass Humphries den Fund selbst in den Tagebüchern überprüft hat. Solange das so bleibt, ist die KI ein hervorragender Spürhund. Gefährlich wird es, wenn ihre Zuschreibungen ungeprüft in die Literatur wandern."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
+            "alt": "Zeichnung aus dem Skizzenbuch mit Ansichten von Ontario und Québec",
+            "credit": "Yale Collection of Western Americana, Beinecke Rare Book and Manuscript Library",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
+          }
+        },
+        {
+          "title": "Pompeji öffnet die Baustelle: Ab Donnerstag lässt sich die Restaurierung der Nekropole an der Porta Nocera live verfolgen",
+          "lead": "Der Archäologische Park Pompeji bietet ab dem 3. Dezember Führungen über die Baustelle der Gräberstraße an der Porta Nocera an. Besucher sehen dabei Restauratoren bei der Arbeit an den Grabmonumenten zu.",
+          "body": [
+            "Ab dem 3. Dezember 2026 kann man im Archäologischen Park Pompeji die Baustelle der Nekropole an der Porta Nocera besuchen und die Restaurierung der Grabmonumente, die Sicherung der Bauten und die Neugestaltung des Areals aus der Nähe verfolgen. Die Führungen finden jeden Donnerstag um 11 Uhr statt und werden von Mitarbeitern der Restaurierungsfirma Impresa Lattanzi geleitet. Sie sind kostenlos, aber auf 20 Personen begrenzt und nur mit Anmeldung per E-Mail und gültiger Parkeintrittskarte möglich.",
+            "Die Nekropole liegt am Südrand der Stadt zwischen der antiken Stadtmauer und der modernen Via Plinio. Zusammen mit der Gräberstraße an der Porta Ercolano ist sie eine der beiden großen Nekropolen Pompejis, anders angelegt: Sie erstreckt sich nicht entlang der Ausfallstraße, sondern quer zur Via di Nocera, parallel zur Mauer von Ost nach West. Freigelegt wurde sie bei Grabungen unter Amedeo Maiuri zwischen den 1930er- und 1950er-Jahren.",
+            "Die Grablandschaft entstand in relativ kurzer Zeit zwischen dem 1. Jahrhundert v. Chr. und dem 1. Jahrhundert n. Chr. Es gibt monumentale Mausoleen, Podiumsgräber mit Tuffquadern oder verputztem Mauerwerk, Ädikula- und Halbrundmonumente sowie einfache Grabbezirke mit Erdbestattungen. Die Forschung im Rahmen des Pompeii Sustainable Preservation Project untersucht dort Verbrennungsriten, Bauzeiten der Gräber und Formen des Totengedenkens und rekonstruiert so auch Familienstrukturen, bis hin zu Sklaven und früh verstorbenen Kindern, die in Darstellungen der antiken Gesellschaft oft fehlen.",
+            "In einem ersten Bauabschnitt werden die Grabmonumente der Insula I restauriert und mit neuen Schutzdächern gegen die Witterung versehen. Zudem entsteht ein Holzbau mit doppelter Funktion: oben ein Aussichtspunkt, innen ein Ausstellungsraum für Statuen und Fragmente, die bislang provisorisch an der Porta Nocera lagern."
+          ],
+          "highlight": "Die Führungen finden jeden Donnerstag um 11 Uhr statt und werden von Mitarbeitern der Restaurierungsfirma Impresa Lattanzi geleitet.",
+          "assessment": [
+            "Pompeji macht das immer häufiger, und es ist eine gute Idee: Restaurierung ist sonst unsichtbare Arbeit hinter Bauzäunen, hier wird sie Teil des Besuchs. Wer ohnehin vor Ort ist, bekommt einen Blick, den kein Museum bieten kann.",
+            "Die Nekropolen sind ohnehin der unterschätzte Teil Pompejis. Während sich die Massen in den Häusern drängen, erzählen die Gräber vor den Toren viel genauer, wer in dieser Stadt etwas galt und wer nicht."
+          ],
+          "sources": [
+            {
+              "name": "Finestre sull'Arte",
+              "url": "https://www.finestresullarte.info/archeologia/pompei-apre-necropoli-di-porta-nocera-restauri-si-potranno-seguire-direttamente-in-cantiere"
+            }
+          ],
+          "image": {
+            "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/pompei-cantiere-necropoli-porta-nocera-cover.jpg",
+            "alt": "Grabmonumente der Nekropole an der Porta Nocera in Pompeji",
+            "credit": "Ministero della Cultura – Parco Archeologico di Pompei",
+            "license": "Artikelbild Finestre sull'Arte",
+            "source": "https://www.finestresullarte.info/archeologia/pompei-apre-necropoli-di-porta-nocera-restauri-si-potranno-seguire-direttamente-in-cantiere"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Raw nach Survivor Series: The 946 zerlegen Roman Reigns, Mysterios Abschiedstour beginnt am 4. Januar",
+          "lead": "Die erste Raw nach Survivor Series endete mit einem brutalen Überfall von The 946 auf Roman Reigns. Zuvor verteidigten Iyo Sky und Penta mit Je'Von Evans ihre Titel, und Rey Mysterio nannte den Start seiner Abschiedstour.",
+          "body": [
+            "Rey Mysterio eröffnete die Show, begrüßt von Dragon Lee, Rey Fenix und El Grande Americano. Er kündigte an, seine Abschiedstour beginne offiziell am 4. Januar bei der ersten Raw des Jahres 2027 in San Antonio; sein letztes Match bestreitet er wie angekündigt am 12. Juni 2027 in Mexiko-Stadt. Er könne abtreten, weil die Zukunft vor ihm stehe, sagte er mit Blick auf seine Team-Mexico-Kollegen. Penta nannte Rey sein Idol und seinen Helden.",
+            "Im Anschluss verteidigten Penta und Je'Von Evans die World Tag Team Titles gegen Rayo und Bravo Americano; Evans gewann nach einem Destroyer von Penta mit einem OG Cutter vom zweiten Seil. Iyo Sky behielt den Women's Intercontinental Title gegen Sol Ruca nach einem Over the Moonsault, danach griff Lyra Valkyria Sky an. Chad Gable besiegte Big Cass mit einem Angle Slam vom obersten Seil und bekam von GM Adam Pearce ein Titelmatch gegen Intercontinental Champion Ethan Page bei WrestlePalooza, das erste offiziell angesetzte Match der Show. Seth Rollins und LA Knight rauften sich widerwillig zusammen und schlugen JD McDonagh und Dominik Mysterio.",
+            "Zum Hauptereignis wurde der Schluss. Royce Keys verhöhnte Reigns im Ring, dann fuhr ein SUV in die Halle. Als Bronco Nima und Lucien Price die Türen aufrissen, war niemand darin, und Reigns attackierte sie von hinten mit seinem Titelgürtel. Gegen die Überzahl hatte er aber keine Chance: The 946 warfen ihn durch den Kommentatorentisch, setzten ihn auf die Ringtreppe und schlugen ihm mit einem Stuhl gegen den Kopf. Pearce, Jason Jordan und Shane Helms gingen dazwischen, The 946 riefen über Reigns gebeugt, seine Familie sei erledigt.",
+            "Daneben setzte Raw die Frauen-Fehde fort: Liv Morgan feierte ihren 522. Tag als Weltmeisterin, wurde aber von Bayley und Stephanie Vaquer herausgefordert; Bayley streckte Morgan mit dem Belly to Bayley nieder. PWTorch-Chef Wade Keller kritisierte, dass Bronson Reed, der vergangene Woche gestorben war, bis tief in die Sendung hinein nicht erwähnt wurde."
+          ],
+          "highlight": "Als Bronco Nima und Lucien Price die Türen aufrissen, war niemand darin, und Reigns attackierte sie von hinten mit seinem Titelgürtel.",
+          "assessment": [
+            "The 946 werden gerade mit aller Gewalt als die Gruppe aufgebaut, die die Bloodline-Ära beenden soll. Der Stuhlschlag gegen Reigns' Kopf ist ein deutliches Statement, auch wenn WWE mit solchen Bildern sonst vorsichtiger umgeht. Die Frage ist, wer Reigns am Ende hilft, denn allein kann er diese Fehde erzählerisch nicht gewinnen.",
+            "Sportlich war es eine solide Show mit einem starken Gable-Match. Der Umgang mit Bronson Reed bleibt aber ein wunder Punkt. Nach dem misslungenen KI-Gedenkvideo hätte eine klare, frühe Würdigung in der ersten Raw nach seinem Tod nahegelegen."
+          ],
+          "sources": [
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/11/30/wwe-raw-results-11-30-kellers-report-on-iyo-sky-vs-sol-ruca-for-ic-title-penta-evans-vs-rayo-bravo-americano-for-world-tag-titles-gable-vs-cass-survivor-series-fallout/"
+            },
+            {
+              "name": "Wrestling Inc.",
+              "url": "https://www.wrestlinginc.com/2331834/wwe-raw-946-destroy-roman-reigns-beatdown-bloodline/"
+            },
+            {
+              "name": "Fightful",
+              "url": "https://www.fightful.com/wrestling-news/rey-mysterio-retirement-tour-to-kick-off-on-1-4-wwe-raw"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/946-destroy-roman-reigns-in-massive-beatdown-to-close-wwe-raw/l-intro-1796097959.jpg",
+            "alt": "The 946 stehen über dem am Boden liegenden Roman Reigns",
+            "credit": "Wrestling Inc.",
+            "license": "Artikelbild Wrestling Inc.",
+            "source": "https://www.wrestlinginc.com/2331834/wwe-raw-946-destroy-roman-reigns-beatdown-bloodline/"
+          }
+        },
+        {
+          "title": "John Cena Classic: Cody Rhodes trifft auf Zilla Fatu, Liv Morgan auf NXT-Meisterin Kelani Jordan",
+          "lead": "John Cena hat die Paarungen seines Turniers bekanntgegeben, bei dem Stars des Hauptkaders auf NXT-Talente treffen. Gekürt werden ein Sieger und eine Siegerin, die Fans per Abstimmung bestimmen.",
+          "body": [
+            "Per Video auf WWEs X-Kanal verkündete Cena am Montag die Matches des John Cena Classic, wenige Tage nachdem Kevin Owens bei Survivor Series als letzter Eingeladener feststand. Im Einzel trifft Women's World Champion Liv Morgan auf NXT Women's Champion Kelani Jordan, Charlotte Flair auf Women's North American Champion Izzi Dame, Kevin Owens auf Shiloh Hill und Cody Rhodes auf Zilla Fatu, einen der neuesten NXT-Stars.",
+            "Dazu kommen zwei Tag-Team-Matches: Fallon Henley und Lainey Reid von Fatal Influence treten gegen Kendal Grey und Wren Sinclair an; Women's United States Champion Jacy Jayne ist trotz ihres Auftritts im Einladungssegment nicht offiziell dabei. Die World Tag Team Champions Je'Von Evans und Penta bekommen es mit Noam Dar und Romeo Moreno zu tun, den Gewinnern des Dusty Rhodes Tag Team Classic 2026.",
+            "Das Turnier findet am Montag, 14. Dezember, im ESPN Wide World of Sports im Walt Disney World Resort statt und läuft auf Netflix im üblichen Raw-Sendeplatz. Am selben Tag gibt es eine frühmorgendliche Raw-Ausgabe live aus Perth nach WrestlePalooza. Abstimmen dürfen nur Abonnenten von Club WWE; Sieger und Siegerin erhalten jeweils einen John-Cena-Classic-Gürtel."
+          ],
+          "highlight": "Im Einzel trifft Women's World Champion Liv Morgan auf NXT Women's Champion Kelani Jordan, Charlotte Flair auf Women's North American Champion Izzi Dame, Kevin Owens auf Shiloh Hill und Cody Rhodes auf Zilla Fatu, einen der neuesten NXT-Stars.",
+          "assessment": [
+            "Das Konzept ist im Kern ein Schaufenster für NXT, und Cody gegen Zilla Fatu ist dafür der größte denkbare Ritterschlag. Ein Fatu im Ring mit dem Gesicht der Firma, das passt zur aktuellen Bloodline-Geschichte und dürfte nicht zufällig so gesetzt sein.",
+            "Die Abstimmung nur für Club-WWE-Mitglieder ist dagegen ein durchsichtiger Weg, das Bezahlangebot zu bewerben. Spannend wird, ob WWE den Fans tatsächlich das letzte Wort lässt oder ob die Ergebnisse doch gebucht sind."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc.",
+              "url": "https://www.wrestlinginc.com/2331567/wwe-announces-matches-john-cena-classic/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/wwe-announces-matches-for-john-cena-classic/l-intro-1796073799.jpg",
+            "alt": "John Cena hält im Ring den Gürtel des John Cena Classic in die Höhe",
+            "credit": "Wrestling Inc.",
+            "license": "Artikelbild Wrestling Inc.",
+            "source": "https://www.wrestlinginc.com/2331567/wwe-announces-matches-john-cena-classic/"
+          }
+        },
+        {
+          "title": "147,5 Millionen Dollar: Gericht genehmigt Vergleich, der die WWE-Aktionärsklage beendet",
+          "lead": "Laut Bloomberg hat Vice Chancellor J. Travis Laster in Delaware den Vergleich zwischen Aktionären, WWE, TKO und Vince McMahon gebilligt. Damit endet ein Verfahren, das seit November 2023 lief und für WWE-Führungskräfte peinlich wurde.",
+          "body": [
+            "Wie Wrestling Inc. unter Berufung auf Bloomberg berichtet, hat Vice Chancellor J. Travis Laster in einer Anhörung den Vergleich über 147,5 Millionen Dollar genehmigt. Damit ist die Klage erledigt, mehr als fünf Monate nachdem der Prozess kurzfristig abgesagt worden war, weil sich die Parteien geeinigt hatten. Eine vorläufige Vereinbarung war im August noch einmal ins Stocken geraten.",
+            "Die Aktionäre hatten im November 2023 geklagt. Ihr Vorwurf: Vince McMahons Zustimmung zur Fusion von WWE mit UFC und Endeavor sei auf Kosten anderer, finanziell günstigerer Verkaufsoptionen gegangen. Im Verfahren aufgetauchte private Signal-Nachrichten legten nahe, dass McMahon und andere die Fusion orchestrierten, nachdem er im Juli 2022 zurückgetreten war. Damals war bekannt geworden, dass er Millionen gezahlt hatte, um mögliche Skandale zu vertuschen, darunter eine Affäre mit Janel Grant.",
+            "Laster hatte McMahon und WWE-Präsident Nick Khan sanktioniert, weil sie zugelassen hatten, dass Signal-Nachrichten von ihren Handys gelöscht wurden; Khan und Paul Levesque alias Triple H wurde später Beweisvernichtung vorgeworfen. Die drohenden Aussagen hochrangiger Manager gelten als ein Grund, warum die Beklagten sich vor dem Prozess einigten. Frühere Berichte zufolge trägt WWE 105 Millionen Dollar, McMahon die übrigen 42,5 Millionen. Ein Streit zwischen beiden hatte den Vergleich im August kurz verzögert."
+          ],
+          "highlight": "Laster hatte McMahon und WWE-Präsident Nick Khan sanktioniert, weil sie zugelassen hatten, dass Signal-Nachrichten von ihren Handys gelöscht wurden; Khan und Paul Levesque alias Triple H wurde später Beweisvernichtung vorgeworfen.",
+          "assessment": [
+            "Für WWE und TKO ist das ein teurer, aber wohl lohnender Schlussstrich. Ein öffentlicher Prozess mit Khan und Triple H im Zeugenstand wäre ein Albtraum gewesen, gerade jetzt, wo das Geschäft mit Netflix glänzend läuft.",
+            "Dass WWE den Löwenanteil zahlt, obwohl der Vorwurf vor allem McMahon trifft, ist bemerkenswert. Es zeigt, wie sehr die heutige Führung selbst in die Geschichte verstrickt war. Ganz vorbei ist das Kapitel McMahon damit nicht, die Klage von Janel Grant läuft weiter."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc.",
+              "url": "https://www.wrestlinginc.com/2331405/wwe-judge-approves-settlement-deal-end-shareholder-lawsuit/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/judge-approves-settlement-deal-to-end-wwe-shareholder-lawsuit/l-intro-1796069237.jpg",
+            "alt": "WWE-Präsident Nick Khan spricht mit Mikrofon auf einer Bühne",
+            "credit": "Wrestling Inc.",
+            "license": "Artikelbild Wrestling Inc.",
+            "source": "https://www.wrestlinginc.com/2331405/wwe-judge-approves-settlement-deal-end-shareholder-lawsuit/"
+          }
+        }
+      ]
+    }
+  ]
+}
