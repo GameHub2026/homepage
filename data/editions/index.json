@@ -1,5 +1,40 @@
 [
   {
+    "nr": 55,
+    "date": "2026-12-02",
+    "updated": "2026-12-02T07:51:02+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 5,
+      "geschichte": 4,
+      "wwe": 2
+    },
+    "titles": [
+      "Neu im Fall Nvidia: Huang beteuert vor dem Kongress, er habe Alice Huang keine Geheimnisse verraten",
+      "Nach KI-gestützten Einbrüchen: Kanada will Teile seiner Regierungssysteme vom Netz nehmen",
+      "Gespräche von 21 Millionen Konten zu verkaufen: Insolventes Character.AI will Nutzerdaten für 10 Millionen Dollar abgeben",
+      "Amazon veröffentlicht Ergo: ein offenes Modell mit 1,1 Billionen Parametern, gebaut für Agenten und eigene Chips",
+      "China stellt den Export großer humanoider Roboter unter Genehmigungspflicht",
+      "Neu zur Next-Fest-Absage: Itch.io springt mit eigenem Festival ein, die Branche ist gespalten",
+      "GTA 6 frisst 40 Prozent der Spielzeit auf PS5 und Xbox",
+      "Neues Professor-Layton-Spiel angekündigt: „Moon Princess Kaguya“ spielt erstmals in Japan",
+      "„Kirby and the World Beyond“ erscheint am 4. März 2027, mit rosa Kirby-Joy-Cons",
+      "Rekord vor dem Start: „Dawn of War 4“ ist schon jetzt der größte Steam-Start der Reihe",
+      "Michael Caine ist tot: Der zweifache Oscarpreisträger starb mit 93 Jahren in London",
+      "Harry Potter als Serie: Die ersten zwei Folgen kommen am ersten Weihnachtsfeiertag",
+      "Erster Trailer zu „Voltron“: Henry Cavill als König von Altea, Start direkt bei Prime Video",
+      "Willem Dafoe wird Jurypräsident der Berlinale 2027",
+      "Erste Frucht der Fusion: „South Park“ kehrt zu HBO Max zurück, die 200-Millionen-Klage ist vom Tisch",
+      "Neu zum Fund in Alexandria: Archäologin hält den Bau für das Grab Alexanders des Großen, Fachleute bleiben skeptisch",
+      "44.000 Jahre Thunfischfang: Erste weltweite Studie zeigt, wie früh Menschen Hochseeräuber jagten",
+      "Mit Pfeilspitze in der Brust, bäuchlings begraben: Bronzezeitlicher Grabhügel in Thüringen",
+      "Gesunde Zähne gezogen, um dazuzugehören: Skelette auf der indonesischen Insel Alor",
+      "Neu zu Bronson Reed: Kein Wort bei Raw, widersprüchliche Erklärungen, und bei NXT spricht Grayson Waller",
+      "NXT: Zilla Fatu gewinnt den Vierkampf und fordert Jackson Drake bei TLC, die Karte für den 12. Dezember wächst"
+    ]
+  },
+  {
     "nr": 54,
     "date": "2026-12-01",
     "updated": "2026-12-01T07:50:13+01:00",

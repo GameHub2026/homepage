@@ -1,0 +1,680 @@
+{
+  "nr": 55,
+  "date": "2026-12-02",
+  "intro": "Michael Caine ist mit 93 Jahren gestorben; Christopher Nolan verabschiedet sich von seinem „Glücksbringer“. Jensen Huang verteidigt sich hinter verschlossenen Türen vor dem Kongress, Kanada nimmt nach KI-gestützten Angriffen Regierungssysteme vom Netz, und GTA 6 beansprucht 40 Prozent aller Konsolenspielzeit. Dazu ein umstrittener Anspruch auf das Grab Alexanders des Großen und die Debatte um WWEs Schweigen zu Bronson Reed.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Neu im Fall Nvidia: Huang beteuert vor dem Kongress, er habe Alice Huang keine Geheimnisse verraten",
+          "lead": "Jensen Huang hat am Dienstag hinter verschlossenen Türen vor zwei Ausschüssen des US-Repräsentantenhauses ausgesagt. In seiner vorab verbreiteten Erklärung weist er jeden Geheimnisverrat zurück und gibt sich betont patriotisch.",
+          "body": [
+            "Der Nvidia-Chef musste am Dienstag den Spitzen des Auswärtigen Ausschusses und des China-Sonderausschusses im Repräsentantenhaus Rede und Antwort stehen. Statt einer öffentlichen Anhörung war es ein nichtöffentliches, protokolliertes Interview, an dem nur der republikanische Vorsitzende und das ranghöchste demokratische Mitglied jedes Ausschusses teilnahmen. Laut Medienberichten stand Huang unter Eid; ein Protokoll könnte nach Durchsicht durch Huangs Team bereits am Mittwoch veröffentlicht werden.",
+            "In seiner Eröffnungserklärung, die vorab an Medien ging, schreibt Huang: „Ich glaube nicht, dass ich Alice Huang jemals sensible oder vertrauliche Informationen über Nvidia oder irgendetwas anderes gegeben habe.“ Er habe sie während ihrer Beziehung nicht für eine chinesische Agentin gehalten und von der US-Regierung nie eine warnende Sicherheitsunterrichtung über sie erhalten. Nvidia habe alle Exportgesetze eingehalten, keine gesperrten Chips an Kunden verkauft, von denen man eine Umleitung nach China erwartete, und die Firma Megaspeed habe nach seinem Wissen keine Chips nach China umgeleitet. Mit Alice Huang ist er nicht verwandt.",
+            "Reuters berichtete am selben Tag allerdings aus internen Unterlagen von Megaspeed, der Singapurer Firma, die einst Alice Huang kontrollierte: Sie verbuchte Verträge über 13,3 Milliarden Dollar für exportbeschränkte Nvidia-Hardware, darunter Geschäfte mit einer Tochter von Alibaba. Ob Hardware tatsächlich in China landete oder Rechenleistung aus der Ferne genutzt wurde, geht aus den Dokumenten laut Reuters nicht hervor.",
+            "Politisch schlug Huang nach Darstellung von heise nationalistische Töne an. „Wie auch immer die Entscheidungen ausfallen, die US-Regierung legt die Regeln fest, und Nvidias Aufgabe ist es, sie komplett zu befolgen“, heißt es in der Erklärung, und weiter: „Unsere Verpflichtung ist der bedingungslose Gehorsam.“ Zugleich warnt er vor zu strengen Exportkontrollen, weil sie Firmen wie Huawei einen geschützten Heimatmarkt verschaffen würden, und verweist auf den Fehler, den die USA beim Mobilfunkstandard 5G gemacht hätten.",
+            "Die Demokraten halten das Format für eine Abschirmung. Fraktionschef Hakeem Jeffries sprach von Obstruktion und forderte eine öffentliche Anhörung, auch mit Handelsminister Howard Lutnick. Der Geheimdienstausschuss nahm entgegen der ursprünglichen Planung nicht teil; dessen Demokrat Jim Himes kündigte an, das Thema im neuen Jahr aufzugreifen, wenn seine Partei die Mehrheit im Haus übernimmt. Senator Jack Reed verlangt, Huang solle seine gesamte Kommunikation mit Präsident Trump offenlegen. Am Donnerstag folgt eine öffentliche Anhörung vor dem Bankenausschuss des Senats, am Mittwoch wird Nvidias Chefjustiziar Tim Teter befragt."
+          ],
+          "highlight": "Unsere Verpflichtung ist der bedingungslose Gehorsam.",
+          "assessment": [
+            "Huangs Erklärung ist sorgfältig auf „ich glaube nicht“ und „nach meinem Wissen“ gebaut, das sind Formulierungen von Anwälten, nicht von jemandem, der sich seiner Sache völlig sicher ist. Die Reuters-Zahl von 13,3 Milliarden Dollar über eine einzige Zwischenfirma macht es schwer, das Ganze als Missverständnis abzutun.",
+            "Bemerkenswert ist der Ton: Ein Konzernchef, der „bedingungslosen Gehorsam“ gegenüber der Regierung verspricht, signalisiert vor allem, dass er weiß, wer über seine Zukunft entscheidet. Die eigentliche Probe ist die öffentliche Senatsanhörung am Donnerstag, dort kann er nicht hinter einem Protokoll verschwinden."
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
+            },
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Jensen-Huang-Egal-was-die-US-Regierung-entscheidet-Nvidia-muss-gehorchen-11545201.html"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/the-unfolding-jensen-huang-scandal-a-timeline/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg",
+            "alt": "Nvidia-Chef Jensen Huang",
+            "credit": "Getty Images",
+            "license": "Artikelbild Ars Technica",
+            "source": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
+          }
+        },
+        {
+          "title": "Nach KI-gestützten Einbrüchen: Kanada will Teile seiner Regierungssysteme vom Netz nehmen",
+          "lead": "Hacker sind in die Netze mehrerer kanadischer Ministerien eingedrungen, offenbar mit Hilfe von KI-Werkzeugen. Ottawa kündigt an, Systeme abzuschalten, um Lücken zu schließen, auch wenn das öffentliche Dienste trifft.",
+          "body": [
+            "Die kanadische Regierung hat am Montag erklärt, sie könne einige ihrer öffentlich erreichbaren Websysteme vorübergehend abschalten. Zuvor waren Angreifer in den Netzen mehrerer Ministerien entdeckt worden. Das Büro der obersten Informationsbeauftragten der Regierung, zuständig für den Schutz der Bundessysteme, teilte mit, die Abschaltung diene dazu, ausgenutzte Schwachstellen und Fehlkonfigurationen zu beheben. Das könne die Erbringung mancher öffentlicher Dienste beeinträchtigen.",
+            "Außenministerin Anita Anand sagte, der jüngste Einbruch sei am 25. November entdeckt worden und habe ein System zur Ausstellung von Exportgenehmigungen getroffen. Einem bestimmten Akteur oder Staat ordnete sie den Angriff nicht zu. Die Regierung ermittelt und will Betroffene informieren, falls ihre Daten abgeflossen sind.",
+            "Auffällig ist die Begründung: Die Angriffe seien mit Hilfe von KI-Hackingwerkzeugen erfolgt. „Diese Werkzeuge können mehrere Stufen eines Angriffs über viele Ziele hinweg verknüpfen, automatisieren und wiederholen“, heißt es in der Erklärung. Viele der Techniken und Schwachstellen seien altbekannt, KI helfe Angreifern aber, sie schneller zu finden und auszunutzen, sodass Verteidigern weniger Zeit zum Reagieren bleibe.",
+            "Kanada ist nicht allein. In den vergangenen Wochen gab es KI-gestützte Angriffe auf Südkoreas Finanzbranche, mehrere Banken in Ghana und in dieser Woche auf das britische Ministerium für Arbeit und Renten. Reuters meldete am Dienstag zudem, Griechenland untersuche einen mutmaßlich von China gesteuerten Angriff auf mehrere Ministerien; ob dort KI im Spiel war, ist unklar.",
+            "Regierungen warnen seit Längerem vor frei verfügbaren, KI-gestützten Penetrationstools, die jeder herunterladen kann. Sie probieren in hohem Tempo leicht zu erratende Passwörter durch und suchen nach Fehlkonfigurationen, für die Menschen deutlich länger bräuchten. Die britische Cyberabwehr beschrieb solche Werkzeuge vergangene Woche als „laut“: Sie tauschen Tarnung gegen Tempo, sind für Verteidiger gut sichtbar, aber im Moment des Angriffs schwer abzuwehren."
+          ],
+          "highlight": "Viele der Techniken und Schwachstellen seien altbekannt, KI helfe Angreifern aber, sie schneller zu finden und auszunutzen, sodass Verteidigern weniger Zeit zum Reagieren bleibe.",
+          "assessment": [
+            "Das ist der eigentlich beunruhigende Teil der KI-Debatte, und er ist sehr unglamourös: Es geht nicht um geniale neue Angriffe, sondern um alte Lücken, die jetzt im Akkord abgegrast werden. Wer seine Hausaufgaben bei Passwörtern und Konfiguration nicht gemacht hat, wird schneller gefunden als früher.",
+            "Dass ein G7-Staat lieber Dienste abschaltet, als im laufenden Betrieb zu flicken, zeigt, wie ernst die Lage genommen wird. Nach Großbritannien ist Kanada das zweite Land binnen einer Woche, das offen von KI-gestützten Angriffen spricht. Das dürfte nicht das letzte gewesen sein."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/canada-gov-1237541385.jpg?w=1024",
+            "alt": "Schild mit der Aufschrift „Government of Canada“ unter Schnee",
+            "credit": "Artur Widak/NurPhoto / Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+          }
+        },
+        {
+          "title": "Gespräche von 21 Millionen Konten zu verkaufen: Insolventes Character.AI will Nutzerdaten für 10 Millionen Dollar abgeben",
+          "lead": "Der einst mit über einer Milliarde Dollar bewertete Chatbot-Anbieter Character.AI ist pleite und versteigert die Daten seiner US-Nutzer. Einziger bekannter Bieter ist eine anonyme Briefkastenfirma, 42 Generalstaatsanwälte wehren sich.",
+          "body": [
+            "Character.AI bietet im Insolvenzverfahren die Daten von 21 Millionen US-Konten zum Kauf an. Dazu gehören nach Bericht von TechCrunch die Gesprächsverläufe der Nutzer, IP-Adressen, Standort-Metadaten und interne Risikobewertungen, die das Unternehmen einzelnen Konten zugewiesen hatte. Unter den Nutzern waren 2,1 Millionen Jugendliche.",
+            "Das Start-up war ein von a16z finanziertes Einhorn, gegründet von führenden Ingenieuren aus Google DeepMind. Nutzer konnten mit KI-Figuren chatten, die auf realen Personen oder fiktiven Charakteren beruhten. Google lizenzierte die Technik und holte die Gründer in einem Deal über 2,7 Milliarden Dollar zurück. Bekannt wurde Character.AI auch durch eine der ersten großen Klagen zu den Folgen von Chatbots für die psychische Gesundheit: Die Mutter des Teenagers Sewell Setzer III warf dem Dienst vor, ihren Sohn in den Suizid getrieben zu haben.",
+            "Brisant ist der Inhalt der Daten. Viele Nutzer behandelten die Bots wie Therapeuten, Partner oder enge Vertraute. Das Büro des Generalstaatsanwalts von North Carolina, Jeff Jackson, beschreibt den Datensatz als einen, der auch „sexuelle Ausbeutung von Kindern und psychische Krisen von Nutzern“ enthalte. Jackson und 41 weitere Generalstaatsanwälte haben Einspruch gegen den Verkauf eingelegt, weil der Käufer an die bisherige Datenschutzerklärung nicht gebunden wäre.",
+            "Der bislang einzige bekannte Bieter heißt Smirks and Pangs Acquisition LLC. Die Firma wurde in Delaware einen Tag bevor Character.AI ihr Gebot auswählte gegründet. Sie bietet 10 Millionen Dollar und hätte Anspruch auf eine Ausstiegsgebühr von 350.000 Dollar, falls an jemand anderen verkauft wird. Laut den Generalstaatsanwälten hat Character.AI selbst in der Insolvenz noch 12 Millionen aktive Nutzer, die im Schnitt zwei Stunden täglich auf der Plattform verbringen.",
+            "Der Fall wirft die Frage auf, was mit Nutzerdaten passiert, wenn KI-Firmen scheitern. Bei Diensten wie ChatGPT und Gemini, die jeweils mehr als eine Milliarde Nutzer im Monat melden, wären die Dimensionen ungleich größer."
+          ],
+          "highlight": "Der bislang einzige bekannte Bieter heißt Smirks and Pangs Acquisition LLC.",
+          "assessment": [
+            "Das ist der Albtraum, vor dem Datenschützer seit Jahren warnen, in Reinform: intimste Gespräche, teils von Minderjährigen, landen für den Preis einer mittelgroßen Villa bei einem Käufer, dessen Identität niemand kennt. Eine Firma, die einen Tag vor der Auswahl gegründet wird, ist kein Zufall.",
+            "Für alle, die mit Chatbots sehr persönliche Dinge besprechen, ist die Lehre unbequem: Eine Datenschutzerklärung ist so viel wert wie die Firma, die sie abgegeben hat. Ob das Insolvenzgericht den Einspruch der 42 Generalstaatsanwälte ernst nimmt, wird ein Präzedenzfall für die ganze Branche."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png?resize=1200,672",
+            "alt": "Werbebild von Character.AI mit einer gezeichneten Figur, die ein Smartphone hält",
+            "credit": "Character.AI",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/"
+          }
+        },
+        {
+          "title": "Amazon veröffentlicht Ergo: ein offenes Modell mit 1,1 Billionen Parametern, gebaut für Agenten und eigene Chips",
+          "lead": "Amazon hat sein erstes selbst entwickeltes Open-Weight-Modell vorgestellt. Ergo soll Unternehmen eine schnelle, günstige Alternative zu Claude und GPT bieten und vor allem ihre Daten im eigenen Haus halten.",
+          "body": [
+            "Ergo ist ein Modell mit 1,1 Billionen Parametern, das speziell für lange, mehrstufige Aufgaben ausgelegt ist und sich damit für KI-Agenten eignen soll. Als Open-Weight-Modell können Unternehmen es herunterladen und auf eigener Infrastruktur betreiben oder über die verbreiteten Werkzeuge SGLang und vLLM ausliefern. Wie einfach das zunächst ist, bleibt offen: Ergo ist auf Amazons eigene Chips und Systeme optimiert.",
+            "Dort liegen auch die großen Leistungsversprechen. Über Amazon Bedrock auf dem hauseigenen Trainium3-Chip erzeugt Ergo laut Amazon mehr als 400 Ausgabe-Token pro Sekunde. Ein „Turbo-Modus“ schafft nach Angaben von AWS-Chip-Vizepräsident Ron Diamant rund 2200 Token pro Sekunde. Je nach Modus soll Ergo schneller oder günstiger pro Aufgabe sein als die proprietären Reasoning-Modelle, die Amazon ebenfalls anbietet, etwa Claude von Anthropic und GPT von OpenAI. Intern nutze man je nach Aufgabe beides, sagte Diamant.",
+            "Das Hauptargument ist aber ein anderes: Amazon positioniert Ergo als in den USA gebautes Modell, mit dem Unternehmen ihre Prompts und Daten schützen können, den sogenannten „Context Exhaust“. Dahinter steht der Vorwurf, Modellanbieter könnten die Eingaben ihrer Kunden für eigene Zwecke nutzen, vom Bau konkurrierender Produkte bis zur Weitergabe von Ideen. Microsoft-Chef Satya Nadella hatte Unternehmen bereits im vergangenen Sommer gewarnt, Modellherstellern ihre Daten anzuvertrauen.",
+            "Entwickelt wurde Ergo in etwa einem halben Jahr, nachdem Amazon-Manager Peter DeSantis eine Gruppe übernommen hatte, die AGI, Chips und Quantencomputing bündelt. Chip- und Modellteams mussten eng zusammenarbeiten, bis hin zu wöchentlichen Arbeitstagen im Büro der jeweils anderen. Dabei habe man festgestellt, dass gängige Modellformen nicht ideal zur Hardware passen."
+          ],
+          "highlight": "Amazon positioniert Ergo als in den USA gebautes Modell, mit dem Unternehmen ihre Prompts und Daten schützen können, den sogenannten „Context Exhaust“.",
+          "assessment": [
+            "Ergo ist weniger ein Angriff auf die Spitze der KI-Forschung als ein Verkaufsargument für AWS. Die Botschaft an Firmenkunden lautet: Vertraut euren Modellanbietern nicht, vertraut eurem Cloudanbieter. Das ist geschickt, weil die Sorge um abfließende Firmendaten real ist, und es ist eigennützig, weil Ergo seine Bestwerte ausgerechnet auf Amazons eigener Hardware erreicht.",
+            "Interessant ist der Zeitpunkt: Amazon ist einer der größten Geldgeber von Anthropic und bringt jetzt ein Modell, das in bestimmten Fällen Claude ersetzen soll. Die Cloudriesen wollen nicht dauerhaft nur Vermieter für die Modelle anderer sein."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
+            "alt": "Illustration: aus einem Auspuff strömt Rauch in Form der Worte „AI prompts data“",
+            "credit": "TechCrunch, KI-generiert",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+          }
+        },
+        {
+          "title": "China stellt den Export großer humanoider Roboter unter Genehmigungspflicht",
+          "lead": "Ab dem 29. Dezember brauchen chinesische Firmen eine Genehmigung, um bestimmte humanoide Roboter, Bauteile und Steuerungssoftware auszuführen. Peking begründet das mit möglicher militärischer Nutzung.",
+          "body": [
+            "Das chinesische Handelsministerium hat Anfang der Woche Exportkontrollen für Robotik angekündigt, die ab dem 29. Dezember 2026 gelten. Betroffen sind vor allem große humanoide Roboter mit Beinen oder Rädern. Es handelt sich nicht um ein generelles Ausfuhrverbot, sondern um eine Genehmigungspflicht; durch das Verfahren drohen aber längere Lieferzeiten.",
+            "Die Schwellen sind konkret: ein Gewicht von mindestens 80 Kilogramm mit Akku oder 65 Kilogramm ohne, Geschwindigkeiten ab 20 km/h, eine Reichweite von mindestens 15 Kilometern, Funk- oder Satellitenkommunikation sowie Betrieb bei über 55 Grad oder unter minus 30 Grad. Das sind Eigenschaften, die etwa Roboter für Aufklärung oder Kampfmittelbeseitigung brauchen. Kleinere Modelle wie der 5900 Dollar teure Unitree R1 mit rund 25 Kilogramm fallen nicht darunter.",
+            "Die Kontrolle reicht über die Roboter selbst hinaus. Auch Roboterarme, bewegliche Gelenke und geschickte Roboterhände sind erfasst, außerdem Betriebssysteme für laufende Roboter, Systeme für Datenerfassung, Modelltraining und Simulation sowie Cloud- und Edge-Plattformen zur Robotersteuerung.",
+            "Der Schritt dürfte eine Antwort auf Washington sein. Die USA hatten im Juli den Import ausländischer Roboter untersagt, vor allem mit Blick auf China, und das mit Spionage- und Fernsteuerungsrisiken begründet. Peking drohte daraufhin mit Gegenmaßnahmen. Die Aktien chinesischer Hersteller wie Unitree und UBTech gaben Anfang der Woche um einige Prozentpunkte nach. Marktbeobachter erwarten laut Reuters keine unmittelbaren Folgen für die Lieferkette, sehen aber wachsende geopolitische Risiken für die Branche."
+          ],
+          "highlight": "Es handelt sich nicht um ein generelles Ausfuhrverbot, sondern um eine Genehmigungspflicht; durch das Verfahren drohen aber längere Lieferzeiten.",
+          "assessment": [
+            "China nutzt dasselbe Werkzeug, das die USA bei Chips gegen Peking einsetzen, und zielt auf ein Feld, in dem es führt. Bei Gelenken, Aktuatoren und Roboterhänden ist die Welt stark von chinesischen Zulieferern abhängig; wer in den USA Humanoide baut, wird das spüren.",
+            "Die Botschaft ist weniger der aktuelle Umfang als die Möglichkeit: Peking hat jetzt einen Hebel, den es je nach Lage enger oder lockerer stellen kann. Der Wettlauf um humanoide Roboter wird damit endgültig auch ein geopolitischer."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/China-beschraenkt-Export-humanoider-Roboter-sowie-einiger-Bauteile-und-Software-11545227.html"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/7/7/4/shutterstock_2678673009-bdc1bb0a9125a29f.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Humanoider Roboter trägt einen Karton durch ein Lager",
+            "credit": "Gorodenkoff/shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/China-beschraenkt-Export-humanoider-Roboter-sowie-einiger-Bauteile-und-Software-11545227.html"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Neu zur Next-Fest-Absage: Itch.io springt mit eigenem Festival ein, die Branche ist gespalten",
+          "lead": "Einen Tag nach Valves Absage des Steam Next Fest im Februar kündigt Itch.io ein Festival für unveröffentlichte Spiele an. Indie-Verleger reagieren zwischen Wut und Verständnis.",
+          "body": [
+            "Die Indie-Plattform Itch.io veranstaltet Ende Februar ein Festival für neue Spiele und Demos, nur einen Tag nachdem Valve das Steam Next Fest für Februar 2027 abgesagt hatte. Einreichungen für das „New games, demos and more festival“ sind ab sofort bis zum 15. Februar 2027 möglich. Gesucht werden Erstveröffentlichungen, auch Seiten im Entwurfs- oder eingeschränkten Status, sowie größere Updates bereits erschienener Projekte. Geplant sind eine Übernahme der Startseite und eine eigene Festivalseite.",
+            "Itch.io stellt klare Regeln auf: Lieblose, spamartige Seiten und Masseneinreichungen sind nicht erlaubt, und jede Seite braucht eine Angabe zum KI-Einsatz. Die Plattform hatte im November berichtet, dass sich die Zahl neuer Spielseiten pro Tag in zwei Monaten verdoppelt habe, und dass sie „ein paar Terabyte KI-Schrott“ gelöscht habe. Auch die Newsletter-Autorin Lucy James organisiert eine Aktion für neue PC-Spiele, um die Lücke zu füllen.",
+            "GamesIndustry.biz hat Reaktionen gesammelt. Mike Rose, Chef des Labels No More Robots, hatte vier Spiele angemeldet, eines davon „stark abhängig“ vom Next-Fest-Verkehr. Valve habe „eine Menge KI-Schrott, der ihre Pipeline verstopft“, und statt das Problem anzugehen, „schneiden sie allen anderen die Beine ab“. Der Blogeintrag erwähne den Schrott nicht einmal. Rita Lebedeva vom Horror-Label Critical Reflex sieht etwas „fast Poetisches“ darin, dass ein Festival zur Entdeckung von Spielen an zu vielen Spielen erstickt.",
+            "Andere verteidigen Valve. Stuart Dinsey von Curve Digital sieht „kein Drama“, Dan Marshall von Size Five Games nennt die Absage „äußerst vernünftig“, weil sich bei Valve ohnehin Seiten und Builds stauten. Next Fest sei als enge Bühne für die Besten gestartet und dann so überfüllt gewesen wie der Rest des Ladens. Simon Byron von Yogscast Games fand die Absage nach dem Oktober-Festival mit rund 8000 Spielen „unvermeidlich“."
+          ],
+          "highlight": "Valve habe „eine Menge KI-Schrott, der ihre Pipeline verstopft“, und statt das Problem anzugehen, „schneiden sie allen anderen die Beine ab“.",
+          "assessment": [
+            "Itch.io nutzt die Gelegenheit clever und setzt mit der Pflicht zur KI-Angabe gleich ein Zeichen. An Reichweite wird es das Next Fest nicht ersetzen, aber es zeigt, dass eine kleinere Plattform das Problem offen benennt, während Valve um das Wort „KI“ herumschreibt.",
+            "In der Sache haben beide Lager recht: Next Fest war für die meisten Teilnehmer längst eine Lotterie, und trotzdem trifft die Absage ausgerechnet die kleinen Studios, die keine andere Bühne haben. Ohne einen echten Filter gegen Massenware wird jede künftige Ausgabe dasselbe Problem haben."
+          ],
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest"
+            },
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/they-cut-off-everyone-elses-legs-instead-of-dealing-with-the-actual-problem-the-industry-reacts-to-valve-cancelling-steam-next-fest"
+            }
+          ],
+          "image": {
+            "url": "https://live.staticflickr.com/2892/9591459680_dd180b2440_b.jpg",
+            "alt": "Stapel verpackter Indie-PC-Spiele auf einem Tisch, obenauf „Super Meat Boy“",
+            "credit": "Sergey Galyonkin",
+            "license": "CC BY-SA 2.0",
+            "source": "https://www.flickr.com/photos/22974618@N00/9591459680"
+          }
+        },
+        {
+          "title": "GTA 6 frisst 40 Prozent der Spielzeit auf PS5 und Xbox",
+          "lead": "Neue Daten von Circana zeigen, wie sehr Rockstars Spiel die Konsolen in seiner Startwoche beherrscht hat: Kein anderer Titel kam auf mehr als sieben Prozent.",
+          "body": [
+            "Grand Theft Auto 6 machte in seiner Startwoche mehr als 40 Prozent der gesamten Spielzeit auf der PS5 in den USA und auf der Xbox Series X/S weltweit aus. Das geht aus Circanas Player Engagement Tracker für die Woche bis zum 21. November hervor, den Circana-Analyst Mat Piscatella geteilt hat. Kein anderes Spiel kam auf den beiden Plattformen auf mehr als 7 Prozent.",
+            "GTA 6 stieg auf beiden Plattformen auf Platz eins der wöchentlich aktiven Nutzer ein. Gespielt wurde es von 58 Prozent der wöchentlich aktiven Nutzer auf der US-PS5 und von 53 Prozent auf der Xbox Series weltweit. Die Spieler blieben lange dran: im Schnitt 21,1 Stunden auf der PS5 und 23,5 Stunden auf der Xbox, obwohl das Spiel erst am Donnerstag, dem 19. November, erschienen war.",
+            "Dahinter folgten Fortnite auf Platz zwei, dann Call of Duty und Roblox; GTA 5 hielt sich auf beiden Plattformen auf Platz fünf. Auf dem PC, wo GTA 6 noch nicht erhältlich ist, kletterte GTA 5 Enhanced auf Circanas US-Steam-Liste von Platz 41 auf 15. Vorne lagen dort Counter-Strike 2, Deadlock und Slay the Spire 2. „GTA 6 ist übrigens eine ziemlich große Sache, falls ihr es noch nicht gehört habt“, kommentierte Piscatella trocken."
+          ],
+          "highlight": "Kein anderes Spiel kam auf den beiden Plattformen auf mehr als 7 Prozent.",
+          "assessment": [
+            "Mehr als 20 Stunden in vier Tagen sind keine Spielzeit mehr, das ist ein zweiter Job. Die Zahlen bestätigen, was man ahnte: GTA 6 ist kein Spiel unter vielen, sondern ein Ereignis, das den Markt für Wochen leer saugt.",
+            "Für alle anderen Verlage ist das die eigentliche Nachricht. Wer im November und Dezember etwas veröffentlicht hat, kämpft um die Reste. Und der PC-Start steht noch aus, dann beginnt das Ganze von vorn."
+          ],
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week"
+            },
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/gta-6-drinks.webp?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Figuren aus GTA 6 stoßen in Schwimmringen im Wasser mit Bier an",
+            "credit": "GamesIndustry.biz",
+            "license": "Artikelbild GamesIndustry.biz",
+            "source": "https://www.gamesindustry.biz/gta-6-accounted-for-over-40-of-all-us-ps5-and-global-xbox-series-playtime-in-its-launch-week"
+          }
+        },
+        {
+          "title": "Neues Professor-Layton-Spiel angekündigt: „Moon Princess Kaguya“ spielt erstmals in Japan",
+          "lead": "Level-5 hat kurz vor dem Start von „Professor Layton and the New World of Steam“ bereits den Nachfolger enthüllt. Er ist Teil einer geplanten Trilogie.",
+          "body": [
+            "Level-5 arbeitet an einem weiteren Professor-Layton-Spiel. Angekündigt wurde es in einem Livestream, in dem das Studio bestätigte, dass „Professor Layton and the New World of Steam“ fertig entwickelt ist. Der achte Hauptteil der Reihe erscheint nächste Woche für Switch, Switch 2, PS5 und PC. Es ist das erste neue Layton-Spiel seit „Layton’s Mystery Journey“ von 2017 und das erste mit dem Professor selbst seit „Azran Legacy“ vor 13 Jahren.",
+            "Firmenchef Akihiro Hino erklärte, „New World of Steam“ sei der Auftakt einer neuen Trilogie mit mindestens zwei weiteren Spielen. Dann zeigte er das erste Artwork und den Titel des nächsten Teils: レイトン教授と月詠の輝夜姫, sinngemäß „Professor Layton and Moon Princess Kaguya“. Einen offiziellen englischen Titel gibt es noch nicht, weitere Details auch nicht; das Spiel sei noch eine Weile entfernt.",
+            "Am Artwork ist abzulesen, dass das Spiel als erstes der Reihe in Japan spielt. Der Titel verweist vermutlich auf das „Märchen vom Bambusschneider“ aus dem 9. oder 10. Jahrhundert: Kaguya-hime, eine Prinzessin vom Mond, wird als Baby in einem leuchtenden Bambusrohr gefunden, stellt später fünf Freiern unlösbare Aufgaben und kehrt schließlich zum Mond zurück. Parallel arbeitet Level-5 an einem Remake des ersten Teils „Professor Layton and the Curious Village“, das 2027 erscheinen soll."
+          ],
+          "highlight": "Am Artwork ist abzulesen, dass das Spiel als erstes der Reihe in Japan spielt.",
+          "assessment": [
+            "Nach fast einem Jahrzehnt Funkstille plant Level-5 plötzlich gleich drei Layton-Spiele plus Remake. Das ist mutig, denn noch weiß niemand, wie „New World of Steam“ ankommt. Die frühe Ankündigung des Nachfolgers ist auch ein Signal an die Fans: Diesmal ist es kein einmaliges Comeback.",
+            "Ein Rätselabenteuer rund um das älteste japanische Märchen ist eine naheliegende, aber sehr reizvolle Idee. Eine Geschichte, in der eine Prinzessin ihre Bewerber mit unlösbaren Aufgaben abwimmelt, passt besser zu Layton als fast jeder andere Stoff."
+          ],
+          "sources": [
+            {
+              "name": "VGC",
+              "url": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/"
+            }
+          ],
+          "image": {
+            "url": "https://www.videogameschronicle.com/files/2026/12/professor-layton-kaguya.jpg",
+            "alt": "Erstes Artwork zu „Professor Layton and Moon Princess Kaguya“",
+            "credit": "VGC",
+            "license": "Artikelbild VGC",
+            "source": "https://www.videogameschronicle.com/news/the-ninth-professor-layton-game-has-been-announced-and-will-be-set-in-japan-for-the-first-time/"
+          }
+        },
+        {
+          "title": "„Kirby and the World Beyond“ erscheint am 4. März 2027, mit rosa Kirby-Joy-Cons",
+          "lead": "Nintendo hat den Termin für das neue 3D-Abenteuer von Kirby bestätigt. Zum Start kommen passende Controller.",
+          "body": [
+            "Nintendo hat in einem neuen Trailer den Erscheinungstermin von „Kirby and the World Beyond“ bekanntgegeben: Das Spiel kommt am 4. März 2027 exklusiv für die Switch 2. Am selben Tag erscheint ein Paar Joy-Con 2 in einer Kirby-Edition, rosa mit Sternenmuster und einer Kirby-Figur auf dem linken Controller.",
+            "„Kirby and the World Beyond“ wurde im September angekündigt und ist ein neues 3D-Abenteuer. Es erscheint im Rahmen der Feiern zum 35. Geburtstag der Figur im nächsten Jahr. Nintendo verspricht eine weitläufige, frei erkundbare Welt und verstärkte Kopierfähigkeiten: Kirby kann sein Schwert in Bäume rammen und daran hochklettern, Fähigkeiten mit Sternenenergie verwandeln und als „Ultra Sword Star Form“ eine riesige Klinge herbeirufen.",
+            "Der letzte große Kirby-Plattformer war „Kirby and the Forgotten Land“ von 2022, das erste vollständig dreidimensionale Kirby-Jump-’n’-Run. Im August 2025 folgte dazu eine Switch-2-Fassung mit der Erweiterung „Star-Crossed World“."
+          ],
+          "highlight": "Das Spiel kommt am 4. März 2027 exklusiv für die Switch 2.",
+          "assessment": [
+            "„Forgotten Land“ hat gezeigt, dass Kirby in 3D funktioniert, und die Beschreibung klingt nach einem deutlich offeneren Nachfolger. Der Schritt von einzelnen Levels zu einer frei erkundbaren Welt ist für die Reihe groß.",
+            "Der März-Termin ist gut gewählt: Nach dem Weihnachtsgeschäft und mit Abstand zu GTA 6 hat Nintendo das Frühjahr für sich. Die Kirby-Joy-Cons dürften schneller vergriffen sein als das Spiel."
+          ],
+          "sources": [
+            {
+              "name": "VGC",
+              "url": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/"
+            }
+          ],
+          "image": {
+            "url": "https://www.videogameschronicle.com/files/2026/12/Screenshot-2026-12-01-140146.jpg",
+            "alt": "Rosa Joy-Con 2 in der Kirby-Edition mit Sternenmuster und dem Datum 3.4.2027",
+            "credit": "VGC",
+            "license": "Artikelbild VGC",
+            "source": "https://www.videogameschronicle.com/news/kirby-and-the-world-beyond-release-date-and-special-joy-con-controllers-confirmed-by-nintendo/"
+          }
+        },
+        {
+          "title": "Rekord vor dem Start: „Dawn of War 4“ ist schon jetzt der größte Steam-Start der Reihe",
+          "lead": "Nur mit der teuren Commander-Edition spielbar, erreichte das neue Warhammer-40.000-Strategiespiel bereits fast 43.000 gleichzeitige Spieler. Der reguläre Start folgt am Donnerstag.",
+          "body": [
+            "„Warhammer 40,000: Dawn of War 4“ erscheint offiziell erst am 3. Dezember, Käufer der Commander-Edition können aber seit Montag spielen. Kurz nach der Freischaltung erreichte das Echtzeitstrategiespiel laut SteamDB einen Spitzenwert von 42.992 gleichzeitigen Spielern. Das ist bereits der höchste Wert, den die Reihe je auf Steam hatte.",
+            "Zum Vergleich: Die „Dawn of War – Definitive Edition“ kam 2025 zum Start auf 18.262 gleichzeitige Spieler, „Dawn of War 3“ 2017 auf 25.676. Neben Schwergewichten des Jahres wie „Phantom Blade Zero“, „Crimson Desert“ oder „Forza Horizon 6“ wirken knapp 43.000 klein, Eurogamer sieht die Zahl aber auf einer Höhe mit anderen Erfolgen wie „Ace Combat 8“. Die Steam-Bewertungen sind „sehr positiv“, bei rund 2400 Rezensionen zum Zeitpunkt des Berichts.",
+            "Bemerkenswert ist die Herkunft: Anders als die Vorgänger stammt „Dawn of War 4“ nicht von Relic, sondern vom Studio King Art Games, bekannt für „Iron Harvest“. Laut Mitgründer und Spieldirektor Jan Theysen kam Games Workshop wegen des offenen Umgangs mit „Iron Harvest“ auf das Studio zu und fragte, was es „hypothetisch“ mit einem „Dawn of War 4“ machen würde. Das Spiel war zuvor einmal verschoben worden."
+          ],
+          "highlight": "Das ist bereits der höchste Wert, den die Reihe je auf Steam hatte.",
+          "assessment": [
+            "Ein schöner Erfolg für King Art, und ein Beleg dafür, dass klassische Echtzeitstrategie nicht tot ist, wenn man sie ernst nimmt. Dass schon die Vorabkäufer den Rekord der Reihe brechen, spricht für eine treue Fangemeinde, die lange gewartet hat.",
+            "Die wahre Probe kommt ab Donnerstag mit dem regulären Preis. Dass ein vergleichsweise kleines Studio eine der bekanntesten Strategiemarken übernehmen durfte und sie offenbar gut fortführt, ist in einer Woche mit vielen schlechten Branchennachrichten eine angenehme Ausnahme."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/dawn-of-war-4-lion.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Primarch Lion El’Jonson in „Dawn of War 4“",
+            "credit": "Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/warhammer-40000-dawn-of-war-4-steam-launch-biggest"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Michael Caine ist tot: Der zweifache Oscarpreisträger starb mit 93 Jahren in London",
+          "lead": "Sir Michael Caine, Star aus „Zulu“, „Alfie“ und „Hannah und ihre Schwestern“ und für eine neue Generation Alfred in Christopher Nolans Batman-Filmen, ist am Dienstag gestorben. Er drehte in sechs Jahrzehnten 160 Filme.",
+          "body": [
+            "Michael Caine ist am Dienstag in London gestorben. „Mit großer Trauer teilen wir mit, dass Sir Michael Caine heute Morgen friedlich gestorben ist, wie er es sich gewünscht hätte; zu Hause, umgeben von seiner Familie“, erklärte die Familie gegenüber Deadline. Er hinterlässt seine Frau Shakira, die Töchter Dominique und Natasha Haleema sowie Enkelkinder.",
+            "Geboren wurde er am 14. März 1933 als Maurice Joseph Micklewhite im Londoner Stadtteil Rotherhithe, Sohn einer Putzfrau und eines Trägers auf dem Fischmarkt. Mit zehn begann er zu schauspielern. Nach kleinen Rollen machte ihn „Zulu“ 1964 zum Star, in schneller Folge kamen „Ipcress – streng geheim“ als Agent Harry Palmer, „Alfie“ und 1969 „Charlie staubt Millionen ab“, das zum Klassiker wurde. In den Siebzigern folgten „Get Carter“, „Mord mit kleinen Fehlern“ an der Seite von Laurence Olivier und mit Sean Connery „Der Mann, der König sein wollte“.",
+            "Oscars gewann Caine zweimal als bester Nebendarsteller: für Woody Allens „Hannah und ihre Schwestern“ (1986) und für „Gottes Werk und Teufels Beitrag“ (1999). Als Hauptdarsteller war er für „Alfie“, „Mord mit kleinen Fehlern“, „Rita will es endlich wissen“ und „Der stille Amerikaner“ nominiert. Für „Rita will es endlich wissen“ gewann er den BAFTA. Auch Fehlgriffe nahm er mit Humor; über „Der weiße Hai – Die Abrechnung“ sagte er: „Ich habe ihn nie gesehen, aber er soll schrecklich sein. Das Haus, das er mir gebaut hat, habe ich allerdings gesehen, und das ist großartig.“",
+            "Eine zweite Karriere begann 2005, als Christopher Nolan ihm persönlich das Drehbuch zu „Batman Begins“ brachte. Daraus wurden acht gemeinsame Filme, darunter die Dark-Knight-Trilogie mit Caine als Butler Alfred, „Prestige“, „Inception“, „Interstellar“, „Dunkirk“ und „Tenet“. Jüngeres Publikum kennt ihn auch als Scrooge in „Die Muppets Weihnachtsgeschichte“ oder aus „Kingsman“. Vor drei Jahren, mit 90, beendete er seine Karriere; sein letzter Film war „The Great Escaper“ von 2023, an der Seite von Glenda Jackson in deren letzter Rolle.",
+            "Nolan schrieb in einem langen Nachruf im Hollywood Reporter, Caine sei „immer als Erster am Set, absolut vorbereitet“ gewesen: „Nicht ein einziges Mal in zwanzig Jahren hat er um eine zweite Einstellung gebeten.“ Caine habe sich irgendwann für seinen Glücksbringer gehalten, „und er hatte recht“. Einmal habe Caine ihm beim Essen geraten, auch einen Film ohne ihn zu drehen, damit er wisse, dass er es könne, wenn Caine einmal nicht mehr da sei. „Jetzt, wo er gegangen ist, merke ich, dass ich das nie muss.“"
+          ],
+          "highlight": "Oscars gewann Caine zweimal als bester Nebendarsteller: für Woody Allens „Hannah und ihre Schwestern“ (1986) und für „Gottes Werk und Teufels Beitrag“ (1999).",
+          "assessment": [
+            "Mit Caine geht einer der letzten Stars, die das britische Kino der Sechziger geprägt haben und danach einfach nie aufgehört haben. Bemerkenswert an seiner Laufbahn ist die Mischung: große Rollen, viel Durchschnitt, einige Peinlichkeiten, und trotzdem nie ein Bruch, weil er auch in schwachen Filmen glaubwürdig blieb.",
+            "Dass ihn eine ganze Generation vor allem als Alfred kennt, ist kein Verlust, sondern ein Beleg für seine Klasse: Er machte aus einer Nebenfigur das moralische Zentrum einer Superheldentrilogie. Nolans Satz, er werde nie einen Film ohne ihn drehen müssen, ist wohl das schönste, was ein Regisseur über einen Schauspieler sagen kann."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"
+            },
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/christopher-nolan-tribute-michael-caine-reaction-batman-1236766367/"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/michael-caine-death-reactions-1237237072/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/Michael-Caine-obit.jpg?w=1000",
+            "alt": "Michael Caine in drei Lebensphasen, als junger Mann, mit Brille und im Alter",
+            "credit": "Everett Collection",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/"
+          }
+        },
+        {
+          "title": "Harry Potter als Serie: Die ersten zwei Folgen kommen am ersten Weihnachtsfeiertag",
+          "lead": "HBO hat den Starttermin der Serie „Harry Potter und der Stein der Weisen“ bekanntgegeben. In Deutschland ist sie am 25. Dezember um 9 Uhr morgens zu sehen.",
+          "body": [
+            "Die Serie „Harry Potter and the Philosopher’s Stone“ startet weltweit am 25. Dezember mit zwei Folgen auf HBO, um Mitternacht an der US-Westküste, 3 Uhr an der Ostküste und 8 Uhr britischer Zeit. Für Deutschland nennt HBO den 25. Dezember um 9 Uhr. Danach folgt wöchentlich eine neue Folge, in den USA sonntags vom 3. Januar bis zum 7. Februar; in Großbritannien ist sie über HBO Max jeweils montags um 1 Uhr verfügbar, vom 4. Januar bis zum 8. Februar.",
+            "Die erste Staffel beruht auf dem ersten Roman von J. K. Rowling aus dem Jahr 1997, in den USA als „Sorcerer’s Stone“ bekannt. Autorin und Showrunnerin ist Francesca Gardiner. Harry wird von Dominic McLaughlin gespielt, Hermine von Arabella Stanton, Ron von Alastair Stout.",
+            "Die erwachsene Besetzung ist prominent: John Lithgow spielt Albus Dumbledore, Janet McTeer Minerva McGonagall, Paapa Essiedu Severus Snape und Nick Frost Rubeus Hagrid. Dazu kommen unter anderem Bel Powley als Tante Petunia, Daniel Rigby als Onkel Vernon, Katherine Parkinson als Molly Weasley, Johnny Flynn als Lucius Malfoy, Paul Whitehouse als Argus Filch und Warwick Davis als Professor Flitwick, den er schon in den Filmen spielte. Der Sprechende Hut erhält die Stimme von David Threlfall."
+          ],
+          "highlight": "Für Deutschland nennt HBO den 25. Dezember um 9 Uhr.",
+          "assessment": [
+            "Weihnachten ist der naheliegende Termin und zugleich ein Statement: HBO will die Serie als Familienereignis positionieren, nicht als Nischenprodukt für Erwachsene. Mit zwei Folgen zum Start und danach wöchentlichem Rhythmus setzt man auf Gesprächsstoff über sechs Wochen statt auf schnelles Durchschauen.",
+            "Die eigentliche Frage bleibt, ob eine Neuverfilmung gegen die Erinnerung an die Filme ankommt. Mit Lithgow, McTeer und Essiedu ist die erwachsene Besetzung stark; ob das Kindertrio trägt, entscheidet über Erfolg oder Misserfolg der auf viele Jahre angelegten Serie."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/09/dominic-mclaughlin.jpg?w=1024",
+            "alt": "Dominic McLaughlin als Harry Potter in der HBO-Serie",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/harry-potter-and-the-philosophers-stone-series-premiere-1237236642/"
+          }
+        },
+        {
+          "title": "Erster Trailer zu „Voltron“: Henry Cavill als König von Altea, Start direkt bei Prime Video",
+          "lead": "Amazon MGM hat den ersten Trailer und den Termin für seine Realverfilmung der Zeichentrickserie aus den Achtzigern veröffentlicht. Ins Kino kommt der Film nicht.",
+          "body": [
+            "Amazon MGM hat den ersten Trailer zu „Voltron“ gezeigt und den Starttermin genannt: Der Film erscheint am 5. Mai ausschließlich online, eine Kinoauswertung gibt es nicht. Regie führt Rawson Marshall Thurber, der das Drehbuch zusammen mit Ellen Shanman geschrieben hat.",
+            "Die Handlung spielt Generationen nach der Zeichentrickserie der Achtziger und führt ein neues Team von Löwenpiloten ein, das das Universum gegen den bösen Zarkon III. verteidigen muss. Henry Cavill spielt den König von Altea, Sterling K. Brown den Schurken Zarkon III. und Rita Ora die Hexe Haggar. Die neue Pilotengeneration besetzen Daniel Quinn-Toye, Alba Baptista, John Harlan Kim, Tharanya Tharan und Samson Kayo.",
+            "Produziert wird der Film von Thurber zusammen mit Todd Lieberman, David Hoberman und Bob Koplar. Der offizielle Teaser ist auf dem YouTube-Kanal von Prime Video zu sehen."
+          ],
+          "highlight": "Der Film erscheint am 5. Mai ausschließlich online, eine Kinoauswertung gibt es nicht.",
+          "assessment": [
+            "Ein Film über fünf Roboterlöwen, die sich zu einem Riesenroboter zusammensetzen, schreit eigentlich nach großer Leinwand. Dass Amazon ihn direkt ins Streaming schickt, sagt einiges darüber, wie wenig Vertrauen das Studio in die Marke hat, oder wie wenig in die eigene Kinostrategie.",
+            "Cavill ist nach Superman, Witcher und diversen Franchise-Plänen wieder bei einer Figur gelandet, die eher Nebenrolle als Zentrum ist. Für Nostalgiker ist das Projekt reizvoll, alle anderen dürften abwarten, ob der Trailer hält, was die Effekte versprechen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/voltron-henry-cavill-first-trailer-release-date-may-5-1237236923/"
+            },
+            {
+              "name": "Trailer: Voltron",
+              "url": "https://www.youtube.com/watch?v=4nqSLB4iz8w"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/Voltron.avif?w=1024",
+            "alt": "Szene aus dem Trailer zur Realverfilmung von „Voltron“",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/voltron-henry-cavill-first-trailer-release-date-may-5-1237236923/"
+          }
+        },
+        {
+          "title": "Willem Dafoe wird Jurypräsident der Berlinale 2027",
+          "lead": "Der vierfach Oscar-nominierte Schauspieler leitet im Februar die Internationale Jury in Berlin. Er ist dem Festival seit fast vier Jahrzehnten verbunden.",
+          "body": [
+            "Willem Dafoe übernimmt den Vorsitz der Internationalen Jury bei der Berlinale 2027. Er folgt damit auf Jurypräsidenten wie Wim Wenders, Todd Haynes, Lupita Nyong’o und Kristen Stewart. „Willem Dafoe hat einen ganz besonderen Platz in der Geschichte der Berlinale, und wir freuen uns, ihn als Jurypräsidenten zurückzubegrüßen“, sagte Festivalleiterin Tricia Tuttle. Er bringe „Intelligenz, emotionale Tiefe und Furchtlosigkeit“ in jede Rolle.",
+            "Dafoe kam erstmals 1986 mit William Friedkins „Leben und Sterben in L.A.“ nach Berlin und ist seitdem regelmäßig Gast. Zu seinen Filmen auf dem Festival zählen unter anderem „Platoon“, „Mississippi Burning“, „Geboren am 4. Juli“, „Die Tiefseetaucher“, „Grand Budapest Hotel“ und „Inside“. 2007 saß er bereits in der Jury, 2018 erhielt er den Goldenen Ehrenbären für sein Lebenswerk.",
+            "„Die Berlinale bleibt eine wichtige Plattform, um das Kino zu feiern und die Filmkultur zu erhalten“, sagte Dafoe. „Ich bin dem Festival seit den späten Achtzigern verbunden, es hat einen ganz besonderen Platz in meinem Herzen.“ Er freue sich darauf, im Februar nach Berlin zurückzukehren.",
+            "Dafoe hat mit Regisseuren wie Martin Scorsese, David Lynch, Kathryn Bigelow, Lars von Trier, Robert Eggers, Paul Schrader, Wes Anderson, Yorgos Lanthimos und Sean Baker gearbeitet und spielte ebenso in großen Studiofilmen wie „Spider-Man“ und „John Wick“. Er war Gründungsmitglied der New Yorker Theatergruppe The Wooster Group und leitet seit 2025 die Theatersparte der Biennale von Venedig."
+          ],
+          "highlight": "2007 saß er bereits in der Jury, 2018 erhielt er den Goldenen Ehrenbären für sein Lebenswerk.",
+          "assessment": [
+            "Eine sichere und gute Wahl. Dafoe verkörpert genau die Mischung, für die die Berlinale stehen will: Autorenkino und Hollywood, Theater und Mainstream, ohne Berührungsängste in beide Richtungen.",
+            "Für Tricia Tuttle, die das Festival nach unruhigen Jahren wieder stabilisieren will, ist ein Jurypräsident mit so langer Berlin-Geschichte auch ein Signal an das Publikum: Die Berlinale setzt auf Kontinuität statt auf Glamour um jeden Preis."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/willem-dafoe-jury-president-2027-berlin-berlinale-1237236738/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/willem-dafoe.jpg?w=1024",
+            "alt": "Schauspieler Willem Dafoe",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/willem-dafoe-jury-president-2027-berlin-berlinale-1237236738/"
+          }
+        },
+        {
+          "title": "Erste Frucht der Fusion: „South Park“ kehrt zu HBO Max zurück, die 200-Millionen-Klage ist vom Tisch",
+          "lead": "Nach der Übernahme von Warner Bros. Discovery durch Paramount streamt HBO Max ab sofort wieder alle 29 Staffeln „South Park“, inklusive der Specials, um die einst prozessiert wurde.",
+          "body": [
+            "Alle 29 Staffeln von „South Park“ sind ab dem 2. Dezember in den USA wieder auf HBO Max zu sehen und bleiben parallel bei Paramount+. Dazu bekommt HBO Max auch die exklusiv für Paramount+ produzierten Streaming-Specials. Genau diese Specials hatten 2023 die Klage von Warner Bros. Discovery gegen Paramount über 200 Millionen Dollar wegen Vertragsbruchs ausgelöst. Nach der Übernahme von WBD durch Paramount für 110 Milliarden Dollar wurde die Klage fallengelassen.",
+            "Es ist der erste große gemeinsame Programmschritt der beiden Streamingdienste seit dem Zusammenschluss. Überraschend ist die Wahl nicht: Casey Bloys, der als Co-Chef des Direktkundengeschäfts von Skydance nun gemeinsam mit JB Perrette beide Plattformen verantwortet, hatte mehrfach betont, wie gut „South Park“ auf HBO Max lief.",
+            "HBO Max hatte die Serie nach Ablauf seines Exklusivvertrags über 500 Millionen Dollar im Sommer 2025 nicht exklusiv halten können. Die Serie landete stattdessen in einem Fünfjahresdeal über 1,5 Milliarden Dollar mit den Machern Matt Stone und Trey Parker bei Paramount+. Für Anfang 2027 ist ein Bündel aus HBO Max und Paramount+ angekündigt, später sollen beide Dienste zu einer Plattform verschmelzen.",
+            "„South Park“ feiert 2027 seinen 30. Geburtstag und gewann in diesem Jahr seinen sechsten Primetime-Emmy als beste Zeichentrickserie."
+          ],
+          "highlight": "Nach der Übernahme von WBD durch Paramount für 110 Milliarden Dollar wurde die Klage fallengelassen.",
+          "assessment": [
+            "Hübsche Ironie: Zwei Firmen, die sich gerade noch um 200 Millionen Dollar verklagt haben, teilen sich jetzt die Serie, um die es ging. Rechtsstreit erledigt sich am einfachsten, wenn man Kläger und Beklagte zusammenlegt.",
+            "Für die Zuschauer ist das der erste spürbare Effekt der Megafusion, und er ist ausnahmsweise angenehm. Langfristig steht aber am Ende ein einziger, größerer Dienst mit weniger Konkurrenz, und das bedeutet selten niedrigere Preise."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962/"
+            },
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/tv/tv-news/south-park-hbo-max-stream-co-exclusively-paramount-1236766567/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/09/south-park-comedy-central_a2b9b9.jpg?w=1024",
+            "alt": "Stan, Kyle, Cartman und Kenny vor dem „South Park“-Schriftzug",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/south-park-back-hbo-max-paramount-specials-lawsuit-dropped-1237237962/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "Neu zum Fund in Alexandria: Archäologin hält den Bau für das Grab Alexanders des Großen, Fachleute bleiben skeptisch",
+          "lead": "Die Ausgräberin der Shallalat-Gärten sieht in dem jüngst gemeldeten Großbau einen Teil des Sema, der Grabanlage Alexanders und der Ptolemäer. Ägyptens Antikenministerium formuliert vorsichtiger.",
+          "body": [
+            "Ende November war von mächtigen Fundamenten im alten Palastviertel von Alexandria die Rede, die zu einem ptolemäischen Königsgrab gehören könnten. Nun geht die Leiterin der Ausgrabung weiter: Die Archäologin Calliope Limneos-Papakosta erklärt in einem selbst veröffentlichten Artikel auf academia.edu, ihr Team habe einen Teil des Sema (auch Soma) gefunden. Nach antiken Berichten wurde der Leichnam Alexanders nach seinem Tod 323 v. Chr. in Babylon mumifiziert, nach Alexandria gebracht und schließlich im Sema bestattet, wo später auch die Ptolemäer ihre Gräber hatten. Das Grab gilt seit Langem als verschollen.",
+            "Das Bauwerk misst 41 mal 37 Meter und ist bis zu zwei Meter hoch erhalten. Es ist von einer Mauer umgeben und liegt an einer antiken Königsstraße. Klammerlöcher in den Fundamentsteinen zeigen, dass Eisenklammern die Blöcke verbanden, was große Lasten und Erdbebensicherheit ermöglichte. Im Inneren liegt ein leerer Raum, den Limneos-Papakosta für eine Grabkammer hält: Der Kern sei „bewusst als offener Hohlraum“ zwischen zwei Fundamentreihen angelegt worden. Ob dort jemand bestattet war und ob menschliche Überreste gefunden wurden, ist unklar.",
+            "Münzen und Keramik aus einer Gründungsbeigabe datieren den Bau in die Regierungszeit von Ptolemaios IV. Philopator (etwa 225 bis 204 v. Chr.). Der Autor Zenobios aus dem 2. Jahrhundert n. Chr. schreibt genau diesem Herrscher den Bau des Sema zu, „um seine königlichen Vorfahren und Alexander den Großen zu beherbergen“. Gefunden wurde außerdem ein mindestens 30 Meter langer Tunnel, vermutlich für Wasser. Das Team gräbt seit fast 20 Jahren in dem öffentlichen Park; 2009 fand es dort eine Statue, die womöglich Alexander zeigt.",
+            "Ägyptens Ministerium für Tourismus und Altertümer behandelt die Deutung zurückhaltend und spricht von einem großen Steinbau, der Teil des Sema sein „könnte“. Der unabhängige Forscher Robert Bianchi, der die Stätte oft besucht hat, sieht einen „sehr starken Fall“. Andrew Chugg, der lange zum Alexandergrab geforscht hat, ist nicht überzeugt: Ein königliches Mausoleum hätte Fundamente von mehreren zehn Metern im Quadrat und eine unterirdische Grabkammer in der Mitte; antike Texte sprächen zudem von einem pyramidenförmigen Dach, das einen annähernd quadratischen Grundriss bräuchte. Ein „gewaltiger Fund“ aus dem Palastbezirk sei es aber in jedem Fall."
+          ],
+          "highlight": "Der Autor Zenobios aus dem 2. Jahrhundert n. Chr. schreibt genau diesem Herrscher den Bau des Sema zu, „um seine königlichen Vorfahren und Alexander den Großen zu beherbergen“.",
+          "assessment": [
+            "Das Alexandergrab ist der Heilige Gral der Archäologie, und genau deshalb ist Vorsicht angebracht. Ein selbst veröffentlichter Aufsatz, ein leerer Raum ohne Bestattung und ein Ministerium, das nur „könnte“ sagt, sind noch kein Beweis. Die Datierung passt allerdings auffällig gut zu der einen Quelle, die Ptolemaios IV. als Bauherrn nennt.",
+            "Am Ende sind sich selbst die Skeptiker einig, dass hier ein bedeutender Bau aus dem Herzen des ptolemäischen Alexandria steht. Ob er das Sema war, wird sich erst mit einer ordentlichen Fachpublikation und weiteren Grabungen klären lassen. Bis dahin ist es eine kluge Hypothese, keine Entdeckung."
+          ],
+          "sources": [
+            {
+              "name": "Live Science",
+              "url": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims"
+            },
+            {
+              "name": "Archaeology Magazine",
+              "url": "https://archaeologymag.com/2026/11/large-foundations-in-alexandria-ptolemaic-tomb/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/thLHYgjSt2zsKv9H8PXfkW-1280-80.png",
+            "alt": "Freigelegte Steinfundamente eines großen Baus in den Shallalat-Gärten von Alexandria",
+            "credit": "Ägyptisches Ministerium für Tourismus und Altertümer",
+            "license": "Artikelbild Live Science",
+            "source": "https://www.livescience.com/archaeology/ancient-egyptians/alexander-the-greats-tomb-complex-has-been-found-in-alexandria-archaeologist-claims"
+          }
+        },
+        {
+          "title": "44.000 Jahre Thunfischfang: Erste weltweite Studie zeigt, wie früh Menschen Hochseeräuber jagten",
+          "lead": "Ein internationales Team hat Knochenfunde, historische Berichte und Kunst aus aller Welt ausgewertet. Die ältesten Belege stammen aus einer Höhle in Osttimor.",
+          "body": [
+            "Menschen jagen Thunfische und Schwertfische viel länger als lange angenommen. Eine neue Studie in den Proceedings of the National Academy of Sciences liefert den ersten weltweiten Überblick, wie Menschen diese großen Raubfische über Jahrtausende gefangen haben. 18 Forschende trugen ihre regionalen Daten zusammen: Fischknochen aus Hunderten Fundstellen, dazu historische und ethnografische Berichte sowie antike Kunst.",
+            "Der älteste bekannte Thunfischfang ist rund 44.000 Jahre alt; in einer Höhle in Osttimor fanden sich Angelhaken und Thunfischknochen. Schwertfischartige wie Marlin, Segelfisch und Schwertfisch tauchen später auf, vor etwa 10.000 Jahren im Mittelmeer. Die ersten Jäger fuhren in Booten kaum größer als Kanus hinaus, manche mit Harpunen gegen riesige Fische. Seniorautorin Emma Elliott Smith von der University of New Mexico verglich das mit „Moby Dick, nur mit einem Thunfisch“.",
+            "Anderswo begann die Hochseefischerei später: in Griechenland vor rund 10.000 Jahren, von dort im Mittelmeer und an der europäischen Atlantikküste, in Japan und Korea vor etwa 7000 Jahren. Entscheidend war die Geografie. Unterseeische Canyons und tiefe Rinnen brachten die Fische nah an die Küste. An flachen Küsten wie im Südosten der USA oder in Brasilien blieben sie unerreichbar. Auf den Karibikinseln, die seit mindestens 6000 Jahren besiedelt sind, fing man Thunfisch erst vor 3000 bis 1300 Jahren.",
+            "Es ging nicht nur um Nahrung. Die Chumash in Kalifornien tanzten einen Schwertfischtanz und nannten die Tiere „Menschen des Meeres“, in Ozeanien gilt das Schleppangeln auf Thunfisch als heilig, und die Griechen opferten den ersten Thunfisch der Saison Poseidon. Die Mengen blieben klein: Selbst die großen Handelsfischereien im Mittelmeer vor etwa 3000 Jahren entnahmen über Jahrhunderte nur Tausende Tonnen. Heute holen Flotten jährlich rund 6 Millionen Tonnen Thunfisch aus dem Meer.",
+            "Die Autoren sehen darin eine Lehre für das Fischereimanagement. Behörden messen Bestände oft an Basiswerten ab den 1950er-Jahren, manche erst ab den frühen 2000ern. Für mehrere Arten gebe es aber deutlich ältere Daten, sagt Elliott Smith, und Archäologen und Fischereiverwaltungen sprächen zu selten miteinander."
+          ],
+          "highlight": "Der älteste bekannte Thunfischfang ist rund 44.000 Jahre alt; in einer Höhle in Osttimor fanden sich Angelhaken und Thunfischknochen.",
+          "assessment": [
+            "Eine dieser Studien, die keine Sensation ausgraben, aber das Bild verschieben: Hochseefischerei ist keine Erfindung der Neuzeit, sondern eine der ältesten Spezialisierungen der Menschheit. Dass Menschen schon vor 44.000 Jahren mit kleinen Booten Thunfische jagten, sagt viel über ihre Seefahrtskenntnisse.",
+            "Der stärkste Punkt ist der letzte: Wer Bestände nur mit den 1950ern vergleicht, misst den Zustand eines bereits geplünderten Meeres. Archäologie kann hier ganz praktisch helfen, die richtige Ausgangslinie zu finden."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology Magazine",
+              "url": "https://archaeologymag.com/2026/12/tuna-fishing-history-goes-back-44000-years/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/tuna-fishing-history-1.jpg",
+            "alt": "Zwei Fischskelette und eine Schale mit Wirbeln auf schwarzem Grund",
+            "credit": "Florida Museum, Foto: Kristen Grace",
+            "license": "Artikelbild Archaeology Magazine",
+            "source": "https://archaeologymag.com/2026/12/tuna-fishing-history-goes-back-44000-years/"
+          }
+        },
+        {
+          "title": "Mit Pfeilspitze in der Brust, bäuchlings begraben: Bronzezeitlicher Grabhügel in Thüringen",
+          "lead": "Beim Bau eines Windparks bei Bothenheilingen haben Archäologen einen eingeebneten Grabhügel mit fünf Toten freigelegt. Einer starb gewaltsam, eine Frau kam womöglich von weit her.",
+          "body": [
+            "Vor dem Bau eines Windparks hat das Thüringische Landesamt für Denkmalpflege und Archäologie von Juli 2025 bis November 2026 ein Gelände bei Bothenheilingen untersucht. Gefunden wurden Spuren einer jungsteinzeitlichen Siedlung von etwa 4600 v. Chr., Gräber der Schnurkeramik (etwa 2800 bis 2200 v. Chr.) und vor allem ungewöhnliche Funde aus der Bronzezeit.",
+            "Ein Grabhügel war durch einen kreisförmigen Graben zu erkennen, der Hügel selbst ist durch die Landwirtschaft vollständig eingeebnet. Darin lagen mindestens fünf Menschen, nach dem Stil der Beigaben vermutlich aus der Mittleren Bronzezeit (1600 bis 1300 v. Chr.). Einer von ihnen, ein Mann, hatte eine Pfeilspitze im Brustkorb und wurde auf dem Bauch liegend bestattet, nicht wie üblich auf dem Rücken. „Das ist ein höchst bemerkenswerter und seltener Befund“, sagte die Archäologin Anja Endrigkeit vom Landesamt.",
+            "Sein Brustkorb wurde als Block geborgen und wird in den Restaurierungswerkstätten in Weimar unter Laborbedingungen weiter freigelegt. Danach sollen Alter und Radiokarbondatierung folgen. Im Hügelgraben lag außerdem eine Frau mit ausgestreckten Gliedmaßen, bestattet mit zwei Armspiralen und zwei Gewandnadeln. Diese sogenannten Radnadeln sind in Thüringen selten; das könnte darauf hindeuten, dass die Frau von anderswo kam.",
+            "Direkt außerhalb des Hügels fanden die Archäologen eine Speerspitze, einen Armreif und ein Antennenschwert aus der Späten Bronzezeit (etwa 870 bis 750 v. Chr.). Solche Schwerter sind in Thüringen äußerst selten; Endrigkeit spricht vom „Grab eines bronzezeitlichen Kriegers“. Das Schwert zeigt Gebrauchs- und Reparaturspuren. Es könnte mit einem Hort aus sechs ähnlichen Schwertern zusammenhängen, der vor fast einem Jahrhundert in der Gegend entdeckt wurde, womöglich aus derselben Werkstatt. Die Funde sollen nach der Restaurierung öffentlich gezeigt werden."
+          ],
+          "highlight": "Einer von ihnen, ein Mann, hatte eine Pfeilspitze im Brustkorb und wurde auf dem Bauch liegend bestattet, nicht wie üblich auf dem Rücken.",
+          "assessment": [
+            "Ein schönes Beispiel dafür, was Rettungsgrabungen leisten: Ohne den Windpark wäre dieser längst eingeebnete Hügel nie gefunden worden. Und dann gleich ein Gewaltopfer, eine mutmaßlich Zugezogene und ein Kriegergrab an einem Ort.",
+            "Die Bauchlage ist das eigentliche Rätsel. In vielen Epochen war sie eine bewusste Abweichung, mal Strafe, mal Abwehr gegen die Toten. Ob der Mann ein Feind, ein Verbrecher oder schlicht ein Opfer war, wird die Laboruntersuchung hoffentlich näher eingrenzen."
+          ],
+          "sources": [
+            {
+              "name": "Live Science",
+              "url": "https://www.livescience.com/archaeology/3-600-year-old-skeleton-with-arrowhead-lodged-in-ribs-is-a-highly-remarkable-and-rare-bronze-age-burial-archaeologists-say"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/QAoHYM7eNdiQLFzKHxNYLj-1772-80.png",
+            "alt": "Grabungsfläche des bronzezeitlichen Grabhügels bei Bothenheilingen in Thüringen",
+            "credit": "Hauke Arnold/Thüringisches Landesamt für Denkmalpflege und Archäologie",
+            "license": "Artikelbild Live Science",
+            "source": "https://www.livescience.com/archaeology/3-600-year-old-skeleton-with-arrowhead-lodged-in-ribs-is-a-highly-remarkable-and-rare-bronze-age-burial-archaeologists-say"
+          }
+        },
+        {
+          "title": "Gesunde Zähne gezogen, um dazuzugehören: Skelette auf der indonesischen Insel Alor",
+          "lead": "Vier bis zu 3700 Jahre alte Skelette zeigen ein auffälliges Muster fehlender Vorderzähne. Die Forscher deuten es als bewusst gewähltes Zeichen der Gruppenzugehörigkeit.",
+          "body": [
+            "Auf dem Friedhof von Kolana an der Ostküste der Insel Alor in Indonesien fanden Archäologen die Bestattungen von 19 Menschen mit Beigaben wie Muschelschmuck und Keramik. Bei vier Erwachsenen, zwei Männern und zwei Frauen, fehlten jeweils vier Zähne im Oberkiefer: die seitlichen Schneidezähne und die Eckzähne. Die beiden mittleren Schneidezähne blieben stehen, sodass eine große Lücke bis zu den Backenzähnen entstand. Die Skelette stammen aus der Zeit zwischen etwa 1700 und 300 v. Chr.",
+            "Die Kiefer waren gut verheilt, ohne Anzeichen von Krankheit oder Entzündung. Die Zähne wurden also zu Lebzeiten absichtlich entfernt, schreiben die Forscher in einer Studie vom 10. November im International Journal of Osteoarchaeology. „Wir glauben, dass dies ein Zeichen war, das die Einzelnen aktiv gewählt haben, um ihre Identität zu zeigen“, sagte Erstautorin Pratiwi Yuwono von der Southern Cross University in Australien. Die oberen Vorderzähne seien gewählt worden, weil die Lücke „besonders beim Lächeln oder Sprechen“ gut sichtbar sei.",
+            "Die Praxis heißt Zahnablation und ist in Asien und im Pazifikraum lange belegt. Die ältesten Beispiele stammen aus China, um 4500 v. Chr.; an manchen Orten hielt sich der Brauch bis ins frühe 20. Jahrhundert. Aus jüngerer Zeit ist er als Übergangsritus ins Erwachsenenalter und als Statuszeichen bekannt.",
+            "Wie genau die Zähne entfernt wurden, ist offen. Feilen oder Ausschlagen wären möglich, Ziehen hält Yuwono aber für wahrscheinlicher, weil keine Wurzelreste blieben. Ob die Betroffenen freiwillig mitmachten, lässt sich nicht sagen; schmerzhaft war es in jedem Fall, und das Essen dürfte anfangs schwergefallen sein. Eine Frau mittleren Alters hatte zudem dunkle Verfärbungen auf den verbliebenen Vorderzähnen, wohl vom Betelkauen."
+          ],
+          "highlight": "„Wir glauben, dass dies ein Zeichen war, das die Einzelnen aktiv gewählt haben, um ihre Identität zu zeigen“, sagte Erstautorin Pratiwi Yuwono von der Southern Cross University in Australien.",
+          "assessment": [
+            "Man kann darin einen frühen Verwandten von Tattoo und Piercing sehen: ein dauerhaftes, schmerzhaftes Zeichen, das jedem Gegenüber sofort sagt, wohin man gehört. Dass der Brauch über Jahrtausende und Tausende Kilometer verbreitet war, macht ihn zu einem der langlebigsten Körpersignale überhaupt.",
+            "Die Formulierung „aktiv gewählt“ ist allerdings eine Deutung, kein Befund. Ob Menschen sich das freiwillig antaten oder ob es ihnen als Kind auferlegt wurde, verraten die Knochen nicht, und das ist ein großer Unterschied."
+          ],
+          "sources": [
+            {
+              "name": "Live Science",
+              "url": "https://www.livescience.com/archaeology/ancient-indonesians-pulled-out-healthy-teeth-to-show-their-identity-3-700-year-old-skeletons-reveal"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/Yy973J5sUtkbvfkFg34VNo-2560-80.png",
+            "alt": "Ausgegrabenes Skelett vom Friedhof Kolana auf der Insel Alor",
+            "credit": "Pratiwi Yuwono",
+            "license": "Artikelbild Live Science",
+            "source": "https://www.livescience.com/archaeology/ancient-indonesians-pulled-out-healthy-teeth-to-show-their-identity-3-700-year-old-skeletons-reveal"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Neu zu Bronson Reed: Kein Wort bei Raw, widersprüchliche Erklärungen, und bei NXT spricht Grayson Waller",
+          "lead": "WWE hat den verstorbenen Bronson Reed bei Raw offiziell nicht erwähnt und steht dafür massiv in der Kritik. Ob rechtliche Sorgen dahinterstecken, ist umstritten; einen Tag später brach NXT-Champion Grayson Waller das Schweigen.",
+          "body": [
+            "Drei Tage nach dem Tod von Bronson Reed (bürgerlich Jermaine Haley) lief Raw am Montag weitgehend wie gewohnt. Einige Wrestler trugen Armbinden mit seinen Initialen, Otis nannte ihn in einem Segment, das in den USA während einer Werbepause lief, beim echten Namen, und Seth Rollins machte eine kurze Anspielung. Eine offizielle Würdigung, Videopaket oder Zehn-Glocken-Salut gab es nicht. Bei früheren Todesfällen wie Bray Wyatt, Terry Funk oder Hulk Hogan hatte WWE ganze Sendungen oder große Teile davon dem Gedenken gewidmet.",
+            "Im Wrestling Observer Radio sagte Bryan Alvarez, intern gehe man von einem rechtlichen Problem aus; zudem sei der Zehn-Glocken-Salut aus der Aufzeichnung der Survivor-Series-Vorshow herausgeschnitten worden. Dave Meltzer sprach von einem „offensichtlichen“ möglichen Fall wegen fahrlässiger Tötung. Beides ist ausdrücklich unbestätigt. Mehrere Wrestler meldeten sich laut Alvarez während der Show frustriert und wütend. Laut Fightful Select wurde manchen Talenten gesagt, Reed zwischen Samstag und Montag nicht zu erwähnen, anderen nicht.",
+            "Der Journalist Ariel Helwani widersprach nach Rückfrage bei WWE-Verantwortlichen: Die Entscheidung habe nichts mit einem anhängigen Rechtsstreit zu tun. Man sei vielmehr der Ansicht gewesen, mit der Grafik vor SmackDown, der Vorshow am Samstag und dem Beginn der Survivor Series ausreichend Zeit für das Gedenken aufgewendet zu haben. Helwani hält das für falsch, und Cageside Seats nannte die Erklärung „inakzeptabel“, zumal WWE selbst Owen Hart 1999 trotz folgender Klagen eine ganze Sendung gewidmet hatte. Nach Helwanis Informationen unterstützt WWE die Familie.",
+            "Am Dienstag dann NXT: Champion Grayson Waller trat aus seiner Rolle und sprach rund eine Minute über seinen australischen Landsmann. „Er war ein fantastischer Kumpel, ein unglaublicher Vater, ein unglaublicher Ehemann. Jermaine, Jonah, Bronson, wir lieben dich, wir vermissen dich, und ich werde die Fackel für das australische Wrestling für dich tragen.“ PWTorch wertete das als würdige Geste, aber auch als Schadensbegrenzung auf der kleineren Bühne.",
+            "Zur Todesursache gibt es laut Meltzer noch kein Ergebnis: Das Gerichtsmedizinische Institut von Orange County bestätigte, dass die Obduktion bis zu 90 Tage dauern kann. Nach seinem Bericht erlitt Reed bei Crown Jewel am 7. November gebrochene Rippen und eine Nierenverletzung, vermutlich beim Zusammenstoß mit Oba Femi auf der Bühne, und litt zuletzt an schweren Blutgerinnseln und einem Hämatom an der Niere. Er wurde in Riad eine Woche im Krankenhaus behandelt und nach der Rückkehr in die USA operiert."
+          ],
+          "highlight": "Man sei vielmehr der Ansicht gewesen, mit der Grafik vor SmackDown, der Vorshow am Samstag und dem Beginn der Survivor Series ausreichend Zeit für das Gedenken aufgewendet zu haben.",
+          "assessment": [
+            "Egal welche Version stimmt, WWE steht schlecht da. Ist es die Angst vor einer Klage, wirkt das herzlos; ist es wirklich die Überzeugung, genug getan zu haben, ist es schlicht ein schweres Fehlurteil. Ein Wrestler stirbt an Verletzungen aus einem WWE-Match, und die wichtigste Show der Woche tut so, als sei nichts gewesen.",
+            "Grayson Wallers eine Minute bei NXT hat mehr bewirkt als alles, was die Firma offiziell gemacht hat. Dass ausgerechnet ein Bösewicht aus seiner Rolle treten musste, um das Selbstverständliche zu sagen, spricht für ihn und gegen die Verantwortlichen."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2332672/wwe-tribute-bronson-reed-raw-legal-issue/"
+            },
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/489544/wwe-explanation-no-bronson-reed-tribute-raw-not-legal-appropraite-time-unacceptable"
+            },
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/489597/grayson-waller-pays-tribute-to-bronson-reed-on-nxt-tv"
+            },
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2333029/bronson-reed-autopsy-status-wwe-crown-jewel-injury/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/wwe-reportedly-didnt-pay-tribute-to-bronson-reed-on-raw-due-to-potential-legal-issue/l-intro-1796152208.jpg",
+            "alt": "Bronson Reed mit Sonnenbrille und Anzug",
+            "credit": "Wrestling Inc",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2332672/wwe-tribute-bronson-reed-raw-legal-issue/"
+          }
+        },
+        {
+          "title": "NXT: Zilla Fatu gewinnt den Vierkampf und fordert Jackson Drake bei TLC, die Karte für den 12. Dezember wächst",
+          "lead": "Im Hauptkampf der NXT-Ausgabe vom 1. Dezember sicherte sich Zilla Fatu die Chance auf die North American Championship. Dazu kamen drei neue Matches für NXT TLC.",
+          "body": [
+            "Den Abschluss der Show bildete ein Fatal 4-Way zwischen Zilla Fatu, Tristan Angels, E.K. Prosper und Kam Hendrix um das Recht, Jackson Drake bei NXT TLC am 12. Dezember um die North American Championship herauszufordern. Hendrix und Angels zerlegten Fatu zwischenzeitlich durch den Kommentatorentisch, doch Fatu kam zurück und siegte mit dem „Triple Z“, einem Super Samoan Spike, gegen Angels. PWTorch-Reporter Wells kritisierte, Fatu bekomme die „Super-Cena-Behandlung“ und sei nun klarer Favorit gegen Drake.",
+            "Zum Auftakt präsentierte Izzi Dame ihren frisch gewonnenen Titel der North American Women’s Championship. Lizzy Rain, Kali Armstrong und Wren Sinclair meldeten Ansprüche an, Zaria kam dazu, und Commissioner Robert Stone setzte das erste Fatal 5-Way Tables Elimination Match an: Dame verteidigt bei TLC gegen alle fünf. Außerdem bestätigte Stone ein Triple-Threat-TLC-Match um die NXT-Tag-Team-Titel: Vanity Project (Brad Baylor und Ricky Smokes) gegen Noam Dar und Romeo Moreno sowie Hank Walker und Tank Ledger.",
+            "Thea Hail, die nach ihrer Alopezie-Diagnose vergangene Woche ihren Kopf rasiert hatte, zeigte sich erstmals ohne Kapuze und besiegte Nikkita Lyons mit dem Kimura Lock. Danach griff Chantel Monroe sie an und schüttete ihr Haare aus einer Handtasche über den Kopf; das Duell Hail gegen Monroe wurde für TLC angesetzt. Grayson Waller und Mason Rook heizten ihr Titelmatch um die NXT Championship bei TLC an, Dion Lennox gewann ein Triple Threat gegen Lexis King und Daga, und Saquon Shugars rollte Sean Legacy ein.",
+            "Für die nächste Woche angekündigt sind unter anderem Myles Borne gegen Tony D’Angelo sowie DarkState gegen BirthRight um ein Titelmatch um die AAA World Trios Championship."
+          ],
+          "highlight": "Dame verteidigt bei TLC gegen alle fünf.",
+          "assessment": [
+            "NXT macht, was es am besten kann: eine Show, die vor allem die nächste Großveranstaltung aufbaut, und das ziemlich effizient. Mit Tables-Elimination, TLC-Triple-Threat und zwei Titelmatches hat TLC jetzt eine Karte mit Substanz.",
+            "Zilla Fatus Sieg war absehbar, die Firma baut ihn sichtbar zum nächsten Bloodline-Star auf. Die Kritik von PWTorch trifft trotzdem: Wenn ein Gegner nach einem Tischsturz zwei Minuten später einfach gewinnt, verlieren alle anderen im Match an Wert. Die emotionalere Geschichte des Abends war Thea Hail, und die hat NXT bislang mit Gespür erzählt."
+          ],
+          "sources": [
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/01/nxt-tv-results-12-1-wellss-live-report-on-waller-rook-face-to-face-four-way-north-american-1-contenders-match-sean-legacy-vs-saquon-shugars-more/"
+            },
+            {
+              "name": "Fightful",
+              "url": "https://www.fightful.com/wrestling-news/zilla-fatu-challenging-jackson-drake-for-north-american-title-at-nxt-tlc"
+            },
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2333163/vanity-project-thrown-triple-threat-tlc-match-wwe-nxt-tag-titles/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/zilla-fatu-earns-wwe-nxt-north-american-title-shot/l-intro-1796182335.jpg",
+            "alt": "Zilla Fatu steht im Ring an den Seilen",
+            "credit": "Wrestling Inc",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2333177/zilla-fatu-earns-wwe-nxt-north-american-title-shot/"
+          }
+        }
+      ]
+    }
+  ]
+}
