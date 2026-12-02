@@ -9,7 +9,7 @@ Regeln: Nur diese Datei ändern, maximal 40 Zeilen, Veraltetes streichen. Dateie
 - Regal "Spiele ich gerade" liest live aus GameHub (read-only D1-Binding), Fallback data/spiele.json.
 - Deploy: GitHub Action ruft Cloudflare-Deploy-Hook bei jedem Push auf main.
 - .wrenfell-passwort.txt auf Kevins Freigabe in den Papierkorb (Passwort liegt als Pages-Secret SITE_PASSWORD).
-- Heft 54 (2026-12-01) erschienen; Kapitel 5 „WWE“ seit Heft 52 (Petrol, `wwe`; Routine-Prompt in .claude/news-routine-prompt.md).
+- Heft 55 (2026-12-02) erschienen; Kapitel 5 „WWE“ seit Heft 52 (Petrol, `wwe`; Routine-Prompt in .claude/news-routine-prompt.md).
 
 ## Offen
 - Archivansicht mit Zähler `wwe` im Browser ungeprüft.
@@ -27,7 +27,7 @@ Regeln: Nur diese Datei ändern, maximal 40 Zeilen, Veraltetes streichen. Dateie
 - Bildquellen gut: archaeologymag.com liefert gute Querformat-Bilder. Fallback: anderen Artikel derselben Meldung nehmen oder Openverse-API (mit &aspect_ratio=wide, Commons-Thumb per /thumb/…/1280px-Datei; Flickr). Wikimedia-API antwortet oft mit Rate-Limit-Text statt JSON.
 - Bildcredits: Deadline/THR als „Courtesy Everett Collection“ bzw. „… via Getty Images“ im HTML, TechCrunch in figcaption. PIL in der Umgebung defekt, Bildmaße per `file`.
 - Trailer-Links: YouTube-Embeds in Artikeln sind oft Fremdkanäle (JoBlo); Kanal per youtube.com/oembed prüfen, offiziellen Kanal über YouTube-Suche finden.
-- Heft 54: Anthropic-Trainingsaufschub/Amodei-Tempolimit, PQC-Krypto-Papier, DWP-KI-Angriff, Nvidia-Board-Umbau (Huang-Anhörung Di/Do), Steam-Next-Fest-Absage, Yager-Insolvenz, Starfighter-Trailer, Dune-3-Premiere verschoben, John Cena Classic (14.12.), WWE-Aktionärsvergleich liefen; nur mit Neuem wieder. Riemann 2×, Rockstar-Gewerkschaft (offen: Arbeitsgericht), Silksong-DLC (11.12.) nur mit echten Neuigkeiten. Yager-og ist Logo (GI und GamesWirtschaft), Ersatz: Flickr „Official GDC“ CC BY. Flickr braucht Browser-UA. Mokumanamana-Figuren (Live Science) = Museumsstück.
+- Heft 55: Michael Caine †, Huang-Aussage im Haus (Senat Do öffentlich), Kanada-KI-Hacks, Character.AI-Datenverkauf, Amazon Ergo, China-Roboterexport, Itch.io-Festival, GTA-6-Spielzeit 40 %, Layton Kaguya, Kirby 4.3.27, DoW4, Harry-Potter-Serie 25.12., Voltron, Dafoe Berlinale, South Park HBO Max, Alexander-Sema-Anspruch, Thunfisch 44.000 J., Bothenheilingen, Reed-Tribut-Streit, NXT TLC (12.12.); nur mit Neuem wieder. Next-Fest-/Itch-og sind Logos (Ersatz Flickr „Indie games in boxes“ CC BY-SA). Wikimedia-Thumbs per curl oft 429, nicht ansehbar.
 - GI-og bei GTA-6-Analysen oft Logo (gta-6-logo-outline); ein anderer GI-Artikel zum selben Thema hatte Spielszene. heise-iX-Aufmacher (z. B. aufmacher_github_actions_…) sind wiederverwendete Symbolbilder. Ars-og aus alten Uploads (z. B. 2025/08/intel-card) = Standardbild.
 - WWE: Ergebnisse am besten aus PWTorch-Keller-Report (per curl lesbar), dazu Fightful/Wrestling Inc/Cageside; wwe.com-RSS liefert HTML, CBS-Artikeltext per curl nicht lesbar. Wrestling-Inc-og zeigt teils andere Person (Triple H bei Reed-Meldung), vorher ansehen. Smithsonian per curl/WebFetch 403, Guardian-RSS 403. Bronson Reed (†, Heft 52) nur mit Neuem wieder.
 - Texte: Highlight nie mit öffnendem „ beginnen lassen, wenn im Body davor ein Satzteil steht.
