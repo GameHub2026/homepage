@@ -1,5 +1,40 @@
 [
   {
+    "nr": 56,
+    "date": "2026-12-03",
+    "updated": "2026-12-03T07:49:39+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 4,
+      "geschichte": 4,
+      "wwe": 3
+    },
+    "titles": [
+      "Neu im Fall Nvidia: Chefjustiziar Teter widerspricht Huang, die Abgeordneten sind entsetzt",
+      "Bernie Sanders erklärt KI zum nationalen Notstand und will ein Verbot von Superintelligenz",
+      "1,2 Milliarden Dollar für die Gründungsrunde: Jeff Deans Start-up Discovery Loop",
+      "Gemini 4 Live: Googles Sprach-KI antwortet in 0,39 Sekunden",
+      "Kehrtwende: OpenAI dreht Cursor doch nicht den Hahn zu, neuer Deal mit SpaceX",
+      "Bericht: Xbox hat einen Käufer für Arkane Lyon gefunden, „Blade“ soll erscheinen",
+      "Neu zu GTA 6: Steam verbucht erstmals einen Umsatzrückgang im November, im Handel bricht das Spiel Rekorde",
+      "Dan Houser kündigt ein zweites großes Open-World-Spiel an: eine Komödie im „Absurdaverse“",
+      "State of Decay 3 startet am 2. März in den Early Access, mit neuem Publisher",
+      "Twitch-Chef Dan Clancy tritt nach fast vier Jahren ab",
+      "Erste Reaktionen auf „Dune: Part Three“: Bildgewaltig, aber der Zeitsprung spaltet",
+      "Chi McBride ist tot: Der Captain Lou Grover aus „Hawaii Five-0“ wurde 65",
+      "National Board of Review: „Project Hail Mary“ ist der Film des Jahres",
+      "„Ramayana: Rise of a Legend“ knackt 200 Millionen Dollar und ist der vierterfolgreichste indische Film",
+      "23.000 Jahre alte Frau aus Frankreich trug sibirisches Erbe in sich, und auffällig viel Neandertaler-DNA",
+      "Pünktlich zu Chanukka: Münze des „bösen“ Königs Antiochos IV. mit Kriegselefant in Israel gefunden",
+      "Birkenrinden-Handschriften in mongolischem Tempel: Ein Text zitiert Dschingis Khan",
+      "Lachs auf dem Stein, Schwein auf dem Teller: Was die Pikten wirklich aßen",
+      "Kampfansage an WrestleMania-Wochenende: AEW geht am 10. April ins SoFi Stadium",
+      "John Cena Classic: Cena bittet WWE um „Sonderpreise“, die Tickets bleiben teuer",
+      "IYO SKY nach blutigem Titelmatch: „Mir geht es gut, und ich bin immer noch eure Meisterin“"
+    ]
+  },
+  {
     "nr": 55,
     "date": "2026-12-02",
     "updated": "2026-12-02T07:51:02+01:00",

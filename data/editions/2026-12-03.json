@@ -1,0 +1,667 @@
+{
+  "nr": 56,
+  "date": "2026-12-03",
+  "intro": "Jensen Huangs Strategie, alles auf seinen Justiziar zu schieben, ist nach dessen Aussage im Kongress geplatzt, heute muss er öffentlich vor den Senat. Dazu: Xbox findet offenbar einen Käufer für Arkane, GTA 6 beschert Steam den ersten Minus-November, und Dune 3 spaltet nach der Premiere. In der Geschichte geht es um eiszeitliche Wanderungen, eine Chanukka-Münze und Dschingis Khans Worte auf Birkenrinde, bei WWE um AEWs Angriff auf das WrestleMania-Wochenende.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Neu im Fall Nvidia: Chefjustiziar Teter widerspricht Huang, die Abgeordneten sind entsetzt",
+          "lead": "Nach Jensen Huangs elfstündiger Befragung im Repräsentantenhaus saß am Mittwoch Nvidias Chefjustiziar Tim Teter vor denselben Ausschüssen. Seine Antworten machten die Lage für den Konzernchef eher schlimmer. Heute folgt Huangs erste öffentliche Anhörung im Senat.",
+          "body": [
+            "Am Dienstag hatte Jensen Huang fast zwölf Stunden hinter verschlossenen Türen vor den Spitzen des Auswärtigen Ausschusses und des China-Ausschusses im Repräsentantenhaus ausgesagt. Die Bilanz, die der Auswärtige Ausschuss danach veröffentlichte, fällt vernichtend aus: Huang habe trotz 27 Tagen Vorbereitung grundlegende Fragen mit „Ich erinnere mich nicht“ oder „Ich weiß es nicht“ beantwortet. Er konnte demnach nicht sagen, wie viele KI-Chips Nvidia an die Firma Megaspeed verkauft hat, welche Sorgfaltsprüfungen es zu Megaspeed und zu Alice Huang gab, warum Nvidia die Lieferungen stoppte und wie viel Umsatz das Geschäft brachte.",
+            "Alice Huang, nicht mit dem Nvidia-Chef verwandt, leitete Megaspeed und soll laut US-Diensten für einen chinesischen Geheimdienst arbeiten, was Peking bestreitet. Jensen Huang hat außereheliche Affären inzwischen eingeräumt. Laut TechCrunch gab er zu, seine Geräte, darunter Smartphone und Rechner, mindestens einmal in China mit ihr allein gelassen zu haben. Er wusste nach Angaben des Ausschusses auch nicht, ob er derzeit eine Sicherheitsfreigabe besitzt, auf welcher Stufe, und ob er die Affären wie vorgeschrieben gemeldet hat. Zudem räumte er unter Eid ein, dass einige Nvidia-Chips nach China umgeleitet wurden, nachdem er 2025 noch ausgesagt hatte, es gebe keine Belege dafür. Reuters berichtete diese Woche, Megaspeed habe Verträge über 13,3 Milliarden Dollar für exportbeschränkte Nvidia-Hardware verbucht.",
+            "Immer wieder verwies Huang auf seinen Chefjustiziar: Tim Teter sei für Exportkontrollen, Kundenprüfung, Behördenkontakte und die Beziehung zu Megaspeed zuständig. Teter saß am Mittwoch von kurz vor 9 bis nach 18 Uhr vor denselben Abgeordneten. Nach Angaben von The Verge lobten ihn die Ausschussvorsitzenden Brian Mast und John Moolenaar sowie der Demokrat Gregory Meeks als offen und auskunftsfreudig. Doch seine Antworten widersprachen in mehreren Punkten Huangs Darstellung. Meeks sagte, Teter sei gerade nicht der letzte Entscheider gewesen, viele Verhandlungen habe Huang ohne ihn geführt.",
+            "Dazu kam ein Detail, das Meeks „unglaublich“ nannte: Alice Huang habe den Nvidia-Chef während dessen China-Reise mit Präsident Trump um einen Job bei Nvidia gebeten, und zwar für Regierungsbeziehungen in China. Teter wiederum sagte laut den Abgeordneten, er habe nichts von der Beziehung seines Chefs zu Alice Huang gewusst, als er beim Handelsministerium nach Ermittlungen gegen Megaspeed fragte. Seit Mittwoch gilt laut heise ein vollständiges US-Handelsverbot für Megaspeed, fünf verbundene Firmen und eine Alibaba-Tochter.",
+            "Die Abschriften beider Befragungen sollen noch diese Woche veröffentlicht werden. Am Donnerstag muss Huang erstmals seit seinem Rauswurf und seiner Wiedereinsetzung öffentlich aussagen, vor dem Bankenausschuss des Senats. Der Geheimdienstausschuss des Repräsentantenhauses hat zudem für nächste Woche ein vertrauliches Briefing verlangt."
+          ],
+          "highlight": "Doch seine Antworten widersprachen in mehreren Punkten Huangs Darstellung.",
+          "assessment": [
+            "Huangs Taktik, alles auf den Justiziar zu schieben, ist innerhalb von 24 Stunden in sich zusammengefallen. Wer sagt, ein anderer sei zuständig, und dieser andere dann sagt, das stimme so nicht, hat ein Glaubwürdigkeitsproblem, das sich mit Charme nicht mehr lösen lässt.",
+            "Für die heutige Senatsanhörung heißt das: Die Senatoren kennen Teters Aussagen schon. Huang wird sich nicht mehr hinter Gedächtnislücken verstecken können, ohne dass es öffentlich als Ausweichen gelesen wird. Für Nvidia geht es dabei um mehr als um seinen Ruf, nämlich um Sicherheitsfreigaben und damit um Aufträge von Militär und Diensten."
+          ],
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+            },
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/US-Kongress-stellt-Nvidia-Chef-Huang-bloss-11546977.html"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307294439.jpg?quality=90&strip=all&crop=0%2C10.727127915012%2C100%2C78.545744169976&w=1200",
+            "alt": "Nvidias Chefjustiziar Tim Teter auf dem Weg zur Befragung im US-Kapitol",
+            "credit": "Bloomberg via Getty Images",
+            "license": "Artikelbild The Verge",
+            "source": "https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview"
+          }
+        },
+        {
+          "title": "Bernie Sanders erklärt KI zum nationalen Notstand und will ein Verbot von Superintelligenz",
+          "lead": "Im Senatsplenum hat Bernie Sanders am Mittwoch künstliche Intelligenz zum nationalen Notstand erklärt. Er kündigte an, in den kommenden Wochen ein Gesetz voranzutreiben, das fortgeschrittene KI pausiert.",
+          "body": [
+            "„Wir haben es mit einem Produkt zu tun, von dem führende Experten warnen, dass es potenziell die gesamte Menschheit auslöschen könnte, und der Kongress lässt zu, dass es ohne die grundlegendsten Schutzmaßnahmen entwickelt und eingesetzt wird“, sagte der unabhängige Senator aus Vermont. Einen großen Teil seiner Rede verwendete er darauf, KI-Pioniere wie Yoshua Bengio und Geoffrey Hinton zu zitieren, offenbar in der Annahme, dass deren Worte bei seinen Kollegen mehr Gewicht haben als seine eigenen.",
+            "Sanders nannte außerdem Forscher, die große KI-Labore aus Sorge verlassen haben, darunter die früheren Google-DeepMind-Wissenschaftler Jonathan Richard Schwarz und Alex Turner, sowie Branchenchefs wie Anthropic-Chef Dario Amodei und Elon Musk. Amodei sowie die OpenAI-Spitzen Sam Altman und Greg Brockman hatten erst am Montag erklärt, die Branche müsse langsamer werden. Altman und Brockman schrieben: „Wir würden lieber nie Superintelligenz bauen, als sie so zu bauen, dass die Menschheit die Kontrolle über ihre eigene Zukunft aufgibt.“",
+            "Sanders weiß um seinen Ruf als Gegner der großen Tech-Konzerne. „Ich verstehe, dass mich manche einen Alarmisten nennen und sagen, ich sei gegen Innovation und Fortschritt“, sagte er. „Ich gehe lieber auf Nummer sicher.“ Er verwies auch auf die Stimmung im Land: In diesem Jahr stimmten Amerikaner in 47 lokalen Abstimmungen über KI-Rechenzentren ab, nur eine einzige Vorlage zugunsten eines Rechenzentrums kam durch.",
+            "„In den kommenden Wochen freue ich mich darauf, mit meinen Kollegen daran zu arbeiten, dass ein Gesetz verabschiedet wird, das fortgeschrittene KI pausiert und Superintelligenz verbietet“, sagte Sanders. Wie eine solche Pause umgesetzt werden soll und ob sie bei einer globalen Technik überhaupt wirken kann, ließ er offen. Die Rede fiel in eine Woche, in der KI ohnehin das Kapitol beherrscht, vor allem durch die Befragungen von Nvidia-Chef Jensen Huang."
+          ],
+          "highlight": "In diesem Jahr stimmten Amerikaner in 47 lokalen Abstimmungen über KI-Rechenzentren ab, nur eine einzige Vorlage zugunsten eines Rechenzentrums kam durch.",
+          "assessment": [
+            "Ein Gesetz von Sanders hat im scheidenden Kongress keine Chance, das weiß er selbst. Interessant ist die Rede trotzdem, weil sie zeigt, wie weit sich die Debatte verschoben hat: Wenn die Chefs von OpenAI und Anthropic selbst von Verlangsamung reden, kann ein Senator ein Verbot von Superintelligenz fordern, ohne als Spinner dazustehen.",
+            "Die eigentliche Sprengkraft liegt in der Zahl zu den Rechenzentren. 46 von 47 Abstimmungen gegen die Branche, das ist ein politisches Signal, das jeder Abgeordnete vor Ort versteht. Der Widerstand gegen KI kommt in den USA längst nicht mehr nur aus Universitäten, sondern aus Kommunen, die keinen Stromfresser vor der Haustür wollen."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+            "alt": "Senator Bernie Sanders bei einem Auftritt",
+            "credit": "Nathan Posner / Anadolu / Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
+          }
+        },
+        {
+          "title": "1,2 Milliarden Dollar für die Gründungsrunde: Jeff Deans Start-up Discovery Loop",
+          "lead": "Googles früherer Chefwissenschaftler Jeff Dean hat für sein im August gegründetes Start-up Discovery Loop eine Seed-Runde über 1,2 Milliarden Dollar eingesammelt. Was es einmal verkaufen will, bleibt vage.",
+          "body": [
+            "Angeführt wurde die Runde von Radical Ventures und Khosla Ventures. Dabei sind außerdem Lightspeed, Kleiner Perkins, Doerr Capital und Googles Mutterkonzern Alphabet, dazu mehr als 200 Business Angels, darunter Geoffrey Hinton, Yann LeCun, John Hennessy, Jennifer Doudna, Fei-Fei Li, Raquel Urtasun und Vint Cerf. Eine Seed-Runde dieser Größe ist selbst im aufgeheizten KI-Markt außergewöhnlich.",
+            "Dean hatte Google im August verlassen und Discovery Loop mit Sanjay Ghemawat, seinem langjährigen Ingenieurspartner bei Google, dem Google-Brain-Mitgründer Quoc Le und dem DeepMind-Forscher Oriol Vinyals gegründet. Nach eigenen Angaben bekam das Team sofort Tausende Bewerbungen, führte rund 400 Gespräche, viele davon in einem Café, und beschäftigt jetzt 43 Leute.",
+            "Das Start-up ist als Public Benefit Corporation organisiert und will „die Vorteile von Wissenschaft und Technik viel schneller in die Welt bringen“. Zwischen den Zeilen geht es darum, mit KI Forschungsexperimente durchzuführen, deren Ergebnisse sich später in Produkte verwandeln lassen. Erste Ergebnisse teile man bereits mit einer kleinen Gruppe interessierter Firmen.",
+            "Konkreter wurde Dean bei der eigenen Infrastruktur: Das Team hat zuerst Versionsverwaltung, verteiltes Dateisystem, Cluster-Scheduler und eine Programmierumgebung selbst gebaut, statt sie einzukaufen. Agenten verbessern diese Werkzeuge laufend automatisch. „Nach verschiedenen Kennzahlen sind wir pro Person mindestens zehnmal so produktiv wie das, was wir anderswo gesehen haben“, schreibt Dean."
+          ],
+          "highlight": "Nach verschiedenen Kennzahlen sind wir pro Person mindestens zehnmal so produktiv wie das, was wir anderswo gesehen haben",
+          "assessment": [
+            "1,2 Milliarden Dollar für eine Firma ohne Produkt sind eine Wette auf Namen, und die Namen sind tatsächlich die besten, die das Feld hat. Dean und Ghemawat haben bei Google die Grundlagen gebaut, auf denen halb Silicon Valley läuft. Wenn jemand beweisen kann, dass KI-gestützte Forschung schneller zu Entdeckungen führt, dann dieses Team.",
+            "Die Zehnfach-Behauptung würde ich trotzdem mit Vorsicht lesen. Sie stammt aus einer Ankündigung, gemessen an selbstgewählten Kennzahlen, bei 43 handverlesenen Leuten ohne Altlasten. Spannend wird, ob Discovery Loop am Ende wissenschaftliche Ergebnisse liefert oder doch nur sehr gute Werkzeuge."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014",
+            "alt": "Jeff Dean, Mitgründer von Discovery Loop",
+            "credit": "Thomas Samson / AFP / Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+          }
+        },
+        {
+          "title": "Gemini 4 Live: Googles Sprach-KI antwortet in 0,39 Sekunden",
+          "lead": "Google bringt seine Sprachmodelle auf die Gemini-4-Generation. Gemini 4 Live soll mehr als dreimal so schnell antworten wie der Vorgänger, Gemini 4 Live Translate übersetzt in über 70 Sprachen fast doppelt so schnell.",
+          "body": [
+            "Nach den Textmodellen im Herbst sind jetzt die Audiomodelle dran. Gemini 4 Live und Gemini 4 Live Translate ersetzen Gemini 3.8 Live und Gemini 3.5 Live Translate im gesamten Google-Angebot. Gemini 4 Live ist laut Google mehr als dreimal so schnell wie sein Vorgänger, die Zeit bis zur ersten Antwort sinkt auf 0,39 Sekunden.",
+            "Ein Teil davon ist Kniff: Braucht eine Anfrage mehr Rechenzeit oder mehrere Werkzeugaufrufe, bestätigt das Modell sofort und arbeitet im Hintergrund weiter. Entwickler können die Denktiefe während des Gesprächs anpassen. Neu ist außerdem „proaktives Video“: Das Modell beobachtet ein Kamerabild oder einen Bildschirm und meldet sich von selbst, wenn sich etwas ändert. Laut The Verge testet der Dienst Aira, der blinden und sehbehinderten Menschen hilft, die Funktion bereits, um Umgebungen zu beschreiben.",
+            "Gemini 4 Live Translate arbeitet in mehr als 70 Sprachen. Die Wartezeit bis zum Beginn der Übersetzung sinkt von 3,2 auf 1,83 Sekunden. Im Benchmark S2S AutoMQM erreicht das Modell 0,64 Punkte statt 0,54, knapp hinter Qwen 3.8 mit 0,66, das aber fast doppelt so lange braucht. Entwickler bekommen über 2000 Stimmvorlagen, zahlende Kunden mit höheren Limits können eigene Stimmen nachbilden. In der Gemini-App gibt es neue regionale Akzente für die USA, Großbritannien, Indien, Indonesien, Südkorea und Brasilien.",
+            "Gemini 4 Live läuft ab sofort in der Gemini-App, in Antigravity, der Suche, AI Studio und der API. Die Übersetzung kommt in die Google-Übersetzer-App, AI Studio, die API und, mit KI-Abo, in Google Meet. Beide Modelle stecken auch in Googles Datenbrillen, die am 10. Dezember starten."
+          ],
+          "highlight": "Gemini 4 Live ist laut Google mehr als dreimal so schnell wie sein Vorgänger, die Zeit bis zur ersten Antwort sinkt auf 0,39 Sekunden.",
+          "assessment": [
+            "Bei Sprachassistenten entscheidet die Latenz, ob sich ein Gespräch natürlich anfühlt oder wie ein Telefonat mit Satellitenverzögerung. 0,39 Sekunden liegen im Bereich menschlicher Gesprächspausen. Dass Google dafür auch mit Füllantworten arbeitet, ist kein Betrug, sondern genau das, was Menschen auch tun.",
+            "Der Zeitpunkt ist kein Zufall: Eine Woche später kommen die Brillen, und auf der Nase ist Sprache die einzige sinnvolle Bedienung. Das proaktive Video ist dabei die interessantere Neuerung, mit großem Nutzen für Sehbehinderte, aber auch mit offensichtlichen Fragen, was eine ständig mitschauende KI über ihre Umgebung speichert."
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+            },
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/6/8/1/shutterstock_2536325833-abe179e06af8d17d.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Smartphone mit Googles KI-Assistenten Gemini",
+            "credit": "Rokas Tenys / Shutterstock",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Google-verkuerzt-Reaktionszeit-der-KI-Sprachausgabe-deutlich-mit-Gemini-4-Live-11547039.html"
+          }
+        },
+        {
+          "title": "Kehrtwende: OpenAI dreht Cursor doch nicht den Hahn zu, neuer Deal mit SpaceX",
+          "lead": "OpenAI hatte angekündigt, dem von SpaceX gekauften Programmierwerkzeug Cursor den Zugang zu seinen Modellen zu sperren. Jetzt gibt es stattdessen eine Vereinbarung mit Elon Musks Konzern.",
+          "body": [
+            "Im August hatte OpenAI erklärt, Cursor ab dem 12. November von seinen Modellen abzuschneiden, weil SpaceX das KI-Programmierwerkzeug gekauft hatte. OpenAI und Elon Musk hatten sich in der ersten Jahreshälfte 2026 vor Gericht heftig bekämpft. Als der 12. November kam, verlängerte OpenAI die Frist. Am Mittwoch folgte die vollständige Kehrtwende.",
+            "„Wir haben eine neue Vereinbarung mit SpaceX getroffen, die OpenAI-Modelle in Grok Build (ehemals Cursor) verfügbar hält und den Zugang zu Astra-Modellen für mehr Entwickler und Unternehmen erweitert“, teilte OpenAI mit. Die Vereinbarung enthalte stärkere Schutzregeln dafür, wie die Modelle und ihre Ausgaben genutzt werden dürfen.",
+            "Laut TechCrunch dürfte OpenAI ein so beliebtes Programmierwerkzeug vor seinem Börsengang ungern als Kunden verlieren. SpaceX wiederum hat 60 Milliarden Dollar für Cursor bezahlt und will den Nutzern die OpenAI-Modelle offenbar nicht wegnehmen. Im Netz wird zudem spekuliert, SpaceX hoffe, OpenAI als Rechenzentrumskunden zu gewinnen, ähnlich wie Anthropic, das SpaceX laut TechCrunch 1,25 Milliarden Dollar im Monat zahlt."
+          ],
+          "highlight": "Am Mittwoch folgte die vollständige Kehrtwende.",
+          "assessment": [
+            "Die Feindschaft zwischen Altman und Musk ist echt, aber Geld ist echter. Ein Werkzeug, mit dem Hunderttausende Entwickler täglich arbeiten, ist ein zu großer Vertriebskanal, um ihn aus Trotz abzuschneiden, gerade vor einem Börsengang.",
+            "Die „stärkeren Schutzregeln“ sind dabei der eigentlich interessante Teil. OpenAI dürfte vor allem verhindern wollen, dass Musks Firmen die Ausgaben seiner Modelle nutzen, um eigene zu trainieren. Wie man so etwas kontrolliert, verrät die Mitteilung nicht."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+            "alt": "OpenAI-Chef Sam Altman auf einer Bühne",
+            "credit": "Eugene Gologursky / The New York Times / Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Bericht: Xbox hat einen Käufer für Arkane Lyon gefunden, „Blade“ soll erscheinen",
+          "lead": "Microsoft steht laut The Verge kurz davor, das Dishonored- und Deathloop-Studio Arkane Lyon zu verkaufen. Der Deal würde es dem Studio erlauben, Marvel's Blade fertigzustellen. Wer der Käufer ist, ist nicht bekannt.",
+          "body": [
+            "Arkane Lyon ist seit Juli in einem Konsultationsverfahren nach französischem Arbeitsrecht. Damals kündigte Xbox Entlassungen bei 20 Prozent seiner Organisation an, rund 3200 Stellen, und trennte sich von fünf internen Studios. Compulsion Games und Double Fine wurden per Management-Buy-out wieder unabhängig, Undead Labs ging in Mitarbeiterbesitz über. Für Arkane wurde das Verfahren im Oktober um einen Monat verlängert, um einen Käufer zu finden und 217 Arbeitsplätze zu retten. Es läuft Ende Dezember aus.",
+            "Nach Informationen von Tom Warren (The Verge) ist eine ungenannte Partei nun nahe an einer Übernahme. Der Deal würde Arkane erlauben, Marvel's Blade fertigzustellen und am ersten Tag im Xbox Game Pass zu veröffentlichen, laut Eurogamer allerdings nicht mehr 2026, sondern irgendwann 2028. Unterschrieben ist noch nichts, das Geschäft kann also noch platzen.",
+            "Verworfen wurden demnach zwei andere Optionen: ein Management-Buy-out unter Studioleiter Dinga Bakaba, dem Director von Deathloop, und die zuletzt berichteten Gespräche mit Ubisoft, die laut Warrens Quellen „wohl nicht weiter verfolgt“ werden. Blade soll über dem Budget liegen, was ein Grund für den Verkauf sei.",
+            "Die französische Gewerkschaft STJV wirft Microsoft vor, das Projekt selbst gebremst zu haben: Ein 19-monatiger Einstellungsstopp habe genau die Verzögerungen verursacht, die jetzt als Grund für die Trennung dienen. Microsoft erklärte gegenüber IGN, man suche „aktiv einen Partner“, der die nächste Entwicklungsphase unterstützt und die Vermarktung des Projekts ermöglicht."
+          ],
+          "highlight": "Der Deal würde Arkane erlauben, Marvel's Blade fertigzustellen und am ersten Tag im Xbox Game Pass zu veröffentlichen, laut Eurogamer allerdings nicht mehr 2026, sondern irgendwann 2028.",
+          "assessment": [
+            "Für die Leute in Lyon ist ein unbekannter Käufer besser als die Schließung, und dass Blade im Game Pass landet, zeigt, dass Microsoft das Spiel haben will, nur das Studio nicht. Das ist das neue Muster bei Xbox: Inhalte ja, Personal und Risiko nein.",
+            "Dass Ubisoft offenbar aus dem Rennen ist, finde ich wenig überraschend, der Konzern hat genug eigene Baustellen. Spannend wird, wer der Käufer ist. Ein Finanzinvestor würde Blade fertigstellen lassen und dann neu rechnen, ein Publisher mit eigenen Plänen könnte Arkane eine echte Zukunft geben."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade"
+            },
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/xbox-reportedly-finds-buyer-for-arkane-studios-following-consultation-period"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/blade-arkane-lyon.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Szene aus dem CGI-Trailer zu Marvel's Blade: ein Mann mit großer Brille und Rasiermesser beim Barbier",
+            "credit": "Arkane Lyon / Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/arkane-lyon-xbox-microsoft-buyer-deathloop-dishonored-blade"
+          }
+        },
+        {
+          "title": "Neu zu GTA 6: Steam verbucht erstmals einen Umsatzrückgang im November, im Handel bricht das Spiel Rekorde",
+          "lead": "Die Folgen von GTA 6 werden in neuen Zahlen sichtbar: Steam setzte im November erstmals weniger um als im Vorjahresmonat, und in den USA ist GTA 6 der erfolgreichste physische Start seit Zelda: Tears of the Kingdom.",
+          "body": [
+            "Laut Alinea Analytics nahm Steam im November geschätzt 1,59 Milliarden Dollar ein, 2,7 Prozent weniger als die 1,63 Milliarden im November 2025. Das ist der erste Rückgang im Jahresvergleich für diesen Monat überhaupt. Normalerweise wächst Steam im November, 2024 um 14 und 2025 um sieben Prozent. Analyst Rhys Elliott sieht die Ursache klar bei GTA 6, das viele PC-Spieler mit Konsole, darunter viele besonders zahlungskräftige, von Steam weggelockt habe. Alinea schätzt die Verkäufe auf etwa 57 Millionen Exemplare, eine PC-Fassung gibt es noch nicht.",
+            "Für Valve ist das kein Drama: Bis Ende November hat Steam 19,86 Milliarden Dollar umgesetzt und damit das Gesamtjahr 2025 (19,93 Milliarden) fast schon erreicht. „Der Rückgang im November war nur ein Ausrutscher“, schreibt Elliott, Steam werde das mit der PC-Version mehr als aufholen.",
+            "Gleichzeitig zeigt der Handel, wie stark GTA 6 im Laden verkauft wird, obwohl die Packungen nur einen Downloadcode enthalten. „Nach nur einer Woche ist Grand Theft Auto 6 das meistverkaufte physische Videospiel 2026 in den USA“, schrieb Circana-Analyst Mat Piscatella. Es sei der größte physische Start in Stück und Umsatz seit The Legend of Zelda: Tears of the Kingdom 2023. Damit liegt GTA 6 auch vor dem Ocarina-of-Time-Remake für Switch 2, das im Oktober als erstes Spiel seit drei Jahren in der Startwoche mehr als eine Million physische Exemplare in den USA verkauft hatte.",
+            "In Großbritannien stieg der Verkauf von Spielepackungen in der Woche bis zum 21. November um 409 Prozent gegenüber der Vorwoche, die stärkste Woche seit Dezember 2018. GTA 6 machte 74 Prozent davon aus. Take-Two hatte schon gemeldet, dass das Spiel bis zum Ende des ersten vollen Tages 3,79 Milliarden Dollar eingespielt hatte."
+          ],
+          "highlight": "Das ist der erste Rückgang im Jahresvergleich für diesen Monat überhaupt.",
+          "assessment": [
+            "Dass ein einziges Konsolenspiel Steam einen Minusmonat beschert, sagt mehr über GTA 6 als jede Verkaufszahl. Die Spieler haben eben nur eine begrenzte Zahl an Abenden, und im November gehörten sehr viele davon Vice City.",
+            "Die Packungszahlen sind die schönere Pointe: Ausgerechnet ein Spiel ohne Disc beweist, dass Leute im Laden kaufen wollen. Sony, das die Produktion neuer PlayStation-Discs 2028 einstellen will, sollte sich das genau ansehen. Den Leuten geht es offenbar auch um das Ritual, eine Schachtel nach Hause zu tragen."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/steam-november-revenue-dip-gta-6"
+            },
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/gta-6-jason_9MumaLo.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Szene aus GTA 6: Jason Duval klammert sich an einen Zaun, hinter ihm rückt die Polizei an",
+            "credit": "Rockstar Games / Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda"
+          }
+        },
+        {
+          "title": "Dan Houser kündigt ein zweites großes Open-World-Spiel an: eine Komödie im „Absurdaverse“",
+          "lead": "Der Rockstar-Mitgründer und frühere GTA-Autor Dan Houser arbeitet mit seiner Firma Absurd Ventures an einem weiteren AAA-Spiel, einer Open-World-Komödie. Publisher ist wie beim ersten Projekt das koreanische Unternehmen Smilegate.",
+          "body": [
+            "Das noch namenlose Spiel ist ein Open-World-Action-Adventure im satirischen Absurdaverse, einer eigenen Welt voller „Außenseiter“ und „ungewöhnlicher, durchgeknallter Spinner“, wie Houser es beschreibt. Er ist Creative Director und Hauptautor, an seiner Seite stehen die früheren Rockstar-Kollegen Michael Unsworth und Lazlow Jones.",
+            "Entwickelt wird es vor allem im Studio Absurd Marin in San Rafael, Kalifornien, geleitet von Bret Robbins, dem Gründer von Ascendant Studios (Immortals of Aveum). Das Team hat Veteranen von Ascendant, Sledgehammer, Telltale, Naughty Dog, Rocksteady und Creative Assembly. „Es ist ein Comedy-Open-World-Spiel, mal sehen, ob wir das hinbekommen, aber ich bin vorsichtig zuversichtlich“, sagte Houser. „Es ist noch früh, aber es gibt Teile, die sich richtig lustig und albern anfühlen.“",
+            "Das ist schon das zweite AAA-Projekt von Absurd Ventures mit Smilegate. Das erste, angekündigt 2024 und ebenfalls ohne Titel, spielt in der Science-Fiction-Welt A Better Paradise, zu der es bereits eine Audioserie und Housers im Oktober erschienenen Roman gibt. Dieses Spiel wurde zuerst unterschrieben, scheint aber weniger weit zu sein als das neue. Eine dritte Welt, die Krimiwelt American Caper, existiert bisher als Comic.",
+            "Absurd Ventures hat laut Eurogamer etwa 153 Beschäftigte und ein weiteres Studio in Santa Monica. Termine gibt es keine, die Projekte sollen ab nächstem Jahr gezeigt werden. Houser hatte Rockstar 2020 verlassen und Absurd 2023 gegründet."
+          ],
+          "highlight": "Es ist ein Comedy-Open-World-Spiel, mal sehen, ob wir das hinbekommen, aber ich bin vorsichtig zuversichtlich",
+          "assessment": [
+            "Ausgerechnet in der Woche, in der GTA 6 alle Rekorde bricht, meldet sich der Mann, der jahrzehntelang dessen Ton geprägt hat. Das ist geschickt getimt. Der Humor von GTA war immer zu großen Teilen Dan Housers Humor, und eine Open-World-Satire ohne die Rockstar-Maschinerie dahinter ist der direkteste Test, wie viel davon an ihm hing.",
+            "Skeptisch macht mich der Umfang: zwei AAA-Welten gleichzeitig, mit gut 150 Leuten, dazu Romane, Comics, Audioserien und ein Zeichentrickprojekt. Houser selbst hat einmal gesagt, er habe kein weiteres Spiel dieser Größe mehr in sich. Jetzt macht er zwei."
+          ],
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate"
+            },
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/rockstar-founder-dan-houser-new-open-world-game-absurdaverse"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/GioGqDhWsAA1wO3.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Gezeichnete Figurenreihe des Absurdaverse mit pinkem Schriftzug in der Mitte",
+            "credit": "Absurd Ventures",
+            "license": "Artikelbild GamesIndustry.biz",
+            "source": "https://www.gamesindustry.biz/dan-housers-absurd-ventures-developing-another-aaa-game-with-south-korean-developer-smilegate"
+          }
+        },
+        {
+          "title": "State of Decay 3 startet am 2. März in den Early Access, mit neuem Publisher",
+          "lead": "Nach der Trennung von Xbox hat Undead Labs einen neuen Publisher gefunden. Das Zombie-Survivalspiel State of Decay 3 erscheint am 2. März 2027 im Early Access für PC.",
+          "body": [
+            "State of Decay 3 kommt am 2. März 2027 in Steam Early Access und in Xbox PC Game Preview. Eine Konsolenfassung für Xbox Series X|S und PS5 ist für später geplant. Ein neuer Trailer zeigt Kämpfe gegen Zombiehorden, darunter einen riesigen Juggernaut, und den bekannten endgültigen Tod von Figuren.",
+            "Undead Labs war im Sommer Teil der großen Xbox-Umstrukturierung. Das Studio wurde aus Microsoft herausgelöst und ging in Mitarbeiterbesitz über, musste aber selbst Leute entlassen. Neuer Publisher ist Secret Mode, bekannt durch Star Wars: Galactic Racer. Secret Mode übernimmt auch die Rechte an den beiden ersten State-of-Decay-Spielen.",
+            "Studiochef Philip Holt sagte IGN, bei Secret Mode seien Leute, „die schon in unseren Schuhen gesteckt haben“. Besonders hob er eine Klausel im Vertrag hervor: Bei Streit setzen sich die Chefs beider Firmen zusammen, bevor jemand zum Anwalt geht. So etwas habe er in drei Jahrzehnten noch nicht gesehen.",
+            "Mit dem Early Access will das Studio vor allem das alte Problem der Reihe angehen, die technische Holprigkeit. „Liebenswerte Macken hören auf, liebenswert zu sein, sobald eine 3 im Titel steht“, sagte Executive Producer Patrick Hooley. Zum Start solle es die beste Version von State of Decay bisher sein, offen für neue Inhalte, die mit der Community wachsen."
+          ],
+          "highlight": "Liebenswerte Macken hören auf, liebenswert zu sein, sobald eine 3 im Titel steht",
+          "assessment": [
+            "Das ist eine der wenigen guten Geschichten aus dem Xbox-Kahlschlag: ein Studio, das abgestoßen wurde und trotzdem sein Spiel herausbringt, mit einem Partner, der die Rechte an der ganzen Reihe übernimmt. Dass State of Decay 3 auch auf PS5 kommen soll, dürfte eine direkte Folge der Trennung sein.",
+            "Early Access passt zu diesem Genre und zu einem Studio, das Einnahmen braucht. Das Risiko ist, dass der erste Eindruck hängen bleibt. Wenn Hooley die Holprigkeit wirklich im Griff hat, kann das Spiel lange von der Community leben, so wie andere Survivalspiele vor ihm."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/State-of-decay-3-jugg.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Szene aus dem Early-Access-Trailer zu State of Decay 3: ein riesiger, muskulöser Juggernaut-Zombie",
+            "credit": "Undead Labs / Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/state-of-decay-3-new-publisher-early-access"
+          }
+        },
+        {
+          "title": "Twitch-Chef Dan Clancy tritt nach fast vier Jahren ab",
+          "lead": "Dan Clancy gibt den Chefposten bei Twitch auf. Er bleibt, bis ein Nachfolger gefunden ist, und will danach selbst mehr streamen.",
+          "body": [
+            "Clancy kündigte seinen Rückzug am Mittwoch in einem Blogbeitrag an. Er kam 2019 zu Twitch, war zunächst Präsident und übernahm 2023 den Chefposten von Mitgründer Emmett Shear. Bis ein Nachfolger gefunden ist, bleibt er im Amt.",
+            "Als Clancy antrat, steckte die Amazon-Tochter in finanziellen Schwierigkeiten. In seinen ersten Tagen entließ Twitch Hunderte Beschäftigte, ein Jahr später folgte eine weitere große Entlassungswelle. „Als ich die Rolle übernahm, gab es viel zu tun, um Twitch auf einen gesunden Weg zu bringen, damit es auf Jahre ein tragfähiges Geschäft sein kann“, schrieb Clancy. „Ich fühle mich sehr gut mit den Fortschritten der letzten vier Jahre.“",
+            "Der Chefposten habe viel Zeit und Kraft gekostet, schreibt Clancy. Er wolle sich jetzt anderen Interessen widmen, etwa der Frage, wie Technik die Gesellschaft und das Miteinander verändert. Der Plattform will er treu bleiben: „Eines der Dinge, auf die ich mich freue, ist, mehr Zeit zu haben, selbst zu streamen.“"
+          ],
+          "highlight": "Als Clancy antrat, steckte die Amazon-Tochter in finanziellen Schwierigkeiten.",
+          "assessment": [
+            "Clancy war der Sanierer, und seine Bilanz liest sich entsprechend: zwei Entlassungswellen, dafür nach eigener Darstellung ein Geschäft, das wieder trägt. Dass er jetzt geht, klingt nach einem Abschied nach getaner Arbeit.",
+            "Die Frage ist, was Amazon als Nächstes will. Nach der Sanierung braucht Twitch jemanden, der Wachstum liefert, nicht nur Ordnung. Dass Clancy selbst streamen will, ist sympathisch: Ein Plattformchef, der das eigene Produkt von der anderen Seite der Kamera kennenlernt, ist selten."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/twitch-ceo-getty.jpg?resize=1200,800",
+            "alt": "Twitch-Chef Dan Clancy bei einem öffentlichen Auftritt",
+            "credit": "Lina Selg / AFP / Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Erste Reaktionen auf „Dune: Part Three“: Bildgewaltig, aber der Zeitsprung spaltet",
+          "lead": "Denis Villeneuves Abschluss der Dune-Trilogie hatte am Mittwochabend in Los Angeles Weltpremiere. Die ersten Stimmen aus den sozialen Medien loben fast einhellig die Bilder, bei der Geschichte gehen die Meinungen auseinander.",
+          "body": [
+            "Die Premiere fand im TCL Chinese Theatre in Los Angeles statt, nachdem sie wegen eines Sturms um einen Tag verschoben worden war. Die eigentlichen Kritiken sind bis zum 9. Dezember gesperrt, Kinostart ist weltweit am 18. Dezember. Der Film adaptiert Frank Herberts zweiten Roman „Der Herr des Wüstenplaneten“ (Dune Messiah) und spielt fast zwei Jahrzehnte nach Teil zwei: Paul Atreides (Timothée Chalamet) herrscht als rücksichtsloser Imperator, alte Verbündete kehren zurück, eine Verschwörung zieht sich um ihn zusammen, mit Chani (Zendaya) in ihrem Zentrum.",
+            "Neben Chalamet und Zendaya spielen Jason Momoa, Florence Pugh, Rebecca Ferguson, Charlotte Rampling, Anya Taylor-Joy, Robert Pattinson als Gestaltwandler Scytale und Javier Bardem. Das Drehbuch schrieb Villeneuve mit Brian K. Vaughan, die Kamera führte Linus Sandgren.",
+            "Laut IndieWire war das Lob für die Technik nahezu einhellig, viele hoben die IMAX-Bilder, den Ton und Hans Zimmers Musik hervor. Mehrfach gelobt wurden Anya Taylor-Joy und Pattinson. Mehrere Stimmen beschrieben den Film als dunkler und anders im Ton, stellenweise wie einen Thriller oder Heist-Film. Kritischer waren andere: Die Figurenentwicklung leide unter dem Zeitsprung, die Geschichte sei kleiner und wirrer, eine Stimme verglich das Ende eher mit „The Dark Knight Rises“ als mit „Die Rückkehr des Königs“. Florence Pugh verschwinde zur Hälfte aus dem Film, merkte ein anderer an.",
+            "Kommerziell ist die Ausgangslage besonders. Teil eins spielte 2021 weltweit 411 Millionen Dollar ein, Teil zwei 2024 715 Millionen. Laut The Hollywood Reporter wird für Teil drei ein Start zwischen 75 und 80 Millionen Dollar in Nordamerika erwartet, allerdings am selben Tag wie „Avengers: Doomsday“, was die Branche „Dunesday“ getauft hat. Villeneuve hat sich „zutiefst enttäuscht“ gezeigt, dass Disney seinen Film nicht verschoben hat. Er selbst wechselt als Nächstes zu James Bond, mit Pattinson als 007."
+          ],
+          "highlight": "Kritischer waren andere: Die Figurenentwicklung leide unter dem Zeitsprung, die Geschichte sei kleiner und wirrer",
+          "assessment": [
+            "Wer „Dune Messiah“ gelesen hat, wird von der Spaltung nicht überrascht sein. Herbert schrieb das Buch als Gegengift zum Heldenepos des ersten Romans, kleiner, kälter, voller Intrigen, und viele Leser haben es damals ebenfalls als Enttäuschung empfunden. Wenn Villeneuve das treu umgesetzt hat, dann ist „polarisierend“ fast ein Kompliment.",
+            "Erste Social-Media-Reaktionen nach einer Premiere sind traditionell euphorisch und wenig aussagekräftig. Dass hier schon in den ersten Stunden so viele Einwände zu lesen sind, ist das eigentlich Bemerkenswerte. Die Kritiken am 9. Dezember werden zeigen, ob das ein Detail ist oder der Kern."
+          ],
+          "sources": [
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321/"
+            },
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/news/general-news/dune-part-three-first-reactions-1235232557/"
+            }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/07/rev-1-DUN3-T2-0049_High_Res_JPEG-H-2026.jpg?w=1296&h=730&crop=1",
+            "alt": "Szenenbild aus „Dune: Part Three“",
+            "credit": "Courtesy Warner Bros. Pictures",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/movies/movie-news/dune-3-first-reactions-1236768321/"
+          }
+        },
+        {
+          "title": "Chi McBride ist tot: Der Captain Lou Grover aus „Hawaii Five-0“ wurde 65",
+          "lead": "Der Schauspieler Chi McBride ist im Alter von 65 Jahren gestorben. Bekannt wurde er durch „Boston Public“, „Pushing Daisies“ und vor allem als Captain Lou Grover in „Hawaii Five-0“.",
+          "body": [
+            "Seinen Tod meldete sein Sohn Courtney dem Portal TMZ. Eine Ursache wurde nicht genannt, der Tod kam laut dem Bericht unerwartet. Deadline bat McBrides Agentur um weitere Informationen.",
+            "McBride wurde am 23. September 1961 als Kenneth McBride in Chicago geboren. Er spielte mehrere Instrumente und wollte eigentlich Musiker werden, wechselte in Los Angeles aber zur Schauspielerei. Nach Gastrollen in „In Living Color“ und „Der Prinz von Bel-Air“ kam 1993 der Durchbruch als mürrischer Hausmeister Heavy Gene in der NBC-Sitcom „The John Larroquette Show“, die er alle vier Staffeln lang spielte.",
+            "Von 2000 bis 2004 spielte er den Schulleiter Steven Harper in David E. Kelleys Serie „Boston Public“, von 2007 bis 2009 den Privatdetektiv Emerson Cod in „Pushing Daisies“ neben Lee Pace. Seine bekannteste Rolle bekam er 2013: Ab der vierten Staffel war er Captain Lou Grover in „Hawaii Five-0“, wo er wieder mit Scott Caan zusammenspielte, seinem Kollegen aus „Nur noch 60 Sekunden“. Die Serie lief bis 2020, McBride war in 160 Folgen dabei.",
+            "Im Kino war er unter anderem in „The Frighteners“, „Mercury Rising“, „Narc“, „Undercover Brother“, „Terminal“, „I, Robot“ und „Draft Day“ zu sehen. Als Sprecher lieh er Nick Fury in mehreren Marvel-Zeichentrickserien seine Stimme. Zuletzt hatte er Gastauftritte in „This Is Us“ und „Law & Order: Special Victims Unit“. Zu den Ersten, die an ihn erinnerten, gehörte „Pushing Daisies“-Schöpfer Bryan Fuller, der ihn den „Inbegriff von Professionalität und komödiantischem Genie“ nannte. Harlan Coben, nach dessen Roman McBrides Netflix-Serie „I Will Find You“ entstand, schrieb: „Ruhe in Frieden, Big Man.“"
+          ],
+          "highlight": "Seine bekannteste Rolle bekam er 2013: Ab der vierten Staffel war er Captain Lou Grover in „Hawaii Five-0“",
+          "assessment": [
+            "McBride war einer dieser Schauspieler, die man sofort erkennt und deren Namen viele trotzdem nachschlagen müssen. Das ist kein Makel, sondern ein Kompliment für jemanden, der über drei Jahrzehnte Fernsehen getragen hat, ohne je der Star im Vordergrund zu sein.",
+            "Am meisten in Erinnerung bleibt für mich Emerson Cod in „Pushing Daisies“: ein strickender, geldgieriger Privatdetektiv mit trockenem Humor, eine Rolle, die in weniger fähigen Händen zur Karikatur geworden wäre. Mit 65 ist er viel zu früh gegangen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/chi-mcbride-dead-1237238819/"
+            },
+            {
+              "name": "Deadline (Nachrufe)",
+              "url": "https://deadline.com/2026/12/chi-mcbride-tributes-bryan-fuller-1237238867/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2283830276-e1796247661953.jpg?w=1024",
+            "alt": "Schauspieler Chi McBride",
+            "credit": "Getty Images",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/chi-mcbride-dead-1237238819/"
+          }
+        },
+        {
+          "title": "National Board of Review: „Project Hail Mary“ ist der Film des Jahres",
+          "lead": "Die Amazon-MGM-Verfilmung von Andy Weirs Roman hat bei der National Board of Review drei Preise gewonnen: bester Film, beste Regie und bestes adaptiertes Drehbuch. Es ist eine der ersten wichtigen Stationen der Preissaison.",
+          "body": [
+            "Phil Lord und Christopher Miller erhielten den Regiepreis, Drew Goddard den für das adaptierte Drehbuch. NBR-Präsidentin Annie Schulhof nannte den Film „ein Wunder des modernen Kinos, episch und doch intim“. „Wer hätte gedacht, dass Ryan Gosling und ein außerirdischer Stein eine der fesselndsten Leinwandbeziehungen des Jahres schaffen würden?“",
+            "Bester Hauptdarsteller wurde John Malkovich für „Wild Horse Nine“, den zweiten Film mit mehreren Preisen: Steve Buscemi gewann als bester Nebendarsteller, Martin McDonagh für das beste Originaldrehbuch. Beste Hauptdarstellerin ist Sandra Hüller für „Rose“. Hoyte van Hoytema wurde für die Kamera von Christopher Nolans „The Odyssey“ ausgezeichnet. Bester internationaler Film ist „Minotaur“, bester Dokumentarfilm „Once Upon a Time in Harlem“.",
+            "Zu den zehn besten Filmen zählt die NBR unter anderem „Club Kid“, „The Further Mis-Adventures of Cliff Booth“, „The Odyssey“, „Paper Tiger“, „Wild Horse Nine“ und „You Can See Everything“. Die Preise werden am 12. Januar 2027 in New York verliehen, Moderator ist Willie Geist.",
+            "Die Woche ist voll mit Preisen: Bei den Gotham Awards am Montag gewann „The Invite“, der New York Film Critics Circle zeichnete am Dienstag „You Can See Everything“ aus, und am Mittwoch wurden auch die Nominierungen für die Spirit Awards bekannt gegeben."
+          ],
+          "highlight": "Beste Hauptdarstellerin ist Sandra Hüller für „Rose“.",
+          "assessment": [
+            "Die NBR liegt oft daneben, was die Oscars angeht, sie ist eher ein Stimmungsbarometer als eine Prognose. Trotzdem ist der Sieg für „Project Hail Mary“ ein wichtiges Signal: Ein publikumsstarker Science-Fiction-Film ohne Festivalpremiere wird als ernsthafter Kandidat gesehen, nicht nur als Kassenerfolg.",
+            "Für deutsche Leser die schönste Nachricht ist Sandra Hüller. Nach „Anatomie eines Falls“ und „The Zone of Interest“ ist sie endgültig eine feste Größe in der amerikanischen Preissaison, und ein früher Preis in New York hilft, im Gespräch zu bleiben, wenn die Nominierungen der Gilden anstehen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/national-board-of-review-2026-winners-list-1237237806/"
+            },
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/awards/results/2026-national-board-of-review-winners-list-1235231905/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/03/MCDPRHA_MG008.jpg?w=1024",
+            "alt": "Szenenbild aus „Project Hail Mary“",
+            "credit": "Everett Collection",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/national-board-of-review-2026-winners-list-1237237806/"
+          }
+        },
+        {
+          "title": "„Ramayana: Rise of a Legend“ knackt 200 Millionen Dollar und ist der vierterfolgreichste indische Film",
+          "lead": "Das indische Mythenepos von Nitesh Tiwari hat weltweit mehr als 200 Millionen Dollar eingespielt. In Nordamerika ist es bereits der erfolgreichste indische Film aller Zeiten.",
+          "body": [
+            "Laut Deadline steht der Film bei 200,77 Millionen Dollar weltweit. Davor liegen nur Tiwaris eigener Film „Dangal“ (2016, 300 bis 324 Millionen), „Baahubali 2: The Conclusion“ (2017, 275 bis 278 Millionen) und „Pushpa 2: The Rule“ (2024, 205 bis 210 Millionen). Produziert hat Namit Malhotra mit Prime Focus Studios, Sony vertreibt den Film in vielen Märkten.",
+            "In Nordamerika hat „Ramayana“ 31,56 Millionen Dollar eingespielt, mehr als jeder indische Film zuvor; der bisherige Rekordhalter „Dhurandhar: The Revenge“ kam auf 28,1 Millionen. 67 Prozent der Einnahmen, 134,32 Millionen Dollar, stammen aus Indien. In 26 Märkten stellte der Film Rekorde für indische Produktionen auf, darunter Großbritannien mit 6,7 Millionen Dollar, Thailand, Indonesien, Nepal, die Niederlande und Kambodscha. Stark liefen auch die Vereinigten Arabischen Emirate (5,5 Millionen) und Australien (4,9 Millionen).",
+            "Der Film erzählt die Geschichte des Prinzen Rama, des unsterblichen Königs Ravana und der Prophezeiung, die beide verbindet. Es spielen Ranbir Kapoor, Yash und Sai Pallavi. Er startete am Diwali-Wochenende vom 6. bis 8. November mit 55,7 Millionen Dollar auf Platz zwei der weltweiten Charts, hinter Tohos „Godzilla Minus Zero“, und verkaufte dabei mehr als elf Millionen Tickets.",
+            "Mit mehr als 130 Ländern, über 10.000 Leinwänden und 17 Synchronfassungen ist es der breiteste Start, den ein indischer Film je hatte. Produzent Malhotra besitzt auch das Oscar-prämierte Effektstudio DNEG, das an „Ramayana“ ebenso arbeitete wie an „The Odyssey“, „Dune“ und „Interstellar“."
+          ],
+          "highlight": "In Nordamerika hat „Ramayana“ 31,56 Millionen Dollar eingespielt, mehr als jeder indische Film zuvor",
+          "assessment": [
+            "„Ramayana“ ist die konsequenteste Antwort Indiens auf Hollywood-Blockbuster bisher: ein Stoff, den eine Milliarde Menschen kennt, mit westlicher Effekttechnik, die zufällig dem Produzenten selbst gehört. Dass der Film in Nordamerika Rekorde bricht, liegt an der Diaspora, aber auch daran, dass Sony ihn wie einen großen Studiofilm verliehen hat.",
+            "Bemerkenswert sind die 26 Rekordmärkte, darunter Länder wie die Niederlande oder Thailand, in denen indisches Kino bisher kaum eine Rolle spielte. Für Hollywood entsteht da ein Konkurrent, den man auf dem Weltmarkt nicht mehr ignorieren kann."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/ramayana-rise-of-a-legend-box-office-record-1237238736/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/MCDRAMA_SP007.jpg?w=1024",
+            "alt": "Szenenbild aus „Ramayana: Rise of a Legend“",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/ramayana-rise-of-a-legend-box-office-record-1237238736/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "23.000 Jahre alte Frau aus Frankreich trug sibirisches Erbe in sich, und auffällig viel Neandertaler-DNA",
+          "lead": "Eine neue Studie in Nature hat die Genome von sechs Menschen untersucht, die während der letzten Eiszeit im Südwesten Frankreichs lebten. Die älteste, eine Frau von vor 23.000 Jahren, liefert den frühesten Nachweis sibirischer Abstammung im eiszeitlichen Europa.",
+          "body": [
+            "Die Forschenden analysierten Genome von sechs Menschen, die vor 23.000 bis 13.000 Jahren im heutigen Frankreich lebten, in der Zeit um das letzte glaziale Maximum, als Eisschilde große Teile des Kontinents bedeckten und die Bevölkerung stark schrumpfte. Der Südwesten Frankreichs mit seinem milderen Klima galt als Rückzugsgebiet, hier liegen auch die berühmten Höhlenmalereien von Lascaux. Bisher nahm man an, dass die Menschen dort eine einheitliche Abstammung hatten, das sogenannte franko-iberische Refugium. Genome aus dieser Zeit und Gegend sind aber extrem selten.",
+            "Das älteste Genom stammt von einer Frau, die vor 23.000 Jahren im Felsunterstand Cuzoul de Vers in der Region Quercy begraben wurde. Wie erwartet trug sie franko-iberisches Erbe, aber gemischt mit Abstammung aus Südeuropa (dem sogenannten balkan-italischen Refugium) und aus Sibirien (Ancient North Eurasian). Die Forschenden nennen diese Mischung „unerwartet“ und „extrem früh“. Erstautorin Emily Breslin von der University of York hält es für am wahrscheinlichsten, dass sich sibirische und südeuropäische Vorfahren am Rand ihrer Gebiete trafen und sich später mit einer Gruppe in Frankreich mischten.",
+            "Auffällig ist der zeitliche Zusammenhang mit einer Erfindung: Der Zustrom aus dem Osten fällt etwa in die Zeit, in der in Westeuropa Knochennadeln mit Öhr auftauchen. Mit ihnen ließ sich eng anliegende, wärmere Kleidung nähen; möglicherweise brachten Menschen mit sibirischen Wurzeln die Technik mit. Das sibirische Erbe verschwand aber gegen Ende der Eiszeit wieder und tauchte erst vor etwa 8500 Jahren erneut in Europa auf.",
+            "Überrascht hat die Forschenden auch der Neandertaler-Anteil. Heutige Europäer tragen etwa 1 bis 2,5 Prozent Neandertaler-DNA, und man ging davon aus, dass dieser Anteil schon vor 15.000 Jahren überall ähnlich niedrig war. Die sechs Menschen aus Südwestfrankreich hatten mehr: 2,9 Prozent bei franko-iberischer Abstammung gegenüber 2,3 Prozent bei der balkan-italischen Gruppe. Mitautor Dan Bradley vom Trinity College Dublin erklärt das mit relativer Isolation, das Erbe sei weniger durch spätere Wanderungen verdünnt worden.",
+            "Als sich das Klima besserte, kamen Menschen in Bewegung: Vor etwa 19.000 und erneut vor 14.000 Jahren wanderten Gruppen mit balkan-italischer Abstammung zu und mischten sich mit der Bevölkerung vor Ort. Die franko-iberische Linie verschwand vor rund 4000 Jahren."
+          ],
+          "highlight": "Das älteste Genom stammt von einer Frau, die vor 23.000 Jahren im Felsunterstand Cuzoul de Vers in der Region Quercy begraben wurde.",
+          "assessment": [
+            "Die Studie räumt mit einem bequemen Bild auf: dass die Eiszeit-Europäer in ihren Rückzugsgebieten jahrtausendelang unter sich blieben. Schon vor 23.000 Jahren hatte eine Frau in Südfrankreich Vorfahren aus Sibirien und vom Balkan, und das in einer Zeit, in der Europa kaum bewohnbar war.",
+            "Am spannendsten finde ich die Verbindung zur Nähnadel. Sie ist bisher nur eine zeitliche Übereinstimmung, kein Beweis. Aber die Vorstellung, dass Menschen aus der Kälte Sibiriens eine Technik mitbrachten, die das Überleben im eisigen Europa leichter machte, ist genau die Art von Geschichte, die Genetik und Archäologie zusammen erzählen können."
+          ],
+          "sources": [
+            {
+              "name": "Live Science",
+              "url": "https://www.livescience.com/archaeology/human-evolution/23-000-year-old-skeleton-of-woman-found-in-france-reveals-genetic-ties-with-siberians-and-neanderthals"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/gMjvaa9SDesxzPqGJUbwQ3-1500-80.png",
+            "alt": "Zeichnung einer eiszeitlichen Frau mit Muschelhaube, Fellkragen und Zahnkette, nach Funden aus Saint-Germain-la-Rivière",
+            "credit": "Benoît Clarys / Musée National de Préhistoire",
+            "license": "Artikelbild Live Science",
+            "source": "https://www.livescience.com/archaeology/human-evolution/23-000-year-old-skeleton-of-woman-found-in-france-reveals-genetic-ties-with-siberians-and-neanderthals"
+          }
+        },
+        {
+          "title": "Pünktlich zu Chanukka: Münze des „bösen“ Königs Antiochos IV. mit Kriegselefant in Israel gefunden",
+          "lead": "Archäologen haben bei Ness Ziona eine 2200 Jahre alte Bronzemünze mit einem Kriegselefanten entdeckt. Sie trägt den Namen des Seleukidenkönigs, dessen Verbote den Makkabäeraufstand auslösten, an den Chanukka erinnert.",
+          "body": [
+            "Die Münze kam bei einer Rettungsgrabung vor Straßenbauarbeiten nahe Ness Ziona zutage, etwa 50 Kilometer nordwestlich von Jerusalem. Sie lag zwischen den Steinen eines antiken Bauernhofs aus hellenistischer Zeit, der um einen Innenhof gebaut war. Die israelische Antikenbehörde IAA gab den Fund passend zum diesjährigen Chanukkafest bekannt, das vom 4. bis 12. Dezember dauert.",
+            "Auf einer Seite zeigt die Münze einen Kriegselefanten und einen Schiffsbug, beides Symbole militärischer Macht, dazu den Namen des Königs in griechischer Schrift. Die andere Seite zeigt Laodike, Königin und Schwester des Herrschers. Kriegselefanten waren die „Panzer“ hellenistischer Heere. Münzen waren damals auch Propaganda. Laut dem IAA-Münzexperten Yanniv David Levy wurden Münzen dieses Typs zu Beginn der Herrschaft von Antiochos IV. in Antiochia und Akko-Ptolemais geprägt; der König habe vermutlich ein Motiv seines ermordeten Bruders und Vorgängers Seleukos IV. übernommen.",
+            "Ihre Bedeutung bekommt die Münze durch das, was wenige Jahre später geschah. 167 v. Chr. verbot Antiochos IV., in der jüdischen Tradition „der Böse“ genannt, zentrale jüdische Bräuche wie Beschneidung und Sabbat und entweihte den Zweiten Tempel in Jerusalem mit einem Zeusaltar und Schweineopfern. Das löste den Makkabäeraufstand aus, der etwa drei Jahre später mit der Rückeroberung des Tempels endete. Später entstand die Überlieferung vom Öl, das acht Tage statt einem brannte, daran erinnert Chanukka.",
+            "Auch der Kriegselefant hat einen Platz in dieser Geschichte. Das erste Makkabäerbuch berichtet, wie Eleasar, ein Bruder des Aufstandsführers Judas Makkabäus, unter einen angreifenden seleukidischen Elefanten kroch, ihm in den Bauch stach und vom zusammenbrechenden Tier erdrückt wurde. Die Bewohner des Bauernhofs handelten vermutlich mit Orten zwischen Lod und dem Hafen Yavne-Yam. Münze und weitere Funde sollen in einem neuen Museum in der Nähe gezeigt werden."
+          ],
+          "highlight": "Ihre Bedeutung bekommt die Münze durch das, was wenige Jahre später geschah.",
+          "assessment": [
+            "Archäologisch ist eine einzelne Bronzemünze kein Sensationsfund, davon gibt es viele. Der Wert liegt in der Geschichte, die man an ihr erzählen kann, und die IAA hat sie bewusst zu Chanukka präsentiert. Das ist geschickte Öffentlichkeitsarbeit, aber keine unredliche.",
+            "Schön ist die Verbindung zur Geschichte Eleasars: Genau solche Elefanten, wie sie hier als Machtsymbol auf dem Kleingeld prangen, standen wenige Jahre später den Aufständischen gegenüber. Propaganda in der Hosentasche, die sich am Ende gegen ihren Urheber wandte."
+          ],
+          "sources": [
+            {
+              "name": "Live Science",
+              "url": "https://www.livescience.com/archaeology/middle-east/2-200-year-old-coin-of-evil-kings-war-elephant-discovered-in-israel-and-it-has-a-connection-to-the-first-hanukkah"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/qzEshENcmr9KXe8Gj39gN-2400-80.jpg",
+            "alt": "Bronzemünze von Antiochos IV. mit Kriegselefant",
+            "credit": "Israel Antiquities Authority",
+            "license": "Artikelbild Live Science",
+            "source": "https://www.livescience.com/archaeology/middle-east/2-200-year-old-coin-of-evil-kings-war-elephant-discovered-in-israel-and-it-has-a-connection-to-the-first-hanukkah"
+          }
+        },
+        {
+          "title": "Birkenrinden-Handschriften in mongolischem Tempel: Ein Text zitiert Dschingis Khan",
+          "lead": "In den Ruinen des Tempels Olon Sum in der Mongolei haben Forscher 21 Handschriften auf Birkenrinde gefunden. Eine beginnt mit dem Namen Dschingis Khan und enthält einen Spruch, den man bisher nur aus viel späteren Chroniken kannte.",
+          "body": [
+            "Ein mongolisch-japanisches Team der Otani-Universität in Kyoto und der Mongolischen Akademie der Wissenschaften grub im Sommer im Tempelkomplex Olon Sum in der Provinz Övörkhangai. Projektleiter ist Professor Shinichiro Miyake, die Texte las Professor emeritus Takashi Matsukawa. Kein historisches Dokument erwähnt diesen Tempel.",
+            "Der Fund fällt in eine Lücke der Überlieferung. Unter dem Mongolenreich im 13. und 14. Jahrhundert verbreitete sich der Buddhismus weit, nach dem Zerfall des Reiches verlor er an Bedeutung. Der tibetische Buddhismus setzte sich erst ab dem späten 16. Jahrhundert dauerhaft durch. Aus der Zeit dazwischen, dem 15. bis frühen 17. Jahrhundert, gibt es kaum schriftliche Quellen. Große Klöster wie Erdene Zuu sind gut erforscht, kleine regionale Tempel kaum. Olon Sum entstand vermutlich im späten 16. oder frühen 17. Jahrhundert, mitten in dieser Lücke; die Anlage umfasst 22 Gebäudefundamente und fünf Ziegelöfen.",
+            "Alle 21 Fragmente lagen in der Osthalle, in mongolischer Schrift, neben farbigen Wandmalereien und Buddhafiguren aus Ton. Texte und sakrale Kunst zusammen in einem Gebäude sind für diese Zeit selten. Weil das Team die Handschriften direkt am Boden dokumentierte, ist ihre Herkunft gesichert, sie stammen nicht aus einem Archiv.",
+            "Das am besten erhaltene Stück beginnt mit dem Namen Dschingis Khan. Der Text betont den Wert von Klugheit und Strategie: Ohne sie fängt ein Jäger nicht einmal Wild in seiner Nähe, mit ihnen erbeutet er ein junges Argali, ein Wildschaf, von den Berghängen. Der Wortlaut ähnelt stark einem Spruch in der Chronik Altan Tobchi aus dem 17. Jahrhundert und in späteren Handschriften der Universität Vilnius. Bisher kannte man diese Lehre nur aus Abschriften, die lange nach Dschingis Khans Zeit entstanden. Einige Abweichungen deuten auf einen eigenen Überlieferungsstrang hin.",
+            "Warum ein buddhistischer Tempel seine Worte aufbewahrte, ist offen. Das Team will die westliche Hälfte der Osthalle ausgraben und auch die Funde des russischen Forschers Pjotr Koslow auswerten, der 1925 die Haupthalle grub. Dessen Birkenrinden-Dokumente liegen weitgehend ungeordnet in russischen Sammlungen wie der Eremitage."
+          ],
+          "highlight": "Bisher kannte man diese Lehre nur aus Abschriften, die lange nach Dschingis Khans Zeit entstanden.",
+          "assessment": [
+            "Das ist ein Fund, der mehr verspricht, als er auf den ersten Blick hergibt. Ein einzelner Spruch klingt bescheiden, aber er zeigt, dass Dschingis-Khan-Überlieferungen schon vor den großen Chroniken des 17. Jahrhunderts im Umlauf waren, und zwar in einer abweichenden Fassung. Für eine Epoche, aus der fast nichts Schriftliches erhalten ist, ist das viel.",
+            "Interessant finde ich die Frage, warum ausgerechnet ein buddhistischer Tempel den Kriegsherrn zitiert. Vermutlich spiegelt sich darin, wie mongolische Herrscher Buddhismus und Reichsgedächtnis miteinander verbanden. Die Antwort könnte in Koslows unsortierten Kisten in Sankt Petersburg liegen."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology Magazine (archaeologymag.com)",
+              "url": "https://archaeologymag.com/2026/12/birch-bark-manuscripts-mongolian-genghis-khans-teachings/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/birch-bark-manuscripts-genghis-1.jpg",
+            "alt": "Ausgegrabene Handschrift auf Birkenrinde in mongolischer Schrift",
+            "credit": "Otani University",
+            "license": "Artikelbild archaeologymag.com",
+            "source": "https://archaeologymag.com/2026/12/birch-bark-manuscripts-mongolian-genghis-khans-teachings/"
+          }
+        },
+        {
+          "title": "Lachs auf dem Stein, Schwein auf dem Teller: Was die Pikten wirklich aßen",
+          "lead": "Die Pikten im Nordosten Schottlands meißelten immer wieder Lachse und Wasserwesen in ihre Symbolsteine. Eine Isotopenstudie zeigt nun: Gegessen haben sie kaum Fisch, sondern vor allem Schweinefleisch.",
+          "body": [
+            "Forschende der University of Aberdeen haben den bisher größten Datensatz an Knochenkollagen von Menschen und Tieren aus dem ersten Jahrtausend in der Region untersucht. Die Ergebnisse erschienen in der Fachzeitschrift Antiquity. Gemessen wurden Kohlenstoff-, Stickstoff- und Schwefelisotope, die verraten, wovon sich Menschen über Jahre ernährt haben.",
+            "Aus der piktischen Zeit, etwa 300 bis 900 n. Chr., sind rund 200 Symbolsteine erhalten. Lachse, Wassertiere und Fabelwesen aus dem Wasser machen mehr als die Hälfte der Tiermotive auf den sogenannten Class-I-Steinen aus, von den naturgetreuen Figuren in Rhynie bis zu den stilisierten Fischen in Dunnicaer und den Wemyss-Höhlen.",
+            "Die meisten untersuchten Menschen aßen fast nur Nahrung vom Land. Ihre hohen Stickstoffwerte deuten auf Schweinefleisch oder Wildschwein hin, dazu Geflügel. Fleisch von Weidetieren und Milchprodukte gehörten dazu, dominierten aber nicht. Dass Schwein das häufigste Fleisch war, überraschte das Team, denn an manchen Fundorten liegen große Mengen Rinderknochen, und die Stierbilder von Burghead sind berühmt. Fisch landete nur gelegentlich auf dem Tisch, etwa an Küstenorten wie der Elitefestung Burghead.",
+            "Studienleiterin Kate Britton sagt, Fisch sei nicht tabu gewesen, aber man habe wenig davon gegessen, was angesichts der Nähe vieler Orte zu Flüssen und Küsten überrasche. Auf einem Class-I-Stein habe sie noch nie ein Schaf gesehen, obwohl geschlachtete Schafknochen an den Fundorten häufig sind. Die Ernährung war von Person zu Person fast gleich, obwohl die Tierhaltung vielfältig war, was die Autoren als Zeichen einer vernetzten Elite mit gemeinsamen Essgewohnheiten deuten."
+          ],
+          "highlight": "Dass Schwein das häufigste Fleisch war, überraschte das Team",
+          "assessment": [
+            "Die Studie ist ein schönes Beispiel dafür, wie gefährlich es ist, Kunst als Speisekarte zu lesen. Was Menschen abbilden, ist das, was ihnen etwas bedeutet, nicht unbedingt das, was sie jeden Tag essen. Der Lachs war für die Pikten offenbar ein Symbol, das Schwein war Alltag.",
+            "Mit Vorsicht würde ich den Schluss auf eine Elite lesen: Wer in Isotopenstudien landet, ist oft jemand, der ordentlich begraben wurde, und das waren nicht alle. Die Frage, was einfache Pikten aßen, bleibt damit vermutlich offen."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology Magazine (archaeologymag.com)",
+              "url": "https://archaeologymag.com/2026/12/picts-carved-salmon-on-stone-but-ate-pork/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/picts-carved-salmon-1.jpg",
+            "alt": "Piktische Steinritzungen von Fischen aus Schottland",
+            "credit": "WordRidden via Flickr, CC BY 2.0",
+            "license": "Artikelbild archaeologymag.com",
+            "source": "https://archaeologymag.com/2026/12/picts-carved-salmon-on-stone-but-ate-pork/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Kampfansage an WrestleMania-Wochenende: AEW geht am 10. April ins SoFi Stadium",
+          "lead": "Weil WWE WrestleMania 43 im April in Saudi-Arabien austrägt, besetzt AEW das freie Wochenende in den USA: Revolution findet am 10. April im SoFi Stadium in Los Angeles statt, wo WWE 2023 WrestleMania 39 veranstaltete.",
+          "body": [
+            "AEW bestätigte am Mittwoch, was zuerst The Takedown von Sports Illustrated berichtet hatte: Revolution kommt am Samstag, 10. April, live aus dem SoFi Stadium in Los Angeles, der Heimat der Rams und Chargers. Der Vorverkauf beginnt am 21. Dezember. Da WrestleMania 43 nach bisherigen Berichten am 10. und 11. April stattfinden soll, läge Revolution parallel zur ersten Nacht, sofern WWE das Datum nicht ändert. WWE hat seinerseits für April bereits Shows in New York angesetzt, was als Antwort auf eine mögliche AEW-Großveranstaltung galt.",
+            "Das Stadion fasst bei Footballspielen über 70.000 Zuschauer und bei anderen Veranstaltungen mehr als 100.000. WWE zog dort 2023 an beiden WrestleMania-Abenden jeweils über 67.000 Fans. AEW hat in den USA laut Wrestling Inc noch nie mehr als 25.000 Zuschauer gezogen (All In 2025 im Globe Life Field in Arlington). Im Londoner Wembley-Stadion kam die Liga zweimal auf etwa 49.000 bis 50.000.",
+            "AEW-Chef Tony Khan sagte The Takedown, die Show finde „fast auf den Tag genau neun Jahre“ nach seinem ersten Gespräch über die Gründung von AEW statt. Er nannte das Vorhaben angesichts der Größe des Stadions ein Risiko, verwies aber darauf, dass seine ganze Laufbahn als Promoter ein Risiko gewesen sei. „Alle Wrestling-Ligen sind willkommen“, an diesem Wochenende Shows zu veranstalten, mit einigen wolle er zusammenarbeiten.",
+            "Der PWTorch-Kolumnist Sean Radican sieht AEW in einer günstigen Lage: Viele Fans, die jedes Jahr zu WrestleMania reisen, würden nicht nach Saudi-Arabien fliegen, und WWEs Image habe zuletzt gelitten, durch eine Großveranstaltung in Saudi-Arabien während einer Sicherheitswarnung des US-Außenministeriums und den Umgang mit dem Tod von Bronson Reed. Er rechnet mit mindestens 40.000 Zuschauern und glaubt nicht, dass beide Shows sich am Ende tatsächlich zeitlich überschneiden."
+          ],
+          "highlight": "Da WrestleMania 43 nach bisherigen Berichten am 10. und 11. April stattfinden soll, läge Revolution parallel zur ersten Nacht, sofern WWE das Datum nicht ändert.",
+          "assessment": [
+            "Das ist der direkteste Angriff, den AEW je auf WWE gewagt hat, und WWE hat ihn selbst möglich gemacht. Wer WrestleMania für viel Geld nach Saudi-Arabien verkauft, überlässt das Wochenende, an dem traditionell die ganze Szene in eine US-Stadt reist, der Konkurrenz. Khan wäre schlecht beraten gewesen, diese Lücke nicht zu nutzen.",
+            "Das Risiko ist trotzdem gewaltig. Ein halbleeres Stadion mit 100.000 Plätzen wäre ein Bild, das AEW jahrelang verfolgen würde. 40.000 bis 50.000 halte ich für realistisch, und das wäre ein Erfolg. Spannend wird, wie WWE reagiert: mit einer Gegenveranstaltung in den USA oder mit dem Schulterzucken eines Konzerns, der weiß, dass die Saudi-Millionen bereits auf dem Konto liegen."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2334021/aew-revolution-2027-sofi-stadium-wwe-wrestlemania-weekend/"
+            },
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/02/radicans-take-wwe-moving-wrestlemania-to-saudi-arabia-opened-tony-khans-aew-to-seize-a-popular-annual-weekend-for-pro-wrestling-fans-in-the-us/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/aew-announces-revolution-2027-as-stadium-show-on-presumed-wwe-wrestlemania-weekend/l-intro-1796240429.jpg",
+            "alt": "AEW-Chef Tony Khan mit Headset bei einem Interview vor einer SiriusXM-Wand",
+            "credit": "Wrestling Inc",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2334021/aew-revolution-2027-sofi-stadium-wwe-wrestlemania-weekend/"
+          }
+        },
+        {
+          "title": "John Cena Classic: Cena bittet WWE um „Sonderpreise“, die Tickets bleiben teuer",
+          "lead": "Das John Cena Classic bei Raw am 14. Dezember in Orlando verkauft sich laut Dave Meltzer schleppend. Cena hat WWE öffentlich um besondere Ticketpreise gebeten, das Ergebnis ist überschaubar.",
+          "body": [
+            "Beim John Cena Classic treten am 14. Dezember bei Raw in Orlando unter anderem Cody Rhodes gegen Zilla Fatu und Liv Morgan gegen NXT-Meisterin Kelani Jordan an. Laut Dave Meltzer vom Wrestling Observer sind die Ticketverkäufe trotz langer Werbung enttäuschend.",
+            "Cena schrieb daraufhin in den sozialen Medien, er habe WWE „freundlich gebeten“, „SPEZIELLE TICKETPREISE“ anzubieten, samt Link zum Kauf. Cageside Seats hat nachgesehen: Die günstigsten Karten kosten inklusive Gebühren 64 Dollar, was nicht besonders speziell wirkt. Für bestimmte Viererpakete gibt es 25 Prozent Rabatt. Die teuersten Plätze kosten bis zu 1121 Dollar.",
+            "Für das Wochenende nach Weihnachten hat WWE unterdessen ein weiteres Zugpferd angekündigt: Bei der Holiday Live Tour im Madison Square Garden in New York treffen am 26. Dezember The Usos, Jacob Fatu und Solo Sikoa von der Bloodline in einem Achtmann-Tag-Team-Match auf 946 mit Cruz Montana, Carmelo Hayes und OTM, begleitet von Royce Keys und Jaida Parker. Roman Reigns steht nicht auf dem Plakat. Angekündigt sind außerdem Oba Femi, Seth Rollins, Dominik Mysterio, Sol Ruca, Liv Morgan und Logan Paul."
+          ],
+          "highlight": "Die günstigsten Karten kosten inklusive Gebühren 64 Dollar, was nicht besonders speziell wirkt.",
+          "assessment": [
+            "Ein Turnier mit Cenas Namen, das sich nicht verkauft, ist peinlich für WWE und zeigt, dass ein Konzept ohne klare Geschichte nicht automatisch zieht, auch nicht mit dem größten Namen der Firma. Cenas Social-Media-Aufruf ist ehrlich gesagt Schadensbegrenzung mit einem Augenzwinkern.",
+            "Die MSG-Karte ist das Gegenmodell: kein Konzept, sondern eine laufende Fehde zwischen Bloodline und 946, die die Leute sehen wollen. Dass Reigns fehlt, dürfte allerdings einige Fans enttäuschen."
+          ],
+          "sources": [
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/489760/john-cena-classic-kindly-asks-wwe-special-ticket-pricing-still-expensive-discounts-sales"
+            },
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2333202/bloodline-946-madison-square-garden-wwe-holiday-live-tour/"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/cenaowens67.jpg?quality=90&strip=all&crop=0,0,100,93.077370564282",
+            "alt": "John Cena im orangefarbenen Shirt und Kevin Owens mit Mikrofon im Ring",
+            "credit": "Cageside Seats",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/489760/john-cena-classic-kindly-asks-wwe-special-ticket-pricing-still-expensive-discounts-sales"
+          }
+        },
+        {
+          "title": "IYO SKY nach blutigem Titelmatch: „Mir geht es gut, und ich bin immer noch eure Meisterin“",
+          "lead": "Die Women's-Intercontinental-Meisterin IYO SKY hat ihren Titel bei Raw gegen Sol Ruca verteidigt, blutete dabei aber stark aus der Nase. Danach beruhigte sie ihre Fans und bekam gleich die nächste Herausforderin.",
+          "body": [
+            "SKY verteidigte den Titel am Montag bei Raw gegen Sol Ruca, ihre erste Titelverteidigung, seit sie den Gürtel am 16. November von Raquel Rodriguez gewonnen hatte. Im intensiven Match erlitt sie eine stark blutende Nase, das Blut lief ihr bis in den Mund.",
+            "Nach der Show meldete sie sich auf X: „Sorry, falls ich euch mit dem ganzen Blut erschreckt habe, aber mir geht es total gut! Und ich bin IMMER NOCH eure Meisterin!!“",
+            "Viel Zeit zum Durchatmen blieb ihr im Ring nicht. Direkt nach dem Match griff Lyra Valkyria an, die erste Women's-Intercontinental-Meisterin überhaupt, und nahm SKY in den Bulldog Choke. Ausgerechnet Ruca kam ihrer Gegnerin zu Hilfe und vertrieb Valkyria. Damit dürfte Valkyria die nächste Herausforderin werden."
+          ],
+          "highlight": "Direkt nach dem Match griff Lyra Valkyria an, die erste Women's-Intercontinental-Meisterin überhaupt, und nahm SKY in den Bulldog Choke.",
+          "assessment": [
+            "Eine blutige Nase ist im Wrestling eher Alltag als Drama, aber die Bilder sahen schlimm aus, und es ist gut, dass SKY schnell Entwarnung gab. Nach den Verletzungen der letzten Wochen, etwa bei Alexa Bliss in WarGames, sind Fans zu Recht nervös.",
+            "Sportlich ist die Lage spannend: Ruca hilft der Frau, die sie gerade geschlagen hat, Valkyria will ihren alten Titel zurück. Daraus lässt sich eine Dreierfehde bauen, die den Midcard-Titel der Frauen endlich so wichtig macht, wie er bei seiner Einführung gedacht war."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2333213/iyo-sky-health-update-busted-open-wwe-raw-match-intercontinental-title/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/iyo-sky-provides-health-update-after-getting-busted-open-during-wwe-raw-match/l-intro-1796196862.jpg",
+            "alt": "IYO SKY nimmt ihre Gegnerin im Ring in einen Würgegriff",
+            "credit": "Wrestling Inc",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2333213/iyo-sky-health-update-busted-open-wwe-raw-match-intercontinental-title/"
+          }
+        }
+      ]
+    }
+  ]
+}
