@@ -8,7 +8,7 @@ Regeln: Nur diese Datei ändern, maximal 40 Zeilen, Veraltetes streichen. Dateie
 - Anhang mit Projekten (GameHub, Drop, Second Brain als Abbild, Kestrel öffentlich) und Regal.
 - Regal "Spiele ich gerade" liest live aus GameHub (read-only D1-Binding), Fallback data/spiele.json.
 - Deploy: GitHub Action ruft Cloudflare-Deploy-Hook bei jedem Push auf main. Passwort liegt als Pages-Secret SITE_PASSWORD (.wrenfell-passwort.txt auf Kevins Freigabe gelöscht).
-- Heft 56 (2026-12-03) erschienen; Kapitel 5 „WWE“ seit Heft 52 (Petrol, `wwe`; Routine-Prompt in .claude/news-routine-prompt.md).
+- Heft 57 (2026-12-04) erschienen; Kapitel 5 „WWE“ seit Heft 52 (Petrol, `wwe`; Routine-Prompt in .claude/news-routine-prompt.md).
 
 ## Offen
 - Archivansicht mit Zähler `wwe` im Browser ungeprüft.
@@ -26,7 +26,7 @@ Regeln: Nur diese Datei ändern, maximal 40 Zeilen, Veraltetes streichen. Dateie
 - Bildquellen gut: archaeologymag.com liefert gute Querformat-Bilder. Fallback: anderen Artikel derselben Meldung nehmen oder Openverse-API (mit &aspect_ratio=wide, Commons-Thumb per /thumb/…/1280px-Datei; Flickr). Wikimedia-API antwortet oft mit Rate-Limit-Text statt JSON.
 - Bildcredits: Deadline/THR als „Courtesy Everett Collection“ bzw. „… via Getty Images“ im HTML, TechCrunch in figcaption. PIL in der Umgebung defekt, Bildmaße per `file`.
 - Trailer-Links: YouTube-Embeds in Artikeln sind oft Fremdkanäle (JoBlo); Kanal per youtube.com/oembed prüfen, offiziellen Kanal über YouTube-Suche finden.
-- Heft 56: Teter widerspricht Huang (Senat Do öffentlich), Sanders KI-Notstand, Discovery Loop 1,2 Mrd., Gemini 4 Live, OpenAI–SpaceX-Cursor-Deal, Arkane-Käufer, Steam-Minus-November/GTA-Handel, Houser-Absurdaverse, State of Decay 3 (2.3.27), Twitch-Chef Clancy geht, Dune-3-Reaktionen (Kritiken 9.12.), Chi McBride †, NBR Hail Mary, Ramayana 200 Mio., 23.000-J.-Frau Frankreich, Antiochos-Münze, Olon-Sum-Birkenrinde, Pikten-Schwein, AEW Revolution SoFi 10.4., Cena-Classic-Tickets/MSG 26.12., IYO SKY; nur mit Neuem wieder. Verge/Ars/heise-Gemini-og = Stock/Logo (heise-Shutterstock genommen); DGA-og bei Deadline = Logo.
+- Heft 57: Huang im Senat/Warren-Meineid/Trump will Aufklärung, NSA-Pause OpenAI/Anthropic (NCSC „stichhaltig“), Cognition 78 Mrd./Baseten, Amazon KI-Spielzeug, Bayern KI-Ermessen, Halo→Methodical, Iron Man (Direct 20.1.), Divinity Most Wanted, GTA-6-PC per DMCA bestätigt, Twitch-Chef Gillett, YouTube-Oscars 415 Mio., AFI Top 10, Doomsday CCXP, Kennedy (25.3.), Jumanji 45 Mio., US-Filmförderung (Anhörung 10.12.), Guatemala-Königsgräber, Cartagena-Schädel, Kolosseum-Domitian, Wallabys 42.000 J., Wrestlepalooza Perth 12.12./Reigns bis 4.1., Mysterio 12.6. Azteca, WWE vs. AEW SoFi, Reed-Würdigung Perth. Deadline-og Oscars-Youtube und Mistborn = Logos; PC-Gamer-Text erst ab id="article-body".
 - GI-og bei GTA-6-Analysen oft Logo (gta-6-logo-outline); ein anderer GI-Artikel zum selben Thema hatte Spielszene. heise-iX-Aufmacher (z. B. aufmacher_github_actions_…) sind wiederverwendete Symbolbilder. Ars-og aus alten Uploads (z. B. 2025/08/intel-card) = Standardbild.
 - WWE: Ergebnisse am besten aus PWTorch-Keller-Report (per curl lesbar), dazu Fightful/Wrestling Inc/Cageside; wwe.com-RSS liefert HTML, CBS-Artikeltext per curl nicht lesbar. Wrestling-Inc-og zeigt teils andere Person (Triple H bei Reed-Meldung), vorher ansehen. Smithsonian per curl/WebFetch 403, Guardian-RSS 403. Bronson Reed (†, Heft 52) nur mit Neuem wieder.
 - Texte: Highlight nie mit öffnendem „ beginnen lassen, wenn im Body davor ein Satzteil steht.
