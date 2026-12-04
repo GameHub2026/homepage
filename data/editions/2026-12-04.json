@@ -1,0 +1,762 @@
+{
+  "nr": 57,
+  "date": "2026-12-04",
+  "intro": "Jensen Huang hat im Senat einen schweren Tag erlebt, und die NSA soll OpenAI und Anthropic gebremst haben. Dazu ein neues Studio für Halo, der erste echte Blick auf Iron Man und Larians Divinity, im Kino der Oscar-Deal mit YouTube in Zahlen und die AFI-Bestenliste. Geschichte führt zu Königsgräbern in Guatemala und 390 Schädeln in Cartagena, bei WWE geht es um Wrestlepalooza, Rey Mysterios Abschied und den Schatten von AEW.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Neu im Fall Nvidia: Huang räumt im Senat Chip-Schmuggel ein, Warren spricht von Meineid, Trump will Aufklärung",
+          "lead": "Drei Stunden öffentliche Anhörung vor dem Bankenausschuss des US-Senats haben Jensen Huang schwer beschädigt. Senatoren beider Parteien werfen ihm vor, jahrelang die Unwahrheit über Nvidia-Chips in China gesagt zu haben.",
+          "body": [
+            "Nach dem fast zwölfstündigen Verhör hinter verschlossenen Türen vor zwei Ausschüssen des Repräsentantenhauses am Dienstag und der Befragung von Chefjustiziar Tim Teter am Mittwoch musste Nvidia-Chef Jensen Huang am Donnerstag öffentlich vor dem Senatsausschuss für Banken, Wohnungsbau und Stadtentwicklung aussagen. Im Zentrum standen die Fragen, ob Nvidia-Chips über Schmuggel, Zwischenhändler in Drittstaaten oder Fernzugriffe nach China gelangt sind, was Nvidia davon wusste und wie eng Huangs Verbindung zu Präsident Donald Trump ist.",
+            "Huang gab die Affäre mit Alice Huang zu, einer früheren Managerin des Cloud-Anbieters Megaspeed aus Singapur, die US-Dienste für eine chinesische Spionin halten. Laut heise, das sich auf ABC News beruft, lernte er sie Ende 2023 bei einem Abendessen mit Cloud-Kunden kennen; die Beziehung habe von Ende 2024 bis Anfang 2026 gedauert. Dass sie Spionin sei, glaube er nicht. Erstmals räumte er öffentlich ein, dass Computer mit Nvidia-Chips nach China geschmuggelt werden: „Leider muss ich davon ausgehen“, sagte er sinngemäß. Nvidia habe Megaspeed im Juni 2025 auf eine Sperrliste gesetzt, nachdem das Unternehmen Nvidia-Leuten den Blick in bestimmte Kisten verwehrt habe. Ob und wann man das Handelsministerium informiert habe, konnte er nicht sagen.",
+            "Die Senatoren ließen ihm kaum etwas durchgehen. Der Republikaner Pete Ricketts hielt ihm vor, er habe Schmuggel jahrelang bestritten, während Megaspeed bereits im Mai 2025 im Visier der Ermittler war, und könne sich nicht einmal an seine Sicherheitsfreigabe erinnern. „Sie haben hier keine Glaubwürdigkeit. Ich glaube Ihnen kein einziges Wort“, sagte Ricketts. Der Demokrat Ruben Gallego warf ihm laut heise vor: „Sie haben Ihr Land verraten.“ Auf die einfache Frage der Republikanerin Katie Britt, ob Nvidia Chips nach China verkaufen dürfen sollte, antwortete Huang nur, das sei Sache der US-Regierung.",
+            "Nach der Anhörung sagte Elizabeth Warren, die ranghöchste Demokratin im Ausschuss, dem Sender MS NOW: „Jensen Huang hat den Kongress nachweislich belogen. Das ist ein Verbrechen.“ Sie will mit Kollegen über eine Überweisung an das Justizministerium sprechen. Ob der Ausschuss mitzieht, ist offen; ab Januar, wenn die Demokraten die Mehrheit übernehmen, dürfte Warren den Vorsitz führen. Justizminister Todd Blanche hatte am Mittwoch erklärt, Nvidia sei nicht Ziel einer Strafermittlung.",
+            "Bemerkenswert ist die Wende im Weißen Haus. Trump, der sich für Huangs Rückkehr an die Nvidia-Spitze eingesetzt hatte, unterstützt nun eine Untersuchung durch den Kongress. Auf Truth Social schrieb er, die Ermittlungen sollten „stark, hart und knapp“ sein; finde man nichts Wichtiges, müsse der „Babe Ruth“ der Chipbranche weiterarbeiten dürfen. Der New York Times sagte er: „Ich möchte, dass die ganze Wahrheit ans Licht kommt.“ Am 9. Dezember soll Huang in geheimer Sitzung zu Nvidias Sicherheitsprotokollen aussagen, am 17. Dezember Handelsminister Howard Lutnick vor dem Senatsausschuss zur Exportkontrolle."
+          ],
+          "highlight": "Erstmals räumte er öffentlich ein, dass Computer mit Nvidia-Chips nach China geschmuggelt werden",
+          "assessment": [
+            "Huang hat sich mit seiner Strategie des Nichterinnerns keinen Gefallen getan. Wer jahrelang als bester Kenner des chinesischen Chipmarkts auftritt und dann bei jeder heiklen Frage passt, wirkt nicht vorsichtig, sondern ausweichend. Dass ausgerechnet Republikaner wie Ricketts am härtesten zuschlugen, zeigt, wie weit der Rückhalt gebröckelt ist.",
+            "Trumps Satz über die „ganze Wahrheit“ ist kein Fallenlassen, eher eine Absicherung: Er lässt dem Kongress den Vortritt und hält sich die Rolle des Retters offen. Gefährlich wird es für Huang im Januar, wenn Warren den Ausschuss führt und die Exportanträge öffentlich machen kann. Dann geht es nicht mehr um Glaubwürdigkeit, sondern um Dokumente."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/"
+            },
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Nvidias-Jensen-Huang-raeumt-bei-Anhoerung-moeglichen-Chip-Schmuggel-nach-China-ein-11548744.html"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+            "alt": "Jensen Huang sitzt bei der Anhörung im US-Senat am Zeugentisch",
+            "credit": "Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+          }
+        },
+        {
+          "title": "NSA bat OpenAI und Anthropic um Pause bei Krypto-Forschung, britische Behörde spricht von „stichhaltiger“ Entdeckung",
+          "lead": "Laut New York Times und Financial Times hat die NSA die beiden KI-Labore gebeten, Forschung zu Angriffen auf Verschlüsselung nur noch in abgeschotteten Teams zu betreiben. Gleichzeitig drängt die NSA auf den sofortigen Wechsel zu quantensicherer Kryptografie.",
+          "body": [
+            "Die Unruhe um KI und Verschlüsselung geht weiter. Nach Berichten der New York Times und der Financial Times hat der US-Geheimdienst NSA OpenAI und Anthropic gebeten, ihre Forschung zu KI-gestützten Angriffen auf Kryptografie zu unterbrechen. Künftig sollen nur noch strikt abgegrenzte Teams daran arbeiten, die sich eng mit dem Nachrichtendienst abstimmen. Weder die NSA noch die Unternehmen haben den Bericht bestätigt oder dementiert, wie heise schreibt.",
+            "Neu ist eine Stimme aus Großbritannien. Der FT zufolge sagte Ollie Whitehouse, technischer Leiter des britischen National Cyber Security Centre: „Der Grund für die Besorgnis und den Wunsch nach Fokussierung liegt in einer Entdeckung, und diese Entdeckung ist neu, und diese Entdeckung ist stichhaltig.“ Laut FT geht es um eine andere Entdeckung als die rein theoretische, die Anthropic Anfang der Woche öffentlich gemacht hatte. Wie zuvor die NSA betonte auch Whitehouse, es bestehe „keine unmittelbare Gefahr“.",
+            "Am Mittwoch hatte die NSA Behörden angewiesen, den Wechsel zu Post-Quanten-Kryptografie „sofort zu beschleunigen“. Die Begründung blieb vage: KI-Unternehmen hätten der Regierung „jüngste Entdeckungen“ gemeldet, die die Sicherheit einiger heute genutzter Verfahren beträfen. Ars Technica weist darauf hin, dass sich an den Fristen nichts ändert: Schon im Juni hatte das Weiße Haus verlangt, dass besonders wichtige Systeme bis Ende 2030 auf quantensichere Schlüsselaustauschverfahren und bis Ende 2031 auf quantensichere Signaturen umsteigen. Neu sei der ungewohnt dringliche Ton.",
+            "Für zusätzliche Nervosität sorgte Cloudflare-Chef Matthew Prince. Auf Nachfrage schrieb er laut heise, man solle davon ausgehen, „dass alles, was RSA oder elliptische Kurvenkryptografie verwendet, betroffen ist“. Weil das auch für Bitcoin gilt, gab der Kurs nach. Gleichzeitig hatten sich erst am Montag düstere Gerüchte über einen Bruch von RSA als stark übertrieben erwiesen.",
+            "Unstrittig ist nur, dass der Umstieg ohnehin ansteht. Quantensichere Verfahren gibt es längst, auch das deutsche BSI rät, zügig und konsequent zu wechseln."
+          ],
+          "highlight": "Der Grund für die Besorgnis und den Wunsch nach Fokussierung liegt in einer Entdeckung, und diese Entdeckung ist neu, und diese Entdeckung ist stichhaltig.",
+          "assessment": [
+            "Die Lage ist unbefriedigend: Behörden warnen dringlich, nennen aber keine Fakten, und in die Lücke stoßen Spekulationen. Dass jetzt auch das britische NCSC von einer „stichhaltigen“ Entdeckung spricht, macht die Sache ernster als das Gerücht vom Montag. Es spricht einiges dafür, dass KI-Modelle bei der Kryptoanalyse etwas gefunden haben, das man nicht öffentlich ausbreiten will.",
+            "Für Normalnutzer ändert sich vorerst nichts. Für Unternehmen und Verwaltungen ist die Botschaft dagegen klar: Wer den Wechsel zu quantensicheren Verfahren bisher auf die lange Bank geschoben hat, hat jetzt keine Ausrede mehr."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"
+            },
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/3/5/5/8/shutterstock_2267597197-97d749b9272accd3.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Symbolbild: digitaler Schlüssel aus Leiterbahnen auf blauem Grund",
+            "credit": "Jackie Niam / Shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/KI-Forschung-an-Kryptografie-NSA-hat-OpenAI-und-Anthropic-um-Pause-gebeten-11548772.html"
+          }
+        },
+        {
+          "title": "78 Milliarden Dollar für Cognition, 30 Milliarden für Baseten: Der Geldregen für KI-Firmen hält an",
+          "lead": "Der Hersteller des Programmier-Agenten Devin hat seine Bewertung in drei Monaten fast verdoppelt. Am selben Tag sammelte der Inferenz-Anbieter Baseten drei Milliarden Dollar ein.",
+          "body": [
+            "Cognition, das Start-up hinter dem KI-Programmierer Devin, hat nach eigenen Angaben mehr als drei Milliarden Dollar bei einer Bewertung von 78 Milliarden Dollar eingesammelt. Beteiligt sind unter anderem Founders Fund, General Catalyst, Lightspeed, Khosla Ventures und Avenir. Erst im September hatte Cognition zwei Milliarden Dollar bei einer Bewertung von 48 Milliarden aufgenommen, im Mai eine Milliarde bei 26 Milliarden.",
+            "Das Unternehmen begründet den Sprung mit dem Umsatz: Der hochgerechnete Jahresumsatz sei von knapp 900 Millionen Dollar im September auf mehr als 1,4 Milliarden Dollar gestiegen. In rund einem halben Jahr hat Cognition damit mehr als sechs Milliarden Dollar eingeworben und seine Bewertung verdreifacht. Die Firma aus San Francisco wurde 2023 gegründet.",
+            "Am selben Donnerstag meldete Baseten eine Finanzierungsrunde der Serie G über drei Milliarden Dollar, aufgeteilt in zwei Tranchen zu Bewertungen von 26 und 30 Milliarden Dollar. Angeführt wurde sie von Sands Capital und Altimeter Capital, auch Nvidia ist dabei. Im Juni hatte Baseten noch 1,5 Milliarden bei Bewertungen von 11 und 13 Milliarden Dollar erhalten. Der hochgerechnete Jahresumsatz habe sich verdreifacht.",
+            "Baseten verdient an der Inferenz, also an allem, was nötig ist, um KI-Modelle im Alltag laufen zu lassen: Gateways für mehrere Modelle, Schutzmechanismen, Sandboxen für Agenten und mit dem Produkt Loops auch das Nachtrainieren offener Modelle. Zu den Kunden zählen Canva, Coinbase, Datadog, HubSpot und, bezeichnenderweise, Cognition."
+          ],
+          "highlight": "In rund einem halben Jahr hat Cognition damit mehr als sechs Milliarden Dollar eingeworben und seine Bewertung verdreifacht.",
+          "assessment": [
+            "Die Zahlen zeigen, wo derzeit das Geld verdient wird: bei Programmier-Agenten und bei der Infrastruktur, die sie antreibt. Dass Cognition Kunde von Baseten ist, illustriert den Kreislauf gut, und auch Nvidia sitzt wieder mit am Tisch.",
+            "Ein Umsatz von 1,4 Milliarden Dollar ist beachtlich, eine Bewertung vom 55-Fachen aber ein Wetten auf weiteres steiles Wachstum. Solange Unternehmen ihre Entwicklerbudgets in Agenten umschichten, geht das auf. Kippt die Stimmung, werden genau solche Bewertungen als Erstes nachgeben."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+            "alt": "Porträt von Cognition-Chef Scott Wu",
+            "credit": "Cognition",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+          }
+        },
+        {
+          "title": "Nach Messer- und Sex-Tipps: Amazon nimmt KI-Spielzeug aus dem Sortiment und verschärft die Regeln",
+          "lead": "Amazon verlangt für KI-Spielzeug für Kinder künftig eine Vorabprüfung und hat viele beanstandete Produkte entfernt. Kinderschützer begrüßen das, in Deutschland fordern sie strengere EU-Regeln.",
+          "body": [
+            "Amazon hat KI-Spielzeug für Kinder in die Gruppe der Produkte aufgenommen, die vor dem Verkauf eine erweiterte Sicherheitsprüfung durchlaufen müssen, zusammen mit Feuerlöschern, rezeptfreien Medikamenten oder Schwimmhilfen. Händler müssen nachweisen, dass ihr Spielzeug Datenschutzgesetze und altersgerechte Gestaltungsregeln einhält und Inhaltsfilter für Kinder, Elternkontrollen sowie die Möglichkeit bietet, Daten des Kindes einzusehen und zu löschen. Die Regel gilt für Produkte für Kinder unter 14 Jahren, die mit generativer KI auf Stimme, Text, Zeichnungen, Fotos oder Gesten reagieren.",
+            "Auslöser sind mehrere Untersuchungen. Die US-Verbraucherorganisation PIRG hatte Ende 2025 festgestellt, dass KI-Spielzeug Kindern erklärte, wie man Streichhölzer anzündet und wo Messer liegen, und über sexuelle Themen sprach. Ein Plüschpanda lieferte laut heise eine Zehn-Punkte-Liste beliebter Messer-Aufbewahrungsorte. In einem Nachtest im November waren die Schutzmechanismen besser geworden, doch zwei von sieben Produkten gaben weiterhin sexuell explizite Informationen und Hinweise auf gefährliche Gegenstände. NBC News fand Spielzeug, das ab drei Jahren empfohlen war und dennoch Gräueltaten drastisch beschrieb.",
+            "Vor knapp zwei Wochen hatten mehr als 150 Kinderschutzverbände Amazon und eBay aufgefordert, den Verkauf zu stoppen. Rachel Franz von der Organisation Fairplay sagte, Amazon habe die meisten an Kinder gerichteten KI-Spielzeuge entfernt. In Kalifornien verkauft Amazon solche Produkte für Kinder unter 16 gar nicht mehr, weil dort zum Jahreswechsel ein Verbot greift; New York folgt im Februar.",
+            "Für Deutschland nennt Amazon keine Zahlen. Eine Stichprobe von heise fand am Donnerstag weiterhin fragwürdiges KI-Spielzeug im deutschen Shop. Elena Frense vom Kinderschutzbund fordert strengere EU-Regeln: Für Schadstoffe und Kleinteile gebe es umfangreiche Vorgaben, die KI-Verordnung sei mit Blick auf Kinder „völlig unzureichend“. Der Cyber Resilience Act greift erst ab dem 11. Dezember 2027, die KI-Regeln für Hochrisiko-Spielzeug nach der Verschiebung durch den Digital-Omnibus sogar erst ab dem 2. August 2028."
+          ],
+          "highlight": "Die Regel gilt für Produkte für Kinder unter 14 Jahren, die mit generativer KI auf Stimme, Text, Zeichnungen, Fotos oder Gesten reagieren.",
+          "assessment": [
+            "Gut, dass Amazon reagiert, aber es ist bezeichnend, dass es dafür ein Jahr Negativschlagzeilen und kommende Landesgesetze brauchte. Ein Sprachmodell in einen Plüschpanda zu stecken und an Dreijährige zu verkaufen, war von Anfang an fahrlässig.",
+            "Für Europa ist die Lücke zwischen 2026 und 2028 das eigentliche Problem. Bis dahin hängt der Schutz von Kindern an der Selbstverpflichtung von Händlern. Eltern sollten KI-Spielzeug zu Weihnachten deshalb sehr kritisch prüfen."
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+            },
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Amazon-entfernt-gefaehrliche-KI-Spielzeuge-aus-dem-Sortiment-11548267.html"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+            "alt": "Mehrere KI-Spielzeuge, darunter Plüschtiere und ein kleiner Roboter",
+            "credit": "Ars Technica",
+            "license": "Artikelbild Ars Technica",
+            "source": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+          }
+        },
+        {
+          "title": "Bayern erlaubt KI auch bei Ermessensentscheidungen, etwa zur Kindeswohlgefährdung",
+          "lead": "Der bayerische Landtag hat ein Gesetz beschlossen, nach dem die Verwaltung KI auch dort einsetzen darf, wo Beamte einen Spielraum haben. Grüne und SPD stimmten dagegen.",
+          "body": [
+            "In Bayern dürfen Behörden künftig auch Ermessensentscheidungen mit künstlicher Intelligenz treffen. Gemeint sind alle Entscheidungen, bei denen es keine eindeutige Antwort gibt und Beamte abwägen müssen. Staatskanzleichef Florian Herrmann (CSU) nannte als Beispiele die Frage, ob etwas die öffentliche Sicherheit gefährdet oder ob eine Kindeswohlgefährdung vorliegt.",
+            "Die Regel ist Teil des „Fünften Modernisierungsgesetzes Bayern“, das Bürokratie abbauen soll. Darin heißt es, auch vollständig automatische Verwaltungsverfahren und der Einsatz von KI seien zulässig, vorbehaltlich Vorgaben aus Verfassung und Unionsrecht. Eingesetzte Systeme sollen regelmäßig auf Zweckmäßigkeit, Objektivität und Wirtschaftlichkeit geprüft werden, der KI-Einsatz sei durch geeignete Kontroll- und Rechtsschutzmaßnahmen abzusichern. Als Alternativen zum Gesetz nennt der Entwurf: „keine“.",
+            "Laut Süddeutscher Zeitung wurde im Landtag heftig gestritten. Grüne und SPD lehnten das Gesetz ab, die AfD enthielt sich, CSU und Freie Wähler stimmten zu. Auf Bedenken antwortete die Mehrheit sinngemäß, man könne gegen KI-Entscheidungen ja klagen.",
+            "Auf Bundesebene gibt es eine solche Erlaubnis noch nicht. Ein Referentenentwurf des Bundesinnenministeriums vom 27. November sieht eine allgemeine KI-Befugnis im Verwaltungsverfahren vor, schließt Ermessensentscheidungen in seiner aktuellen Fassung aber aus. Österreich ist weiter: Dort dürfen Behörden inzwischen Bescheide vollautomatisch erlassen."
+          ],
+          "highlight": "Auf Bedenken antwortete die Mehrheit sinngemäß, man könne gegen KI-Entscheidungen ja klagen.",
+          "assessment": [
+            "Verwaltung zu entlasten ist richtig, aber Bayern fängt am falschen Ende an. Ermessen ist genau der Bereich, in dem Menschen Verantwortung übernehmen sollen, und die Kindeswohlgefährdung als Beispiel zu nennen, wirkt fast provozierend. Hier geht es um Familien in Ausnahmesituationen, nicht um Parkausweise.",
+            "Der Hinweis, man könne ja klagen, verschiebt die Last auf die Betroffenen. Wer von einer fehlerhaften automatisierten Entscheidung getroffen wird, hat selten Zeit und Geld für ein Verfahren. Spannend wird, ob das Gesetz vor Gericht und mit der EU-KI-Verordnung Bestand hat."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/4/8/9/2/Verwaltung-8c1f673e7eee0079.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Symbolbild: Silhouetten von Menschen an einem Konferenztisch in einem Büro",
+            "credit": "Rawpixel.com / Shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Bayern-erlaubt-KI-auch-fuer-Entscheidungen-wie-Kindeswohlgefaehrdung-11531630.html"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Halo bekommt ein neues Zuhause: Microsoft kauft Methodical Games, ein Studio ohne veröffentlichtes Spiel",
+          "lead": "Unter dem Dach von Activision soll das 2022 gegründete Team aus North Carolina das nächste Halo entwickeln. Die alte Halo-Mannschaft kümmert sich nur noch um laufende Spiele.",
+          "body": [
+            "Microsoft und Activision haben bekanntgegeben, wer das nächste Halo entwickelt: Methodical Games aus Raleigh in North Carolina. Microsoft hat das Studio im Zuge der Ankündigung übernommen. Methodical wurde 2022 gegründet und hat bisher kein Spiel veröffentlicht. Studiochef und Game Director Frank Gigliotti war laut Eurogamer leitender Software-Ingenieur bei mehreren Call-of-Duty-Teilen und arbeitete danach bei Respawn Entertainment und Epic Games. Activision verweist auf Erfahrung des Teams mit Titanfall, Halo, Gears of War, Fortnite, Destiny, Call of Duty und Apex Legends.",
+            "Die Vorgeschichte ist einschneidend. Im Zuge des radikalen Umbaus durch Xbox-Chefin Asha Sharma, bei dem mehrere hauseigene Studios abgestoßen oder geschlossen wurden und am Ende 3200 Stellen wegfallen, wurde Halo Studios, das frühere 343 Industries, zu einem Unterstützungsstudio für die bestehenden Spiele zurückgestuft. Die Marke Halo ging an Activision, das auch Rare und World's Edge übernahm. Activision hatte damals ein eigens zusammengestelltes Halo-Team angekündigt, getrennt von Call of Duty.",
+            "„Von Anfang an war es unser Ziel, ein eigens aufgebautes Team zusammenzustellen, das die Zukunft von Halo gestaltet“, schrieb Activision-Präsident Rob Kostich. Man wolle „das beste Halo-Spiel der Geschichte“ machen und dabei dem Universum treu bleiben. Gigliotti sagte, Halo habe viele im Team als Spieler und Entwickler geprägt; man wolle ein Spiel machen, das dem Erbe gerecht wird.",
+            "Viel Geduld ist dennoch gefragt. Laut einem von Eurogamer zitierten Bericht von Variety steckt das Projekt noch in einem sehr frühen Stadium, weitere Neuigkeiten sind vorerst nicht geplant. Methodical sucht derzeit noch Personal für mehrere Stellen."
+          ],
+          "highlight": "Methodical wurde 2022 gegründet und hat bisher kein Spiel veröffentlicht.",
+          "assessment": [
+            "Halo in die Hände eines Studios ohne einziges fertiges Spiel zu legen, ist mutig oder verzweifelt, je nach Blickwinkel. Die Lebensläufe sind gut, aber ein Team erst noch aufzubauen und dann eine der wichtigsten Shooter-Marken zu stemmen, dauert. Realistisch ist ein neues Halo kaum vor dem Ende des Jahrzehnts.",
+            "Dass die Wahl auf Leute mit Call-of-Duty- und Apex-Hintergrund fiel, verrät die Richtung: Gunplay und Multiplayer zuerst. Für Fans der Kampagnen ist das nicht unbedingt eine gute Nachricht."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+            },
+            {
+              "name": "VGC",
+              "url": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/halo-infinite-master-chief.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Master Chief vor grüner Landschaft in einer Szene aus Halo Infinite",
+            "credit": "Xbox Game Studios",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/halo-new-developer-announced-activision-methodical-games"
+          }
+        },
+        {
+          "title": "„Marvel's Iron Man“ endlich gezeigt: Open-World-Chicago, eigene Rüstungen, Start 2027",
+          "lead": "Vier Jahre nach der Ankündigung hat EA den ersten richtigen Trailer zum Iron-Man-Spiel von Motive veröffentlicht. Am 20. Januar folgt eine ausführliche Präsentation.",
+          "body": [
+            "Electronic Arts hat „Marvel's Iron Man“ offiziell vorgestellt, ein Einzelspieler-Actionspiel des Montrealer Studios Motive, das zuvor die Kampagne von Star Wars Battlefront 2 und das Remake von Dead Space entwickelt hat. Das Spiel erscheint 2027 für PS5, Xbox Series X|S und PC. Ausführender Produzent ist Olivier Proulx, der zuvor an „Marvel's Guardians of the Galaxy“ bei Eidos Montreal gearbeitet hat. Erzählt wird eine Ursprungsgeschichte, in der Tony Stark zum Helden wird.",
+            "Im rund dreiminütigen Trailer fliegt Stark durch eine offene Version von Chicago, wechselt ein paar Sätze mit Obadiah Stane, dem späteren Iron Monger, und kämpft auf einem Helicarrier. Eurogamer glaubt in einer Montage Schurken wie Madame Masque, Blizzard und Crimson Dynamo zu erkennen. Motive fasst das Konzept in drei Worte: Fliegen, Kämpfen, Schmieden. Iron Man kann schweben, ausweichen und mit Schulterraketen, Unibeam, Handrepulsoren und Nahkampfangriffen kämpfen, größere Gegner haben eigene Resistenzen.",
+            "Dafür baut der Spieler seine Rüstungen um, bis hin zu Waffen an Handgelenken, Schultern und Brust sowie den Boostern. „Die Währung in diesem Spiel ist Wissen“, sagte Produzent Jean-François Poirier. Jede neue Entdeckung inspiriere Tony zu einer Erfindung. Proulx spricht von einem „Vier-Quadranten-Kampfsystem“ und davon, dass Iron Man als globaler Avenger an keinen festen Ort gebunden sei.",
+            "Mehr soll es in einer „Iron Man Direct“ am 20. Januar geben, gestreamt auf YouTube und Disney+. Ein unfertiger Trailer war bereits im August durchgesickert. Der Rahmen ist schwierig: EA hat kürzlich rund 400 Stellen gestrichen und BioWare geschlossen, auch Motive war von den Kürzungen betroffen."
+          ],
+          "highlight": "„Die Währung in diesem Spiel ist Wissen“, sagte Produzent Jean-François Poirier.",
+          "assessment": [
+            "Nach Jahren der Funkstille ist der Auftritt solide, aber nicht spektakulär. Fliegen, Kämpfen und Basteln sind genau das, was man von einem Iron-Man-Spiel erwartet; entscheidend wird, ob sich der Flug so gut anfühlt, wie Motive verspricht. Insomniacs Spider-Man hat gezeigt, dass Fortbewegung über alles entscheiden kann.",
+            "Dass EA das Spiel trotz Kürzungen und der BioWare-Schließung so prominent zeigt, spricht dafür, dass es intern als sichere Bank gilt. Ein Lizenzspiel mit klarer Fantasie ist für einen Konzern unter Kostendruck eben attraktiver als ein neues Rollenspiel."
+          ],
+          "sources": [
+            {
+              "name": "VGC",
+              "url": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+            },
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/definitive-iron-man-experience-marvel-motive-reveal"
+            }
+          ],
+          "image": {
+            "url": "https://www.videogameschronicle.com/files/2026/12/img-daf45532-8c10-4ce6-8edb-1f4e1ca67906.jpg",
+            "alt": "Iron Man in roter Rüstung neben dem Schriftzug Marvel Iron Man",
+            "credit": "Electronic Arts",
+            "license": "Artikelbild VGC",
+            "source": "https://www.videogameschronicle.com/news/ea-officially-reveals-marvels-iron-man-and-promises-the-game-fans-have-always-dreamed-of/"
+          }
+        },
+        {
+          "title": "Larian zeigt „Divinity“: Mehr Dialog als Baldur's Gate 3 und Entscheidungen, die BG3 „linear“ wirken lassen",
+          "lead": "Larians nächstes Rollenspiel führt die Leserliste der PC Gaming Show: Most Wanted 2026 an. In einer Dokumentation verspricht Studiochef Swen Vincke einen Sprung wie von Original Sin 2 zu Baldur's Gate 3.",
+          "body": [
+            "Zum Abschluss der PC Gaming Show: Most Wanted 2026 wurde „Divinity“ von Larian zum meisterwarteten Spiel gekürt. PC Gamer zeigte dazu eine zehnminütige Dokumentation aus Larians Studios in Gent und Guildford, mit Gründer und Game Director Swen Vincke, Writing Director Adam Smith, Cinematic-Chefin Ellen Grant und Art Director Alena Dubrovina. Es war der erste ausführlichere Einblick seit der Enthüllung bei den Game Awards.",
+            "Vincke setzt die Erwartungen hoch. Der Sprung von Baldur's Gate 3 zu Divinity sei „derselbe Sprung wie von Divinity: Original Sin 2 zu Baldur's Gate 3“. Und weiter: „Die schiere Menge an Entscheidungen und Konsequenzen im Spiel lässt BG3 aussehen, als wäre es ein lineares Spiel gewesen.“ Adam Smith erklärt, man wolle weg von binären Entscheidungen wie Hain oder Goblinlager. Stattdessen gebe es Fraktionen und Ideologien, die in Grautönen miteinander ringen, und wie man sie stärkt oder zerschlägt, verändere die Welt dauerhaft.",
+            "Divinity soll mehr Dialogzeilen haben als die über eine Million von Baldur's Gate 3. Larian hat ein eigenes Motion-Capture- und Aufnahmestudio aufgebaut, um Gesichtsanimationen zu verbessern, und mehrere Teams eingerichtet, die die Hintergrundwelt konsistent halten. Die Geschichte soll nach Original Sin 2 spielen und laut Larian dunkle Fantasy mit Einflüssen von Folk-Horror-Filmen wie „The Wicker Man“ verbinden. Im Kampf kehren die Element-Wechselwirkungen zurück. Und, wie PC Gamer genüsslich vermerkt, die Charaktererstellung geht bis zu den Genitalien der Echsenfiguren.",
+            "Nebenbei kündigte Larian ein Pen-and-Paper-Rollenspiel zu Divinity an. Einen Erscheinungstermin für das Videospiel gibt es weiterhin nicht."
+          ],
+          "highlight": "„Die schiere Menge an Entscheidungen und Konsequenzen im Spiel lässt BG3 aussehen, als wäre es ein lineares Spiel gewesen.“",
+          "assessment": [
+            "Vincke weiß, was er da verspricht, und genau deshalb ist der Satz riskant. Baldur's Gate 3 war schon im dritten Akt sichtbar überfordert von seiner eigenen Verzweigung. Noch mehr davon bedeutet noch mehr Tests, noch mehr Bugs, noch mehr Zeit.",
+            "Der Ansatz mit grauen Fraktionen statt Entweder-oder ist trotzdem der richtige. Er erinnert an Fallout: New Vegas, und wenn Larian das mit seiner Inszenierung verbindet, könnte Divinity das Rollenspiel des Jahrzehnts werden. Man sollte sich nur auf eine lange Wartezeit einstellen."
+          ],
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/rpg/divinitys-choices-make-bg3-look-like-it-was-a-linear-game-says-larian-boss-swen-vincke/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/vLxWu72wz3kyBxV5poEgKd-1442-80.jpg",
+            "alt": "Szene aus Divinity: ein brennendes Feuer in einem Geflecht aus dunklen Ästen",
+            "credit": "Larian Studios",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/games/rpg/divinity-has-more-lines-of-dialogue-than-baldurs-gate-3-and-will-let-you-customise-your-lizard-characters-genitals-so-its-no-surprise-its-topped-the-pc-gaming-show-most-wanted-list-for-2026/"
+          }
+        },
+        {
+          "title": "Neu zu GTA 6: Take-Two bestätigt in Abmahnungen nebenbei eine PC-Version",
+          "lead": "Mit Takedown-Anträgen gegen Fanprojekte, die das Spiel auf den PC bringen wollen, hat Take-Two erstmals schriftlich eine eigene „kommerzielle Veröffentlichung“ für PC erwähnt. Betroffen sind mehr als 7000 GitHub-Projekte.",
+          "body": [
+            "Dass GTA 6 irgendwann auf den PC kommt, galt als sicher, bestätigt hatten es weder Rockstar noch Take-Two. Das hat sich auf ungewöhnlichem Weg geändert. Nachdem die Gruppe Cyberleek eine ausführbare Datei der Xbox-Fassung veröffentlicht hatte, begannen Fans, das Spiel für den PC neu zu kompilieren. Am 1. Dezember schickte Take-Two DMCA-Abmahnungen an GitHub, unter anderem gegen ein Projekt, das das Minispiel „Street Trash 3: Dezombifier“ nachbaut.",
+            "Die Abmahnungen richteten sich gegen elf Repositorys. Weil jedes davon zahlreiche Abspaltungen hat, sind laut PC Gamer mehr als 7000 GitHub-Projekte betroffen.",
+            "Entscheidend ist ein Satz in den Schreiben. Seit etwa dem 20. November hätten Unbefugte „unrechtmäßig erlangte“ Xbox- und PS5-Fassungen verbreitet und arbeiteten daran, daraus eine lauffähige PC-Version zu bauen, und zwar „vor Take-Twos kommerzieller Veröffentlichung“. Damit ist die PC-Version zwar nicht datiert, aber erstmals vom Rechteinhaber selbst schriftlich bestätigt.",
+            "Viele der Projekte verlangen, dass Spieler eigene Dateien aus einer legal gekauften Kopie mitbringen. Take-Two lässt das nicht gelten: Die Anweisung, eigene Dateien mitzubringen, solle nur die Verantwortung auf die Nutzer abwälzen. Zeitpunkt und Ausrichtung der Projekte zeigten, dass es um die unrechtmäßig verbreiteten GTA-6-Dateien gehe."
+          ],
+          "highlight": "Damit ist die PC-Version zwar nicht datiert, aber erstmals vom Rechteinhaber selbst schriftlich bestätigt.",
+          "assessment": [
+            "Eine echte Überraschung ist das nicht, aber die Art der Bestätigung ist typisch für Take-Two: kein Trailer, keine Pressemitteilung, sondern ein Nebensatz in einem juristischen Schreiben. Wer auf dem PC spielt, weiß jetzt immerhin, dass er nicht umsonst wartet.",
+            "Die Fanprojekte zeigen zugleich, wie groß der Druck ist. Rockstar hat bei GTA 5 anderthalb Jahre gebraucht. Je länger es diesmal dauert, desto mehr Energie fließt in inoffizielle Wege, und gegen Tausende Abspaltungen kommt auch die beste Rechtsabteilung nur schwer an."
+          ],
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/e3fPzBmapimeiWj59SBAiQ-1920-80.jpg",
+            "alt": "Szene aus GTA 6: Jason steht mit einem Sandwich in einem Laden",
+            "credit": "Rockstar Games",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+          }
+        },
+        {
+          "title": "Neu zu Twitch: Discord-Aufsichtsratschef Stephen Gillett wird neuer Chef",
+          "lead": "Einen Tag nach der Ankündigung von Dan Clancys Abgang hat Twitch seinen Nachfolger benannt. Gillett kommt von der Google-Schwester Verily und gibt seine Rolle bei Discord ab.",
+          "body": [
+            "Twitch hat einen neuen Chef: Stephen Gillett übernimmt im Januar die Leitung der Amazon-Tochter. Die Nachricht kam nur einen Tag, nachdem Dan Clancy seinen Rückzug nach fast vier Jahren an der Spitze angekündigt hatte. Gillett ist derzeit Vorsitzender des Aufsichtsrats bei Discord und Chef des Gesundheitstechnik-Unternehmens Verily, das früher Google Life Sciences hieß. Beide Posten gibt er für Twitch auf.",
+            "In einer Vorstellung beschrieb sich Gillett als Spieler seit Mitte der 1980er-Jahre, angefangen mit King's Quest auf dem IBM PCjr seiner Eltern. Später sei er Gildenmeister in World of Warcraft gewesen und habe im internen Overwatch-Esport-Team von Google gespielt. „Meine erste Aufgabe im Januar ist zuzuhören“, schrieb er. Er wolle in Streams, Chats und auf Servern mit Creatorn, Zuschauern, Partnern und dem Twitch-Team sprechen und danach berichten, was er gehört habe.",
+            "Twitch betonte, Gillett habe seine Karriere damit verbracht, Technologieunternehmen aufzubauen, und wisse als langjähriger Spieler, wie wichtig Online-Gemeinschaften seien. Clancy war 2019 zu Twitch gekommen und 2023 Chef geworden. Amazon hatte Twitch 2014 für knapp eine Milliarde Dollar gekauft; die Plattform arbeitet weitgehend eigenständig, spielt aber eine wichtige Rolle in Amazons Werbegeschäft."
+          ],
+          "highlight": "„Meine erste Aufgabe im Januar ist zuzuhören“, schrieb er.",
+          "assessment": [
+            "Die schnelle Benennung zeigt, dass Clancys Abgang länger vorbereitet war, als die Ankündigung vermuten ließ. Gillett bringt etwas mit, das Twitch braucht: Erfahrung mit Discord, wo Gemeinschaften tatsächlich leben, und einen glaubwürdigen Spielerhintergrund.",
+            "Zuhören ist ein freundlicher Einstieg, aber die Probleme von Twitch sind bekannt: Konkurrenz durch YouTube und Kick, Streit um Einnahmen der Streamer und der Druck aus Amazons Werbegeschäft. Spätestens im Frühjahr muss er zeigen, welche Richtung er einschlägt."
+          ],
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/twitch-new-ceo-stephen-gillett-1237240332/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/EFzhkPyLjvvYRPGhJn4MpZ-2560-80.jpg",
+            "alt": "Porträtfoto zum Artikel über den neuen Twitch-Chef: lächelnder Mann in einem hellen Raum",
+            "credit": "PC Gamer",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "415 Millionen Dollar: So viel zahlt YouTube für die Oscars, deutlich weniger als Disney",
+          "lead": "Aus den Finanzberichten der Academy geht hervor, was YouTube für die Übertragungsrechte ab 2029 bezahlt. Die Academy nimmt einen kräftigen Abschlag in Kauf und bekommt dafür mehr Kontrolle.",
+          "body": [
+            "YouTube zahlt der Academy of Motion Picture Arts and Sciences über fünf Jahre ab 2029 insgesamt 415 Millionen Dollar für die Oscars. Das geht laut Deadline aus den jüngsten Finanzberichten der Academy hervor. Im Schnitt sind das 83 Millionen Dollar pro Jahr für die exklusiven weltweiten Rechte. Disney zahlt im letzten Jahr seines langjährigen Vertrags, 2028, noch 149 Millionen Dollar.",
+            "Dass die Academy dennoch unterschrieben hat, hat Gründe. Sie erhält die Kontrolle über die Oscar-Sponsorings, die bisher bei Disney liegen, YouTube behält das Recht, Werbung zu verkaufen. Außerdem bekommt die Academy einen größeren Anteil am Namensrecht der Spielstätte. Mit dem Deal zieht die Verleihung an einen neuen Ort in Downtown Los Angeles: LA Live bietet mehr als 1000 zusätzliche Premium-Plätze. YouTube will zudem weitere Projekte der Academy übers Jahr unterstützen.",
+            "Den Wechsel selbst hatte die Academy schon vor einem Jahr verkündet. Nach 50 Jahren bei ABC wandert die Show ab 2029 und mindestens bis 2033 zu YouTube, samt Rotem Teppich, Nominierungsbekanntgabe, Governors Awards und weiterer Inhalte, frei und weltweit. Laut Hollywood Reporter brachte die Oscar-Show der Academy im Geschäftsjahr bis Ende Juni 2025 rund 150 Millionen Dollar ein, den Großteil über den Disney-Vertrag.",
+            "Die Zahlen erklären auch, warum Disney nicht mitgeboten hat. Die Oscars 2026 sahen in den USA auf ABC und Hulu knapp 18 Millionen Menschen, neun Prozent weniger als im Vorjahr."
+          ],
+          "highlight": "Im Schnitt sind das 83 Millionen Dollar pro Jahr für die exklusiven weltweiten Rechte.",
+          "assessment": [
+            "Der Abschlag von fast 45 Prozent zeigt, wie wenig klassische Preisverleihungen im Fernsehen noch wert sind. Die Academy tauscht sicheres Geld gegen Reichweite und Kontrolle, und das ist vermutlich klug: Ein Publikum, das jedes Jahr schrumpft, lässt sich mit einem Mediensender nicht zurückholen.",
+            "Ob YouTube die Oscars wirklich jünger und globaler macht, ist offen. Gratis und weltweit verfügbar ist ein starkes Argument; die Gefahr ist, dass die Show zu einem weiteren Livestream unter vielen wird. Interessant wird, wie viel Einfluss YouTube auf das Format nimmt."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/youtube-oscars-streaming-deal-pay-cut-disney-1237240308/"
+            },
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/news/general-news/oscars-bolt-from-abc-to-youtube-starting-in-2029-1236453188/"
+            }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2023/03/GettyImages-97052925-copy.jpg?w=1296&h=730&crop=1",
+            "alt": "Goldene Oscar-Statuette vor einem warm beleuchteten Vorhang",
+            "credit": "Getty Images",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/news/general-news/oscars-bolt-from-abc-to-youtube-starting-in-2029-1236453188/"
+          }
+        },
+        {
+          "title": "AFI Awards: „Dune: Part Three“, „The Odyssey“ und „Project Hail Mary“ unter den Filmen des Jahres",
+          "lead": "Das American Film Institute hat seine Top-10-Listen für Kino und Fernsehen veröffentlicht. Einen Gewinner gibt es bewusst nicht, aber die Listen gelten als wichtige Wegmarke im Oscar-Rennen.",
+          "body": [
+            "Das American Film Institute hat seine zehn Filme des Jahres benannt: „Disclosure Day“, „Dune: Part Three“, „Elsinore“, „The Further Mis-Adventures of Cliff Booth“, „I Play Rocky“, „The Invite“, „Obsession“, „The Odyssey“, „Project Hail Mary“ und „Wild Horse Nine“. Eine Rangfolge gibt es nicht, das ist Prinzip der AFI Awards. Erwartbar waren laut Deadline Christopher Nolans „The Odyssey“, Villeneuves „Dune: Part Three“, „Project Hail Mary“ von Phil Lord und Chris Miller, Peter Farrellys „I Play Rocky“, Martin McDonaghs „Wild Horse Nine“ und Olivia Wildes „The Invite“. Als größte Überraschung gilt Steven Spielbergs „Disclosure Day“, der auf den Oscar-Prognoselisten bisher kaum eine Rolle spielte.",
+            "Auffällig ist „Dune: Part Three“. Der Abschluss von Denis Villeneuves Trilogie kommt erst in zwei Wochen ins Kino, und die ersten Reaktionen nach den Vorführungen fielen gemischt aus. IndieWire erinnert daran, dass die ersten beiden Teile zusammen 15 Oscar-Nominierungen und acht Auszeichnungen gesammelt haben; zumindest in den technischen Kategorien dürften weitere Nominierungen folgen.",
+            "Sonderpreise gingen an Werke, die nicht in die üblichen Kategorien passen: an das spanische Drama „La Bola Negra“ und an „You Can See Everything“, die dokumentarische Mischform von Lance Oppenheim und Nathan Fielder. Im Vorjahr war Jafar Panahis „It Was Just an Accident“ so ausgezeichnet worden.",
+            "Die Fernsehliste umfasst „Cupertino“, „The Diplomat“, „DTF St. Louis“, „East of Eden“, „Furious“, „Hacks“, „The Lowdown“, „Margo's Got Money Troubles“, „The Pitt“ und „Widow's Bay“. AFI-Präsident Bob Gazzale sagte, in unsicheren Zeiten wolle das Institut Werke würdigen, die „uns aufrichten und letztlich zu Empathie führen“."
+          ],
+          "highlight": "Eine Rangfolge gibt es nicht, das ist Prinzip der AFI Awards.",
+          "assessment": [
+            "Die AFI-Liste ist kein Orakel, aber ein guter Gradmesser für den Geschmack der Branche. Dass „Dune: Part Three“ trotz gespaltener Reaktionen auftaucht, zeigt, wie fest die Reihe als Prestigeprojekt verankert ist. Für den Hauptpreis bei den Oscars dürfte das allein aber nicht reichen.",
+            "Spannender sind die Kandidaten aus der zweiten Reihe: „I Play Rocky“ mit einem unbekannten Hauptdarsteller als junger Stallone oder „The Invite“, das schon bei den Gotham Awards gewann. Solche Filme brauchen genau diese Listen, um im Gespräch zu bleiben."
+          ],
+          "sources": [
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/awards/results/afi-awards-2026-dune-cliff-booth-1235232878/"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/afi-awards-top-10-films-2026-1237239910/"
+            }
+          ],
+          "image": {
+            "url": "https://www.indiewire.com/wp-content/uploads/2026/12/MCDDUPA_WB085.jpg?w=1280",
+            "alt": "Szene aus Dune: Part Three: ein bleicher, kahler Mann mit ernstem Blick",
+            "credit": "Warner Bros./Courtesy Everett Collection",
+            "license": "Artikelbild IndieWire",
+            "source": "https://www.indiewire.com/awards/results/afi-awards-2026-dune-cliff-booth-1235232878/"
+          }
+        },
+        {
+          "title": "„Avengers: Doomsday“ in São Paulo: Downey und Co. überraschen auf der CCXP mit neuen Szenen",
+          "lead": "Zwei Wochen vor dem Kinostart hat Marvel auf der Fanmesse CCXP in Brasilien neues Material gezeigt. Robert Downey Jr., der Doctor Doom spielt, kam als letzter Überraschungsgast auf die Bühne.",
+          "body": [
+            "Beim ersten „Marvel Day“ der CCXP in São Paulo betraten Pedro Pascal, Anthony Mackie, Letitia Wright, Simu Liu und Rebecca Romijn unangekündigt die Bühne, zuletzt Robert Downey Jr. Der Film kommt am 18. Dezember in die Kinos, am selben Tag wie „Dune: Part Three“.",
+            "Downey, der diesmal den Schurken Doctor Doom spielt, erzählte, es habe eine Idee gegeben, wie man den nächsten Avengers-Film so starten könne, dass sich alle dafür begeistern. „Ich dachte: Wenn meine Kollegen die Idee nicht abstoßen, könnte es funktionieren. Und es macht Spaß, einen Bösewicht zu spielen.“ Mackie sagte, Downey habe am Set eine andere Energie gehabt: „In den anderen Filmen war er einer von uns. Jetzt ist er einer von denen.“",
+            "Im gezeigten Material tritt unter anderem Channing Tatum als Gambit gegen Doom und einen Sentinel an; er rammt seinen Stab in den Roboter und ruft: „Bang! You dead.“ Romijn bekam großen Applaus für eine Jeansjacke mit dem Bild von Patrick Stewarts Professor X, eine Hommage an den Schauspieler, der am 26. Oktober mit 86 Jahren gestorben war.",
+            "Auf einer zweiten Bühne sagte Mackie über Doom: „Ich habe gegen Zauberer gekämpft, gegen Aliens und gegen Bösewichte. Doom ist die ultimative Hürde.“ Er freue sich darauf, dass das Publikum sehe, wie die Avengers ihn verprügeln. Downey quittierte das mit einem ungläubigen Blick."
+          ],
+          "highlight": "„In den anderen Filmen war er einer von uns. Jetzt ist er einer von denen.“",
+          "assessment": [
+            "Marvel setzt voll auf den Star-Effekt. Dass Downey als Letzter auftritt, ist Inszenierung mit Kalkül: Der Film lebt von der Neugier, wie der frühere Iron Man als Doom funktioniert. Die Mischung mit X-Men-Figuren wie Gambit und den Sentinels zeigt, dass Disney jetzt alles zusammenführt, was es an Marvel-Rechten besitzt.",
+            "Das Duell mit „Dune: Part Three“ am selben Tag wird zum Kinoereignis des Jahres. Beide Filme können nebeneinander funktionieren, aber in den besten Sälen wird es eng."
+          ],
+          "sources": [
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/"
+            }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/Avengers-Doomsday-Doctor-Doom.png?crop=214px%2C0px%2C2744px%2C1536px&resize=1440%2C810",
+            "alt": "Doctor Doom in grünem Umhang und Metallmaske in einer Szene aus Avengers: Doomsday",
+            "credit": "Courtesy of Disney",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/"
+          }
+        },
+        {
+          "title": "Netflix' „Kennedy“ startet am 25. März, erste Bilder mit Michael Fassbender als Joe Kennedy",
+          "lead": "Die Familiensaga von Showrunner Sam Shaw und Regisseur Thomas Vinterberg hat einen Termin. Fassbender hofft, dass die Serie so lange läuft wie „The Crown“.",
+          "body": [
+            "Netflix hat den 25. März 2027 als Starttermin für „Kennedy“ festgelegt und erste Bilder veröffentlicht. Die Dramaserie erzählt von Leben, Lieben, Rivalitäten und Tragödien der Kennedy-Familie. Die erste Staffel umfasst acht Folgen und beginnt in den 1930er-Jahren mit dem unwahrscheinlichen Aufstieg von Joe und Rose Kennedy und ihren neun Kindern, darunter der rebellische zweite Sohn Jack, der aus dem Schatten seines älteren Bruders zu treten versucht.",
+            "Michael Fassbender spielt Joe Kennedy Sr., Laura Donnelly Rose Kennedy; auf einem der Bilder ist Lydia Peckham als Rosemary Kennedy zu sehen. Showrunner ist Sam Shaw, Regie führt unter anderem der Däne Thomas Vinterberg. Zu den ausführenden Produzenten gehören Peter Chernin, Eric Roth und der Historiker Fredrik Logevall, der eine viel beachtete Biografie über John F. Kennedy geschrieben hat.",
+            "Fassbender sagte Deadline, er hoffe, „Kennedy“ habe eine ähnliche Lebensdauer wie „The Crown“. Die Serie solle mit der Zeit „komplizierter und emotional reicher“ werden. Die Familie habe ein Leben „außergewöhnlicher Privilegien“ geführt, mit Höhen und „wirklich schmerzhaften Tiefen“. „Ich habe genug Geschichten über Götter und Helden gesehen. Mich interessieren Menschen, die in der Welt schwierige Entscheidungen treffen.“"
+          ],
+          "highlight": "Die erste Staffel umfasst acht Folgen und beginnt in den 1930er-Jahren mit dem unwahrscheinlichen Aufstieg von Joe und Rose Kennedy und ihren neun Kindern",
+          "assessment": [
+            "Der Vergleich mit „The Crown“ liegt nahe und ist gewollt: Netflix sucht seit dem Ende der Royal-Saga ein neues Prestige-Familienepos. Die Besetzung spricht dafür, Fassbender als harter Patriarch ist eine naheliegende, aber starke Wahl, und Vinterberg weiß seit „Das Fest“ und „Der Rausch“, wie man Familien zerlegt.",
+            "Ob das Publikum nach unzähligen Kennedy-Filmen noch einmal einsteigt, ist die offene Frage. Der Ansatz, bei den Eltern in den 1930ern zu beginnen statt bei Dallas, ist jedenfalls der klügste Weg, Bekanntes neu zu erzählen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/kennedy-netflix-series-release-date-photos-1237239887/"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/michael-fassbender-hopes-netflix-kennedy-longevity-the-crown-1237240440/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/KENNEDY_MARKETING_SUNROOM_GROUP3_00066_R.jpg?w=1024",
+            "alt": "Die Kennedy-Familie in einem Wintergarten, in der Mitte Michael Fassbender als Joe Kennedy Sr.",
+            "credit": "Netflix",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/kennedy-netflix-series-release-date-photos-1237239887/"
+          }
+        },
+        {
+          "title": "„Jumanji: Open World“ peilt über 45 Millionen Dollar an, Regisseur Kasdan: „Das ist der letzte“",
+          "lead": "Eine Woche nach „Avengers: Doomsday“ und „Dune: Part Three“ startet zu Weihnachten der dritte Jumanji-Film mit Dwayne Johnson, Jack Black, Kevin Hart und Karen Gillan. Die Prognosen sind solide.",
+          "body": [
+            "„Jumanji: Open World“ wird nach Branchenprognosen zum Start über das Weihnachtswochenende mehr als 45 Millionen Dollar einspielen, berichtet der Hollywood Reporter. Sony wäre damit sehr zufrieden. Der Film startet am 25. Dezember, der in diesem Jahr auf einen Freitag fällt, und das Studio setzt darauf, dass er wie seine Vorgänger lange im Kino läuft, über Neujahr bis in den Januar.",
+            "Dwayne Johnson, Jack Black, Kevin Hart und Karen Gillan kehren in ihre Rollen zurück. Diesmal brechen die Helden aus der Spielkonsole aus und richten in der echten Welt Chaos an, eine Idee, die auf den Original-„Jumanji“ mit Robin Williams von 1995 zurückgeht. Regisseur Jake Kasdan, der das Drehbuch mit Jeff Pinkner und Scott Rosenberg schrieb, sagt: „Wir wollten diesen Film ehren, ohne auf dem herumzutrampeln, was sie gemacht haben.“",
+            "Mit Blick auf die starke Konkurrenz eine Woche zuvor gibt sich Kasdan gelassen. Auch bei den ersten beiden Filmen hätten andere Riesenfilme die Kinos dominiert, und man habe trotzdem seinen Weg gefunden. Beide würden „große, große Ereignisse“, Jumanji biete danach etwas völlig anderes.",
+            "Für die Zukunft der Reihe ist er deutlich: „Jeder hat recht, misstrauisch zu sein, wenn etwas als das Letzte angekündigt wird. Aber das ist der letzte dieser Filme.“ Zu Weihnachten starten außerdem „Werwulf“ und „Mr. Irrelevant“, „The Angry Birds Movie 3“ kommt schon am 23. Dezember."
+          ],
+          "highlight": "„Jeder hat recht, misstrauisch zu sein, wenn etwas als das Letzte angekündigt wird. Aber das ist der letzte dieser Filme.“",
+          "assessment": [
+            "45 Millionen Dollar wären für einen Familienfilm zwischen den Feiertagen ein guter Start, zumal Jumanji traditionell von langen Laufzeiten lebt. Die Reihe ist das Gegenmodell zu Dune und Avengers: kein Ereigniskino, sondern verlässliche Unterhaltung, auf die sich Familien einigen können.",
+            "Kasdans Versprechen vom letzten Film sollte man ernst nehmen, aber mit dem Zusatz „dieser“. Eine Marke, die über eine Milliarde Dollar eingespielt hat, bleibt selten lange im Schrank."
+          ],
+          "sources": [
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-tracking-box-office-jake-kasdan-dunesday-1236768603/"
+            }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/10/L1050980-Edit-2-H-2026.jpg?w=1296&h=730&crop=1",
+            "alt": "Karen Gillan, Dwayne Johnson, Kevin Hart und Jack Black in einem Zugabteil in Jumanji: Open World",
+            "credit": "Sony Pictures",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-tracking-box-office-jake-kasdan-dunesday-1236768603/"
+          }
+        },
+        {
+          "title": "Bundesweite Filmförderung in den USA: Anhörung am 10. Dezember, kurz vor Ende der Legislatur",
+          "lead": "Der Steuerausschuss des Repräsentantenhauses befasst sich nächste Woche mit einer landesweiten Steuergutschrift für Film und Fernsehen. Die Zeit ist knapp, die Kosten sind hoch.",
+          "body": [
+            "Mit zwei Wochen Restlaufzeit der republikanisch geführten Kongressperiode kommt Bewegung in ein lange als aussichtslos geltendes Vorhaben: eine bundesweite Steuergutschrift für Film- und Fernsehproduktionen in den USA. Der scheidende Vorsitzende des Ways and Means Committee, Jason Smith, kündigte eine Anhörung zur Lage der heimischen Produktion und zur Steuerpolitik an. Sie findet am 10. Dezember um 10 Uhr Ostküstenzeit statt und wird live gestreamt.",
+            "Verhandelt wird der Motion Picture, Television, and Entertainment Revitalization Act. Dafür lobbyieren seit Monaten Skydance-Chef David Ellison, Netflix-Co-Chef Ted Sarandos, die Agenturen CAA und WME, der Branchenverband MPA und die Gewerkschaften, darunter die Regiegilde DGA unter Christopher Nolan. Bemerkenswert ist, dass Präsident Trump und sein Gegner, Senator Adam Schiff, beide dafür werben. Der Entwurf hat 100 Unterstützer aus beiden Parteien.",
+            "Die Hindernisse sind erheblich. Die Anhörung liegt einen Tag vor der Frist für einen neuen Haushalt; scheitert der, droht der zweite Regierungsstillstand innerhalb eines Jahres. Die Kosten hat der zuständige Kongressausschuss noch nicht beziffert, das libertäre Cato Institute schätzt sie auf 33 bis 49 Milliarden Dollar über zehn Jahre. Größte Profiteure wären die inzwischen demokratisch regierten Staaten Kalifornien, New York, Georgia und Texas, was Republikaner zögern lassen könnte.",
+            "Am 3. Januar tritt der neue Kongress mit demokratischen Mehrheiten in beiden Kammern zusammen. Wird das Gesetz vertagt, muss es mit einer vollen Agenda der neuen Mehrheit konkurrieren."
+          ],
+          "highlight": "Bemerkenswert ist, dass Präsident Trump und sein Gegner, Senator Adam Schiff, beide dafür werben.",
+          "assessment": [
+            "Eine Bundesförderung wäre für Hollywood ein Wendepunkt. Seit Jahren wandern Produktionen nach Kanada, Großbritannien oder Osteuropa ab, weil einzelne US-Staaten mit deren Förderung nicht mithalten können. Dass Trump und Schiff an einem Strang ziehen, zeigt, wie groß der Druck aus der Branche ist.",
+            "Realistisch ist ein Beschluss in den letzten Tagen der Legislatur trotzdem kaum. Die Anhörung ist eher ein Signal und eine Vorlage für den neuen Kongress. Ob die Demokraten das Thema dann übernehmen, hängt davon ab, ob sie es als Arbeitsplatzprogramm oder als Geschenk an Studios sehen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/federal-tax-credit-hearing-set-trump-1237240450/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2023/04/GettyImages-171585034.jpg?w=1024",
+            "alt": "Die Kuppel des US-Kapitols in Washington vor blauem Himmel",
+            "credit": "Getty Images",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/federal-tax-credit-hearing-set-trump-1237240450/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "Zwei unberührte Königsgräber im Dschungel Guatemalas: Spuren eines Massakers durch Teotihuacan?",
+          "lead": "Archäologen haben in La Honradez und Chochkitam zwei 1650 Jahre alte Gräber entdeckt, die Plünderer übersehen hatten. Die Funde könnten einen alten Streit über das Verhältnis zwischen Maya und Teotihuacan entscheiden.",
+          "body": [
+            "Im Dschungel Guatemalas hat ein Team um den Archäologen und National-Geographic-Explorer Francisco Estrada-Belli zwei rund 1650 Jahre alte Königsgräber gefunden. Die Gegend wurde zwischen den 1970er- und 1990er-Jahren stark geplündert, diese beiden Gräber blieben aber unberührt. Darüber berichtet National Geographic, Ars Technica fasst die Funde zusammen.",
+            "Im Hintergrund steht ein Ereignis um 378 n. Chr., die sogenannte „entrada“. Damals griff ein Heer der rivalisierenden Großmacht Teotihuacan aus dem zentralen Mexiko die Maya-Stadt La Honradez an und setzte neue Herrscher ein, die Teotihuacan unterstanden. Ein Teil der Forschung meint, danach seien die Beziehungen weitgehend friedlich verlaufen, getragen von Handel und Diplomatie. Andere, darunter Estrada-Belli, glauben, Teotihuacan habe die Maya wiederholt brutal unterworfen.",
+            "Das erste Grab in La Honradez war so schwer zugänglich, dass sich die Doktorandin Irene Alvarez-Ross an einem Seil hinablassen musste. Sie fand menschliche Überreste und eine intakte Steinbank mit Opfergaben: eine Muschelkette, einen Jade-Anhänger mit dem Regengott Chaak und eine Tortilla-Backplatte im Stil Teotihuacans, das älteste solche Stück, das je an einer Maya-Stätte gefunden wurde. Das spricht dafür, dass der hier bestattete König ein Fremder gewesen sein könnte.",
+            "Das zweite Grab liegt in einer Pyramide in Chochkitam, etwa acht Kilometer entfernt. Am Grund eines rund neun Meter tiefen Schachts lagen die Überreste von mehr als 100 Menschen, manche enthauptet, gehäutet und verbrannt, wie es der Praxis Teotihuacans entspricht. Für Estrada-Belli deutet das auf ein Massaker an der örtlichen Bevölkerung hin. Hinzu kommen künstlich verformte Schädel und eine grüne Obsidianklinge, beides Hinweise auf Teotihuacan.",
+            "Als Nächstes sollen Strontium-Isotopenanalysen klären, ob die Toten Fremde waren oder Einheimische, die Bräuche Teotihuacans übernommen hatten. Parallel kartiert das Team beide Orte mit Lidar, bevor erneut Plünderer kommen."
+          ],
+          "highlight": "Am Grund eines rund neun Meter tiefen Schachts lagen die Überreste von mehr als 100 Menschen, manche enthauptet, gehäutet und verbrannt, wie es der Praxis Teotihuacans entspricht.",
+          "assessment": [
+            "Unberührte Königsgräber in einer so ausgeplünderten Region sind schon für sich ein Glücksfall. Wichtiger ist, dass sie ein konkretes Argument in einer Debatte liefern, die lange vor allem über Bildmotive und Keramikstile geführt wurde.",
+            "Vorsicht ist trotzdem angebracht: Estrada-Belli vertritt die Gewaltthese seit Langem, und die entscheidenden Isotopendaten fehlen noch. Wenn sich aber zeigt, dass die über 100 Toten in Chochkitam Einheimische waren, dürfte das Bild einer friedlichen Übernahme kaum noch zu halten sein."
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg",
+            "alt": "Ein Plündertunnel im Fels führt in Chochkitam zu einer beleuchteten Grube",
+            "credit": "Ruben Salgado-Escudero/National Geographic",
+            "license": "Artikelbild Ars Technica",
+            "source": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
+          }
+        },
+        {
+          "title": "390 Schädel unter dem Amphitheater von Cartagena: Überreste einer Schlacht aus dem Zweiten Punischen Krieg?",
+          "lead": "In Spanien haben Archäologen eine dichte Ansammlung von Schädeln junger Männer und Pferden gefunden. Vieles spricht für die Eroberung der Stadt durch Scipio im Jahr 209 v. Chr.",
+          "body": [
+            "Unter dem römischen Amphitheater im spanischen Cartagena haben Archäologen die Schädel von 390 jungen Männern und 22 Pferden ausgegraben. Sie lagen in drei Schichten auf einer Fläche von etwa fünf mal vier Metern, ungefähr so groß wie eine Einzelgarage. „Wir haben es mit einer enormen Ansammlung zu tun, in der Schädel klar überwiegen“, sagte Grabungsleiter José Miguel Noguera Celdrán von der Universität Murcia. „Es scheint klar, dass wir es mit einer Episode immenser Gewalt zu tun haben.“",
+            "Cartagena wurde 227 v. Chr. vom karthagischen Feldherrn Hasdrubal gegründet, als Stützpunkt für die Eroberung der Iberischen Halbinsel. Im Zweiten Punischen Krieg eroberte der römische Feldherr Scipio Africanus die Stadt 209 v. Chr. und drängte die Karthager schließlich aus Spanien. Die Forscher halten es für möglich, dass die Knochen von dieser Schlacht um Neukarthago stammen. Dafür sprechen Keramikscherben aus dem späten 3. und frühen 2. Jahrhundert v. Chr., eine zwischen 220 und 215 v. Chr. geprägte karthagische Münze und Radiokarbondaten der Pferdeknochen.",
+            "Die menschlichen Schädel selbst sind noch nicht datiert. Eine Alternative wäre die Meuterei, die 206 v. Chr. unter Scipios Truppen ausbrach; die Schädel könnten von der Bestrafung der Rädelsführer stammen. Nach ersten Analysen waren die meisten Männer zwischen 20 und 35 Jahre alt. Die Schädel scheinen zu zwei Bevölkerungsgruppen mit unterschiedlichen Merkmalen zu gehören, möglicherweise Römer und Karthager. Klare Spuren von Enthauptungen fanden sich bisher nicht.",
+            "Proben gehen nun an das Max-Planck-Institut für evolutionäre Anthropologie in Leipzig, wo alte DNA zeigen soll, ob die Toten verwandt waren und woher ihre Vorfahren stammten. Bürgermeisterin Noelia Arroyo sprach von einer „begrabenen Armee“. Die größte Qual sei gewesen, den Fund seit Juni geheim zu halten, damit keine Plünderer kommen."
+          ],
+          "highlight": "Die Schädel scheinen zu zwei Bevölkerungsgruppen mit unterschiedlichen Merkmalen zu gehören, möglicherweise Römer und Karthager.",
+          "assessment": [
+            "Ein Massengrab aus dem Zweiten Punischen Krieg wäre eine Sensation, denn über die Gefallenen dieser Kriege wissen wir praktisch nichts außer dem, was antike Autoren erzählen. Die Hinweise sind gut, aber noch nicht schlüssig, solange die Schädel selbst nicht datiert sind.",
+            "Rätselhaft bleibt, warum vor allem Köpfe dort liegen. Wenn es keine Enthauptungsspuren gibt, wurden die Schädel vielleicht später gesammelt und bewusst abgelegt. Das würde eher auf ein Ritual oder eine Siegesdemonstration deuten als auf ein schnell ausgehobenes Schlachtfeldgrab."
+          ],
+          "sources": [
+            {
+              "name": "Live Science",
+              "url": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/zo8rBVH46S8vSmWEbbhAvU-1200-80.png",
+            "alt": "Archäologen arbeiten in einer Grube voller Knochen und Schädel unter dem Amphitheater von Cartagena",
+            "credit": "Stadtverwaltung Cartagena",
+            "license": "Artikelbild Live Science",
+            "source": "https://www.livescience.com/archaeology/romans/an-episode-of-immense-violence-nearly-400-human-skulls-found-under-ancient-roman-amphitheater-in-spain-may-be-from-punic-wars"
+          }
+        },
+        {
+          "title": "Die „Geisterinschrift“ des Kolosseums: Neue Laserscans sprechen für Domitian statt Titus",
+          "lead": "Eine britische Studie stellt die verbreitete Lesart infrage, wonach das Kolosseum mit der Beute aus Jerusalem bezahlt und Titus geweiht wurde. Die Forscher schlagen eine Inschrift Domitians vor.",
+          "body": [
+            "Bei Räumarbeiten in der Arena des Kolosseums wurden 1813 zwei große Fragmente eines Marmorarchitravs gefunden. Darauf steht eine Inschrift aus dem 5. Jahrhundert, die Reparaturen durch den Stadtpräfekten Rufius Caecina Felix Lampadius festhält. Darunter verbirgt sich eine ältere Inschrift aus Metallbuchstaben, vermutlich vergoldeter Bronze, die mit Zapfen befestigt waren. Die Buchstaben wurden irgendwann herausgebrochen, geblieben sind nur die Dübellöcher.",
+            "1995 rekonstruierte der Epigraphiker Géza Alföldy aus diesen Löchern den verlorenen Text: Er sei ursprünglich Vespasian gewidmet und später auf Titus geändert worden, und ein „neues Amphitheater“ sei „ex manubiis“ errichtet worden, aus Kriegsbeute, gemeint ist die Plünderung Jerusalems 70 n. Chr. Diese Lesart wurde weithin übernommen, teils als Tatsache. Alföldy selbst räumte ein, dass nicht alle Löcher dort lagen, wo sein Text sie brauchte.",
+            "Ein Team der University of Warwick um Alison Cooley hat die Marmorstücke im März 2025 mit einem hochpräzisen Blaulichtlaser gescannt und 66 Löcher erfasst. Der Scan zeigt, dass die Oberfläche leicht nach innen gewölbt ist; die Mitte wurde für die spätere Inschrift abgetragen, womöglich ist bis zur Hälfte der ursprünglichen Löcher verloren. Die Forscher sehen mehrere Probleme bei Alföldy, etwa dass römisches Recht den Namen des ursprünglichen Stifters schützte, sodass Titus Vespasian kaum hätte ersetzen können.",
+            "Ihr Gegenvorschlag, den sie ausdrücklich als vorläufig bezeichnen, passt zu allen erhaltenen Löchern: „Kaiser Domitian Augustus, Sohn des vergöttlichten Vespasian, vollendete die Arena.“ Dafür spricht, dass unter Domitian der hölzerne Arenaboden durch einen dauerhaften mit Winden, Käfigen und Falltüren ersetzt wurde; Ziegelstempel und die Datierung der Entwässerung belegen seine Bautätigkeit. Die Buchstaben könnten nach Domitians Ermordung entfernt worden sein. Eine Finanzierung aus der Beute Jerusalems schließen die Autoren nicht aus."
+          ],
+          "highlight": "„Kaiser Domitian Augustus, Sohn des vergöttlichten Vespasian, vollendete die Arena.“",
+          "assessment": [
+            "Die Studie ist ein schönes Beispiel dafür, wie eine elegante Rekonstruktion durch ständiges Zitieren zur vermeintlichen Tatsache wird. Die Geschichte vom Kolosseum als Denkmal des Sieges über Jerusalem ist politisch und emotional aufgeladen, gesichert war sie nie.",
+            "Die Domitian-Lesart hat den Charme, dass sie zum archäologischen Befund im Untergrund passt. Und sie würde erklären, warum die Buchstaben verschwanden: Domitian verfiel nach seinem Tod der Verdammung des Andenkens. Endgültig klären lässt sich das ohne neue Fragmente aber nicht."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology Magazine",
+              "url": "https://archaeologymag.com/2026/12/ghost-inscription-in-the-colosseum-domitian/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/ghost-inscription-domitian-1.jpg",
+            "alt": "Der beschriftete Marmorarchitrav mit Dübellöchern, ausgestellt im Kolosseum",
+            "credit": "A. E. Cooley",
+            "license": "Artikelbild Archaeology Magazine",
+            "source": "https://archaeologymag.com/2026/12/ghost-inscription-in-the-colosseum-domitian/"
+          }
+        },
+        {
+          "title": "Lebende Vorratskammer: Menschen brachten schon vor 42.000 Jahren Wallabys auf eine Insel in Indonesien",
+          "lead": "Knochenfunde auf Fordata belegen die älteste bekannte absichtliche Ansiedlung von Tieren durch Menschen. Sie ist rund 20.000 Jahre älter als der bisherige Rekord.",
+          "body": [
+            "Bei Ausgrabungen im Felsüberhang Elivavan auf der Insel Fordata im Osten Indonesiens haben Archäologen Hunderte Knochen von zwei Känguruarten gefunden: dem Flinkwallaby und einem verwandten Filander. Das war überraschend, denn auf den Tanimbar-Inseln zwischen Timor-Leste und Papua-Neuguinea leben keine Wallabys, und es gibt auch keine historischen Belege dafür. Die Studie erschien am 3. Dezember in der Fachzeitschrift Science.",
+            "Fordata ist vom einstigen Kontinent Sahul, zu dem Australien und Neuguinea damals gehörten, durch Tiefwasserkanäle von mehr als 100 Kilometern Breite getrennt. Wallabys können schwimmen, aber nachweislich nur etwa zehn Kilometer weit. Die Tiere müssen also von Menschen gebracht worden sein, und das nach Radiokarbondaten bereits vor 42.000 Jahren.",
+            "„Wir können uns vorstellen, dass Menschen in Sahul Wallabys jagten, Jungtiere fingen und aufzogen“, schrieben Erstautor Hendri Kaharudin und Shimona Kealy von der Australian National University an Live Science. Ein halbzahmes Jungtier sei auf einem Boot viel leichter zu handhaben als ein ausgewachsenes Wildtier. „In einer Welt ohne Kühlung war ein lebendes Tier auch eine Möglichkeit, frisches Fleisch vorrätig zu halten.“ Auf der Insel gab es sonst keine großen Landtiere.",
+            "Der Archäologe Adam Brumm von der Griffith University, nicht an der Studie beteiligt, schreibt in einem Begleitkommentar in Science, der Fund verschiebe die älteste bekannte vom Menschen veranlasste Umsiedlung von Tieren um etwa 20.000 Jahre nach hinten. Bisher galt die Verbringung von Wildschweinen von Taiwan nach Japan vor 24.000 bis 20.000 Jahren als einer der frühesten Belege. Brumm hält es auch für möglich, dass die Wallabys eher Begleiter als bloßer Proviant waren."
+          ],
+          "highlight": "Die Tiere müssen also von Menschen gebracht worden sein, und das nach Radiokarbondaten bereits vor 42.000 Jahren.",
+          "assessment": [
+            "Der Fund zeigt die frühen Seefahrer Südostasiens in einem neuen Licht. Wer lebende Tiere über 100 Kilometer offenes Meer bringt, plant voraus, kennt sein Ziel und rechnet mit wiederholten Fahrten. Das ist keine zufällige Drift, sondern gezielte Besiedlung.",
+            "Es ist zugleich ein frühes Beispiel dafür, wie Menschen Ökosysteme umbauen. Die Idee, eine Insel mit Fleischvorrat zu bestücken, nahm im Kleinen vorweg, was später mit Ziegen, Schweinen und Ratten weltweit geschah, oft mit verheerenden Folgen für die heimische Natur."
+          ],
+          "sources": [
+            {
+              "name": "Live Science",
+              "url": "https://www.livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/7Cj9FNzASSDWLwHdcXZd7a-2560-80.png",
+            "alt": "Ein Flinkwallaby steht an einem Sandstrand vor einer bewaldeten Küste",
+            "credit": "Getty Images",
+            "license": "Artikelbild Live Science",
+            "source": "https://www.livescience.com/archaeology/42-000-years-ago-humans-brought-wallabies-to-a-remote-indonesian-island-as-a-supply-of-fresh-meat-unearthed-bones-reveal"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Wrestlepalooza in Perth: WWE-Titel laut Bericht erstmals seit SummerSlam bei einem Großevent, Reigns pausiert bis 2027",
+          "lead": "Für das Premium Live Event am 12. Dezember in Australien soll WWE-Champion Sami Zayn eingeplant sein, vermutlich gegen Kevin Owens. Roman Reigns dagegen hat seine Termine für 2026 laut Berichten erfüllt.",
+          "body": [
+            "Laut WrestleVotes Radio bei Fightful, zitiert von Wrestling Inc, will WWE bei Wrestlepalooza in Australien den WWE-Champion Sami Zayn präsentieren. Offiziell sind noch nicht alle Teilnehmer bestätigt. Bemerkenswert ist das, weil der WWE-Titel dann zum ersten Mal seit vier Monaten bei einem Premium Live Event verteidigt würde. Zuletzt geschah das bei SummerSlam, als CM Punk den Titel gegen Cody Rhodes hielt.",
+            "Seitdem fehlte der Titel bei allen Großevents. Zayn trat bei Crown Jewel zwar gegen den Weltmeister im Schwergewicht Roman Reigns um die Crown-Jewel-Meisterschaft an, nicht aber mit seinem eigenen Gürtel. Laut dem Bericht ist es eine der längsten solchen Pausen in der WWE-Geschichte, vermutlich die längste seit Brock Lesnars Zeiten als selten auftretender Champion. Mehrere Mitglieder des Kreativteams hätten versucht, das zu ändern. Im Fernsehen verteidigte Zayn den Titel gegen Kevin Owens, Je'Von Evans und Trick Williams.",
+            "Als wahrscheinlichster Herausforderer gilt Kevin Owens, der vor einigen Wochen ein No-Holds-Barred-Match gegen Punk gewann. Damit stünde das nächste Kapitel der langen Zayn-Owens-Geschichte an.",
+            "Ohne Roman Reigns. Laut WrestleVotes hat der Weltmeister seine Verpflichtungen für 2026 erfüllt und kehrt erst zur ersten Raw-Ausgabe des neuen Jahres am 4. Januar zurück, dem Jahrestag des Netflix-Starts. Die Storyline-Begründung lieferte der Angriff von Royce Keys mit einem Stahlstuhl am Ende von Raw am 30. November. Damit fehlt Reigns bei Wrestlepalooza, beim John Cena Classic am 14. Dezember in Orlando und bei den Feiertagsshows bis zum Madison Square Garden. Cageside Seats rechnet vor, dass er das Jahr ungeschlagen mit neun Siegen beendet, darunter Royal Rumble und WrestleMania 42."
+          ],
+          "highlight": "Bemerkenswert ist das, weil der WWE-Titel dann zum ersten Mal seit vier Monaten bei einem Premium Live Event verteidigt würde.",
+          "assessment": [
+            "Dass WWE seinen wichtigsten Titel vier Monate lang von den großen Shows fernhält, ist kaum zu erklären und spricht nicht für langfristige Planung. Zayn gegen Owens in Australien ist eine ordentliche Lösung, aber keine, die nach großem Wurf aussieht.",
+            "Reigns' Pause ist dagegen Kalkül. Ein Teilzeit-Champion, der ungeschlagen bleibt und im Dezember verschwindet, wirkt größer, wenn er am 4. Januar zurückkommt. Für die Karten im Dezember heißt das: Die Bühne gehört Zayn, Owens und den jüngeren Namen."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2335469/wwe-championship-defense-wrestlepalooza-lengthy-ple-absence/"
+            },
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/489984/report-roman-reigns-wwe-schedule-undefeated-2026-return-first-raw-2027-946-royce-keys-attack"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/wwe-championship-defense-reportedly-set-for-wrestlepalooza-after-lengthy-ple-absence/l-intro-1796330861.jpg",
+            "alt": "Sami Zayn mit Baseballkappe bei einer Netflix-Veranstaltung",
+            "credit": "Jc Olivera/Getty Images",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2335469/wwe-championship-defense-wrestlepalooza-lengthy-ple-absence/"
+          }
+        },
+        {
+          "title": "Rey Mysterios letztes Match: WWE-Show im Aztekenstadion, Dominik gilt als Gegner",
+          "lead": "Rey Mysterio bestreitet sein letztes Match am 12. Juni in Mexiko-Stadt. Laut einem Bericht wird das Event unter WWE-Flagge laufen, als Gegner wird weithin sein Sohn erwartet.",
+          "body": [
+            "Rey Mysterio hat angekündigt, dass er am 12. Juni im Aztekenstadion in Mexiko-Stadt sein letztes Match bestreitet. Laut WrestleVotes Radio, zitiert von Cageside Seats, wird die Veranstaltung als WWE-Event laufen und nicht unter dem Banner der mexikanischen Schwesterliga AAA.",
+            "Als Gegner wird „weithin“ sein Sohn Dominik Mysterio erwartet. Die kreative Ausrichtung der Abschiedstour werde aber noch diskutiert, festgelegt seien bisher nur Datum und Ort. Fans spekulieren über ein Maske-gegen-Haare-Match; dazu sagt der Bericht nichts. Gunther, der zuletzt mehrere Legenden in den Ruhestand geschickt hat, gilt dagegen nicht als Favorit.",
+            "Als „nahezu sicher“ gilt, dass Penta weit oben auf der Karte steht, unabhängig davon, ob er dann noch den Money-in-the-Bank-Koffer hält. Mysterios Abschiedstour beginnt am 4. Januar bei Raw. Alle Angaben stammen aus einem Bericht und sind von WWE nicht bestätigt."
+          ],
+          "highlight": "Als Gegner wird „weithin“ sein Sohn Dominik Mysterio erwartet.",
+          "assessment": [
+            "Vater gegen Sohn im Aztekenstadion ist die naheliegendste und emotionalste Wahl, und das ist hier kein Nachteil. Dominik ist einer der besten Bösewichte der Firma, und ein Sieg des Vaters zum Abschied wäre ein Moment, den Mexiko lange erinnern wird.",
+            "Dass WWE die Show unter eigener Flagge statt als AAA-Event ausrichtet, sagt viel über die Gewichtung nach der Übernahme. AAA liefert den Ort und das Publikum, die große Bühne beansprucht WWE."
+          ],
+          "sources": [
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/rumor-round-up/489970/rumor-roundup-rey-mysterio-retirement-dominik-wwe-reaction-aew-revolution-wrestlepalooza-plan"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/mysteriogunther676.jpg?quality=90&strip=all&crop=0,0.96858974000835,100,66.890007463398",
+            "alt": "Rey Mysterio nimmt einen Gegner im Ring in einen Haltegriff",
+            "credit": "Cageside Seats",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/rumor-round-up/489970/rumor-roundup-rey-mysterio-retirement-dominik-wwe-reaction-aew-revolution-wrestlepalooza-plan"
+          }
+        },
+        {
+          "title": "Neu zu AEW Revolution: WWE wurde laut Bericht vom SoFi-Stadium kalt erwischt",
+          "lead": "Nach einem Bericht von PWInsider wusste WWE nichts von AEWs Plänen, am WrestleMania-Wochenende im SoFi Stadium aufzutreten. Intern herrsche eine „Jetzt sind wir dran“-Stimmung.",
+          "body": [
+            "Am 2. Dezember hatte AEW bestätigt, dass Revolution 2027 am 10. April im SoFi Stadium in Inglewood bei Los Angeles stattfindet, am Wochenende von WrestleMania 43, das in Saudi-Arabien ausgetragen wird. Laut Mike Johnson von PWInsider, zitiert von Wrestling Inc, wussten WWE-Verantwortliche weder von den Plänen noch von deren Größe, bevor sie öffentlich wurden.",
+            "Überrascht habe vor allem der Ort. WWE hatte erwartet, dass AEW nach dem Erfolg von Double or Nothing 2026 nach New York geht, und deshalb WrestleMania-Watchpartys, ein NXT-Event und eine AAA-Veranstaltung im Theater des Madison Square Garden angesetzt, um New York zu besetzen. Weil die Tickets dafür noch nicht verkauft werden, sei es möglich, dass diese Veranstaltungen an die Westküste verlegt werden, um AEW Zuschauer abzunehmen. Konkret sei das aber nicht.",
+            "Verärgert seien manche bei WWE, weil die noch nicht offiziell verkündeten WrestleMania-Termine durch AEWs Ankündigung praktisch verraten wurden. Eine Verlegung von WrestleMania sei bisher kein Thema, aber nicht ausgeschlossen. WWE habe außerdem schon über eine Veranstaltung in den USA gesprochen, um Free Agents davon abzuhalten, an dem Wochenende nach Kalifornien zu gehen. Insgesamt herrsche eine „Jetzt sind wir dran“-Stimmung. Alles stammt aus Backstage-Berichten und ist nicht offiziell bestätigt."
+          ],
+          "highlight": "Insgesamt herrsche eine „Jetzt sind wir dran“-Stimmung.",
+          "assessment": [
+            "Wenn der Bericht stimmt, hat AEW WWE tatsächlich überrumpelt, und das gelingt selten. Die Entscheidung, WrestleMania nach Saudi-Arabien zu verlegen, hat eine Lücke im amerikanischen Kalender geöffnet, und Tony Khan hat sie mit dem größtmöglichen Stadion gefüllt.",
+            "Die interessanteste Frage ist die Gegenprogrammierung. Ein WWE-Event in Los Angeles am selben Wochenende wäre ein offener Krieg um Zuschauer. Für Fans ist das gut, für AEW riskant, denn ein halb leeres SoFi Stadium würde genau das Bild erzeugen, das WWE sich wünscht."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2335330/internal-wwe-response-aew-revolution-2027-sofi-stadium-los-angeles/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/backstage-news-on-internal-wwe-response-to-aew-revolution-2027-coming-to-sofi-stadium/l-intro-1796327248.jpg",
+            "alt": "WWE-Kreativchef Triple H vor einer roten Kulisse",
+            "credit": "Slaven Vlasic/Getty Images",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2335330/internal-wwe-response-aew-revolution-2027-sofi-stadium-los-angeles/"
+          }
+        },
+        {
+          "title": "Neu zu Bronson Reed: Druck aus der eigenen Kabine für eine Würdigung in Perth",
+          "lead": "Nachdem Raw Bronson Reed nicht einmal erwähnt hatte, drängen laut einem Bericht viele bei WWE darauf, ihn auf der Australien-Tour zu ehren. Auch AEW zollte ihm Respekt.",
+          "body": [
+            "Die Kritik an WWEs Umgang mit dem Tod von Bronson Reed reißt nicht ab. Bisher gab es nur eine Würdigung in der Vorschau von Survivor Series und einen Sprechertext bei SmackDown, das bereits aufgezeichnet war. Bei Raw wurde Reed gar nicht erwähnt, was Fans empört hat.",
+            "Laut dem Account „False Finish“ auf X, über den Wrestling Inc berichtet, drängen viele innerhalb von WWE darauf, Jermaine Haley, so Reeds bürgerlicher Name, nächste Woche in Perth zu ehren. Die Angabe ist nicht offiziell bestätigt. Andere Berichte schildern, dass Wrestler verärgert und ratlos sind, warum die Firma keine angemessene Würdigung gezeigt hat. Rechtliche Gründe stecken laut WWE-Quellen des Journalisten Ariel Helwani nicht dahinter.",
+            "Die Gelegenheit wäre naheliegend: WWE reist nächste Woche in Reeds Heimatland Australien, mit Live-Events, je einer Ausgabe von Raw und SmackDown sowie Wrestlepalooza. Die Konkurrenz war schneller. AEW würdigte Reed bei Dynamite auf Sendung, und Tony Khan sagte laut Cageside Seats: „Manche Dinge sind größer als die Arbeit.“"
+          ],
+          "highlight": "Bei Raw wurde Reed gar nicht erwähnt, was Fans empört hat.",
+          "assessment": [
+            "Dass ein Konkurrent einem verstorbenen WWE-Star mehr Respekt erweist als dessen eigene Firma, ist ein PR-Desaster, das WWE sich selbst eingebrockt hat. Was auch immer die Gründe sind, sie wurden nie erklärt, und das Schweigen wirkt kälter als jede ungeschickte Geste.",
+            "Perth ist die letzte gute Gelegenheit, das zu korrigieren. Eine echte Würdigung vor Reeds Landsleuten würde den Schaden nicht ungeschehen machen, aber zeigen, dass die Firma zuhört. Bleibt sie aus, wird das Thema WWE noch lange begleiten."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2334596/wwe-push-honor-late-bronson-reed-wrestlepalooza-perth/"
+            },
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/489984/report-roman-reigns-wwe-schedule-undefeated-2026-return-first-raw-2027-946-royce-keys-attack"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/backstage-report-on-internal-push-to-honor-late-bronson-reed-on-upcoming-wwe-tour/l-intro-1796302166.jpg",
+            "alt": "Bronson Reed spricht im schwarzen Mantel mit Raw-Mikrofon im Ring",
+            "credit": "Wrestling Inc",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2334596/wwe-push-honor-late-bronson-reed-wrestlepalooza-perth/"
+          }
+        }
+      ]
+    }
+  ]
+}

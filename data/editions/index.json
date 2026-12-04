@@ -1,5 +1,43 @@
 [
   {
+    "nr": 57,
+    "date": "2026-12-04",
+    "updated": "2026-12-04T07:50:00+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 6,
+      "geschichte": 4,
+      "wwe": 4
+    },
+    "titles": [
+      "Neu im Fall Nvidia: Huang räumt im Senat Chip-Schmuggel ein, Warren spricht von Meineid, Trump will Aufklärung",
+      "NSA bat OpenAI und Anthropic um Pause bei Krypto-Forschung, britische Behörde spricht von „stichhaltiger“ Entdeckung",
+      "78 Milliarden Dollar für Cognition, 30 Milliarden für Baseten: Der Geldregen für KI-Firmen hält an",
+      "Nach Messer- und Sex-Tipps: Amazon nimmt KI-Spielzeug aus dem Sortiment und verschärft die Regeln",
+      "Bayern erlaubt KI auch bei Ermessensentscheidungen, etwa zur Kindeswohlgefährdung",
+      "Halo bekommt ein neues Zuhause: Microsoft kauft Methodical Games, ein Studio ohne veröffentlichtes Spiel",
+      "„Marvel's Iron Man“ endlich gezeigt: Open-World-Chicago, eigene Rüstungen, Start 2027",
+      "Larian zeigt „Divinity“: Mehr Dialog als Baldur's Gate 3 und Entscheidungen, die BG3 „linear“ wirken lassen",
+      "Neu zu GTA 6: Take-Two bestätigt in Abmahnungen nebenbei eine PC-Version",
+      "Neu zu Twitch: Discord-Aufsichtsratschef Stephen Gillett wird neuer Chef",
+      "415 Millionen Dollar: So viel zahlt YouTube für die Oscars, deutlich weniger als Disney",
+      "AFI Awards: „Dune: Part Three“, „The Odyssey“ und „Project Hail Mary“ unter den Filmen des Jahres",
+      "„Avengers: Doomsday“ in São Paulo: Downey und Co. überraschen auf der CCXP mit neuen Szenen",
+      "Netflix' „Kennedy“ startet am 25. März, erste Bilder mit Michael Fassbender als Joe Kennedy",
+      "„Jumanji: Open World“ peilt über 45 Millionen Dollar an, Regisseur Kasdan: „Das ist der letzte“",
+      "Bundesweite Filmförderung in den USA: Anhörung am 10. Dezember, kurz vor Ende der Legislatur",
+      "Zwei unberührte Königsgräber im Dschungel Guatemalas: Spuren eines Massakers durch Teotihuacan?",
+      "390 Schädel unter dem Amphitheater von Cartagena: Überreste einer Schlacht aus dem Zweiten Punischen Krieg?",
+      "Die „Geisterinschrift“ des Kolosseums: Neue Laserscans sprechen für Domitian statt Titus",
+      "Lebende Vorratskammer: Menschen brachten schon vor 42.000 Jahren Wallabys auf eine Insel in Indonesien",
+      "Wrestlepalooza in Perth: WWE-Titel laut Bericht erstmals seit SummerSlam bei einem Großevent, Reigns pausiert bis 2027",
+      "Rey Mysterios letztes Match: WWE-Show im Aztekenstadion, Dominik gilt als Gegner",
+      "Neu zu AEW Revolution: WWE wurde laut Bericht vom SoFi-Stadium kalt erwischt",
+      "Neu zu Bronson Reed: Druck aus der eigenen Kabine für eine Würdigung in Perth"
+    ]
+  },
+  {
     "nr": 56,
     "date": "2026-12-03",
     "updated": "2026-12-03T07:49:39+01:00",
