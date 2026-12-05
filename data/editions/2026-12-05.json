@@ -1,0 +1,499 @@
+{
+  "nr": 58,
+  "date": "2026-12-05",
+  "intro": "Nvidia stellt der eigenen Führung ein vernichtendes Zeugnis aus, OpenAI wächst langsamer als geplant und streitet mit seinen eigenen Prüfern, und Chrome zieht wegen der NSA-Warnung schon im März bei verbreiteten Zertifikaten den Stecker. Im Gaming-Kapitel geht der Traum des PUBG-Erfinders pleite, Großbritannien mahnt bei Lootboxen, und vor den Game Awards wird gerätselt. Dazu ein Stallone-Ehrenpreis, der erste Blick auf das Spider-Verse-Finale, eine unentdeckte Pharaonen-Grabkammer und die Karte für Wrestlepalooza in Perth.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Neu im Fall Nvidia: Der Konzern wirft der eigenen Führung Versagen vor und verschiebt den Quartalsbericht",
+          "lead": "Nvidia hat die Frist für seinen Quartalsbericht an die US-Börsenaufsicht verpasst. Die Begründung liest sich wie eine Anklage gegen das eigene Topmanagement.",
+          "body": [
+            "Am Freitag ließ Nvidia die reguläre Frist für das Formular 10-Q verstreichen, den Quartalsbericht, den börsennotierte Unternehmen bei der SEC einreichen müssen. Finanzchefin Colette Kress beantragte stattdessen per „Notification of Late Filing“ mehr Zeit. Dass sich der Bericht verzögert, überrascht nach der Woche der Anhörungen niemanden. Bemerkenswert ist, wie offen die Mitteilung formuliert ist, wie TechCrunch berichtet.",
+            "Nvidia bestätigt darin, dass das Unternehmen weiterhin gegen den eigenen Chef Jensen Huang ermittelt, wegen seiner Affäre mit einer mutmaßlichen chinesischen Spionin, die früher Managerin bei Megaspeed war. Gegen Megaspeed wird wegen mutmaßlichen Schmuggels von Nvidia-Chips nach China ermittelt. Geprüft wird ausdrücklich, ob die Beziehung gegen US-Recht oder interne Richtlinien verstoßen hat. Zusätzlich nimmt Nvidia den früheren Vertriebschef Ajay Puri unter die Lupe, wegen seiner Beziehung zu einer früheren Vertriebschefin von Super Micro Computer. Puri hatte sie laut Wall Street Journal mehrere Jahre gedatet und in diesem Jahr geheiratet; er trat im Juli zurück. Gegen einen Mitgründer von Super Micro und weitere Personen aus dem Umfeld gibt es ebenfalls Schmuggelvorwürfe.",
+            "Die Untersuchung umfasst außerdem mögliche Verstöße gegen Exportkontrollen. Nvidia meldet „wesentliche Schwächen“ in der internen Kontrolle der Finanzberichterstattung und nennt als Grund, dass die Führung keinen angemessenen „Tone at the Top“ gesetzt habe. Konkret hätten leitende Manager Beziehungen nicht gemeldet, obwohl die Richtlinien das bei möglichen Interessenkonflikten verlangen, und Hinweise an die interne „Speak Up“-Hotline über die frühere Managerin seien nicht an die zuständigen Stellen weitergeleitet worden.",
+            "Nvidia überprüft zudem Lieferungen exportkontrollierter Produkte in Taiwan und seine eigenen öffentlichen Angaben nach den jüngsten Anhörungen im Kongress. Frühere Abschlüsse seien durch die Schwächen nicht fehlerhaft geworden, doch Anleger sollen sich nicht mehr auf die frühere Einschätzung verlassen, die Kontrollen seien wirksam gewesen, und auch nicht auf das entsprechende Urteil des Prüfers PwC. Bis zur Behebung könne es zu einer wesentlichen Falschdarstellung kommen. Der Bericht soll innerhalb der fünftägigen Verlängerung bis Mittwoch, 9. Dezember, folgen."
+          ],
+          "highlight": "Nvidia meldet „wesentliche Schwächen“ in der internen Kontrolle der Finanzberichterstattung und nennt als Grund, dass die Führung keinen angemessenen „Tone at the Top“ gesetzt habe.",
+          "assessment": [
+            "Das ist der Moment, in dem der Fall Huang vom politischen Skandal zum Problem für die Kapitalmärkte wird. Wenn ein Unternehmen dieser Größe in einem SEC-Dokument schreibt, seine Spitze habe den falschen Ton gesetzt, ist das kein PR-Satz mehr, sondern eine juristische Absicherung. Die Anwälte wollen dokumentiert haben, dass der Konzern selbst nichts mehr beschönigt.",
+            "Für Huang wird die Luft dünn. Sein Aufsichtsrat hat ihn in diesem Dokument faktisch nicht mehr geschützt. Spannend wird der 9. Dezember: Die überarbeiteten Risikofaktoren werden zeigen, ob Nvidia mit Strafen, Exportsperren oder einem Wechsel an der Spitze rechnet."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" }
+          ],
+          "image": { "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796", "alt": "Jensen Huang spricht bei der Senatsanhörung ins Mikrofon", "credit": "TechCrunch", "license": "Artikelbild TechCrunch", "source": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/" }
+        },
+        {
+          "title": "OpenAI wächst deutlich langsamer als geplant, GPT-6.2 zündet nicht",
+          "lead": "Der hochgerechnete Jahresumsatz von OpenAI ist laut Wall Street Journal seit zwei Monaten kaum gestiegen. Gleichzeitig wird die Finanzierungsrunde kleiner.",
+          "body": [
+            "OpenAI kam Ende November auf einen hochgerechneten Jahresumsatz von rund 50 Milliarden Dollar, berichtet das Wall Street Journal unter Berufung auf Insider. Das ist praktisch derselbe Wert wie zwei Monate zuvor. Laut heise lag der Umsatz damit knapp 20 Prozent unter den internen Erwartungen für das vierte Quartal. Die Kennzahl kombiniert laufende Abos mit hochgerechneten nutzungsabhängigen Einnahmen, etwa aus der API, und ist nicht der tatsächlich erzielte Jahresumsatz.",
+            "Als Hauptgrund nennt die Zeitung die verhaltene Resonanz auf GPT-6.2, das am 17. November erschien. Der Vorgänger GPT-6 hatte im September das Wachstum noch beschleunigt. Hinzu kam eine Panne: OpenAI-Manager Tibo Sottiaux räumte am 25. November auf X einen Abrechnungsfehler ein, durch den die Nutzung von GPT-6.2 Astra und Sol für die meisten Nutzer fälschlich vergünstigt war. Nach der Korrektur erreichen Abonnenten ihre Limits bei Astra 40 Prozent und bei Sol 25 Prozent schneller.",
+            "Finanzchefin Sarah Friar wirbt derweil mit dem Werbegeschäft. Am Cyber Monday habe OpenAI hochgerechnet eine Werberate von drei Milliarden Dollar im Jahr erreicht, weniger als einen Monat nach der Marke von zwei Milliarden. Sie selbst warnte aber, die Zahl beruhe auf einem einzigen Tag. Laut heise verweist OpenAI außerdem auf neue Geschäftsfelder wie Cybersicherheit und will die Werbung in ChatGPT ausweiten.",
+            "Auch bei der Kapitalbeschaffung hakt es. Laut Financial Times und Reuters will OpenAI in der laufenden Runde nur noch rund 20 statt 30 Milliarden Dollar einsammeln, Investoren stören sich unter anderem an unverbindlichen Ausgabezusagen. Bis 2030 plant OpenAI laut WSJ rund 750 Milliarden Dollar für Rechenleistung ein. Auf der Bilanz liegen gut 130 Milliarden Dollar. ChatGPT hat nach Firmenangaben mehr als 1,2 Milliarden wöchentliche Nutzer und über 100 Millionen zahlende Kunden; ein Börsengang ist für das kommende Jahr angepeilt, nachdem Anthropic im November rund 92 Milliarden Dollar beim eigenen Börsengang eingenommen hat."
+          ],
+          "highlight": "Laut heise lag der Umsatz damit knapp 20 Prozent unter den internen Erwartungen für das vierte Quartal.",
+          "assessment": [
+            "Zwei Monate Stillstand sind bei OpenAI keine Kleinigkeit, denn das ganze Finanzierungsmodell beruht auf steilem Wachstum. Wer 750 Milliarden Dollar für Rechenzentren einplant, braucht Umsätze, die schneller steigen als die Kosten. Dass ausgerechnet ein neues Flaggschiffmodell den Effekt nicht bringt, ist das eigentliche Warnsignal: Neue Modelle verkaufen sich offenbar nicht mehr von selbst.",
+            "Die Cyber-Monday-Zahl zeigt, wie nervös das Unternehmen ist. Einen einzigen Spitzentag aufs Jahr hochzurechnen ist Rhetorik für Investoren, keine Bilanz. Vor dem geplanten Börsengang wird OpenAI eine bessere Geschichte brauchen als diese."
+          ],
+          "sources": [
+            { "name": "heise online", "url": "https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html" },
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/" }
+          ],
+          "image": { "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/3/8/9/9/shutterstock_2690436651-7aa6e2de36453d27.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200", "alt": "Sam Altman vor einem OpenAI-Schriftzug", "credit": "FotoField / Shutterstock.com", "license": "Artikelbild heise online", "source": "https://www.heise.de/news/OpenAI-waechst-offenbar-deutlich-langsamer-als-erwartet-11549441.html" }
+        },
+        {
+          "title": "Streit mit den eigenen Prüfern: Apollo Research wirft OpenAI vor, den Zugang zu beschneiden",
+          "lead": "Eine von OpenAI selbst ausgewählte Sicherheitsorganisation sagt, sie bekomme deutlich weniger Einblick als versprochen. OpenAI spricht von einer falschen Darstellung.",
+          "body": [
+            "Apollo Research ist eine von mehreren externen Organisationen, die OpenAI im Rahmen eines Pilotprogramms in seine Labore holt, um die Sicherheit seiner Modelle unabhängig zu prüfen. Sechs Leute von Apollo sollen vier Monate lang untersuchen, ob OpenAIs Modelle heimlich gegen ihre Entwickler arbeiten und ob die Schutzmechanismen solches Verhalten erkennen würden. Nun beklagt Apollos Forschungschef Alex Meinke öffentlich, OpenAI lege den Umfang der Prüfung so aus, dass sie nur „einen Teil des Trainings eines Modells“ umfasse.",
+            "OpenAI hatte zugesagt, Apollo ausgewählte veröffentlichte und unveröffentlichte Modelle samt Trainings-Checkpoints, Trainingsdaten, Evaluationsergebnisse, Aufzeichnungen über Eingriffe ins Training, Überwachungssysteme und markierte Vorfälle bereitzustellen, dazu Ansprechpartner und Rechenleistung. Forschungschef Mark Chen nannte Meinkes Aussage eine „falsche Darstellung“ und warf Apollo vor, laufende Gespräche beeinflussen zu wollen. Die Prüfer hätten Zugang zum bisher rechenintensivsten Reinforcement-Learning-Lauf des Unternehmens, zu allen Trainingsprotokollen, zu den Monitoren und zu Mitarbeitern. Weitere Zugänge könne Apollo beantragen.",
+            "Die gemeinnützige Sicherheitsgruppe Nightingale stellte sich auf Apollos Seite. Der Zugang liege unter dem, was OpenAI angekündigt habe, und schon die Ankündigung sei hinter Sam Altmans Versprechen eines „mitarbeiterähnlichen“ Zugangs zurückgeblieben. Ohne vollen Einblick in den Trainingsprozess lasse sich nicht feststellen, ob ein Modell gelernt habe, Absichten der Nutzer zu unterlaufen. „Apollo wird wahrscheinlich berichten müssen, dass sie wegen unzureichenden Zugangs zu keinem Ergebnis kommen konnten“, schreiben die Forscher.",
+            "Neben Apollo haben auch METR, Goodfire und Transluce Prüfer bei OpenAI. Transluce hatte schon zu Beginn erklärt, der Pilot sei nicht mit einem Zugang auf Mitarbeiterniveau vergleichbar. Apollo selbst hatte bei der Ankündigung angemerkt, dass die Bedingungen hinter den eigenen Grundsätzen für glaubwürdige Prüfungen zurückblieben: OpenAI darf vertrauliche Informationen im Abschlussbericht schwärzen. Brisant ist der Streit, weil OpenAI staatliche Regulierung mit dem Argument ablehnt, die Branche könne Sicherheit über solche unabhängigen Prüfer selbst gewährleisten."
+          ],
+          "highlight": "Brisant ist der Streit, weil OpenAI staatliche Regulierung mit dem Argument ablehnt, die Branche könne Sicherheit über solche unabhängigen Prüfer selbst gewährleisten.",
+          "assessment": [
+            "Selbstregulierung funktioniert nur, wenn die Kontrolleure wirklich kontrollieren dürfen. Wenn schon die handverlesenen Prüfer nach wenigen Wochen öffentlich Alarm schlagen, ist das ein schlechtes Zeichen für das ganze Modell, ganz gleich, wer im Detail recht hat.",
+            "Dass Chen Apollo vorwirft, Verhandlungen über die Öffentlichkeit zu beeinflussen, ist verständlich, aber genau dafür sind unabhängige Prüfer da. Ein Abschlussbericht mit dem Satz „Wir konnten nichts feststellen“ wäre für OpenAI deutlich peinlicher als dieser Streit jetzt."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" }
+          ],
+          "image": { "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800", "alt": "OpenAI-Chef Sam Altman bei einem Interview im Freien", "credit": "Minh Connors/Bloomberg / Getty Images", "license": "Artikelbild TechCrunch", "source": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/" }
+        },
+        {
+          "title": "Neu zur NSA-Warnung: Chrome misstraut ab 15. März verbreiteten Zertifikaten, die Branche zieht den Umstieg vor",
+          "lead": "Google verbannt Zertifizierungsstellen mit P-256-Schlüsseln aus Chrome, und zwar schon in gut drei Monaten. Let's Encrypt, Cloudflare und andere beschleunigen den Wechsel zu quantensicheren Verfahren.",
+          "body": [
+            "Nach der Warnung der NSA zu klassischen Krypto-Verfahren, über die das Heft in den vergangenen Tagen berichtet hat, ziehen große Projekte ihre Migration auf Post-Quanten-Kryptografie massiv vor. Öffentlich ist weiterhin nicht bekannt, worin das Problem genau besteht. Viele Maßnahmen zielen aber darauf, RSA-Schlüssel unter 3072 Bit und vor allem elliptische Kurven mit 256 Bit auszusortieren.",
+            "Am weitesten geht Google. Chrome wird ab dem 15. März 2027 Zertifizierungsstellen nicht mehr vertrauen, deren Schlüssel auf ECDSA P-256 beruhen. Websites mit solchen Zertifikatsketten zeigen danach eine ganzseitige Warnung; Seiten mit HTTP Strict Transport Security wären in Chrome gar nicht mehr erreichbar, wenn sie nicht rechtzeitig wechseln. Laut Ars Technica wurden im November 2026 rund 27,5 Prozent aller neuen TLS-Zertifikate direkt von Stellen mit P-256-Schlüsseln signiert. Google rät auch Website-Betreibern dringend, ihre eigenen Schlüssel umzustellen und den hybriden Schlüsselaustausch X25519MLKEM768 zu unterstützen. Mozilla erwägt ähnliche Schritte.",
+            "Let's Encrypt ist nicht direkt betroffen, weil die eigenen Zwischenzertifikate ECDSA mit 384 Bit nutzen, rät Kunden aber, keine P-256-Zertifikate mehr anzufordern, und will die neuen quantensicheren Merkle Tree Certificates womöglich schon im Februar anbieten. Cloudflare will bis Ende 2026 in allen Schlüsselkomponenten Post-Quanten-Kryptografie unterstützen und bis Ende 2027 vollständig quantensicher sein; ursprünglich war 2029 geplant. OpenSSH ist schon weit, das gehärtete Android-System GrapheneOS meldet dagegen Probleme beim Umstieg.",
+            "Der Sicherheitsexperte Bruce Schneier schrieb in seinem Blog, eine verlässliche Quelle habe ihm gesagt, P-256 sei gebrochen. Ars Technica ordnet ein, das könne vieles heißen; ein fertiger Angriff zum Fälschen von Websites liege wahrscheinlich nicht bereit. Wäre P-256 tatsächlich gebrochen, könnten Angreifer aus öffentlichen Schlüsseln private berechnen und sich unbemerkt als Website ausgeben. Bei Bitcoin und anderen Kryptowährungen kam es laut heise zu deutlichen Kurseinbrüchen, die Börse Coinbase soll intern „Code Red“ ausgerufen haben."
+          ],
+          "highlight": "Chrome wird ab dem 15. März 2027 Zertifizierungsstellen nicht mehr vertrauen, deren Schlüssel auf ECDSA P-256 beruhen.",
+          "assessment": [
+            "Google handelt hier, als wisse es mehr als die Öffentlichkeit, und das ist vermutlich auch so. Kein Browserhersteller setzt eine solche Frist von gut drei Monaten, wenn er nur vorsichtig sein will; normale Übergänge im Zertifikatswesen dauern Jahre.",
+            "Für Nutzer heißt das: Im Frühjahr dürften einige Websites mit Warnseiten auftauchen. Für Betreiber heißt es, jetzt die Zertifikate zu prüfen. Und für alle, die noch geglaubt haben, das Thema Quantenkryptografie sei Zukunftsmusik, ist die Zukunft gerade sehr kurz geworden."
+          ],
+          "sources": [
+            { "name": "heise online", "url": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html" },
+            { "name": "Ars Technica", "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/" }
+          ],
+          "image": { "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/1/2/6/shutterstock_1873734748-fd505408aede46ec.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200", "alt": "Symbolbild zu Verschlüsselung und Datensicherheit", "credit": "RaiDztor / Shutterstock.com", "license": "Artikelbild heise online", "source": "https://www.heise.de/news/Nach-NSA-Warnung-Zahlreiche-Projekte-beschleunigen-PQC-Migration-erheblich-11549890.html" }
+        },
+        {
+          "title": "Recht auf einen Menschen: In Kalifornien müssen große Firmen ab Januar echte Kundenberater bereitstellen",
+          "lead": "Ein neues Gesetz zwingt Unternehmen mit mindestens 500 Millionen Dollar Umsatz, auf Wunsch innerhalb von 15 Minuten einen Menschen ans Telefon oder in den Chat zu holen.",
+          "body": [
+            "Ab dem 1. Januar 2027 haben Kundinnen und Kunden in Kalifornien das Recht, mit einem menschlichen Servicemitarbeiter zu sprechen. Die Anfrage muss innerhalb von 15 Minuten erfüllt werden, alternativ kann ein Termin innerhalb eines Werktags vereinbart werden. Das Gesetz gilt für große Unternehmen mit mindestens 500 Millionen Dollar Jahresumsatz und erlaubt es, reine KI-Chatbots zu umgehen.",
+            "Außerdem dürfen Firmen einen Service-Chatbot nicht als Menschen ausgeben und müssen klar und gut sichtbar darauf hinweisen, dass er künstlich erzeugt ist. Der „Right to Human Customer Service Act“, offiziell Assembly Bill 1609, wurde Ende September vom scheidenden Gouverneur Gavin Newsom unterzeichnet. Örtliche Staatsanwaltschaften können Verstöße mit bis zu 5000 Dollar beim ersten Mal und je 10.000 Dollar bei jedem weiteren ahnden.",
+            "Der Autor des Gesetzes, der Abgeordnete Rick Chavez Zbur aus dem Westen von Los Angeles County, sagte Ars Technica, es sei vermutlich das beliebteste Gesetz seiner letzten Legislaturperiode gewesen: Auf jeder Party beschwerten sich Menschen über Service-Plattformen, bei denen sich einfache Anliegen nicht lösen ließen. Er selbst sei während der Pandemie bei einer Apotheke über vier Stunden in der Warteschleife gehangen, als er Rezepte für seine Mutter einlösen wollte.",
+            "Gegen das Gesetz hatten Tech-Lobbygruppen und Branchenverbände etwa von Autovermietern und Banken mobil gemacht. Die kalifornische Handelskammer forderte Newsom Anfang September auf, sein Veto einzulegen; die starren Fristen nähmen Unternehmen die Flexibilität. Zbur kennt keinen anderen US-Bundesstaat mit so strengen Vorgaben. Maine und Utah schreiben bereits vor, dass Unternehmen offenlegen müssen, wenn Kunden mit einem KI-Bot sprechen."
+          ],
+          "highlight": "Die Anfrage muss innerhalb von 15 Minuten erfüllt werden, alternativ kann ein Termin innerhalb eines Werktags vereinbart werden.",
+          "assessment": [
+            "Ein Gesetz, das so offensichtlich auf Alltagsfrust antwortet, wird Nachahmer finden. Kalifornien ist groß genug, dass viele Konzerne die Regel faktisch landesweit umsetzen werden, statt Kunden nach Postleitzahl zu sortieren.",
+            "Interessant ist die Richtung: Während die KI-Branche verspricht, Agenten würden Service besser machen, schreibt der Gesetzgeber den Menschen als Ausweg fest. Das ist kein Misstrauensvotum gegen KI an sich, aber gegen Firmen, die Chatbots vor allem als Mauer gegen lästige Kunden nutzen."
+          ],
+          "sources": [
+            { "name": "Ars Technica", "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/" }
+          ],
+          "image": { "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg", "alt": "Schaufensterpuppe mit Headset als Callcenter-Agent", "credit": "Aurich Lawson | Getty Images", "license": "Artikelbild Ars Technica", "source": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/" }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Der Traum ist vorbei: Das Studio des PUBG-Erfinders Brendan Greene ist pleite",
+          "lead": "PlayerUnknown Productions hat schon im August Insolvenz angemeldet, öffentlich bekannt wird das erst jetzt. Greenes Vision einer Welt in Planetengröße bleibt zu 30 Prozent fertig.",
+          "body": [
+            "PlayerUnknown Productions, das Studio, das Brendan Greene nach dem Welterfolg von PUBG 2021 gründete, existiert nicht mehr. Wie Kotaku in einem Register der niederländischen Behörden entdeckte, meldete das Studio bereits am 18. August Insolvenz an. Schon davor sei der Geschäftsbetrieb „faktisch eingestellt“ gewesen, heißt es in der Akte. Weder Greene noch das Studio haben das bisher öffentlich gemacht; im Juni war lediglich von einer Umstrukturierung zu einem kleineren Team die Rede.",
+            "Laut der Insolvenzakte, aus der PC Gamer zitiert, fanden sich trotz Bemühungen seit Anfang 2025 keine neuen Geldgeber und keine „strategischen Alternativen“. Zum Zeitpunkt der Pleite beschäftigte das Studio 25 Angestellte und etwa 20 weitere auf Vertragsbasis. Das große Ziel Artemis, eine digitale Welt in der Größe eines echten Planeten, war zu etwa 30 Prozent fertig.",
+            "Greenes Plan war außergewöhnlich ehrgeizig. Drei Spiele samt eigener Technik sollten am Ende eine offene, per maschinellem Lernen generierte Welt in Planetengröße ermöglichen, in der sich Menschen treffen. Im Gespräch mit Eurogamer sprach er sogar davon, das Internetprotokoll HTTP in 3D neu zu denken. 2024 erschien die Techdemo „Preface: Undiscovered World“, 2025 das Survival-Spiel „Prologue: Go Wayback!“ im Early Access. Beide bekamen im Juni 2026 ihre letzten Updates.",
+            "Beide Titel sind weiterhin kostenlos auf Steam erhältlich, die jüngsten Nutzerbewertungen für Prologue sind sogar „sehr positiv“. Die Website des Studios zeigt nur noch den Hinweis, das Deployment sei vorübergehend pausiert. Der frühere Kreativdirektor Scott Davidson hatte schon vor drei Monaten auf LinkedIn vom „Ende“ des Studios geschrieben."
+          ],
+          "highlight": "Das große Ziel Artemis, eine digitale Welt in der Größe eines echten Planeten, war zu etwa 30 Prozent fertig.",
+          "assessment": [
+            "Greene gehört zu den wenigen Entwicklern, die ein ganzes Genre erfunden haben, und genau deshalb durfte er so groß träumen. Doch eine Welt in Planetengröße ist kein Spiel, sondern eine Technologiewette, und für solche Wetten ist in der aktuellen Branche kaum noch Geld da.",
+            "Dass die Pleite monatelang still blieb, passt in ein unschönes Muster der letzten Jahre: Studios verschwinden, und die Öffentlichkeit erfährt es aus Registerauszügen. Für die 45 Beschäftigten war es längst Realität."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy" },
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/survival-crafting/pubg-creators-studio-quietly-filed-for-bankruptcy-and-ceased-operations-in-august/" }
+          ],
+          "image": { "url": "https://assetsio.gnwcdn.com/brendan-greene-pubg.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp", "alt": "Collage aus PUBG-Motiv und einem Porträt von Brendan Greene", "credit": "Eurogamer / Brendan Greene / Krafton", "license": "Artikelbild Eurogamer", "source": "https://www.eurogamer.net/brendan-greene-playerunknown-productions-brankruptcy" }
+        },
+        {
+          "title": "45 Prozent der Kinder zahlen für Lootboxen: Britische Regierung fordert mehr Schutz von der Spielebranche",
+          "lead": "Eine Studie im Auftrag des Kulturministeriums zeigt, dass die bisherigen Schutzmaßnahmen nicht reichen. Ein Vier-Punkte-Plan soll nachbessern, ein Verbot gibt es vorerst nicht.",
+          "body": [
+            "Das britische Ministerium für Kultur, Medien und Sport (DCMS) hat die Ergebnisse einer 2024 in Auftrag gegebenen unabhängigen Studie zu Lootboxen veröffentlicht, also kostenpflichtigen Paketen mit zufälligem Inhalt in Spielen. Befragt wurden rund 2500 Kinder und mehr als 2300 Eltern. Das Ergebnis: 45 Prozent der Kinder haben schon echtes Geld für Lootboxen ausgegeben. Ein Drittel der Eltern versteht laut Bericht nicht einmal im Grundsatz, was Lootboxen sind, das Bewusstsein für Risiken wie Spielsucht sei weiterhin gering.",
+            "Die bisherigen Schutzmaßnahmen seien „nicht vollständig wirksam“ gewesen, um Kinder zu schützen, so das Ministerium. Nach Treffen mit Branchenvertretern, Aufsichtsbehörden und dem Branchenverband Ukie gibt es nun einen Vier-Punkte-Plan: bessere Werkzeuge zur Altersprüfung, mehr Aufklärung über Risiken, klarere und transparentere Informationen sowie neue Pflichten zur Überwachung und Berichterstattung. Ukie soll die Umsetzung in der Branche anführen.",
+            "Kreativwirtschaftsminister Ian Murray sagte, Gaming sei eine große Wachstumschance und ein Exportgut, auf das man stolz sein könne. „Aber keine Branche sollte auf Kosten der Sicherheit von Kindern Gewinne machen.“ Man fordere stärkere Schutzmaßnahmen „und wir werden sie zur Rechenschaft ziehen“.",
+            "Ukie-Chef Nick Poole erklärte, die Branche teile das Ziel, dass kein Kind ohne Wissen oder Zustimmung der Eltern einen bezahlten Zufallsgegenstand kaufen könne. Seit Oktober stuft PEGI digitale Spiele mit Lootboxen bereits ab 16 ein. Schon 2022 hatte das Ministerium Hinweise gefunden, dass Lootbox-Käufer häufiger von Glücksspiel-, psychischen, finanziellen und spielbezogenen Problemen betroffen sind."
+          ],
+          "highlight": "Das Ergebnis: 45 Prozent der Kinder haben schon echtes Geld für Lootboxen ausgegeben.",
+          "assessment": [
+            "Großbritannien bleibt bei seiner Linie: Druck statt Verbot. Die Regierung droht mit Rechenschaft, überlässt die Umsetzung aber wieder dem Branchenverband. Nach Jahren freiwilliger Selbstverpflichtung, die laut eigener Studie nicht gewirkt hat, ist das ein erstaunlich zahmer Schritt.",
+            "Zusammen mit dem geplanten Digital Fairness Act der EU und der strengeren PEGI-Einstufung wächst der Druck trotzdem spürbar. Publisher, die ihr Geschäft auf Zufallskäufe stützen, sollten sich auf härtere Regeln einstellen, eher früher als später."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/uk-government-loot-boxes-report" },
+            { "name": "GamesIndustry.biz", "url": "https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards" }
+          ],
+          "image": { "url": "https://assetsio.gnwcdn.com/overwatch-2-loot-box-uk-government.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp", "alt": "Goldene, leuchtende Lootbox mit britischem Regierungswappen", "credit": "Eurogamer / Blizzard / UK government", "license": "Artikelbild Eurogamer", "source": "https://www.eurogamer.net/uk-government-loot-boxes-report" }
+        },
+        {
+          "title": "„Das ist mein Fehler“: Crusader-Kings-3-Chef gibt KI-Hilfe bei neuen Ereignistexten zu",
+          "lead": "Nach Kritik an Texten im Update „Silk and Silver“ räumt Game Director Alexander Oltner ein, KI benutzt zu haben. Die Ereignisse werden bis Weihnachten neu geschrieben.",
+          "body": [
+            "Das Update „Silk and Silver“ für Crusader Kings 3 enthielt einige Ereignisse, deren Texte mit KI-Hilfe entstanden sind, was in der Community für Ärger sorgte. Game Director Alexander Oltner hat nun erklärt, dass er selbst diese Szenen verantwortet. Normalerweise schreibe das Designteam die Ereignisse, er führe Regie. Bei dieser Handvoll Events habe er aber selbst geschrieben und KI für Ideen und Formulierungsvorschläge genutzt.",
+            "Eigentlich soll jeder Inhalt vor der Veröffentlichung intern geprüft werden. Weil Oltner als Game Director aber die letzte Freigabe hat, galten seine Texte mit seiner eigenen Freigabe als geprüft und bekamen nie ein zweites Paar Augen. „Mein persönlicher Geschmack beim Schreiben ist sehr nah an dem, wie viele KI-Texte klingen: knackig, ‚witzig‘, mit wenig Szenenbeschreibung und einer vorhersehbaren Formel“, schrieb er. Deshalb habe er mehr KI-Fragmente durchgelassen, als er hätte sollen.",
+            "Die Texte entsprächen unabhängig von der KI-Nutzung nicht den Qualitätsstandards. „Das ist mein Fehler“, so Oltner, niemand sonst im Team trage die Verantwortung. Andere Designer werden die Ereignisse vor Weihnachten neu schreiben, künftig sollen alle Inhalte von mehreren Teammitgliedern geprüft werden.",
+            "Grundsätzlich gegen KI ist das Studio nicht. Laut Oltner nutzen Entwickler sie bereits für Engine-Code, Fehlerbehebung etwa bei Out-of-Sync-Problemen und organisatorische Routinearbeiten. Es gelte aber eine feste Regel: Für jeden einzelnen Inhalt im Spiel ist ein Mensch verantwortlich, denn „ein Computer kann nicht zur Rechenschaft gezogen werden“."
+          ],
+          "highlight": "Weil Oltner als Game Director aber die letzte Freigabe hat, galten seine Texte mit seiner eigenen Freigabe als geprüft und bekamen nie ein zweites Paar Augen.",
+          "assessment": [
+            "Eine seltene Entschuldigung ohne Ausflüchte, und gerade deshalb lehrreich. Das Problem war weniger die KI als ein Prozess, in dem der Chef sich selbst abnickt. Solche Lücken gibt es in vielen Studios, nur fallen sie selten so öffentlich auf.",
+            "Bemerkenswert ist auch, wie fein das Publikum inzwischen auf KI-Texte reagiert. Spieler von Crusader Kings lesen Tausende Ereignisse und merken sofort, wenn der Ton glatt und formelhaft wird. Das ist eine Warnung an alle, die glauben, KI-Füllmaterial falle niemandem auf."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes" }
+          ],
+          "image": { "url": "https://assetsio.gnwcdn.com/Crusader-Kings-3.png?width=1200&height=630&fit=crop&enable=upscale&auto=webp", "alt": "Szene aus dem Konsolen-Trailer zu Crusader Kings 3", "credit": "Paradox", "license": "Artikelbild Eurogamer", "source": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes" }
+        },
+        {
+          "title": "Vor den Game Awards: The Witcher 4 kommt zurück, Keighley verspricht eine Technik, die „eure Zukunft verändert“",
+          "lead": "Am 10. Dezember steigen die Game Awards. CD Projekt Red deutet einen neuen Witcher-4-Auftritt an, und Geoff Keighley teasert ein rätselhaftes Projekt namens „Soul“.",
+          "body": [
+            "Die Accounts der Game Awards und von CD Projekt Red haben gemeinsam einen Teaser veröffentlicht: Zu sehen ist eine tickende, verzierte Uhr, dazu der Satz „Witcher-Fans, ihr solltet in einer Woche die Game Awards im Auge behalten“. CD Projekt Red antwortete mit einem kurzen Clip, in dem Ciri, die Hauptfigur von The Witcher 4, mit dunkel geäderter Haut die Augen aufschlägt und in die Kamera blickt.",
+            "Es wäre der erste neue Blick auf The Witcher 4 seit der Technikdemo vom Sommer 2025, die laut Studio nicht das fertige Spiel zeigte. Das Rollenspiel ist offiziell für 2028 angekündigt, Ende Oktober 2026 arbeiteten 513 Entwickler im Haus daran. Eurogamer hofft auf erste echte Spielszenen. Vorher erscheint 2027 noch eine dritte Erweiterung für The Witcher 3, „Songs of the Past“, die zum vierten Teil überleiten soll.",
+            "Zusätzlich kündigte Show-Produzent Geoff Keighley an, bei der Gala werde eine neue Technologie enthüllt, die „buchstäblich eure Zukunft verändern“ werde. Die Grafik zeigt den Schriftzug „Soul“ über einem himmlischen Ei, dazu ein kleines „c“-Logo, das an Coinbase erinnert, aber auch nur ein stilisierter Buchstabe sein könnte. PC Gamer tippt auf etwas aus dem Bereich generative KI, ein Krypto-Projekt sei aber ebenso denkbar.",
+            "Die Game Awards laufen in der Nacht vom 10. auf den 11. Dezember, nach deutscher Zeit etwa von 0.30 bis 4 Uhr morgens. Große „One more thing“-Enthüllungen gingen zuletzt nicht immer gut aus: Im vergangenen Jahr war es der Shooter Highguard, der nach dem Hype skeptisch aufgenommen wurde und im März bereits wieder abgeschaltet wurde."
+          ],
+          "highlight": "Es wäre der erste neue Blick auf The Witcher 4 seit der Technikdemo vom Sommer 2025, die laut Studio nicht das fertige Spiel zeigte.",
+          "assessment": [
+            "Witcher 4 ist das, worauf sich viele bei diesen Game Awards wirklich freuen dürften. Nach GTA 6 sucht die Branche ihr nächstes Großereignis, und CD Projekt Red weiß, dass nach dem verkorksten Cyberpunk-Start jede Szene genau beobachtet wird. Zeigen sie echtes Gameplay, wäre das ein Zeichen von Selbstvertrauen.",
+            "Bei „Soul“ wäre ich skeptisch. Wenn ein Spielepreis eine Technologie mit Heilsversprechen ankündigt und daneben ein Börsenlogo durchschimmert, klingt das eher nach Werbedeal als nach Revolution."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red" },
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/" }
+          ],
+          "image": { "url": "https://assetsio.gnwcdn.com/ciri-witcher-4-(1).jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp", "alt": "Ciri mit Pelzkapuze und Narbe auf der Wange in The Witcher 4", "credit": "CD Projekt Red", "license": "Artikelbild Eurogamer", "source": "https://www.eurogamer.net/witcher-4-game-awards-cd-projekt-red" }
+        },
+        {
+          "title": "Dispatch bekommt eine zweite Staffel, Entscheidungen aus Teil eins zählen weiter",
+          "lead": "Aaron Paul hat die Fortsetzung des Überraschungserfolgs bei einem Konzert in Hollywood verkündet. AdHoc veröffentlicht erneut selbst, ein Termin fehlt noch.",
+          "body": [
+            "Dispatch Season 2 ist offiziell. Entwickler AdHoc Studio gab die Fortsetzung am Ende eines Konzerts zum Jahrestag des Spiels in Hollywood bekannt. Schauspieler Aaron Paul, der in Dispatch die Hauptfigur Robert Robertson spricht und spielt, verkündete auf der Bühne, umringt von weiteren Sprechern: „Hey, äh, wir arbeiten an Staffel 2.“ Danach zeigte AdHoc ein Video mit einem langsam scharf werdenden Drehbuch.",
+            "Laut Pressemitteilung werden die Entscheidungen aus der ersten Staffel in die zweite übernommen, sie soll eine „echte Fortsetzung eurer Geschichte“ sein. Aaron Paul kehrt in der Hauptrolle zurück, andere Sprecher sind noch nicht bestätigt. Einen Termin und Plattformen gibt es noch nicht. Am 9. Dezember erscheint zunächst eine Mobilversion der ersten Staffel.",
+            "AdHoc wird Staffel 2 wie schon den Vorgänger selbst veröffentlichen. Beim ersten Teil war die Rollenspielgruppe Critical Role spät in der Entwicklung als Unterstützer eingestiegen; mehrere ihrer Gründer, darunter Laura Bailey, Travis Willingham und Matt Mercer, spielten große Rollen. Ob Critical Role wieder dabei ist, bleibt offen. AdHoc betont, man sei derzeit auf Dispatch konzentriert. Eigentlich arbeitet das Studio auch an einem Spiel in der Critical-Role-Welt Exandria.",
+            "Mitgründer Nick Herman sagte, man habe mit AdHoc beweisen wollen, dass ein unabhängiges Studio die Erwartungen an erzählerische Spiele heben kann, und die Resonanz auf Dispatch habe das bestätigt."
+          ],
+          "highlight": "Laut Pressemitteilung werden die Entscheidungen aus der ersten Staffel in die zweite übernommen, sie soll eine „echte Fortsetzung eurer Geschichte“ sein.",
+          "assessment": [
+            "Dispatch war einer der schönsten Beweise der letzten Jahre, dass das Telltale-Format nicht tot ist, wenn man es mit gutem Humor und einer starken Besetzung füllt. Eine Fortsetzung war nur eine Frage der Zeit.",
+            "Dass AdHoc selbst veröffentlicht, ist die eigentlich gute Nachricht. Ein kleines Studio, das nach einem Hit unabhängig bleibt, statt sich an einen großen Publisher zu verkaufen, ist in diesen Zeiten fast schon eine Seltenheit."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc" }
+          ],
+          "image": { "url": "https://assetsio.gnwcdn.com/disaptch-season-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp", "alt": "Ein Drehbuch mit der Aufschrift Dispatch Season 2", "credit": "AdHoc Studio", "license": "Artikelbild Eurogamer", "source": "https://www.eurogamer.net/dispatch-season-2-announced-aaron-paul-adhoc" }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Kinokasse: „Sunrise on the Reaping“ bleibt vorn, „Violent Night 2“ startet schwächer als erwartet",
+          "lead": "Am ruhigen Wochenende vor „Avengers: Doomsday“ und „Dune: Part Three“ hält sich das Panem-Prequel souverän an der Spitze. David Harbours Weihnachtsmann-Fortsetzung enttäuscht leicht.",
+          "body": [
+            "„The Hunger Games: Sunrise on the Reaping“ von Lionsgate kommt laut Deadline-Hochrechnung am dritten Wochenende auf 21 Millionen Dollar in 3592 Kinos, ein Minus von 63 Prozent, nach gut 6 Millionen am Freitag. Das wäre das viertbeste dritte Wochenende der Reihe nach „Die Tribute von Panem“ (33,1 Millionen), „Catching Fire“ (26,1 Millionen) und „Mockingjay Teil 1“ (22 Millionen). Bis Sonntag sollen es 267 Millionen Dollar in Nordamerika sein; vor Weihnachten dürfte der Film das Gesamtergebnis von „Mockingjay Teil 2“ (281,7 Millionen) übertreffen.",
+            "Platz zwei belegt die Universal-Komödie „Focker-in-Law“ mit Ben Stiller am zweiten Wochenende mit 9,3 Millionen Dollar und einem Minus von 64 Prozent, insgesamt 54,4 Millionen. Dahinter startet „Violent Night 2“, wieder mit David Harbour als rabiatem Weihnachtsmann und erneut unter der Regie von Tommy Wirkola. Mit rund 8 Millionen Dollar in 3025 Kinos bleibt der Film unter der Prognose von 9 bis 10 Millionen. Mit 5,5 Millionen aus 63 Auslandsmärkten, darunter Deutschland, ergibt sich ein weltweiter Start von 13,5 Millionen bei Produktionskosten von netto 25 Millionen.",
+            "Die Kritiken sind deutlich schlechter als beim ersten Teil: 42 Prozent positive Stimmen bei Rotten Tomatoes gegenüber 72 Prozent für das Original von 2022, das 76 Millionen Dollar weltweit einspielte. Disneys Animationsfilm „Hexed“ folgt mit 8 Millionen am zweiten Wochenende, insgesamt 42,6 Millionen, knapp vor dem Verlauf von „Wish“. Die Wiederaufführung von „Spider-Man: Brand New Day“ bringt 4 bis 4,5 Millionen, der Film steht in Nordamerika bei 963,5 Millionen.",
+            "Searchlights „Behemoth!“ mit Pedro Pascal läuft in 2135 Kinos an und hofft trotz guter Kritiken (78 Prozent) nur auf gut 3 Millionen. Insgesamt rechnet die Branche mit einem trockenen Wochenende; die Hoffnung auf 10 Milliarden Dollar Jahresumsatz ruht auf dem 18. Dezember, wenn „Avengers: Doomsday“ und „Dune: Part Three“ gleichzeitig starten. Bis dahin fehlen noch rund 700 Millionen."
+          ],
+          "highlight": "Bis Sonntag sollen es 267 Millionen Dollar in Nordamerika sein; vor Weihnachten dürfte der Film das Gesamtergebnis von „Mockingjay Teil 2“ (281,7 Millionen) übertreffen.",
+          "assessment": [
+            "Lionsgate hat mit dem Prequel alles richtig gemacht: Ein Film, der elf Jahre nach dem letzten Hauptteil die späten Fortsetzungen überholt, zeigt, wie lebendig die Marke noch ist. Zwei Wochen ohne ernsthafte Konkurrenz helfen natürlich mit.",
+            "„Violent Night 2“ ist das klassische Problem kleiner Überraschungshits: Der Witz des ersten Teils lebte von der Überraschung. Mit 25 Millionen Dollar Budget wird die Fortsetzung kein Verlust, aber eine Reihe wird daraus kaum."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/12/The-Hunger-Games-Sunrise-on-the-Reaping-and-Violent-Night-2.jpg?w=1024", "alt": "Szenen aus „The Hunger Games: Sunrise on the Reaping“ und „Violent Night 2“", "credit": "Lionsgate/Universal Pictures", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/" }
+        },
+        {
+          "title": "Erster Blick auf „Beyond the Spider-Verse“: Miles muss zwischen seinem Vater und dem Multiversum wählen",
+          "lead": "Phil Lord und Chris Miller haben in Los Angeles den ersten Trailer zum Finale der Spider-Verse-Trilogie gezeigt. Der vollständige Trailer folgt am Montag, Kinostart ist im Juni 2027.",
+          "body": [
+            "Im IMAX-Hauptquartier in Playa Vista präsentierten die Produzenten Phil Lord und Chris Miller am Freitag den Trailer zu „Spider-Man: Beyond the Spider-Verse“. Er läuft vor der Wiederaufführung von „Spider-Man: Brand New Day“ in den Kinos. Der Film setzt direkt am Cliffhanger von „Across the Spider-Verse“ an: Miles Morales (Shameik Moore) steckt in einem gesetzlosen New York ohne Spider-Man fest, wo eine andere Version von ihm als Prowler (Jharrel Jerome) zum Schurken geworden ist. Gejagt wird er von Miguel O'Hara alias Spider-Man 2099 (Oscar Isaac).",
+            "Der Trailer beginnt mit einem zärtlichen Moment zwischen Miles und seinem Vater Jefferson Davis (Brian Tyree Henry): „Ich habe dich schon geliebt, bevor du geboren warst.“ Dann folgen Miguels Rückblenden auf verschwindende Welten. „Wenn er seinen Vater rettet, könnten wir alles verlieren“, sagt Miguel. Offenbar manipuliert er den Prowler mit dem Versprechen, ihm die Spinnenkräfte zu geben, die Miles ihm genommen hat. Uncle Aaron (Mahershala Ali) sagt im Off: „Du musst immer eine Wahl treffen, Miles, sonst trifft die Wahl dich.“",
+            "Im Gespräch danach erklärten Lord und Miller, die Familie sei von Anfang an das Herz der Reihe gewesen. Das Besondere an Miles sei, dass er eine intakte Familie habe. Der Film solle für sich allein funktionieren und trotzdem ein befriedigender Abschluss sein. Bestätigt wurde ein Besuch in Hobies Universum; man wolle mehr darüber erzählen, woher die Figuren kommen. Es ist der erste Animationsfilm, der für IMAX gedreht wurde.",
+            "Miller betonte, das Ziel sei immer gewesen, Animation von einem Einheitslook wegzuführen, weil Studios aus Angst nur kopierten, was Geld gebracht habe. Lord ergänzte, man solle daraus nicht lernen, jeden Film so aussehen zu lassen, sondern jeden Film so anders aussehen zu lassen, wie dieser sich von seinen Vorgängern abhob. Der vollständige Trailer soll am Montag, 7. Dezember, erscheinen; Kinostart ist am 18. Juni 2027."
+          ],
+          "highlight": "„Wenn er seinen Vater rettet, könnten wir alles verlieren“, sagt Miguel.",
+          "assessment": [
+            "Nach den bekannten Produktionsquerelen und der langen Wartezeit ist es beruhigend, dass der Film offenbar dort weitermacht, wo die Reihe am stärksten war: bei Miles' Familie statt bei noch mehr Multiversum-Spektakel.",
+            "Die Frage um Jeffersons Tod als „Canon Event“ ist der emotionale Kern der ganzen Trilogie. Wie Lord und Miller sie auflösen, entscheidet darüber, ob die Spider-Verse-Filme als Meilenstein in Erinnerung bleiben. Die Messlatte liegt hoch, aber wenige Teams haben sie so oft übersprungen."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/04/Spider-Man-Beyond-the-Spider-Verse-1.jpg?w=1024", "alt": "Motiv aus „Spider-Man: Beyond the Spider-Verse“", "credit": "Sony Animation", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/spider-man-beyond-the-spider-verse-trailer-preview-phil-lord-chris-miller-1237241279/" }
+        },
+        {
+          "title": "Golden Globes ehren Sylvester Stallone mit dem Cecil B. DeMille Award",
+          "lead": "Der Darsteller von Rocky und Rambo erhält den Ehrenpreis für sein Lebenswerk bei der zweiten Ausgabe des Fernsehspecials „Golden Eve“. Die Nominierungen kommen am Montag.",
+          "body": [
+            "Die Golden Globes haben Sylvester Stallone zum Träger des Cecil B. DeMille Award 2027 bestimmt. Der Preis wird bei „Golden Eve“ verliehen, einem Primetime-Special, das zum zweiten Mal vor den eigentlichen Globes läuft. Es wird bei CBS und Paramount+ ausgestrahlt, der Termin steht noch aus. Ebenfalls noch offen ist, wer den Carol Burnett Award für Verdienste ums Fernsehen erhält.",
+            "Globes-Präsidentin Helen Hoehne sagte, Stallone habe dem Publikum einige der ikonischsten Figuren des Kinos geschenkt und ein bemerkenswertes Werk als Schauspieler, Autor, Regisseur und Produzent geschaffen. „Von Rocky Balboa bis John Rambo und darüber hinaus“ habe seine Arbeit Zuschauer weltweit erreicht und die Popkultur nachhaltig geprägt.",
+            "Zu den bisherigen Preisträgern gehören Walt Disney, Audrey Hepburn, Sidney Poitier, Judy Garland, Elizabeth Taylor, Robert Redford, Barbra Streisand, Meryl Streep, Tom Hanks, Oprah Winfrey, Viola Davis und Helen Mirren.",
+            "Die 84. Golden Globes werden am 10. Januar 2027 live bei CBS und Paramount+ übertragen, erneut moderiert von Nikki Glaser. Die Nominierungen in allen 28 Kategorien verkünden Cara Delevingne und Mike Colter am kommenden Montag."
+          ],
+          "highlight": "Die Golden Globes haben Sylvester Stallone zum Träger des Cecil B. DeMille Award 2027 bestimmt.",
+          "assessment": [
+            "Eine überfällige Ehrung. Stallone wurde lange als Muskelmann belächelt, dabei hat er „Rocky“ selbst geschrieben und war dafür für den Drehbuch-Oscar nominiert. Wenige Hollywood-Karrieren erzählen so viel über Aufstieg, Absturz und Comeback.",
+            "Dass der Preis ins Vorab-Special wandert, zeigt allerdings, wie sehr die Globes ihre Show strecken wollen. Für Stallone dürfte das egal sein, für die Würde des Preises eher nicht."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/golden-globes-honor-sylvester-stallone-cecil-b-demille-award-1237241098/" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/12/Sylvester-Stallone-Golden-Eve.jpg?w=1024", "alt": "Sylvester Stallone neben dem Logo von „Golden Eve“", "credit": "Rob Kim/Getty Images/Golden Globes", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/golden-globes-honor-sylvester-stallone-cecil-b-demille-award-1237241098/" }
+        },
+        {
+          "title": "Neu zu „Avengers: Doomsday“: Die Russos bauten eine Szene zu Ehren von Chadwick Boseman um",
+          "lead": "Letitia Wright hat auf der CCXP in São Paulo verraten, dass der neue Avengers-Film eine Hommage an den verstorbenen Black-Panther-Darsteller enthält.",
+          "body": [
+            "Bei einem Panel zu „Vingadores: Doutor Destino“, wie der Film in Brasilien heißt, erzählte Letitia Wright von einem besonderen Moment beim Dreh. Die Regisseure Anthony und Joe Russo hätten die Aufnahmen unterbrochen und gesagt: „Wir sehen den Black Panther in dir, wir sehen die Arbeit, die du in die Figur gesteckt hast, und wir wollen etwas machen, das dich und deinen Bruder ehrt, und dafür ändern wir die ganze Einstellung.“ Das Video verbreitete das brasilianische Portal Omelete.",
+            "„Das hat mich sehr bewegt, weil ich Chadwick ständig vermisse“, sagte Wright. Es sei eine Gelegenheit gewesen, Dank zu sagen und das Vermächtnis fortzuführen. Nach Bosemans Tod im Jahr 2020 übernahm Wrights Figur Shuri im zweiten Black-Panther-Film die Rolle der Titelheldin.",
+            "„Avengers: Doomsday“ vereint Helden aus verschiedenen Universen: die Avengers, die Wakandaner, die Thunderbolts, die als New Avengers auftreten, die Fantastic Four von Erde-828 und die ursprünglichen X-Men. Robert Downey Jr. spielt Doctor Doom. Der Film startet am 18. Dezember in den Kinos, zeitgleich mit „Dune: Part Three“.",
+            "Die Szene mit Shuri ist nach den neuen Ausschnitten, die Downey und Co. tags zuvor auf der CCXP gezeigt hatten, das nächste Detail aus der Promotion für den Film, die in den letzten zwei Wochen vor Start auf Hochtouren läuft."
+          ],
+          "highlight": "Nach Bosemans Tod im Jahr 2020 übernahm Wrights Figur Shuri im zweiten Black-Panther-Film die Rolle der Titelheldin.",
+          "assessment": [
+            "Marvel hat Bosemans Tod in „Wakanda Forever“ mit großer Würde behandelt, und es ist gut, dass dieser Faden im großen Ensemblefilm nicht verloren geht. Bei so vielen Figuren aus so vielen Universen ist die Gefahr groß, dass einzelne Geschichten zu Fußnoten werden.",
+            "Natürlich ist so eine Anekdote zwei Wochen vor Start auch Marketing. Aber sie berührt einen Punkt, an dem das MCU in den letzten Jahren oft schwach war: echte Gefühle statt bloßer Querverweise."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/12/letitia-wright-chadwick-boseman-avengers-doomsday.jpg?w=1024", "alt": "Letitia Wright und Chadwick Boseman", "credit": "Getty Images / Marvel Studios", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/" }
+        },
+        {
+          "title": "Bis zu 60 Millionen Dollar für einen 20-Jährigen: A24 bindet „Backrooms“-Regisseur Kane Parsons",
+          "lead": "Der YouTuber, der A24 den erfolgreichsten Film der Firmengeschichte beschert hat, bekommt einen hoch dotierten First-Look-Deal. Für „Backrooms 2“ liegt ein eigener Vertrag bereit.",
+          "body": [
+            "Kane Parsons, dessen Film „Backrooms“ weltweit 400,3 Millionen Dollar eingespielt hat und damit der erfolgreichste A24-Film aller Zeiten ist, hat laut Deadline einen First-Look-Vertrag für Film und Fernsehen mit dem Studio abgeschlossen. Der Dreijahresvertrag ist zwischen 15 und 30 Millionen Dollar wert; wie viel genau, hängt von den Gewinnbeteiligungen ab, die pro Projekt ausgehandelt werden. Zuerst hatte Puck berichtet.",
+            "Getrennt davon wartet A24 auf die Unterschrift unter einen Vertrag für „Backrooms 2“, der Parsons bis zu 30 Millionen Dollar einbringen könnte. Voraussetzung ist die Zustimmung von Chernin Entertainment, das den ersten Film mitfinanziert hat. Eine solche Gage ist für einen Regisseur mit Parsons' Erfahrung höchst ungewöhnlich; sie entspricht eher dem, was Filmemacher wie Christopher Nolan bekommen. Im besten Fall kommt Parsons auf 60 Millionen Dollar.",
+            "„Backrooms 2“ hat Vorrang vor allen Projekten aus dem First-Look-Deal. Zuletzt suchte Parsons einen neuen Drehbuchautor für die Fortsetzung, der erste Film stammte von Will Soodik. Die Koproduzenten Blumhouse Atomic Monster und Shawn Levys 21 Laps sollen wieder an Bord sein. Der erste Teil hatte netto nur 10 Millionen Dollar gekostet.",
+            "A24 macht First-Look-Verträge selten öffentlich, arbeitet aber gern dauerhaft mit erfolgreichen Filmemachern, etwa mit Ari Asters Firma Square Peg, Josh Safdies Central Pictures oder Emma Stones Fruit Tree. Parsons wurde mit seinen Backrooms-Videos auf YouTube bekannt."
+          ],
+          "highlight": "Der Dreijahresvertrag ist zwischen 15 und 30 Millionen Dollar wert; wie viel genau, hängt von den Gewinnbeteiligungen ab, die pro Projekt ausgehandelt werden.",
+          "assessment": [
+            "Das ist die Geschichte des Kinojahres in einem Satz: Ein 20-Jähriger aus dem Internet verdient mit seinem zweiten Film so viel wie ein etablierter Großregisseur. Hollywood hat lange gezögert, YouTube ernst zu nehmen, jetzt zahlt es den Preis für die Verspätung.",
+            "Für A24 ist der Deal gut angelegtes Geld. Die Frage ist eher, ob Parsons beim zweiten Film die Freiheit behält, die den ersten so eigen gemacht hat. Mit 30 Millionen Gage wachsen auch die Erwartungen der Geldgeber."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/backrooms-2-kane-parsons-a24-deals-1237241093/" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/09/Kane_Parsons_Zurich_Summit__Conference__Samuel_Leu_for_Zurich_Film_Festival.jpg?w=1024", "alt": "Kane Parsons beim Zurich Summit 2026", "credit": "Samuel Leu for Zurich Film Festival", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/backrooms-2-kane-parsons-a24-deals-1237241093/" }
+        },
+        {
+          "title": "Matt Damon zweifelt an Skydances 30-Filme-Versprechen: „Ihr müsst gute Filme machen“",
+          "lead": "Bei einem Gespräch an der BAFTA in London hat Matt Damon die Fusionswelle in Hollywood kommentiert und verraten, wie Artists Equity seine Crews an Netflix-Erfolgen beteiligt.",
+          "body": [
+            "Matt Damon sprach knapp 90 Minuten mit seinem Bourne-Regisseur Paul Greengrass in der BAFTA-Zentrale in London, unter anderem über „The Odyssey“. Als Greengrass nach der Philosophie von Artists Equity fragte, der Firma von Damon und Ben Affleck, kam Damon auf die Fusionen der Branche zu sprechen. Man höre ständig Leute über Vertriebsplattformen reden, „und ich sitze da und denke: Ihr müsst gute Filme machen. Nichts davon zählt, wenn ihr keine guten Filme macht.“",
+            "Mit einem Lächeln fügte er hinzu: „Skydance will 30 Filme im Jahr machen … okay. Einige davon müssen gut sein, denn das Publikum entscheidet.“ David Ellison hat zugesagt, dass das Studio nach der Fusion von Paramount und Warner Bros. mindestens 30 Filme pro Jahr ins Kino bringt. Die Zusage ist Teil des Vergleichs mit mehreren Bundesstaaten, darunter Kalifornien, die die Fusion blockieren wollten: 30 Kinofilme in den ersten beiden Jahren, danach drei Jahre lang je 32.",
+            "Damon erzählte auch, wie Artists Equity mit Netflix für Afflecks Film „The Rip“ eigene Erfolgskennzahlen vereinbart hat, gemessen an Abonnenten und an der Zahl der Abonnenten, die den Film schauen. Als die Ziele erreicht waren, erhielten alle Beschäftigten der Produktion einen Bonus von rund 18 Prozent ihrer Gage. Die Kennzahlen würden gerade überarbeitet, weil manche Filme in bestimmten Weltregionen kulturell bedingt kaum geschaut würden. Für Kinofilme gebe es bereits ein ähnliches Modell.",
+            "Artists Equity wolle große und kleine Filme produzieren, sagte Damon. Die einzigen Bedingungen seien, dass sich Partner für die Finanzierung finden und die Filme gut genug sind, „damit wir das Licht anlassen können“."
+          ],
+          "highlight": "Als die Ziele erreicht waren, erhielten alle Beschäftigten der Produktion einen Bonus von rund 18 Prozent ihrer Gage.",
+          "assessment": [
+            "Damon sagt laut, was viele in Hollywood denken: Eine Zahl wie 30 Filme pro Jahr ist eine Zusage an Kartellbehörden, keine kreative Strategie. Ob daraus gute Filme werden, steht in keinem Vergleich.",
+            "Spannender als die Spitze gegen Ellison ist das Bonusmodell. Wenn Streaming-Erfolg endlich messbar und an die Crews ausgezahlt wird, wäre das ein echter Fortschritt in einer Branche, in der Netflix seine Zahlen lange wie ein Staatsgeheimnis behandelt hat."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/matt-damon-hollywood-merger-skydance-1237241077/" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/07/GettyImages-2285254759.jpg?w=1024", "alt": "Porträt von Matt Damon", "credit": "Aurore Marechal/Getty Images", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/matt-damon-hollywood-merger-skydance-1237241077/" }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "190 Jahre lang übersehen: In der Pyramide des Sahure liegt die echte Grabkammer hinter einer Wand",
+          "lead": "Seit 1837 hielten Forscher den zentralen Raum der Sahure-Pyramide in Abusir für die Grabkammer. Ein ägyptisches Team hat nun den tatsächlichen Raum dahinter freigelegt.",
+          "body": [
+            "Fast zwei Jahrhunderte lang glaubten Fachleute zu wissen, wo König Sahure bestattet war. Sie lagen um etwa neun Meter daneben. Der Ägyptologe Mohamed Ismail Khaled, Leiter des Abusir-Projekts, berichtet im Journal of Egyptian Archaeology, dass der zentrale Raum der Pyramide kein Grab, sondern ein Vorraum war. Die eigentliche Grabkammer liegt hinter einem Durchgang in der Mitte der Westwand und war in moderner Zeit nie betreten worden. Sahure regierte in der 5. Dynastie und baute die erste Königspyramide in Abusir.",
+            "Der Irrtum geht auf das Jahr 1837 zurück. John Perring drang in die Pyramide ein, kam wegen herabgestürzter Steine aber nicht weiter und hielt den zentralen Raum für die Grabkammer. Ludwig Borchardt und später Vito Maragioglio und Celeste Rinaldi folgten dieser Deutung. Perring hatte allerdings auch einen niedrigen Gang in der Ostwand vermerkt, den spätere Forscher abtaten. Khaleds Team zeigte, dass er recht hatte: Der Gang führt zu einem Korridor und acht Magazinräumen.",
+            "Die Arbeiten begannen 2019, um das bröckelnde Innere zu sichern. 2022 räumte das Team Schutt westlich des Vorraums und fand den zweiten, größeren Raum. Über der Südwestecke hing ein rund neun Meter langer Kalksteinbalken von geschätzt 80 Tonnen; die Arbeiter zogen zuerst eine etwa sieben Meter hohe Stützmauer darunter. 2024 stießen sie auf einen zweiten riesigen Balken und sicherten den Bereich mit Stahl und neuen Mauern.",
+            "Die Kammer misst 8,85 mal 3,65 Meter, rund 32,3 Quadratmeter, und ist damit laut Khaled die größte sicher dokumentierte Grabkammer unter den Pyramiden der 5. und 6. Dynastie; die Kammern von Pepi I., Merenre I. und Pepi II. haben etwa 24 bis 25 Quadratmeter. Erhalten sind Deckenbalken, die vollständige Westwand und Teile der Nordwand aus feinem weißem Tura-Kalkstein. Eine quadratische Grube im Boden barg einst den Kanopenkasten. Der Basaltsarkophag lag zerschlagen, ein großes Stück kopfüber; unter einem Deckelfragment fanden sich Seilreste. Meißelspuren an den Wänden zeugen von antiken Grabräubern."
+          ],
+          "highlight": "Die eigentliche Grabkammer liegt hinter einem Durchgang in der Mitte der Westwand und war in moderner Zeit nie betreten worden.",
+          "assessment": [
+            "Eine schöne Erinnerung daran, dass auch an den bekanntesten Monumenten Ägyptens nicht alles erforscht ist. Abusir steht im Schatten von Gizeh, doch gerade dort zeigt sich, wie viel ein Team mit Geduld und Ingenieurskunst noch finden kann.",
+            "Bemerkenswert ist auch, dass der Entdecker von 1837 rehabilitiert wird. Perring hatte den Hinweis notiert, die Nachfolger haben ihn verworfen. Wissenschaft korrigiert sich, manchmal eben erst nach 190 Jahren. Und ohne die Stahlstützen hätte niemand diesen Raum überhaupt betreten können."
+          ],
+          "sources": [
+            { "name": "Archaeology Magazine (archaeologymag.com)", "url": "https://archaeologymag.com/2026/12/egyptian-king-sahura-hidden-burial-chamber/" }
+          ],
+          "image": { "url": "https://archaeologymag.com/wp-content/uploads/king-Sahura-hidden-burial-chamber-1.jpg", "alt": "Die Pyramide des Sahure in Abusir", "credit": "Wikimedia, Public Domain", "license": "Artikelbild Archaeology News Online Magazine", "source": "https://archaeologymag.com/2026/12/egyptian-king-sahura-hidden-burial-chamber/" }
+        },
+        {
+          "title": "Zauberschalen aus Ramla: Erste Beschwörungsschalen Israels aus einer regulären Grabung",
+          "lead": "Zwei rund 1000 Jahre alte Tonschalen tragen das arabische Wort für „Schutz“. Sie schließen eine Lücke zwischen mesopotamischen und späteren metallenen Zauberschalen.",
+          "body": [
+            "Bei einer Rettungsgrabung im Viertel Ben-Gurion in Ramla haben Archäologen zwei fast vollständige Tonschalen aus der Abbasidenzeit entdeckt, also etwa aus dem 8. bis 10. Jahrhundert. In beiden steht innen in einem Kreis das arabische Wort ḥawṭ, „Schutz“, umgeben von dichten Spiralen aus Buchstaben und Zeichen. Es sind die ersten keramischen Beschwörungsschalen, die in Israel bei einer wissenschaftlichen Ausgrabung gefunden wurden. Fast alle anderen bekannten Exemplare, ob arabisch oder aramäisch beschriftet, stammen aus dem Antikenhandel und landeten ohne Fundort in Privatsammlungen.",
+            "Der Großteil der Schrift ist gar nicht zum Lesen gedacht. Robert Hoyland von der New York University, der die Inschriften untersucht hat, erklärt, dass sich darin Kombinationen aus wenigen Buchstaben wiederholen, sogenannte Pseudoschrift. Entscheidend war der Glaube an die schützende Kraft der Zeichen, nicht ihre Bedeutung. Hoyland vergleicht das mit dem römischen Zauberwort „Abrakadabra“. Haushalte nutzten solche Schalen vermutlich als Talismane gegen Krankheit, Unglück und den bösen Blick.",
+            "Die Funde füllen eine Lücke. Keramische Zauberschalen sind aus dem Irak und dem Westiran aus dem 4. bis 8. Jahrhundert bekannt, meist in jüdisch-aramäischer, mandäischer oder syrischer Sprache. Metallene Zauberschalen tauchen in Ägypten und der Levante ab dem 12. Jahrhundert auf. Die Schalen aus Ramla liegen zeitlich dazwischen und ähneln den mesopotamischen: Sie sind nur innen beschriftet, in sich wiederholenden Mustern.",
+            "Die Grabung leiteten Oren Gutfeld und Michal Haber vom Archäologischen Institut der Hebräischen Universität Jerusalem. Die Schalen lagen nebeneinander in den Resten eines großen Gebäudes mit mehreren Flügeln und Höfen am Rand von Feldern oder Gärten. Ramla wurde im frühen 8. Jahrhundert vom Umayyaden Sulayman ibn Abd al-Malik gegründet, der Name kommt vom arabischen raml, „Sand“. Die Stadt wurde Provinzhauptstadt und überflügelte das benachbarte Lod."
+          ],
+          "highlight": "Es sind die ersten keramischen Beschwörungsschalen, die in Israel bei einer wissenschaftlichen Ausgrabung gefunden wurden.",
+          "assessment": [
+            "Der eigentliche Wert dieser Schalen liegt im Fundort. Hunderte Zauberschalen kennt die Forschung, doch fast alle kommen aus dem Handel, ohne Kontext und oft unter Fälschungsverdacht. Zwei Exemplare mit Gebäude, Schicht und Datierung sind wissenschaftlich mehr wert als eine ganze Vitrine ohne Herkunft.",
+            "Und sie zeigen, wie alltäglich Magie in einer islamischen Stadt des Frühmittelalters war, neben Kochtöpfen und Öllampen. Die Sorge vor dem bösen Blick verband Juden, Christen und Muslime der Region über Jahrhunderte."
+          ],
+          "sources": [
+            { "name": "Archaeology Magazine (archaeologymag.com)", "url": "https://archaeologymag.com/2026/12/1000-year-old-magic-bowls-found-in-ramla/" }
+          ],
+          "image": { "url": "https://archaeologymag.com/wp-content/uploads/magic-bowls-ramla-1.jpg", "alt": "Eine der beiden Zauberschalen kurz nach ihrer Entdeckung in Ramla", "credit": "Oren Gutfeld", "license": "Artikelbild Archaeology News Online Magazine", "source": "https://archaeologymag.com/2026/12/1000-year-old-magic-bowls-found-in-ramla/" }
+        },
+        {
+          "title": "Sechs Millionen Liter für Trajans Thermen: Rom öffnet heute die Zisterne der Sette Sale",
+          "lead": "Erstmals können Besucher das riesige Wasserreservoir auf dem Colle Oppio betreten. Es versorgte im 2. Jahrhundert die ersten monumentalen Kaiserthermen Roms.",
+          "body": [
+            "Die Cisterna delle Sette Sale auf dem Colle Oppio in Rom ist ab dem 5. Dezember 2026 erstmals für die Öffentlichkeit zugänglich. Das Reservoir, eines der größten Wasserspeicher der römischen Antike, fasste rund sechs Millionen Liter. Die Sovrintendenza Capitolina hat es im Rahmen des Programms PNRR Caput Mundi restauriert, gesichert und für Besucher erschlossen.",
+            "Gebaut wurde die Zisterne zu Beginn des 2. Jahrhunderts n. Chr. unter Kaiser Trajan, um die 109 n. Chr. eingeweihten Trajansthermen gleichmäßig mit Wasser zu versorgen. Diese waren die ersten großen monumentalen Thermen Roms, etwa sechs Hektar groß, mit Bädern, Becken und beheizten Räumen, aber auch Bereichen für Sport und geistige Muße. Ihr Bautyp wurde später von den übrigen Kaiserthermen übernommen.",
+            "Die Anlage bedeckt rund 2500 Quadratmeter und ist 64 Meter breit. Sie besteht aus neun parallelen Galerien, jeweils über fünf Meter breit und 30 bis 40 Meter lang, auf zwei Ebenen und mit mächtigen Tonnengewölben. Wasser kam über einen Zweig eines der Esquilin-Aquädukte, der den Wall der Servianischen Mauer durchquerte, an die die Zisterne angebaut war. Auf der Westseite floss es in einen Sammelkanal, von dem Bleileitungen zu den Becken der Thermen abgingen. Spuren dieser Zu- und Ableitungen sind noch zu erkennen.",
+            "Zugänglich sind zunächst die ersten vier Galerien. Für die Sicherung der Gewölbe griffen die Restauratoren auf Bautechniken aus trajanischer Zeit zurück, etwa auf große Ziegel als verlorene Schalung. Die neuen Stege stehen auf eigenen Fundamenten und berühren das antike Mauerwerk nicht; eine große Rampe in der ersten Galerie verbindet den Garten mit dem Boden der Zisterne. Besuchen kann man die Anlage freitags in Gruppen und mit Schulklassen, einzeln samstags und sonntags von 10 bis 16 Uhr mit Online-Ticket."
+          ],
+          "highlight": "Die Cisterna delle Sette Sale auf dem Colle Oppio in Rom ist ab dem 5. Dezember 2026 erstmals für die Öffentlichkeit zugänglich.",
+          "assessment": [
+            "Rom hat in den letzten Monaten am Colle Oppio viel geöffnet, vom neuen Museum der Trajansthermen bis zu restaurierten Brunnen. Die Zisterne ist dabei das vielleicht eindrucksvollste Stück, weil sie zeigt, was hinter dem Luxus der Thermen steckte: Infrastruktur in gewaltigem Maßstab.",
+            "Für Rom-Reisende ein echter Tipp abseits des Kolosseums, das nur wenige hundert Meter entfernt liegt. Wer die antike Stadt verstehen will, sollte nicht nur Tempel, sondern auch ihre Wasserspeicher sehen."
+          ],
+          "sources": [
+            { "name": "Finestre sull'Arte", "url": "https://www.finestresullarte.info/archeologia/roma-apre-per-la-prima-volta-ai-visitatori-la-cisterna-delle-sette-sale" }
+          ],
+          "image": { "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/cisterna-delle-sette-sale-roma-2.jpg", "alt": "Gewölbte Galerie im Inneren der Cisterna delle Sette Sale in Rom", "credit": "Sovrintendenza Capitolina", "license": "Artikelbild Finestre sull'Arte", "source": "https://www.finestresullarte.info/archeologia/roma-apre-per-la-prima-volta-ai-visitatori-la-cisterna-delle-sette-sale" }
+        },
+        {
+          "title": "Keltisches Eisen vom Rhein stammt wohl aus Lothringen: Barrendepot bei Speyer verrät Handelswege",
+          "lead": "20 Eisenbarren, vor rund 2500 Jahren nahe Speyer vergraben, kamen vermutlich aus Lothringen oder dem Süden Luxemburgs. Möglich macht das ein chemischer Fingerabdruck aus Rhenium und Osmium.",
+          "body": [
+            "In einem Wald zwischen Speyer und Schifferstadt, etwa drei Kilometer vom Rhein entfernt, lagen rund 100 Kilogramm Eisen im Boden, verteilt auf 20 Barren. Entdeckt hat das Depot 2020 eine erfahrene Sondengängerin, die die Landesarchäologie in Speyer verständigte, als sie merkte, wie tief die Funde lagen. Jeder Barren ist etwa einen halben Meter lang und wiegt rund fünf Kilo. Alle laufen an beiden Enden spitz zu; solche Doppelspitzbarren sind die häufigste Barrenform der frühen Kelten, rund 2000 sind aus Mitteleuropa bekannt.",
+            "Ein Team des Curt-Engelhorn-Zentrums Archäometrie in Mannheim um Ivan Stepanov und Michael Brauns hat nun im Journal of Archaeological Science die Herkunft untersucht. Zunächst datierten die Forscher Holzkohle, die bei der Verhüttung im Metall eingeschlossen wurde, per Radiokarbonmethode auf die Zeit zwischen 800 und 400 v. Chr. Dann maßen sie das Verhältnis der seltenen Elemente Rhenium und Osmium. Weil das eine über geologische Zeiträume in das andere zerfällt, entsteht ein Fingerabdruck des Erzes, der sich mit bekannten Lagerstätten vergleichen lässt.",
+            "Das Ergebnis: 19 der 20 Barren stammen vermutlich aus Lothringen oder dem Süden Luxemburgs, mehr als 100 Kilometer weiter westlich; einer wohl aus einer anderen Gegend. In Lothringen wurde noch bis 1997 Eisenerz abgebaut. „Damit können wir beginnen, die Handelsnetze zu rekonstruieren, über die Eisen vor mehr als 2500 Jahren durch Mitteleuropa zirkulierte“, so Stepanov und Brauns laut Archaeology Magazine.",
+            "Die Forscher vermuten, dass keltische Händler das Eisen als rituelle Opfergabe niederlegten. „Vielleicht sollten diese Opfer göttlichen Schutz sichern und eine sichere Reise auf dem Rhein gewährleisten“, erklärten sie. Die Berliner Zeitung weist darauf hin, dass die Zuordnung zu Lothringen nicht bewiesen, sondern eine wahrscheinliche Herkunft ist."
+          ],
+          "highlight": "Das Ergebnis: 19 der 20 Barren stammen vermutlich aus Lothringen oder dem Süden Luxemburgs, mehr als 100 Kilometer weiter westlich; einer wohl aus einer anderen Gegend.",
+          "assessment": [
+            "Die eigentliche Nachricht ist die Methode. Bei Eisen war die Herkunftsbestimmung lange viel schwieriger als bei Kupfer oder Blei, weshalb die Frage nach dem Ursprung keltischer Barren fast zwei Jahrhunderte offen blieb. Wenn Rhenium-Osmium-Analysen zuverlässig funktionieren, lassen sich die 2000 bekannten Barren nach und nach kartieren.",
+            "Und es ist eine hübsche Pointe der Geschichte, dass das Eisen aus genau der Region kam, die 2500 Jahre später zum Herz der europäischen Schwerindustrie wurde. Gute Erze bleiben gute Erze."
+          ],
+          "sources": [
+            { "name": "Berliner Zeitung", "url": "https://www.berliner-zeitung.de/article/20-eisenbarren-der-kelten-am-rhein-die-spur-fuehrt-nach-lothringen-10651516" },
+            { "name": "Archaeology Magazine", "url": "https://archaeology.org/news/2026/12/04/celtic-iron-ingots-analyzed/" }
+          ],
+          "image": { "url": "https://berliner-zeitung-msp-prod.imgix.net/2026/11/30/d27ca49b-c09c-4bba-ab3c-4e77c07ec662.jpg?rect=0,97,2882,1621&w=1200&h=630&fit=crop&auto=format&auto=compress", "alt": "Eiserne Spitzbarren aus der frühen Eisenzeit (Symbolbild, Fund aus den polnischen Beskiden)", "credit": "Berliner Zeitung", "license": "Artikelbild Berliner Zeitung", "source": "https://www.berliner-zeitung.de/article/20-eisenbarren-der-kelten-am-rhein-die-spur-fuehrt-nach-lothringen-10651516" }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Neu zu Wrestlepalooza: Sami Zayn gegen Kevin Owens, und Finn Balor bringt „The Demon“ gegen Gunther",
+          "lead": "Bei SmackDown hat GM Nick Aldis die Karte für das Großevent in Perth am 12. Dezember auf mindestens vier Matches aufgestockt, darunter zwei Titelkämpfe.",
+          "body": [
+            "Vor SmackDown am Donnerstagabend in Grand Rapids stand für Wrestlepalooza in Australien nur ein Match fest: Chad Gable fordert Ethan Page um die Intercontinental Championship. Nach der Show sind es vier. Den Anfang machte die Ankündigung, dass Chelsea Green ihr Rückmatch gegen WWE Women's Champion Tiffany Stratton bekommt. Green feierte das Minuten später, indem sie Stratton in einem Tag-Team-Match pinnte; sie und Paige besiegten Stratton und Blake Monroe.",
+            "WWE Champion Sami Zayn beschwerte sich in einem langen Auftritt, er sei der respektloseste Champion aller Zeiten und verteidige seinen Titel nie bei Großevents. Er wollte offenbar selbst den harmlosen Johnny Gargano als Gegner, doch Aldis kündigte stattdessen Kevin Owens an. Owens hatte sich zuvor eine Abrechnung mit Zayn geliefert, in der Zayn ihm Eifersucht vorwarf. Am Ende schlug Zayn Owens hinterrücks mit dem Gürtel nieder.",
+            "Gunther hatte Finn Balor schon zu Beginn der Show provoziert, indem er dessen Autogrammfotos vom Tisch fegte; Balor ging sofort auf ihn los. Als Gunther später behauptete, bei Wrestlepalooza gehe es um ihn, attackierte Balor ihn erneut. Aldis setzte das Einzelmatch an, Gunther verlangte danach ein Titelmatch als Lohn. Balor kündigte an, dass „The Demon“ zurückkehrt, seine dämonische Alter-Ego-Figur, die WWE nur zu besonderen Anlässen einsetzt.",
+            "Wrestlepalooza findet am 12. Dezember in Perth statt, SmackDown gastiert am Tag davor ebenfalls dort. Laut einem früheren Bericht ist es das erste Großevent seit SummerSlam, bei dem der WWE-Titel verteidigt wird."
+          ],
+          "highlight": "Er wollte offenbar selbst den harmlosen Johnny Gargano als Gegner, doch Aldis kündigte stattdessen Kevin Owens an.",
+          "assessment": [
+            "Zayn als weinerlicher, selbstgerechter Champion ist eine der besten Rollen, die WWE derzeit hat, und Owens ist der perfekte Gegner, weil die beiden seit über 20 Jahren eine gemeinsame Geschichte haben. Das Match dürfte die Show tragen.",
+            "Der Demon ist dagegen ein Zeichen, dass Balor gegen Gunther als großes Spektakel gedacht ist. Für Australien eine gute Wahl: Zuschauer, die WWE selten live sehen, bekommen damit etwas Besonderes."
+          ],
+          "sources": [
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/wwe/490198/wwe-wrestlepalooza-match-card-updated-lineup-balor-demon-return-zayn-owens-chelsea-stratton" },
+            { "name": "PWTorch", "url": "https://www.pwtorch.com/site/2026/12/04/wwe-smackdown-results-12-4-kellers-report-on-cody-rhodes-addressing-survivor-series-chelsea-green-paige-vs-tiffany-stratton-blake-monroe-jayce-jayne-vs-tatum-paxley-for-us-title/" },
+            { "name": "Wrestling Inc.", "url": "https://www.wrestlinginc.com/2337010/fill-balor-demon-gunther-wwe-wrestlepalooza-2026/" }
+          ],
+          "image": { "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/demon676.jpg?quality=90&strip=all&crop=0,7.5317643464507,100,84.29248715829", "alt": "Finn Balor als „The Demon“", "credit": "Cageside Seats", "license": "Artikelbild Cageside Seats", "source": "https://www.cagesideseats.com/wwe/490198/wwe-wrestlepalooza-match-card-updated-lineup-balor-demon-return-zayn-owens-chelsea-stratton" }
+        },
+        {
+          "title": "SmackDown: CM Punk legt sich mit Kapitän Cody Rhodes an, Penta gewinnt den Hauptkampf",
+          "lead": "Die Nachwehen von Survivor Series prägten SmackDown. Punk macht Cody für die Niederlage von Team USA verantwortlich, Jacy Jayne behält den US-Titel der Frauen, und Lil Yachty fordert Damian Priest.",
+          "body": [
+            "Cody Rhodes eröffnete die Show und sprach über die Niederlage seines Teams USA gegen Team Mexico bei Survivor Series, bei der Baron Corbin eingegriffen hatte. Er kündigte an, trotz der Australien-Tour beim John Cena Classic dabei zu sein, und bat Penta in den Ring, der bei Survivor Series stark aufgetreten war. Die beiden umarmten sich, dann kam CM Punk. Er warf Cody vor, nach der Niederlage mit Team Mexico auf einem Golfwagen gefeiert zu haben, während seine eigenen Teamkollegen samt Seth Rollins in der Kabine auf ihren Kapitän gewartet hätten.",
+            "Punk fragte, ob man gegen ein besseres Team verloren habe oder wegen der „miesen Entscheidungen unseres Kapitäns“. Als Penta sich einmischte, fuhr Punk ihn an, das gehe ihn nichts an. Zum Schluss sagte Punk, Cody könne seine Freunde holen, „und vielleicht hole ich meine“. PWTorch-Herausgeber Wade Keller sieht darin den Weg zu einem Heel-Turn: Punk habe in der Sache nicht unrecht, aber man sei am Ende gegen ihn, weil er so überreagiere.",
+            "Im Hauptkampf besiegten Cody und Penta die Kombination aus Sami Zayn und Johnny Gargano, nachdem Kevin Owens Zayn mit einem Stunner ausgeschaltet hatte; Penta pinnte Gargano nach einem Mexican Destroyer. Jacy Jayne verteidigte die Women's United States Championship gegen Tatum Paxley mit Hilfe ihrer Fatal-Influence-Partnerinnen, danach griffen Nia Jax und Lash Legend Paxley und Charlotte Flair an.",
+            "Außerdem gewann Rey Fenix gegen Damian Priest per Disqualifikation. Als Priest weiter auf Fenix einprügelte, ertönte die Musik von US-Champion Trick Williams, doch von hinten kam dessen Manager, der Rapper Lil Yachty, und schlug Priest mit einem Kendo-Stick. Aldis setzte daraufhin Lil Yachty gegen Damian Priest für SmackDown am 11. Dezember in Perth an. Ein Video bewarb zudem Rey Mysterios Abschiedstour, die am 4. Januar in San Antonio beginnt."
+          ],
+          "highlight": "Er warf Cody vor, nach der Niederlage mit Team Mexico auf einem Golfwagen gefeiert zu haben, während seine eigenen Teamkollegen samt Seth Rollins in der Kabine auf ihren Kapitän gewartet hätten.",
+          "assessment": [
+            "Punk gegen Cody ist eine Geschichte, auf die WWE seit Monaten hinarbeitet, und der langsame Weg dorthin ist klug. Punk ist am besten, wenn er recht hat und trotzdem unsympathisch wird. Daraus kann ein großes Match für den Frühling werden.",
+            "Lil Yachty gegen Priest ist dagegen reines Prominenten-Spektakel. Das kann unterhaltsam sein, wenn Priest den Rapper ordentlich aussehen lässt, aber für Fenix, der eigentlich den Sieg geholt hat, fällt dabei wieder wenig ab."
+          ],
+          "sources": [
+            { "name": "PWTorch", "url": "https://www.pwtorch.com/site/2026/12/04/wwe-smackdown-results-12-4-kellers-report-on-cody-rhodes-addressing-survivor-series-chelsea-green-paige-vs-tiffany-stratton-blake-monroe-jayce-jayne-vs-tatum-paxley-for-us-title/" },
+            { "name": "Fightful", "url": "https://www.fightful.com/wrestling-news/lil-yachty-vs-damian-priest-made-official-for-12-11-wwe-smackdown" },
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/wwe/490181/wwe-smackdown-results-live-discussion-dec-4-2026-cody-pays-the-piper" }
+          ],
+          "image": { "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/gettyimages-2305455230.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200", "alt": "Cody Rhodes sitzt nachdenklich auf dem Ringseil", "credit": "Getty Images", "license": "Artikelbild Cageside Seats", "source": "https://www.cagesideseats.com/wwe/490181/wwe-smackdown-results-live-discussion-dec-4-2026-cody-pays-the-piper" }
+        },
+        {
+          "title": "Alexa Bliss fällt auf unbestimmte Zeit aus, Charlotte Flair übernimmt ihren Tag-Team-Titel",
+          "lead": "Bliss hat sich beim War-Games-Match der Frauen bei Survivor Series schwer im Gesicht verletzt. Statt die Titel zu räumen, rückt Charlotte Flair als Partnerin von Tatum Paxley nach.",
+          "body": [
+            "WWE Women's Tag Team Champion Alexa Bliss hat sich beim War-Games-Match der Frauen bei Survivor Series am vergangenen Wochenende eine Gesichtsverletzung zugezogen. Bei SmackDown bezeichnete Kommentator Byron Saxton die Verletzung als „schwer“. Charlotte Flair, Bliss' beste Freundin, bestätigte im Interview: „Leider wird sie auf unbestimmte Zeit ausfallen.“",
+            "Bliss wünscht sich laut Flair, dass Charlotte für sie als eine Hälfte der Tag-Team-Champions einspringt, und SmackDown-GM Nick Aldis ist einverstanden. Damit hält Flair erstmals im Jahr 2026 einen Titel in WWE. Ihre Partnerin ist Tatum Paxley, die im Interview fragte, ob sie Bliss' Nase behalten dürfe, falls man sie „komplett entfernen“ müsse. Laut PWTorch ging es in den Nachrichten auch um Verletzungs-Updates zu Bliss und Brie Bella.",
+            "Für Paxley lief der Abend danach weniger gut: Sie verlor ihr Titelmatch um die Women's United States Championship gegen Jacy Jayne, Kommentator Michael Cole meinte, mit Bliss am Ring wäre es vielleicht anders ausgegangen. Nach dem Match griffen Nia Jax und Lash Legend Paxley und Flair an, was nach einer ersten Titelverteidigung der neuen Kombination aussieht.",
+            "Bliss selbst bat ihre Fans in sozialen Medien laut Cageside Seats, „die Timelines nicht so toxisch zu machen“. Wie lange sie genau ausfällt, ist offen."
+          ],
+          "highlight": "Damit hält Flair erstmals im Jahr 2026 einen Titel in WWE.",
+          "assessment": [
+            "Die Lösung ist ungewöhnlich, aber geschickt. Statt die Gürtel zu räumen und ein Turnier anzusetzen, bekommt Charlotte einen Titel, ohne dass jemand verliert, und die Geschichte um Bliss' Rückkehr ist gleich mit eingebaut.",
+            "Paxley profitiert am meisten: An der Seite von Charlotte bekommt die schräge Figur mehr Sendezeit und eine Partnerin, die jedes Match aufwertet. Für Bliss bleibt zu hoffen, dass „auf unbestimmte Zeit“ nicht ein halbes Jahr bedeutet."
+          ],
+          "sources": [
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/wwe/490223/alexa-bliss-out-indefinitely-nose-injury-charlotte-flair-new-wwe-tag-team-champion-replaced" },
+            { "name": "PWTorch", "url": "https://www.pwtorch.com/site/2026/12/04/wwe-smackdown-results-12-4-kellers-report-on-cody-rhodes-addressing-survivor-series-chelsea-green-paige-vs-tiffany-stratton-blake-monroe-jayce-jayne-vs-tatum-paxley-for-us-title/" }
+          ],
+          "image": { "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/flairpaxley.jpg?quality=90&strip=all&crop=0,6.1773844609233,100,89.005235602094", "alt": "Charlotte Flair und Tatum Paxley", "credit": "Cageside Seats", "license": "Artikelbild Cageside Seats", "source": "https://www.cagesideseats.com/wwe/490223/alexa-bliss-out-indefinitely-nose-injury-charlotte-flair-new-wwe-tag-team-champion-replaced" }
+        },
+        {
+          "title": "Dreikampf im Madison Square Garden: Liv Morgan verteidigt am 26. Dezember gegen Becky Lynch und Stephanie Vaquer",
+          "lead": "WWE hat für die Weihnachtsshow in New York ein Titelmatch um die Women's World Championship angesetzt. Auch Logan Paul kehrt zurück.",
+          "body": [
+            "Liv Morgan verteidigt ihre WWE Women's World Championship bei der weihnachtlichen Live-Show im Madison Square Garden am 26. Dezember in einem Triple-Threat-Match gegen Becky Lynch und Stephanie Vaquer. Beide hatte sie bei Money in the Bank besiegt, als sie sich den Titel zurückholte. WWE gab das Match auf X bekannt.",
+            "Gegen Lynch hat Morgan den Titel seit dem Großevent am 10. Oktober schon zweimal verteidigt: zuerst bei Raw per Disqualifikation, dann bei Survivor Series, wo ihre Judgment-Day-Kolleginnen Roxanne Perez und Raquel Rodriguez eingriffen und Morgan Lynch per Roll-up besiegte. Ihre dritte Regentschaft hatte bei WrestleMania 42 mit einem Sieg über Vaquer begonnen; später verlor sie den Titel bei einer Live-Show in Chile an „La Primera“.",
+            "Die Show im Garden ist Teil der Weihnachtstour und bringt den Raw-Kader nach New York. Angekündigt ist außerdem ein Acht-Mann-Tag-Team-Match zwischen The Bloodline und 946, dazu sollen Seth Rollins, Oba Femi, Dominik Mysterio, Sol Ruca und der zurückkehrende Logan Paul antreten.",
+            "Am selben Tag gastiert der SmackDown-Kader in Wilkes-Barre, Pennsylvania, unter anderem mit Cody Rhodes, CM Punk, Tiffany Stratton und Sami Zayn."
+          ],
+          "highlight": "Liv Morgan verteidigt ihre WWE Women's World Championship bei der weihnachtlichen Live-Show im Madison Square Garden am 26. Dezember in einem Triple-Threat-Match gegen Becky Lynch und Stephanie Vaquer.",
+          "assessment": [
+            "Ein Titelmatch bei einer nicht im Fernsehen übertragenen Show ist ein Signal: WWE will die Hausshows wieder wertvoller machen, und der Garden ist die richtige Bühne dafür. Ein Titelwechsel ist trotzdem eher unwahrscheinlich, die großen Geschichten werden im Fernsehen erzählt.",
+            "Spannender ist die Dreierkonstellation. Morgan, Lynch und Vaquer sind die drei Frauen, um die sich Raw seit Monaten dreht. Ein Dreikampf erlaubt sogar einen Titelwechsel, bei dem Morgan nicht selbst gepinnt wird, falls WWE doch eine Überraschung plant."
+          ],
+          "sources": [
+            { "name": "Wrestling Inc.", "url": "https://www.wrestlinginc.com/2336622/wwe-liv-morgan-set-defend-womens-world-title-madison-square-garden/" }
+          ],
+          "image": { "url": "https://www.wrestlinginc.com/img/gallery/liv-morgan-set-to-defend-wwe-womens-world-title-at-msg/l-intro-1796415416.jpg", "alt": "Liv Morgan", "credit": "Roy Rochlin/Getty Images", "license": "Artikelbild Wrestling Inc.", "source": "https://www.wrestlinginc.com/2336622/wwe-liv-morgan-set-defend-womens-world-title-madison-square-garden/" }
+        }
+      ]
+    }
+  ]
+}

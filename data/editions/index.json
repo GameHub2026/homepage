@@ -1,5 +1,43 @@
 [
   {
+    "nr": 58,
+    "date": "2026-12-05",
+    "updated": "2026-12-05T07:49:20+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 6,
+      "geschichte": 4,
+      "wwe": 4
+    },
+    "titles": [
+      "Neu im Fall Nvidia: Der Konzern wirft der eigenen Führung Versagen vor und verschiebt den Quartalsbericht",
+      "OpenAI wächst deutlich langsamer als geplant, GPT-6.2 zündet nicht",
+      "Streit mit den eigenen Prüfern: Apollo Research wirft OpenAI vor, den Zugang zu beschneiden",
+      "Neu zur NSA-Warnung: Chrome misstraut ab 15. März verbreiteten Zertifikaten, die Branche zieht den Umstieg vor",
+      "Recht auf einen Menschen: In Kalifornien müssen große Firmen ab Januar echte Kundenberater bereitstellen",
+      "Der Traum ist vorbei: Das Studio des PUBG-Erfinders Brendan Greene ist pleite",
+      "45 Prozent der Kinder zahlen für Lootboxen: Britische Regierung fordert mehr Schutz von der Spielebranche",
+      "„Das ist mein Fehler“: Crusader-Kings-3-Chef gibt KI-Hilfe bei neuen Ereignistexten zu",
+      "Vor den Game Awards: The Witcher 4 kommt zurück, Keighley verspricht eine Technik, die „eure Zukunft verändert“",
+      "Dispatch bekommt eine zweite Staffel, Entscheidungen aus Teil eins zählen weiter",
+      "Kinokasse: „Sunrise on the Reaping“ bleibt vorn, „Violent Night 2“ startet schwächer als erwartet",
+      "Erster Blick auf „Beyond the Spider-Verse“: Miles muss zwischen seinem Vater und dem Multiversum wählen",
+      "Golden Globes ehren Sylvester Stallone mit dem Cecil B. DeMille Award",
+      "Neu zu „Avengers: Doomsday“: Die Russos bauten eine Szene zu Ehren von Chadwick Boseman um",
+      "Bis zu 60 Millionen Dollar für einen 20-Jährigen: A24 bindet „Backrooms“-Regisseur Kane Parsons",
+      "Matt Damon zweifelt an Skydances 30-Filme-Versprechen: „Ihr müsst gute Filme machen“",
+      "190 Jahre lang übersehen: In der Pyramide des Sahure liegt die echte Grabkammer hinter einer Wand",
+      "Zauberschalen aus Ramla: Erste Beschwörungsschalen Israels aus einer regulären Grabung",
+      "Sechs Millionen Liter für Trajans Thermen: Rom öffnet heute die Zisterne der Sette Sale",
+      "Keltisches Eisen vom Rhein stammt wohl aus Lothringen: Barrendepot bei Speyer verrät Handelswege",
+      "Neu zu Wrestlepalooza: Sami Zayn gegen Kevin Owens, und Finn Balor bringt „The Demon“ gegen Gunther",
+      "SmackDown: CM Punk legt sich mit Kapitän Cody Rhodes an, Penta gewinnt den Hauptkampf",
+      "Alexa Bliss fällt auf unbestimmte Zeit aus, Charlotte Flair übernimmt ihren Tag-Team-Titel",
+      "Dreikampf im Madison Square Garden: Liv Morgan verteidigt am 26. Dezember gegen Becky Lynch und Stephanie Vaquer"
+    ]
+  },
+  {
     "nr": 57,
     "date": "2026-12-04",
     "updated": "2026-12-04T07:50:00+01:00",
