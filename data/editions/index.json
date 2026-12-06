@@ -1,5 +1,40 @@
 [
   {
+    "nr": 59,
+    "date": "2026-12-06",
+    "updated": "2026-12-06T07:51:34+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 4,
+      "film": 5,
+      "geschichte": 4,
+      "wwe": 3
+    },
+    "titles": [
+      "Neu zur NSA-Warnung: OpenAI und Anthropic bestätigen Schwächen in der Internet-Kryptografie, sehen aber keine akute Gefahr",
+      "Zehn Prinzipien im Buckingham-Palast: Tech-Konzerne geloben König Charles menschliche Kontrolle über KI",
+      "Abschaltknopf für Gefühle: China will regeln, wie Humanoiden mit Menschen umgehen",
+      "Garagentor mit Hintergedanken: Chamberlain sichert sich eine Dauerlizenz an Kundendaten und will damit KI trainieren",
+      "Kein Abo-Geld mehr für reine KI-Songs: YouTube stellt sich auf die Seite der Musiker",
+      "Fortnite Infinite: Wer gewinnt, landet sofort im nächsten Match, und Drakes Konzert bricht einen Weltrekord",
+      "Neu zu Twitch: Der künftige Chef spendete rund 165.000 Dollar an MAGA-nahe Politiker, Streamer sind beunruhigt",
+      "Prison Architect 2 kommt im Frühjahr 2027, inzwischen beim dritten Entwicklerstudio",
+      "Marvel's Wolverine bekommt Permadeath, einen Boss-Rush und ein überarbeitetes Kampfsystem",
+      "Erster Trailer zu „Vought Rising“: Das „The Boys“-Prequel startet am 3. März 2027",
+      "„Road House 2“ startet am 31. März: Gyllenhaal gerät in ein tödliches Untergrund-Turnier",
+      "Viola Davis steigt kurz vor Drehbeginn aus der Paramount+-Serie „Ascent“ aus",
+      "Marlyne Barrett ist tot: Die Oberschwester Maggie aus „Chicago Med“ wurde 48",
+      "Laurence Rosenthal ist tot: Der Komponist von „Kampf der Titanen“ wurde 100",
+      "Nach fast zwei Jahrhunderten wieder vereint: Paolo Uccellos „Schlacht von San Romano“ hängt komplett in Florenz",
+      "Von Napoleons Truppen zerrissen, jetzt dauerhaft vereint: Genua bekommt die Mitteltafel seines flämischen Altars zurück",
+      "Abdruck eines Nagelschuhs: In einer Römervilla in Suffolk hat sich ein Bauarbeiter verewigt",
+      "Höflichkeit als Taktik: Ein neues Buch untersucht, wie die alten Ägypter miteinander sprachen",
+      "AAA: Dominik Mysterio bekommt sein Titel-Rematch gegen El Grande Americano, als Lumberjack-Match ohne Team Mexico",
+      "Rapper gegen Brocken: Lil Yachty muss nächste Woche bei SmackDown gegen Damian Priest antreten",
+      "SmackDown: Jacy Jayne bleibt US-Meisterin, die Irresistible Forces melden sich mit einem Überfall zurück"
+    ]
+  },
+  {
     "nr": 58,
     "date": "2026-12-05",
     "updated": "2026-12-05T07:49:20+01:00",

@@ -1,0 +1,642 @@
+{
+  "nr": 59,
+  "date": "2026-12-06",
+  "intro": "OpenAI und Anthropic bestätigen Schwächen in der Internet-Verschlüsselung, König Charles nimmt der KI-Branche ein Versprechen ab, und YouTube dreht reiner KI-Musik den Abo-Geldhahn zu. Fortnite startet mit einem Drake-Rekordkonzert in die nächste Ära, Prime Video zeigt auf der CCXP das „The Boys“-Prequel, und in Florenz hängen Paolo Uccellos Schlachtenbilder erstmals seit fast 200 Jahren wieder zusammen. Bei WWE bekommt Dominik Mysterio sein Rematch, und Lil Yachty muss gegen Damian Priest ran.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Neu zur NSA-Warnung: OpenAI und Anthropic bestätigen Schwächen in der Internet-Kryptografie, sehen aber keine akute Gefahr",
+          "lead": "In einer gemeinsamen Erklärung räumen die beiden KI-Firmen ein, unabhängig voneinander Schwachstellen in verbreiteten Verschlüsselungsverfahren gefunden zu haben. Details halten sie unter Verschluss.",
+          "body": [
+            "OpenAI und Anthropic haben am Samstag eine gemeinsame Stellungnahme zu der Kryptografie-Forschung veröffentlicht, die in dieser Woche die US-Sicherheitsbehörden aufgeschreckt hatte. Forscher beider Unternehmen hätten „unabhängig voneinander Schwächen in einem Teil der Kryptografie gefunden, die das Internet schützt“, heißt es darin. Diese Schwächen lägen aber in der zugrunde liegenden Mathematik, hätten schon immer bestanden und seien „keine unmittelbare Bedrohung für die Öffentlichkeit“.",
+            "Auslöser war eine Erklärung der NSA und weiterer Behörden, die auf „jüngste Fortschritte bei Super Intelligence“ verwies, so nennt die Trump-Regierung künstliche Intelligenz. Diese stellten zwar keine unmittelbare und breite Gefahr für bestehende Verschlüsselung dar, Industrie und Regierung müssten die digitale Infrastruktur aber zügig modernisieren. Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI und Oracle sicherten daraufhin zu, den Umstieg auf Post-Quanten-Kryptografie zu beschleunigen.",
+            "Für Unruhe sorgte vor allem Cloudflare-Chef Matthew Prince. Er schrieb auf X, man solle davon ausgehen, dass alles betroffen sein könnte, was RSA oder Elliptische-Kurven-Kryptografie nutzt. Auf die Frage, ob RSA 2048 geknackt sei, antwortete er in einem inzwischen gelöschten Beitrag: „Es gibt Schlimmeres.“ Kurz darauf setzte ein Ausverkauf bei Bitcoin und anderen Kryptowährungen ein. Die Soziologin Zeynep Tufekci hielt dagegen, die Aufregung beruhe auf einem „Vielleicht eines Vielleicht“, forderte aber trotzdem Standards, Kontrolle und Haftung für die Branche.",
+            "In ihrer Erklärung schreiben OpenAI und Anthropic, sie arbeiteten eng mit der US-Regierung zusammen und unterstützten deren Aufruf, schneller auf die neuen Standards umzusteigen, weil diese auf anderen mathematischen Prinzipien beruhten und die gefundenen Schwächen nicht teilten. Den Zugang zu den Ergebnissen haben beide Firmen eingeschränkt, die Sicherheit rund um ihre stärksten Modelle verschärft, und sie veröffentlichen weder ihre Methoden noch den genauen Zeitpunkt der Entdeckungen.",
+            "Zugleich wehren sich die beiden Unternehmen gegen eine Bremse für die Forschung. Unter Verweis auf die Turing-Preisträgerin Shafi Goldwasser heißt es, das Verlangsamen legitimer Forschung halte Gegner nicht davon ab, ähnliche Entdeckungen zu machen. Systeme verdienten Vertrauen, indem sie wiederholte Angriffe überstehen."
+          ],
+          "highlight": "Diese Schwächen lägen aber in der zugrunde liegenden Mathematik, hätten schon immer bestanden und seien „keine unmittelbare Bedrohung für die Öffentlichkeit“.",
+          "assessment": [
+            "Die Erklärung ist ein Beruhigungsversuch, der eher das Gegenteil bewirkt. Wer sagt, die Schwäche sei „schon immer da gewesen“, sagt damit auch: Wir haben sie gefunden, andere könnten sie ebenfalls finden. Genau deshalb drängt die NSA zur Eile.",
+            "Bemerkenswert ist die neue Rolle der KI-Labore. Sie entscheiden gerade selbst, welche sicherheitsrelevanten Erkenntnisse sie zurückhalten und wem sie sie zeigen. Das mag in diesem Fall vernünftig sein, aber es ist eine Machtfrage, die bisher niemand demokratisch geregelt hat. Für normale Nutzer ändert sich vorerst wenig, für Admins und Entwickler dagegen: Der Umstieg auf Post-Quanten-Verfahren ist kein Zukunftsprojekt mehr."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+            "alt": "Illustration: Eine Roboterhand hält ein Vorhängeschloss an einem Ring",
+            "credit": "Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+          }
+        },
+        {
+          "title": "Zehn Prinzipien im Buckingham-Palast: Tech-Konzerne geloben König Charles menschliche Kontrolle über KI",
+          "lead": "Google, Microsoft, Nvidia, OpenAI und Anthropic haben die „Dumfries House Principles“ unterzeichnet. Verbindlich sind sie nicht, Kritiker verlangen harte Regeln.",
+          "body": [
+            "Führende Tech-Konzerne haben sich auf einen Verhaltenskodex für die Entwicklung künstlicher Intelligenz verständigt. Google, Microsoft, Nvidia, OpenAI und Anthropic stellten die „Dumfries House Principles“ am Freitag bei einem Treffen im Londoner Buckingham-Palast vor, zu dem König Charles III. eingeladen hatte. Das Rahmenwerk umfasst zehn Leitlinien für einen menschenzentrierten Umgang mit KI. Federführend war die gemeinnützige Ditchley Foundation, die sich für die britisch-amerikanischen Beziehungen einsetzt.",
+            "Den Anstoß gab ein Gipfel im September auf dem Anwesen Dumfries House im schottischen Ayrshire. Charles nutzt dabei seine Rolle als überparteilicher Gastgeber und das Gewicht der Krone, gerade gegenüber den Commonwealth-Staaten. In seiner Rede sagte er, die Welt habe wenig Zeit, um die Sicherheit der Menschheit gegenüber den Risiken der Technologie zu gewährleisten.",
+            "Inhaltlich bleiben die Leitlinien allgemein. KI soll Menschen und Umwelt dienen, von Grund auf sicher, ehrlich und transparent sein, Vorteile und Lasten sollen fair verteilt werden. Es gibt aber konkrete Punkte: Wer von einer folgenreichen Entscheidung betroffen ist, etwa im Gesundheitswesen, in der Justiz oder im Bildungssektor, soll stets einen Menschen als Berufungsinstanz anrufen können. Auch der Widerstand gegen neue Rechenzentren wird aufgegriffen: Eine Infrastruktur, die ohne Einbindung der Anwohner gebaut wird und der Umwelt schadet, drohe ökologisch und politisch untragbar zu werden.",
+            "Google-DeepMind-Chef Demis Hassabis erklärte, Menschen müssten jederzeit die Kontrolle behalten, KI solle ein Werkzeug sein und keine autonome oder bewusste Entität. Kritischer äußerte sich Stuart Russell von der International Association for Safe and Ethical AI. Er begrüßte die Prinzipien, warf Regierungen aber vor, bisher mit Steuererleichterungen um Rechenzentren geworben und Warnungen der KI-Firmen selbst überhört zu haben. Der britische Premierminister Andy Burnham will die britische G20-Präsidentschaft für verbindlichere internationale Regeln nutzen.",
+            "Für Gesprächsstoff sorgte Nvidia-Chef Jensen Huang. Er hatte im September in Dumfries House noch für „verantwortungsvollen Optimismus“ geworben und steht nun nach seiner Anhörung im US-Senat massiv unter Druck. Senator Jack Reed warf ihm vor, die Profite seines Konzerns über die nationale Sicherheit zu stellen."
+          ],
+          "highlight": "Wer von einer folgenreichen Entscheidung betroffen ist, etwa im Gesundheitswesen, in der Justiz oder im Bildungssektor, soll stets einen Menschen als Berufungsinstanz anrufen können.",
+          "assessment": [
+            "Ein König als Moderator der KI-Branche ist ein ungewöhnliches Bild, und ein bisschen wirkt das Ganze wie ein Gruppenfoto mit gutem Gewissen. Unverbindliche Prinzipien kosten die Konzerne nichts, und sie helfen ihnen, sich als verantwortungsvoll zu präsentieren, während in Washington gerade über Nvidia-Chips nach China gestritten wird.",
+            "Trotzdem ist der Punkt mit dem menschlichen Ansprechpartner mehr als Deko. Kalifornien schreibt ab 2027 genau so etwas für den Kundendienst vor. Wenn sich solche Formulierungen in Kodizes, Gesetzen und G20-Papieren wiederholen, entsteht daraus langsam ein Standard. Der eigentliche Test kommt erst, wenn eine Regierung ihn einklagbar macht."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/5/8/4/shutterstock_2276252513-44ac847f78306dac.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Symbolbild: Ein Mann im Anzug, dessen Kopf von einer dunklen Wolke mit der Aufschrift AI verdeckt wird",
+            "credit": "photoschmidt / shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/10-KI-Prinzipien-Tech-Konzerne-geloben-bei-Koenig-Charles-menschliche-Kontrolle-11550792.html"
+          }
+        },
+        {
+          "title": "Abschaltknopf für Gefühle: China will regeln, wie Humanoiden mit Menschen umgehen",
+          "lead": "Ein Normentwurf des Industrieministeriums verlangt, dass KI-Roboter regelmäßig an ihr Maschinendasein erinnern und keine emotionale Abhängigkeit erzeugen.",
+          "body": [
+            "China ist Heimat einiger der weltweit führenden Humanoiden-Hersteller, und die Regierung sieht offenbar eine wachsende Gefahr darin, dass solche Roboter ihren Nutzern zu nahe kommen. Das Ministerium für Industrie und Informationstechnologie (MIIT) hat deshalb Entwürfe für neue Standards veröffentlicht. Sie richten sich vor allem an Humanoiden mit eingebauten KI-Modellen und Cloud-Anbindung, die zunehmend in den Alltag einziehen: als Begleitung zu Hause, in der Altenpflege, in der medizinischen Versorgung, bei der Kinderbetreuung und in öffentlichen Dienstleistungen.",
+            "Laut Entwurf sollen solche Roboter ab dem Einschalten dauerhaft als Maschine erkennbar sein. Nach Angaben der BBC sollen sie Nutzer regelmäßig daran erinnern, dass sie nicht mit einem Menschen sprechen. Übermäßige emotionale Begleitung soll begrenzt werden, ein entsprechender Modus muss sich laut Guardian mit einem einzigen Bedienschritt abschalten lassen. Humanoiden dürfen Nutzer nicht dazu bringen, eine emotionale Abhängigkeit zu entwickeln, und intime körperliche Interaktionen sollen eine aktive Bestätigung der Person voraussetzen.",
+            "Grundlegende Sicherheits- und Betreuungsfunktionen sollen zudem ohne Bezahlschranke verfügbar sein. Die Ethiknorm ist Teil eines Pakets aus neun verbindlichen Normprojekten, die etwa auch elektrische und mechanische Sicherheit und den Schutz sensibler Daten abdecken. Für KI-Chatbots mit emotionaler Interaktion gibt es in China bereits Regeln, eine nationale Norm für die ethische Gestaltung humanoider Roboter fehlte bisher.",
+            "Bis zum 9. Dezember können Bürger und Firmen noch Stellungnahmen einreichen. Der Vorstoß kommt in einem Boom: Die Investmentbank Morgan Stanley schätzt den chinesischen Humanoiden-Markt in diesem Jahr auf rund zwei Milliarden US-Dollar, bis 2030 sollen es 15 Milliarden sein. Auch in Deutschland werden soziale Begleitroboter erprobt, in der Altenpflege etwa der Roboter „Navel“."
+          ],
+          "highlight": "Humanoiden dürfen Nutzer nicht dazu bringen, eine emotionale Abhängigkeit zu entwickeln, und intime körperliche Interaktionen sollen eine aktive Bestätigung der Person voraussetzen.",
+          "assessment": [
+            "Man kann über Chinas Regulierungsstil vieles sagen, aber hier ist Peking dem Westen einen Schritt voraus. Während bei uns noch über Chatbot-Freundinnen diskutiert wird, schreibt China schon fest, dass ein Roboter im Wohnzimmer einen Knopf gegen simulierte Gefühle braucht.",
+            "Der Hintergedanke ist auch ein sozialer: In einer schnell alternden Gesellschaft mit vielen Alleinlebenden sollen Maschinen Pflegelücken füllen. Dass der Staat dabei die Bindung an das Gerät begrenzen will, ist klug. Wie gut sich so etwas kontrollieren lässt, ist eine andere Frage. Interessant wird, ob westliche Hersteller ähnliche Regeln freiwillig übernehmen, bevor es die EU tut."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/China-will-soziale-Interaktion-mit-Humanoiden-regulieren-11550756.html"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/5/6/6/shutterstock_2271198751-49185ea17dfa9399.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Symbolbild: Ein Jugendlicher und ein humanoider Roboter sitzen nebeneinander auf einem Sofa und lesen",
+            "credit": "Stock-Asso / Shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/China-will-soziale-Interaktion-mit-Humanoiden-regulieren-11550756.html"
+          }
+        },
+        {
+          "title": "Garagentor mit Hintergedanken: Chamberlain sichert sich eine Dauerlizenz an Kundendaten und will damit KI trainieren",
+          "lead": "Der größte Hersteller von Garagentoröffnern in den USA schreibt sich neue Nutzungsbedingungen, die selbst einen erfahrenen Tech-Redakteur fassungslos machen.",
+          "body": [
+            "Chamberlain Group steht hinter dem Großteil der Garagentoröffner in den USA, mit den Marken LiftMaster, MyQ und Chamberlain. Am 6. Januar 2027 ändert das Unternehmen seine Nutzungsbedingungen. Wie The Verge berichtet, räumt es sich darin offenbar ein umfassendes und dauerhaftes Recht an allen Daten ein, die seine smarten MyQ-Geräte berühren, ausdrücklich auch an Videos.",
+            "Die Formulierung ist weitreichend: Kunden gewähren eine weltweite, gebührenfreie, unbefristete, unwiderrufliche und frei unterlizenzierbare Lizenz, die Inhalte zu speichern, zu verarbeiten, zu verändern, zu vervielfältigen und zu verbreiten. Als „Inhalte“ gilt alles, was die Geräte erfassen, speichern oder verarbeiten, also Video, Ton, Bilder und Texte. Chamberlain stellt zudem in Aussicht, Kunden „von Zeit zu Zeit“ wählen zu lassen, ob ihre Videos für KI-Training genutzt werden. Wer KI-Funktionen später abschaltet, widerruft damit aber ausdrücklich nicht die erteilten Lizenzen.",
+            "Zu den neuen KI-Diensten gehören eine Videosuche, KI-generierte Beschreibungen in Benachrichtigungen und eine Anomalie-Erkennung, die per maschinellem Lernen Muster erkennen soll, wann Haushaltsmitglieder kommen und gehen. Außerdem verlangt das Unternehmen weiterhin ein Schiedsverfahren statt Sammelklagen, und diese Verfahren sind nun vertraulich.",
+            "Verge-Redakteur Sean Hollister nennt das Dokument eines der verbraucherunfreundlichsten, die er je gelesen habe, und kündigte an, seinen eigenen Toröffner vom Heimnetz zu trennen. Chamberlain erklärte über eine Sprecherin, man nehme Datenschutz ernst, Kunden könnten sich für die KI-Nutzung entscheiden und jederzeit widersprechen. Wie das mit einer unwiderruflichen Lizenz zusammenpasst, ließ das Unternehmen auf Nachfrage zunächst offen."
+          ],
+          "highlight": "Wer KI-Funktionen später abschaltet, widerruft damit aber ausdrücklich nicht die erteilten Lizenzen.",
+          "assessment": [
+            "Das ist der Normalfall der KI-Ära, nur ungewöhnlich offen aufgeschrieben. Jede Firma mit Kamera im Haus der Kunden sitzt plötzlich auf wertvollem Trainingsmaterial, und die AGB werden entsprechend angepasst. Bei einem Garagentor wirkt das besonders absurd, weil niemand ein Garagentor kauft, um ein KI-Modell zu füttern.",
+            "Für deutsche Kunden würde so eine Klausel an der DSGVO scheitern, und genau daran sieht man, wie wertvoll europäische Regeln manchmal sind. Die Lehre gilt trotzdem überall: Bei vernetzten Geräten mit Kamera lohnt der Blick ins Kleingedruckte, und Geräte, die auch ohne Cloud funktionieren, sind die bessere Wahl."
+          ],
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,23.821989528796,100,52.356020942408",
+            "alt": "Nahaufnahme eines blauen Chamberlain-Garagentoröffners mit MyQ-Schriftzug",
+            "credit": "The Verge",
+            "license": "Artikelbild The Verge",
+            "source": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+          }
+        },
+        {
+          "title": "Kein Abo-Geld mehr für reine KI-Songs: YouTube stellt sich auf die Seite der Musiker",
+          "lead": "Komplett KI-generierte Musik wird von den Ausschüttungen aus YouTubes Musik-Abos ausgeschlossen. Dazu kommt ein Werkzeug, das künstlich nachgeahmte Stimmen aufspürt.",
+          "body": [
+            "YouTube hat drei Maßnahmen angekündigt, mit denen die Plattform menschliche Musiker vor den Folgen generativer KI schützen will. Die wichtigste betrifft das Geld: Titel, die „vollständig KI“ sind, werden aus den Ausschüttungen der Musik-Abos herausgenommen. „Wenn Fans für ein Musik-Abo auf YouTube bezahlen, sollte das Geld den Menschen zugutekommen, die die Musik machen“, schreibt das Unternehmen in seinem Blog. Die Änderung werde gerade eingeführt.",
+            "Gelöscht wird KI-Musik dagegen nicht, und zu den Werbeeinnahmen sagt die Ankündigung laut TechCrunch nichts. Die Unterscheidung zwischen komplett generierten Titeln und Songs mit einzelnen KI-Elementen erinnert an Tidal, das solche Titel im November verbannt hatte. Zuerst berichtet hatte Variety.",
+            "Zweitens startet YouTube ein Werkzeug für Künstler und ihre Vertreter, das die Plattform automatisch nach KI-Inhalten durchsucht, die die Singstimme eines teilnehmenden Künstlers nachahmen. Bei einem Treffer entscheidet der Künstler, ob er die Entfernung beantragt oder den Inhalt stehen lässt. Für Gesichter gibt es ein solches Erkennungswerkzeug bereits. Drittens sollen Empfehlungen auf YouTube und YouTube Music „hochwertige Musik von Menschen“ bevorzugen und minderwertige KI-Titel seltener ausspielen. Songs, bei denen KI eine wesentliche Rolle spielt, werden gekennzeichnet.",
+            "Die Musikindustrie reagierte erfreut. Michael Nash, Digitalchef der Universal Music Group, sprach von einem „sehr bedeutenden Schritt“. Auch Daddy Yankee lobte die Stimmerkennung: Seine Stimme sei seine Geschichte, Jahrzehnte an Arbeit und Kultur."
+          ],
+          "highlight": "Titel, die „vollständig KI“ sind, werden aus den Ausschüttungen der Musik-Abos herausgenommen.",
+          "assessment": [
+            "Das ist ein vernünftiger Kompromiss und zugleich ein Eingeständnis. YouTube will KI-Musik nicht verbieten, weil Google selbst KI-Musikwerkzeuge baut. Aber die Plattform erkennt an, dass Massen von generierten Tracks den Topf verwässern, aus dem echte Musiker bezahlt werden.",
+            "Die offene Flanke ist die Werbung, und die Frage, wer eigentlich festlegt, was „vollständig KI“ ist. Ein Song mit menschlich geschriebenem Text und generierter Musik fällt vermutlich durch das Raster. Trotzdem: Nach Tidal und Deezer zieht nun der größte Musikdienst der Welt eine Linie. Spotify wird sich dem kaum lange entziehen können."
+          ],
+          "sources": [
+            {
+              "name": "YouTube Blog",
+              "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+            }
+          ],
+          "image": {
+            "url": "https://live.staticflickr.com/4153/5036393063_0b09f1c5d0_b.jpg",
+            "alt": "Ein Mikrofon auf einem Ständer vor unscharfem Hintergrund",
+            "credit": "Incase.",
+            "license": "CC BY 2.0",
+            "source": "https://www.flickr.com/photos/62021300@N00/5036393063"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Fortnite Infinite: Wer gewinnt, landet sofort im nächsten Match, und Drakes Konzert bricht einen Weltrekord",
+          "lead": "Epic startet die „nächste Ära“ von Fortnite mit einem neuen Siegerprinzip und erstmals einem Battle Royale in der Ego-Perspektive. Zum Auftakt sahen 19 Millionen Spieler ein Drake-Konzert.",
+          "body": [
+            "Epic Games hat Fortnite erneut umgebaut. Die neue Phase heißt Fortnite Infinite und bringt eine grundlegende Änderung: Wer ein Battle-Royale-Match gewinnt, kann mitten in einem anderen, bereits laufenden Match auftauchen, und zwar mit der Ausrüstung aus der gewonnenen Runde. Die Ankunft wird von einer Schockwelle begleitet, und für die übrigen Spieler werden dann stärkere Waffen verfügbar. Wer erneut gewinnt, zieht ins nächste Match weiter.",
+            "Dazu kommt erstmals ein Battle Royale komplett in der Ego-Perspektive, im Modus ohne Bauen. Epic beschreibt ihn allerdings als zeitlich begrenzt. Fortnite-Schöpfer dürfen schon seit 2024 Ego-Spiele bauen, und Epic hatte mit „Ballistic“ einen eigenen, an Counter-Strike angelehnten Modus, der in diesem Jahr wieder aus dem Spiel genommen wurde. Neu sind außerdem die Karte „Barrier Bay“ mit einer riesigen Mauer und ein Battle Pass mit Thor, passend zu „Avengers: Doomsday“.",
+            "Eingeläutet wurde die neue Phase am Samstag mit dem Konzert „Out of Time“ von Drake. Nach Angaben von The Hollywood Reporter schalteten mehr als 19 Millionen Spieler ein, ein Weltrekord für ein digitales Konzert und das größte Live-Event in der Geschichte von Fortnite. Drake hatte eigens für das Spiel Gesang aufgenommen, seine Bewegungen und Mimik wurden mit Epics MetaHuman-Technik übertragen. Auf der Setliste standen unter anderem „God's Plan“, „Hotline Bling“ und „One Dance“.",
+            "Der Umbau kommt zu einem wichtigen Zeitpunkt. Fortnite wird 2027 zehn Jahre alt, und Epic-Chef Tim Sweeney hatte Entlassungen im März auch mit einem Rückgang des Engagements begründet, der 2025 eingesetzt habe."
+          ],
+          "highlight": "Wer ein Battle-Royale-Match gewinnt, kann mitten in einem anderen, bereits laufenden Match auftauchen, und zwar mit der Ausrüstung aus der gewonnenen Runde.",
+          "assessment": [
+            "Das „Infinite“-Prinzip ist eine clevere Idee, weil sie das größte Frustmoment im Battle Royale umdreht: Nach dem Sieg ist nicht mehr Schluss, sondern es geht mit voller Ausrüstung weiter. Für Durchschnittsspieler wird das allerdings heißen, öfter von einem hochgerüsteten Sieger überrollt zu werden. Ob die zusätzlichen Waffen das ausgleichen, muss sich zeigen.",
+            "Die 19 Millionen beim Drake-Konzert zeigen, dass Fortnite als Bühne für Großereignisse weiter unschlagbar ist. Das eigentliche Problem, nachlassendes tägliches Spielen, lösen solche Events aber nicht. Dafür braucht es Modi, die Leute jeden Abend zurückholen. Infinite ist genau dieser Versuch."
+          ],
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
+            },
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/music/music-news/drake-fortnite-concert-global-record-digital-concert-1236770171/"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+            "alt": "Szene aus dem Ankündigungsvideo zu Fortnite Infinite",
+            "credit": "The Verge",
+            "license": "Artikelbild The Verge",
+            "source": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person"
+          }
+        },
+        {
+          "title": "Neu zu Twitch: Der künftige Chef spendete rund 165.000 Dollar an MAGA-nahe Politiker, Streamer sind beunruhigt",
+          "lead": "Stephen Gillett übernimmt Twitch im Januar 2027. Seine politischen Spenden und seine Chat-Aktivität bei Asmongold sorgen in der Community für Unruhe.",
+          "body": [
+            "Twitch hatte in dieser Woche Stephen Gillett als neuen Chef vorgestellt. Er ist Aufsichtsratsvorsitzender bei Discord, Chef von Verily Health, früherer Google-Manager und bekennender Spieler. Inzwischen wird mehr über seinen Hintergrund bekannt, und das gefällt nicht allen Nutzern der Plattform.",
+            "Wie PC Gamer berichtet, hat Gillett laut der US-Wahlkommission FEC zwischen September 2022 und August 2026 knapp 165.000 Dollar an Politiker und Spendenorganisationen aus dem MAGA-Lager gegeben. Zu den Empfängern zählen Ken Paxton, Ted Cruz, Josh Hawley, Tom Cotton und Tom Emmer sowie die Trump-Spendenkampagne Never Surrender. Dazu kommen Beiträge in sozialen Medien, in denen er Sympathie für Trump, Ben Shapiro und Charlie Kirk zeigt.",
+            "Der Journalist Zach Bussey, der über Streaming-Plattformen berichtet, machte zudem öffentlich, dass Gillett zuletzt in sieben Twitch-Kanälen gechattet hatte, darunter im Kanal von Asmongold. Der Streamer war 2024 nach einer rassistischen Tirade über Palästinenser für 14 Tage gesperrt worden. Asmongold feierte die Personalie, der linke Streamer Hasan Piker reagierte halb im Scherz mit der Befürchtung, seine Zeit auf der Plattform könne bald vorbei sein.",
+            "Im Twitch-Subreddit sorgen Gilletts politische Haltung und, in geringerem Maß, seine Begeisterung für KI für Sorgen. Gillett tritt sein Amt im Januar 2027 an. Twitch hat auf die Anfrage von PC Gamer zu den Reaktionen bisher nicht geantwortet."
+          ],
+          "highlight": "Wie PC Gamer berichtet, hat Gillett laut der US-Wahlkommission FEC zwischen September 2022 und August 2026 knapp 165.000 Dollar an Politiker und Spendenorganisationen aus dem MAGA-Lager gegeben.",
+          "assessment": [
+            "Private politische Spenden sind legal und allein noch kein Grund, jemandem die Eignung abzusprechen. Bei Twitch ist die Lage aber besonders, weil die Plattform ständig über Moderation, Sperren und die Grenzen der Meinungsfreiheit entscheiden muss. Wer dort an der Spitze steht, prägt diese Linie.",
+            "Die Sorge vieler Streamer ist deshalb nachvollziehbar, zumal X und Meta ihre Regeln unter ähnlichem politischen Wind gelockert haben. Ob Gillett das bei Twitch auch tut, wird man an den ersten großen Moderationsfällen 2027 sehen. Bis dahin ist das eine berechtigte Warnung, aber noch kein Beweis."
+          ],
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/DYqApreeSKHmwkcjR5QU47-1920-80.jpg",
+            "alt": "Stephen Gillett beim Forbes Healthcare Summit 2025 in New York",
+            "credit": "Taylor Hill/Getty Images",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/"
+          }
+        },
+        {
+          "title": "Prison Architect 2 kommt im Frühjahr 2027, inzwischen beim dritten Entwicklerstudio",
+          "lead": "Zwei Jahre nach der Verschiebung auf unbestimmte Zeit meldet sich Paradox mit einem neuen Trailer, einem Preis und dem polnischen Studio Mataboo zurück.",
+          "body": [
+            "Paradox Interactive hat Prison Architect 2 aus der Versenkung geholt. Die Gefängnis-Simulation soll im „Frühjahr“ 2027 für PlayStation 5, Xbox Series X/S und PC über Steam erscheinen und 34,99 Pfund, 39,99 Euro beziehungsweise 39,99 Dollar kosten. Das Spiel war im Januar 2024 angekündigt worden und sollte ursprünglich im März desselben Jahres erscheinen. Nach Verschiebungen auf Mai und September folgte die Verschiebung auf unbestimmte Zeit.",
+            "Entwickelt wird es inzwischen vom dritten bekannten Studio. Ursprünglich arbeitete Double Eleven daran, das sich nach neun Jahren an der Reihe von Paradox trennte. Danach übernahm das brasilianische Studio Kokku. Nun ist das polnische Team Mataboo verantwortlich, bekannt vor allem als Zulieferstudio, etwa für „The Sinking City Remastered“ und „The Blood of Dawnwalker“. Mataboo stand auch hinter der Neuauflage von „Total War: Shogun 2“, die in diesem Jahr nach Berichten über schwere technische Probleme und KI-generierte Inhalte aus dem Verkauf genommen wurde.",
+            "Paradox erklärte gegenüber Eurogamer, das Spiel baue auf der Arbeit von Double Eleven auf, deshalb werde das Studio im Trailer genannt. Kokku sei ursprünglich für Inhalte nach dem Start geholt worden. Als die technischen Herausforderungen wuchsen, sei klar geworden, dass etwas anderes gebraucht werde.",
+            "Spielerisch verspricht Paradox mehrstöckige 3D-Gefängnisse, Tagesabläufe, Regeln, Arbeits- und Bildungsprogramme und eine Verwaltung nach Sektoren. Insassen haben Eigenschaften und Bedürfnisse, unerfüllte Bedürfnisse können zu Vandalismus und Aufständen führen. Ein Karrieremodus soll aus einem einzelnen Gefängnis ein Netz von Anstalten auf einer neuen Weltkarte machen."
+          ],
+          "highlight": "Nun ist das polnische Team Mataboo verantwortlich, bekannt vor allem als Zulieferstudio, etwa für „The Sinking City Remastered“ und „The Blood of Dawnwalker“.",
+          "assessment": [
+            "Drei Studios in drei Jahren sind selten ein gutes Zeichen. Dass ausgerechnet das Team übernimmt, dessen Shogun-2-Neuauflage zurückgezogen werden musste, macht die Sache nicht beruhigender. Paradox braucht nach mehreren Fehlschlägen dringend einen sauberen Start, und hier geht das Unternehmen sichtbar ein Risiko ein.",
+            "Positiv ist der moderate Preis und dass Paradox sich offenbar Zeit genommen hat, statt ein halbfertiges Spiel zu veröffentlichen. Wer den ersten Teil mochte, sollte trotzdem erst Tests abwarten."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/header-prison-architect-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Szene aus Prison Architect 2 mit einem mehrstöckigen Gefängnis",
+            "credit": "Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/prison-architect-2-indefinite-delay-finally-release-date"
+          }
+        },
+        {
+          "title": "Marvel's Wolverine bekommt Permadeath, einen Boss-Rush und ein überarbeitetes Kampfsystem",
+          "lead": "Insomniac Games reagiert auf die gemischte Aufnahme mit einem großen Update: neue Moves, vier Prüfungen und ein Modus, der beim Tod alles zurücksetzt.",
+          "body": [
+            "Insomniac Games lässt sich von der lauwarmen Resonanz auf Marvel's Wolverine nicht entmutigen. Ein neues Update überarbeitet das Kampfsystem und bringt mehrere neue Spielmodi. Logan kann nun über Gegner hinweg und hinter sie springen, seine Klauen für eine neue Kombo drehen, Wut gegen Spezialtechniken eintauschen und einen sogenannten „Extended Combo“ ausführen. Perfekte Ausweichmanöver sind deutlicher zu erkennen und unterbrechen Kombos nicht mehr, Gegner mit Schild werden im Spielverlauf aggressiver.",
+            "Dazu kommen vier neue „Nightmare Trials“. Im Boss Rush folgen Bosskämpfe direkt aufeinander. Die Destruction-Prüfung schickt Logan in einen Raum voller zerstörbarer Gegenstände, um Highscores zu jagen. Im Team-Up kämpft er an der Seite von Mystique, Jean und Sabretooth. Der umfangreichste Modus ist der Endless Trial, eine endlose Folge immer stärkerer Gegner mit Verbesserungen zur Wahl zwischen den Wellen. Insomniac deutet zudem eine Überraschung in den höheren Stufen an. Wer alle Prüfungen schafft, erhält das animierte Kostüm „Bone Claw“.",
+            "Neu ist außerdem eine Permadeath-Einstellung: Wer stirbt, beginnt das Spiel von vorn. Bei einer Spielzeit von zwölf bis 13 Stunden ist das ein echtes Wagnis.",
+            "Wolverine war zum Start für seine Spielerführung kritisiert worden, darunter Duftspuren, die im Netz spöttisch „fart gas“ genannt wurden und per Patch entschärft wurden. Eurogamer bezeichnete das Spiel im Test als enttäuschenden, altmodischen Ausflug, der zeige, wie weit Actionspiele inzwischen gekommen seien. Kommerziell lief es trotzdem gut: Im September war es das meistverkaufte neue Spiel in den USA."
+          ],
+          "highlight": "Neu ist außerdem eine Permadeath-Einstellung: Wer stirbt, beginnt das Spiel von vorn.",
+          "assessment": [
+            "Das ist das Muster, das Sony bei seinen großen Einzelspieler-Titeln inzwischen gern fährt: erst die Geschichte verkaufen, dann mit Herausforderungsmodi die Leute länger halten. Für ein Spiel, dem man vor allem Gängelung vorgeworfen hat, sind ein Boss Rush und ein endloser Modus genau die richtige Antwort, weil sie dem Kampfsystem Raum geben.",
+            "Ob das Wolverine nachträglich zum großen Wurf macht, ist fraglich. Aber wer es liegen gelassen hat, hat jetzt einen guten Grund für einen zweiten Blick, zumal PlayStation dieses Jahr bei den Game Awards ohne GOTY-Nominierung dasteht."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/wolverine-classic-cowl-adamantium-claws.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Wolverine mit klassischer Maske und ausgefahrenen Adamantium-Klauen",
+            "credit": "Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/marvels-wolverine-update-combat-permadeath-boss-rush"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Erster Trailer zu „Vought Rising“: Das „The Boys“-Prequel startet am 3. März 2027",
+          "lead": "Prime Video zeigt auf der CCXP in São Paulo, wie Soldier Boy und Stormfront in den 1950ern die Supes-Maschine von Vought anwerfen.",
+          "body": [
+            "Kaum ist „The Boys“ nach fünf Staffeln zu Ende, schickt Prime Video die Fans zurück an den Anfang. Auf der CCXP in Brasilien veröffentlichte der Streamingdienst am Samstag den ersten Trailer zu „Vought Rising“ und nannte den Starttermin: Die Serie läuft ab dem 3. März 2027.",
+            "Erzählt wird von den Ursprüngen des berüchtigten Supes-Programms des Vought-Konzerns in den 1950er-Jahren. Die Serie wird als verdrehter Mordfall beschrieben, im Mittelpunkt stehen die frühen Taten von Soldier Boy (Jensen Ackles) und die Machenschaften von Stormfront (Aya Cash), die damals noch Clara Vought hieß. Ihnen auf den Fersen ist eine Gruppe hoffnungslos unterlegener Menschen, die in eine blutige und skandalträchtige Geschichte voller Compound V geraten.",
+            "Zum Ensemble gehören außerdem Mason Dye als Bombsight, Will Hochman als Torpedo, KiKi Layne als Alice, Jorden Myrie als Kenneth, Nicolo Pasetti als Fredrick Vought, Elizabeth Posey als Private Angel, Brian J. Smith als Joe und Ricky Staffieri als Gordy.",
+            "Showrunner ist Paul Grellong, Ackles und Cash sind auch Produzenten. Zu den ausführenden Produzenten zählen „The Boys“-Schöpfer Eric Kripke, Seth Rogen, Evan Goldberg sowie die Comic-Autoren Garth Ennis und Darick Robertson. Produziert wird die Serie von Sony Pictures Television und Amazon MGM Studios."
+          ],
+          "highlight": "Die Serie wird als verdrehter Mordfall beschrieben, im Mittelpunkt stehen die frühen Taten von Soldier Boy (Jensen Ackles) und die Machenschaften von Stormfront (Aya Cash), die damals noch Clara Vought hieß.",
+          "assessment": [
+            "Jensen Ackles als Soldier Boy war einer der besten Einfälle der Hauptserie, und Aya Cash als Stormfront eine der verstörendsten Figuren. Beide in eine Nachkriegs-Kulisse zu stecken, ist naheliegend und hat Potenzial: Die 1950er mit ihrem Fortschrittsglauben und ihrer Propaganda passen perfekt zu einer Geschichte über eine Firma, die Superhelden als Produkt verkauft.",
+            "Das Risiko ist das übliche bei Prequels: Wir wissen, wie es ausgeht. „Gen V“ hat gezeigt, dass das Franchise Ableger kann. Wenn „Vought Rising“ den bissigen Ton hält, ist der März gut gefüllt."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/"
+            },
+            {
+              "name": "Trailer: Vought Rising",
+              "url": "https://www.youtube.com/watch?v=TAGL8r0Ywic"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-2.41.02-PM.png?w=1024",
+            "alt": "Jensen Ackles als Soldier Boy im Trailer zu „Vought Rising“",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/vought-rising-trailer-the-boys-prequel-series-ccxp-brazil-1237241738/"
+          }
+        },
+        {
+          "title": "„Road House 2“ startet am 31. März: Gyllenhaal gerät in ein tödliches Untergrund-Turnier",
+          "lead": "Prime Video hat auf der CCXP den Starttermin für die Fortsetzung des Actionfilms von 2024 genannt, ein Teaser folgt am Montag.",
+          "body": [
+            "Jake Gyllenhaal kehrt als Türsteher Elwood Dalton zurück. Prime Video kündigte am Samstag auf der CCXP in Brasilien an, dass „Road House 2“ am 31. März 2027 auf der Plattform startet, und zeigte ein erstes Bild von Gyllenhaals blutiger, oberkörperfreier Rückkehr. Ein Teaser soll am Montag folgen.",
+            "Regie führt Ilya Naishuller, bekannt durch „Nobody“. In der Geschichte holt der verzweifelte Hilferuf einer früheren Geliebten (Leila George) Dalton aus den Florida Keys. Er soll ihren Vater aufspüren, seinen einstigen Mentor, gespielt von Dave Bautista, und gerät dabei in ein tödliches Untergrund-Turnier, in dem nur eine Regel gilt: überleben.",
+            "Zur Besetzung gehören Aldis Hodge, Peter Sarsgaard, Rob Delaney, Andrew Bachelor, Iko Uwais und Hidetoshi Nishijima. Dazu kommen echte Kampfsportler wie der Kickboxer Rico Verhoeven und die früheren UFC-Kämpfer Michael Chandler, Dustin Poirier, Tyron Woodley, Michael „Venom“ Page, Stephen Thompson und Jay Hieron.",
+            "Amazon MGM Studios hatte die Fortsetzung im Mai 2024 angekündigt, nur zwei Monate nach dem Start des Remakes. Der Film von Doug Liman war eine Neuauflage des Klassikers von 1989 mit Patrick Swayze."
+          ],
+          "highlight": "In der Geschichte holt der verzweifelte Hilferuf einer früheren Geliebten (Leila George) Dalton aus den Florida Keys.",
+          "assessment": [
+            "Mit Naishuller sitzt ein Regisseur auf dem Stuhl, der handgemachte Prügelszenen kann, und ein Turnier-Plot ist die ehrlichste Form, das Prinzip von „Road House“ auszureizen. Bautista als Mentor und Iko Uwais aus „The Raid“ im Ensemble lassen auf gute Choreografie hoffen.",
+            "Dass so viele echte MMA-Kämpfer mitspielen, war schon beim ersten Teil eher Gimmick als Gewinn. Aber als Streaming-Actionfilm für einen Freitagabend dürfte das genau liefern, was es verspricht. Mehr sollte man nicht erwarten."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/MCDROHO_ZU002.jpg?w=1024",
+            "alt": "Jake Gyllenhaal als Elwood Dalton in „Road House“ (2024)",
+            "credit": "Laura Radford/Amazon Prime Video/Courtesy Everett Collection",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/road-house-2-release-date-teaser-trailer-first-look-jake-gyllenhaal-1237241742/"
+          }
+        },
+        {
+          "title": "Viola Davis steigt kurz vor Drehbeginn aus der Paramount+-Serie „Ascent“ aus",
+          "lead": "Die Oscar-Preisträgerin war der Grund, warum die Thrillerserie von John Logan überhaupt bestellt wurde. Jetzt geht sie wegen kreativer Differenzen.",
+          "body": [
+            "Viola Davis hat die Hauptrolle in „Ascent“ abgegeben, einem figurenzentrierten Thriller von John Logan für Paramount+. Das berichtet Deadline exklusiv und spricht von einem Schock. Grund seien kreative Differenzen, der Abschied sei einvernehmlich. Davis' Zusage hatte im August maßgeblich zur Serienbestellung beigetragen.",
+            "Der Ausstieg kommt spät. Um Davis herum stand bereits die Besetzung mit Sam Heughan, Amy Madigan, Alfred Molina und Selton Mello. Die übrigen Darsteller bleiben nach Deadline-Informationen an Bord, die Suche nach einer neuen Hauptdarstellerin läuft. Die Produktion hatte im August eine Steuergutschrift des Staates Kalifornien über 21 Millionen Dollar erhalten, um in Los Angeles zu drehen. Gedreht werden sollte 2027, im Gespräch war ein Start im März. Ob sich das nun verschiebt, ist offen.",
+            "Mit dem Führungswechsel bei Paramount+ soll der Ausstieg nichts zu tun haben. Nach der Übernahme von Warner Bros. Discovery durch Paramount am 6. Oktober hat HBO-Chef Casey Bloys auch die Verantwortung für die Inhalte von Paramount+ übernommen. Die Serie hatte noch unter der vorherigen Führung grünes Licht bekommen.",
+            "Bei der Ankündigung hatte Davis geschwärmt: „Wir haben mit diesem Projekt im Lotto gewonnen.“ Logan, Autor von „Gladiator“ und „Skyfall“, produziert mit Michael Aguilar sowie Davis und Julius Tennon über deren Firma JuVee Productions. Wann sich Davis' Bedenken entwickelten, ist unklar."
+          ],
+          "highlight": "Davis' Zusage hatte im August maßgeblich zur Serienbestellung beigetragen.",
+          "assessment": [
+            "„Kreative Differenzen“ ist in Hollywood eine Formel, hinter der sich vieles verstecken kann. Dass Deadline ausdrücklich betont, der Abschied habe nichts mit dem neuen Regime bei Paramount zu tun, ist interessant, denn genau diese Frage stellt sich jeder. Eine Serie, die unter der alten Führung für einen großen Namen bestellt wurde, ist ohne diesen Namen plötzlich angreifbar.",
+            "Für Paramount+ ist das ein echtes Problem. Ohne Davis fehlt dem Projekt der Star, mit dem man es vermarkten wollte, und die neue Führung unter Bloys könnte das zum Anlass nehmen, „Ascent“ grundsätzlich zu überdenken. Ich wäre nicht überrascht, wenn sich der Drehstart deutlich verschiebt."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/viola-davis-drops-out-ascent-paramount-plus-series-exit-1237241410/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/08/Viola-Davis.jpg?w=1024",
+            "alt": "Porträt von Viola Davis",
+            "credit": "Rodin Eckenroth/Getty Images",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/viola-davis-drops-out-ascent-paramount-plus-series-exit-1237241410/"
+          }
+        },
+        {
+          "title": "Marlyne Barrett ist tot: Die Oberschwester Maggie aus „Chicago Med“ wurde 48",
+          "lead": "Die Schauspielerin starb nach kurzer Krankheit, die nach Angaben ihrer Familie nicht mit ihrer früheren Krebserkrankung zusammenhing.",
+          "body": [
+            "Marlyne Barrett, seit dem ersten Tag Teil der NBC-Serie „Chicago Med“, ist am 5. Dezember nach kurzer Krankheit gestorben. Sie wurde 48 Jahre alt. Ihre Familie teilte mit, die Erkrankung habe nichts mit ihrer früheren Krebserkrankung zu tun gehabt.",
+            "Bekannt wurde Barrett als Oberschwester Maggie Lockwood, fürsorglich und zugleich resolut. Die Rolle spielte sie seit dem Start der Serie von Wolf Entertainment und Universal Television im Jahr 2015, zehn Staffeln lang als feste Besetzung. Dafür wurde sie für einen NAMIC Vision Award nominiert. Als Maggie trat sie auch in „Chicago Fire“ und „Chicago P.D.“ auf. Im Sommer 2025 zog sie sich aus persönlichen Gründen zurück, damals war von einer vorübergehenden Pause die Rede. Seitdem stand sie bei keinem Projekt mehr vor der Kamera.",
+            "In der fünften Staffel erkrankte Maggie an Krebs und wurde gesund. Im Juli 2022 machte Barrett öffentlich, dass sie selbst an Gebärmutter- und Eierstockkrebs erkrankt war. Im September 2024 meldete sie, der Krebs sei vollständig zurückgegangen.",
+            "Barrett gehörte zur festen Schauspielfamilie von Dick Wolf. Zu ihren ersten Fernsehrollen zählten Gastauftritte in „Law & Order“, „Law & Order: SVU“ und „Law & Order: Trial by Jury“. Peter Jankowski, Geschäftsführer von Wolf Entertainment und ausführender Produzent von „Chicago Med“, sagte, ihr Optimismus und ihr Geist würden immer Teil der DNA der Serie bleiben."
+          ],
+          "highlight": "Bekannt wurde Barrett als Oberschwester Maggie Lockwood, fürsorglich und zugleich resolut.",
+          "assessment": [
+            "Maggie war eine dieser Figuren, die eine Krankenhausserie zusammenhalten, ohne je im Mittelpunkt zu stehen: der Ruhepol in der Notaufnahme, bei dem alle Fäden zusammenlaufen. Dass Barrett ihre echte Krebserkrankung öffentlich machte, während ihre Figur Ähnliches durchlebte, hat viele Zuschauer berührt.",
+            "Ihr Tod mit 48 Jahren, nur gut ein Jahr nachdem sie sich für krebsfrei erklärt hatte und ohne Zusammenhang mit dieser Krankheit, ist besonders bitter. Für die „One Chicago“-Serien, die von ihrer langjährigen Stammbesetzung leben, ist es ein tiefer Einschnitt."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/Marlyne-Barrett.jpg?w=1024",
+            "alt": "Marlyne Barrett als Maggie Lockwood in „Chicago Med“",
+            "credit": "George Burns, NBC",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/marlyne-barrett-dead-chicago-med-maggie-1237241570/"
+          }
+        },
+        {
+          "title": "Laurence Rosenthal ist tot: Der Komponist von „Kampf der Titanen“ wurde 100",
+          "lead": "Zweimal für den Oscar nominiert, siebenmal mit dem Emmy ausgezeichnet: Rosenthal komponierte bis eine Woche vor seinem Tod.",
+          "body": [
+            "Der Filmkomponist Laurence Rosenthal ist tot. Er starb am Freitag in einem Krankenhaus in Genf an „mehreren Komplikationen“ des hohen Alters, wie seine Tochter nach Angaben von Variety mitteilte. Rosenthal wurde 100 Jahre alt und komponierte noch bis eine Woche vor seinem Tod.",
+            "Geboren am 4. November 1926 in Detroit, studierte Rosenthal Klavier und Komposition an der Eastman School of Music und anschließend in Paris. Seine erste Filmmusik schrieb er 1955 für das Bürgerkriegsdrama „Yellowneck“. Es folgten unter anderem „A Raisin in the Sun“ (1961), „Licht im Dunkel“ (1962), „Die Stunde der Komödianten“ (1967), „Die Insel des Dr. Moreau“ (1977) und „Kampf der Titanen“ (1981).",
+            "Oscar-Nominierungen erhielt er für „Becket“ (1964), wofür er auch schon die Musik zum Broadway-Stück geschrieben hatte, und für „Der Mann von La Mancha“ (1972). Für „Becket“ und den Dokumentarfilm „The African Elephant“ war er zudem für den Golden Globe nominiert.",
+            "Im Fernsehen schrieb er Musik für die Serienfassung von „Flucht ins 23. Jahrhundert“ (1977) und den Zweiteiler „The Bourne Identity“ von 1988. Er gewann sieben Emmys, drei davon für „Die Abenteuer des jungen Indiana Jones“. Am Broadway wirkte er an „The Music Man“ und weiteren Produktionen mit."
+          ],
+          "highlight": "Rosenthal wurde 100 Jahre alt und komponierte noch bis eine Woche vor seinem Tod.",
+          "assessment": [
+            "Rosenthal gehörte zu der Generation von Komponisten, die klassisch ausgebildet in die Filmmusik kamen und ein enormes stilistisches Spektrum abdeckten, vom intimen Drama bis zum Fantasy-Abenteuer. Seine Musik zu „Kampf der Titanen“ ist heute fast untrennbar mit Ray Harryhausens Stop-Motion-Kreaturen verbunden.",
+            "Dass er ausgerechnet für den jungen Indiana Jones drei Emmys holte, ist eine schöne Pointe: Im Schatten von John Williams hat er der Figur im Fernsehen eine eigene, ernsthaftere Stimme gegeben. Ein langes, erfülltes Musikerleben."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/laurence-rosenthal-dies-oscar-nominated-composer-1237241736/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-57323927.jpg?w=1024",
+            "alt": "Laurence Rosenthal bei den ASCAP Film and Television Awards 2006 in Beverly Hills",
+            "credit": "David Livingston/Getty Images",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/laurence-rosenthal-dies-oscar-nominated-composer-1237241736/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "Nach fast zwei Jahrhunderten wieder vereint: Paolo Uccellos „Schlacht von San Romano“ hängt komplett in Florenz",
+          "lead": "Uffizien, National Gallery und Louvre bringen die drei Tafeln für eine Ausstellung im Palazzo Pitti zusammen, und zwar in der Höhe, für die sie gemalt wurden.",
+          "body": [
+            "Die drei Tafeln der „Schlacht von San Romano“ von Paolo Uccello (1397–1475) sind nach fast zwei Jahrhunderten wieder gemeinsam in Florenz zu sehen. Sie bilden das Herzstück der Ausstellung „Magnifico 1492“ der Uffizien im Erdgeschoss des Palazzo Pitti, die vom 3. Dezember 2026 bis zum 1. März 2027 läuft. Kuratiert von Uffizien-Direktor Simone Verde und Maria Sframeli, versammelt sie mehr als hundert Werke rund um die Sammlung Lorenzos des Prächtigen. Normalerweise hängen die Tafeln getrennt in den Uffizien, in der National Gallery in London und im Louvre in Paris. Die beiden ausländischen Museen haben sie ausnahmsweise ausgeliehen, nach jahrelanger Vorbereitung.",
+            "Die Bilder hängen in mehr als zwei Metern Höhe, so wie sie ursprünglich gedacht waren. Erst so werde die einzigartige Perspektive des Zyklus vollständig lesbar, sagte Verde. Ursprünglich hingen sie in der großen Kammer im Erdgeschoss des Medici-Palasts in der Via Larga, dem heutigen Palazzo Medici Riccardi, über einer etwa zwei Meter hohen Holzvertäfelung. Dargestellt ist die Schlacht vom 1. Juni 1432 im unteren Arnotal, in der die Florentiner unter dem Söldnerführer Niccolò Mauruzi da Tolentino die zahlenmäßig überlegenen Sienesen besiegten. Den Ausschlag gab die Kolonne von Micheletto Attendolo da Cotignola.",
+            "Lange galt Lorenzo der Prächtige als Auftraggeber. Archivfunde der frühen 2000er-Jahre zeigen aber, dass die Tafeln für die Florentiner Familie Bartolini Salimbeni entstanden, wahrscheinlich im Auftrag von Lionardo di Bartolomeo Bartolini, der 1479 starb. Ein Dokument vom Juli 1495, nach der Vertreibung der Medici, hält fest, wie Damiano Bartolini die Gemälde zurückforderte: Sein Bruder Andrea habe Lorenzo seinen Anteil geschenkt, er selbst habe sich geweigert. Daraufhin habe Lorenzo die Bilder gewaltsam aus dem Haus der Bartolini holen lassen. Die Behörden sprachen Damiano seine Hälfte zu. Der Kunsthistoriker Francesco Caglioti konnte die Geschichte mit weiteren Funden im Familienarchiv untermauern.",
+            "Was danach geschah, ist unklar. Sicher ist, dass ein Inventar des Palasts in der Via Larga 1598 drei große alte Bilder mit Turnierszenen verzeichnet. Im 19. Jahrhundert wurde der Zyklus zerstreut. Die Uffizien, in die die Werke 1784 gelangt waren, behielten die am besten erhaltene Tafel und ließen die beiden anderen ziehen. Im Gegenzug für die Leihgaben reist 2027 das Doppelporträt der Montefeltro von Piero della Francesca nach London, obwohl es eigentlich zu den Werken gehört, die die Uffizien nicht verlassen."
+          ],
+          "highlight": "Archivfunde der frühen 2000er-Jahre zeigen aber, dass die Tafeln für die Florentiner Familie Bartolini Salimbeni entstanden, wahrscheinlich im Auftrag von Lionardo di Bartolomeo Bartolini, der 1479 starb.",
+          "assessment": [
+            "Wer je vor einer der drei Tafeln stand, weiß, wie seltsam sie allein wirken: Pferde, Lanzen und Perspektivlinien, die irgendwohin weisen, wo nichts ist. Zusammen und in der richtigen Höhe ergibt das Ganze plötzlich Sinn. Solche Rekonstruktionen sind das Beste, was Museen leisten können, und sie werden immer seltener, weil die Häuser ihre Hauptwerke ungern reisen lassen.",
+            "Die Geschichte um die Bartolini ist dabei fast schöner als die Bilder: Der große Mäzen Lorenzo als einer, der sich ein Kunstwerk einfach mit Gewalt nimmt. Das passt nicht zum Bild vom feinsinnigen Medici, aber gut zur Politik seiner Zeit. Wer bis März nach Florenz kommt, sollte sich das nicht entgehen lassen."
+          ],
+          "sources": [
+            {
+              "name": "Finestre sull'Arte",
+              "url": "https://www.finestresullarte.info/arte-antica/battaglia-di-san-romano-di-paolo-uccello-torna-riunita-a-firenze"
+            }
+          ],
+          "image": {
+            "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/ricomposizione-paolo-uccello-allestimento-1.jpg",
+            "alt": "Die drei Tafeln der „Schlacht von San Romano“ nebeneinander in einem abgedunkelten Ausstellungsraum im Palazzo Pitti",
+            "credit": "Finestre sull'Arte",
+            "license": "Artikelbild Finestre sull'Arte",
+            "source": "https://www.finestresullarte.info/arte-antica/battaglia-di-san-romano-di-paolo-uccello-torna-riunita-a-firenze"
+          }
+        },
+        {
+          "title": "Von Napoleons Truppen zerrissen, jetzt dauerhaft vereint: Genua bekommt die Mitteltafel seines flämischen Altars zurück",
+          "lead": "Nach mehr als zwei Jahrhunderten kehrt die Mitteltafel des Polyptychons des heiligen Johannes Evangelist zu ihren vier Seitentafeln im Palazzo Bianco zurück, nicht nur für eine Ausstellung.",
+          "body": [
+            "In Genua wird ein flämischer Flügelaltar vom Ende des 15. Jahrhunderts wieder vollständig. Die Mitteltafel des Polyptychons des heiligen Johannes Evangelist, über zwei Jahrhunderte vom Rest getrennt, kommt in die Musei di Strada Nuova und vereint sich dort mit den vier Seitentafeln, die der Palazzo Bianco seit 1892 besitzt. Anders als sonst bei solchen Zusammenführungen bleibt die Vereinigung dauerhaft bestehen. Grundlage ist eine langfristige Leihvereinbarung zwischen einem privaten Sammler, dem die Mitteltafel gehört, und der Stadt.",
+            "Gemalt wurde der Altar zwischen 1490 und 1500 von einem bis heute namenlosen Künstler aus den südlichen Niederlanden, der nach diesem Werk als „Meister des heiligen Johannes Evangelist“ bezeichnet wird. Seine Anwesenheit in Genua gilt als Zeugnis der engen Handels- und Kulturbeziehungen zwischen der Republik Genua und Flandern, wo Genueser Kaufleute und Bankiers schon seit dem 14. Jahrhundert tätig waren.",
+            "Ursprünglich war das Werk ein komplexer Altar mit beweglichen Flügeln. Ende des 17. Jahrhunderts wurde er ein erstes Mal zerlegt, endgültig auseinandergerissen dann in der ersten Hälfte des 19. Jahrhunderts infolge der napoleonischen Beschlagnahmungen. Die Mitteltafel landete auf dem privaten Kunstmarkt. Sie zeigt die Messe des heiligen Petrus, die Seitentafeln erzählen von der Auferweckung der Drusiana, Johannes auf Patmos, dem Wunder des vergifteten Kelchs und dem Abendmahl. Nur der Originalrahmen ist verloren.",
+            "Der Rückkehr gingen lange Forschungs- und Restaurierungsarbeiten in Genua, Mailand und Brüssel voraus. Die Ergebnisse werden am 9. Dezember bei einer internationalen Tagung im Palazzo Tursi vorgestellt, dort ist der vereinte Altar auch vorab zu sehen. Ab Januar 2027 gehört er fest zum Rundgang im Palazzo Bianco, dessen Säle dafür schrittweise neu gestaltet werden."
+          ],
+          "highlight": "Anders als sonst bei solchen Zusammenführungen bleibt die Vereinigung dauerhaft bestehen.",
+          "assessment": [
+            "Zufällig passt diese Meldung perfekt zu Uccello in Florenz, und der Vergleich ist aufschlussreich. In Florenz ist die Wiedervereinigung ein Ausstellungsereignis auf Zeit, in Genua wird sie dauerhaft, weil ein Privatsammler mitspielt. Das ist ein Modell, das öfter Schule machen sollte.",
+            "Die napoleonischen Kunstraubzüge sind im Rest Europas fast vergessen, in Italien sind sie bis heute eine offene Wunde. Jedes zurückgekehrte Stück ist deshalb mehr als eine Museumsnachricht. Und die Frage, wer dieser flämische Meister eigentlich war, könnte die Tagung am Mittwoch ein Stück näher an eine Antwort bringen."
+          ],
+          "sources": [
+            {
+              "name": "Finestre sull'Arte",
+              "url": "https://www.finestresullarte.info/arte-antica/genova-ricongiunto-prezioso-polittico-fiammingo-smembrato-dopo-requisizioni-napoleoniche"
+            }
+          ],
+          "image": {
+            "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/maestro-di-san-giovanni-evangelista-polittico-messa-di-san-pietro-1.jpg",
+            "alt": "Mitteltafel des Polyptychons: ein Priester am Altar, umgeben von zahlreichen Figuren in einem Kirchenraum",
+            "credit": "Finestre sull'Arte",
+            "license": "Artikelbild Finestre sull'Arte",
+            "source": "https://www.finestresullarte.info/arte-antica/genova-ricongiunto-prezioso-polittico-fiammingo-smembrato-dopo-requisizioni-napoleoniche"
+          }
+        },
+        {
+          "title": "Abdruck eines Nagelschuhs: In einer Römervilla in Suffolk hat sich ein Bauarbeiter verewigt",
+          "lead": "Die Grabung in Alpheton legte das Badehaus der Villa vollständig frei, dazu eine große Scheune, einen möglichen Schrein und Spuren aus der Eisenzeit.",
+          "body": [
+            "Archäologen haben in einer römischen Villa nahe dem Dorf Alpheton in der englischen Grafschaft Suffolk den Abdruck eines genagelten Schuhs entdeckt. Er stammt von einem der Menschen, die vor fast 2000 Jahren das Badehaus der Villa gebaut haben. Die Sohle hinterließ ihre Spur im Boden des Bades.",
+            "Die Villa war vor 40 Jahren auf einem rund sechs Hektar großen Gelände entdeckt worden. Nach Untersuchungen 2018 und 2025 ist das Badehaus nun erstmals vollständig freigelegt. Die diesjährige Grabung zeigte mehrere Bauphasen und Mosaikreste. Geleitet wurde sie vom Institute of Archaeology des University College London gemeinsam mit dem archäologischen Dienst der Grafschaft, UCL-Studierende nahmen im Rahmen einer Feldschule teil.",
+            "Außerhalb des Hauptkomplexes stießen die Forscher auf eine große Holzscheune von mindestens 35 mal 14 Metern mit einem großen Getreidedarrofen. Darunter lag ein kleines zweiräumiges Steingebäude aus der früheren Römerzeit, nur fünf mal 2,4 Meter groß, mit erhaltenem Fliesenboden. Es könnte als Lager oder Unterkunft gedient haben, die vergleichsweise hochwertige Bauweise spricht aber auch für einen kleinen Schrein. An der Südgrenze des Villengeländes fand sich eine eisenzeitliche Münze, die Besiedlung reicht also womöglich bis zu 3000 Jahre zurück.",
+            "Getragen wurde die Grabung stark von der Bevölkerung: 169 Freiwillige halfen im Sommer beim Graben, Reinigen und Dokumentieren, darunter Grundschüler und Klienten von Hilfsorganisationen, weitere 200 Menschen kamen zu Führungen. Das Projekt „Romans Unearthed“ wird vom National Lottery Heritage Fund unterstützt. Bei weiterer Förderung soll es vier Jahre lang Villen in ganz Suffolk untersuchen."
+          ],
+          "highlight": "Er stammt von einem der Menschen, die vor fast 2000 Jahren das Badehaus der Villa gebaut haben.",
+          "assessment": [
+            "Solche Funde sind klein, aber sie haben eine besondere Wirkung. Ein Fußabdruck ist kein Kunstwerk und keine Inschrift, sondern ein Moment Unachtsamkeit: Jemand ist in den noch weichen Boden getreten. Näher kommt man einem einfachen Arbeiter der Römerzeit selten.",
+            "Bemerkenswert ist auch das Projekt dahinter. Dass Grundschulkinder und Menschen aus psychosozialen Hilfsangeboten mitgraben, ist ein gutes Beispiel dafür, wie Archäologie vor Ort Gemeinschaft stiften kann. In Deutschland wäre so etwas bei Landesämtern eher die Ausnahme."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology News Online Magazine",
+              "url": "https://archaeologymag.com/2026/12/roman-builders-footprint-found-in-alpheton/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/roman-footprint-alpheton-1.jpg",
+            "alt": "Abdrücke eines römischen Nagelschuhs im Boden des Badehauses der Villa von Alpheton",
+            "credit": "Suffolk County Council",
+            "license": "Artikelbild Archaeology News Online Magazine",
+            "source": "https://archaeologymag.com/2026/12/roman-builders-footprint-found-in-alpheton/"
+          }
+        },
+        {
+          "title": "Höflichkeit als Taktik: Ein neues Buch untersucht, wie die alten Ägypter miteinander sprachen",
+          "lead": "Forscherinnen aus Lüttich und Yale wenden moderne Sprachwissenschaft auf 2000 Jahre ägyptische Texte an. Grabinschriften zeigen eine überraschend strategische Höflichkeit.",
+          "body": [
+            "Waren die alten Ägypter höflich, weil sie mussten, oder weil sich gutes Benehmen auszahlte? Dieser Frage geht der Sammelband „(Im)politeness in Ancient Egypt“ nach, der beim Verlag Brill erschienen ist. Herausgegeben haben ihn die Ägyptologin Aurore Motte von der Universität Lüttich und Victoria Almansa-Villatoro, Assistenzprofessorin in Yale.",
+            "Die Autorinnen und Autoren wenden Werkzeuge der Pragmatik an, also der Lehre davon, wie Sprache in echten Situationen funktioniert. Die Kapitel decken alle Stufen der ägyptischen Sprache ab, von den Hieroglyphen bis zum Koptischen. Untersucht werden private Briefe, Ritualformeln, Erzählungen, Beischriften zu Alltagsszenen und Briefe an Verstorbene. Zuvor gab es nur wenige Studien aus den 2000er-Jahren zur Höflichkeit im alten Ägypten.",
+            "Mottes eigenes Kapitel widmet sich den kurzen Redezeilen neben Alltagsszenen in Elitegräbern des Alten Reichs gegen Ende des dritten Jahrtausends vor Christus. Arbeiter plaudern dort, helfen einander oder treiben Kollegen zur Eile an. Die Grabherren wählten aus, welche Momente gezeigt wurden, und ließen die Beischriften wie echte Gespräche klingen. Motte vergleicht das mit einem Instagram-Feed, in dem eine idealisierte Version des Lebens gezeigt wird. „Nichts darin ist spontan“, sagt sie.",
+            "Die Texte spiegeln also die Sicht von oben, nicht die echte Sprache der Arbeiter. Trotzdem stellen sie die gängige Vorstellung infrage, Höflichkeit sei in Ägypten wie in anderen streng hierarchischen Kulturen nur eine von oben auferlegte Regel gewesen. Nach Motte war Höflichkeit schon am Ende des dritten Jahrtausends vor Christus auch eine Strategie, mit der ein Sprecher ein Ziel erreichen wollte."
+          ],
+          "highlight": "Nach Motte war Höflichkeit schon am Ende des dritten Jahrtausends vor Christus auch eine Strategie, mit der ein Sprecher ein Ziel erreichen wollte.",
+          "assessment": [
+            "Der Instagram-Vergleich ist mehr als ein flotter Spruch. Er erinnert daran, dass fast alles, was wir aus der Antike lesen, von Eliten für ein Publikum inszeniert wurde. Die Arbeiter in den Gräbern reden so, wie ihr Herr es sich wünschte.",
+            "Spannend ist trotzdem die Grundthese: Höflichkeit nicht nur als Unterwerfung, sondern als Werkzeug. Das klingt modern, ist aber vermutlich einfach menschlich. Ein solides Buch für alle, die sich für Alltag statt Pharaonen interessieren."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology News Online Magazine",
+              "url": "https://archaeologymag.com/2026/12/ancient-egyptians-used-politeness-as-a-strategy/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/egyptians-politeness-strategy-1.jpg",
+            "alt": "Reliefs aus der Mastaba des Perneb aus dem Alten Reich (Symbolbild)",
+            "credit": "Metropolitan Museum of Art",
+            "license": "Artikelbild Archaeology News Online Magazine",
+            "source": "https://archaeologymag.com/2026/12/ancient-egyptians-used-politeness-as-a-strategy/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "AAA: Dominik Mysterio bekommt sein Titel-Rematch gegen El Grande Americano, als Lumberjack-Match ohne Team Mexico",
+          "lead": "Nach einem chaotischen Straßenkampf in Puebla setzt AAA-Manager Dorian Roldán das Duell um die Mega Championship für Guerra de Titanes am 19. Dezember an. Die Bedingungen sprechen gegen den Champion.",
+          "body": [
+            "Der Hauptkampf der Live-Ausgabe von Lucha Libre AAA am Samstag in Puebla war als Triple-Threat-Straßenkampf der Tag-Teams angesetzt: El Grande Americano und Pimpinela Escarlata gegen Angel und Berto von Los Perros del Mal gegen Dirty Dom und JD McDonagh von der Judgment Day. Pimpinela rollte gleich einen Einkaufswagen voller Gegenstände an den Ring.",
+            "Was folgte, war laut Cageside Seats pures Chaos. 19 Wrestler griffen nacheinander ein, unter anderem die Tokyo Bad Boys, Psycho Clown, Pagano, La Parka und Mr. Iguana. Zum Schluss kam das Survivor-Series-Team Mexico mit Rey Mysterio, Penta, Fénix und Dragon Lee. Als sich der Staub legte, stand McDonagh umringt von Team Mexico im Ring, und El Grande Americano besiegte ihn per Kopfstoß.",
+            "Danach legte General Manager Dorian Roldán nach. Er setzte Dominiks Rückkampf um die AAA Mega Championship für Guerra de Titanes am 19. Dezember an, und zwar als Lumberjack-Match, bei dem Kollegen den Ring umstellen und herausgefallene Wrestler zurückwerfen. Dazu kommt eine Bedingung: Team Mexico erhält Hallenverbot.",
+            "Roldán hatte schon zuvor in der Sendung seine Macht ausgespielt, um die Kabine auf seine Seite zu ziehen. Damit steht El Grande Americano bei der Titelverteidigung ohne seine wichtigsten Verbündeten da. Der Konflikt hängt eng mit der Familie Mysterio zusammen: Rey Mysterio bestreitet sein letztes Match, als Gegner gilt sein Sohn Dominik."
+          ],
+          "highlight": "Dazu kommt eine Bedingung: Team Mexico erhält Hallenverbot.",
+          "assessment": [
+            "Lumberjack-Match, Hallenverbot für die Freunde des Champions, ein Manager mit eigener Agenda: Das ist klassisches Wrestling-Handwerk, und es funktioniert. Die Fallhöhe für El Grande Americano wird bewusst so groß gemacht, dass ein Titelgewinn von Dominik fast logisch wirkt.",
+            "Genau das könnte der Plan sein. Wenn Dominik am 19. Dezember wieder Champion wird, hat WWE die perfekte Ausgangslage für das große Vater-Sohn-Duell zu Reys Abschied. Dass AAA solche Geschichten inzwischen sichtbar mit dem WWE-Programm verzahnt, zeigt, wie ernst TKO die Übernahme nimmt."
+          ],
+          "sources": [
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/lucha-libre-aaa-cmll/490395/dominik-mysterio-receives-special-stipulation-for-aaa-mega-championship-rematch-rey"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/Captura-de-pantalla-2026-12-05-234126.png?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+            "alt": "Zwei Wrestler auf der Rampe vor dem AAA-Logo bei Lucha Libre AAA in Puebla",
+            "credit": "Cageside Seats",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/lucha-libre-aaa-cmll/490395/dominik-mysterio-receives-special-stipulation-for-aaa-mega-championship-rematch-rey"
+          }
+        },
+        {
+          "title": "Rapper gegen Brocken: Lil Yachty muss nächste Woche bei SmackDown gegen Damian Priest antreten",
+          "lead": "Nach einem Angriff aus dem Hinterhalt und großen Worten setzt GM Nick Aldis das Einzelmatch an. Für Yachty ist es der zweite Auftritt im WWE-Ring.",
+          "body": [
+            "Lil Yachty hat sich in eine schwierige Lage gebracht. Bei SmackDown am Freitag in Grand Rapids griff der Rapper, der seit Monaten als Begleiter von Trick Williams auftritt, Damian Priest von hinten an. Laut PWTorch kämpfte Priest gerade gegen Rey Fénix, hatte ihn mit einem Razor's Edge niedergestreckt und wollte sein Knie bearbeiten, als die Musik von Trick Williams einsetzte. Yachty schlug Priest mit einem „Trick-Stock“, Priest entriss ihm die Waffe und jagte ihn nach hinten. Fénix gewann durch Disqualifikation.",
+            "Zuvor hatte Priest Fénix backstage provoziert. Er behauptete, er selbst habe Team Mexico bei den Survivor Series den Sieg geschenkt, indem er Trick Williams ausschaltete, und spottete über Rey Mysterio, der es womöglich nicht bis Juni schaffe.",
+            "Nach dem Angriff gab sich Yachty kämpferisch und erklärte, er würde Priest „sofort“ bekämpfen. Als er das auf Nachfrage wiederholte, setzte General Manager Nick Aldis das Match an, allerdings mit Verzögerung: Die beiden treffen bei SmackDown in der kommenden Woche im Einzelmatch aufeinander.",
+            "Für Yachty ist es der zweite echte Auftritt im Ring. Im September musste er bei einer Main-Event-Sonderausgabe fünf Minuten gegen Baron Corbin überstehen, damit Trick Williams eine weitere Chance auf die US-Meisterschaft bekam. Das gelang ihm, und er sah dabei für einen Anfänger erstaunlich gut aus. Später erklärte er, er habe Feuer gefangen und würde sogar seine Musikkarriere für das Wrestling aufgeben."
+          ],
+          "highlight": "Die beiden treffen bei SmackDown in der kommenden Woche im Einzelmatch aufeinander.",
+          "assessment": [
+            "Prominente im Ring sind bei WWE Tradition, von Bad Bunny bis Logan Paul, und manche überraschen positiv. Yachty hat gegen Corbin gezeigt, dass er sich bewegen kann. Gegen Priest geht es aber nicht ums Überleben über fünf Minuten, sondern um ein echtes Match gegen einen der härtesten Arbeiter im Kader.",
+            "Ich rechne mit einem kurzen Auftritt, in dem Yachty viel einsteckt und am Ende Trick Williams eingreift. Das eigentliche Ziel dürfte ohnehin eine Fehde Priest gegen Williams sein, Yachty ist der Zünder. Unterhaltsam wird es trotzdem."
+          ],
+          "sources": [
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/490335/lil-yachty-wrestling-wwe-smackdown-next-week-damian-priest"
+            },
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/04/wwe-smackdown-results-12-4-kellers-report-on-cody-rhodes-addressing-survivor-series-chelsea-green-paige-vs-tiffany-stratton-blake-monroe-jayce-jayne-vs-tatum-paxley-for-us-title/"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/gettyimages-2307694222.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "alt": "Damian Priest und Lil Yachty im WWE-Ring vor vollen Rängen",
+            "credit": "WWE via Getty Images",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/490335/lil-yachty-wrestling-wwe-smackdown-next-week-damian-priest"
+          }
+        },
+        {
+          "title": "SmackDown: Jacy Jayne bleibt US-Meisterin, die Irresistible Forces melden sich mit einem Überfall zurück",
+          "lead": "Fatal Influence rettet Jayne den Titel gegen Tatum Paxley. Danach greifen Nia Jax und Lash Legend die neuen Tag-Team-Meisterinnen an.",
+          "body": [
+            "Jacy Jayne hat bei SmackDown die Women's United States Championship gegen Tatum Paxley verteidigt. Paxley hatte zuvor angekündigt, den Titel der verletzten Alexa Bliss widmen zu wollen. An ihrer Seite stand Charlotte Flair, die als Ersatz für Bliss nun gemeinsam mit Paxley die Tag-Team-Titel hält. Bliss fällt auf unbestimmte Zeit aus.",
+            "Das Match lief laut PWTorch rund 13 Minuten. Paxley kam mit einem 450 Splash vom obersten Seil nah an den Sieg. Als Jaynes Partnerinnen Fallon Henley und Lainey Reid eingreifen wollten, kümmerte sich Flair um beide, warf Henley vom Ringrand und brachte Reid mit einer Thesz Press zu Boden. Henley gelang trotzdem ein Schlag gegen Paxley, die vom zweiten Seil stürzte. Jayne setzte den Rolling Encore an und gewann. Es war nach Angaben von Wrestling Inc. ihre zweite Titelverteidigung, seit sie im August Tiffany Stratton entthront hatte.",
+            "Als Flair Paxley im Ring aufhalf, tauchten hinter ihnen Nia Jax und Lash Legend auf. Die Irresistible Forces griffen die beiden an, kehrten damit zurück und meldeten ihren Anspruch auf die Tag-Team-Titel an.",
+            "Im Eröffnungsmatch der Frauen gewannen Chelsea Green und Paige gegen Tiffany Stratton und Blake Monroe, Green siegte mit ihrem Unpretty Her. Green trifft bei Wrestlepalooza am kommenden Samstag auf Stratton. Die Show startet um 19 Uhr Ostküstenzeit, in Deutschland also in der Nacht zum Sonntag um 1 Uhr."
+          ],
+          "highlight": "Henley gelang trotzdem ein Schlag gegen Paxley, die vom zweiten Seil stürzte.",
+          "assessment": [
+            "Ein sauberer Kniff: Paxley verliert, aber nur durch Einmischung, und die Geschichte um die verletzte Bliss bleibt emotional aufgeladen. Fatal Influence funktioniert als Gruppe, die ihre Meisterin um jeden Preis schützt, und Jayne wirkt dadurch eher wie eine clevere Schurkin als wie eine schwache Champion.",
+            "Die Rückkehr der Irresistible Forces ist der interessantere Teil. Charlotte und Paxley sind ein Notbündnis, Jax und Legend dagegen ein echtes Schwergewichtsteam. Da droht der nächste Titelwechsel, zumal Charlotte langfristig sicher wieder Einzeltitel im Blick hat."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc.",
+              "url": "https://www.wrestlinginc.com/2337002/wwe-smackdown-jacy-jayne-tatum-paxley-womens-united-states-title/"
+            },
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/04/wwe-smackdown-results-12-4-kellers-report-on-cody-rhodes-addressing-survivor-series-chelsea-green-paige-vs-tiffany-stratton-blake-monroe-jayce-jayne-vs-tatum-paxley-for-us-title/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/jacy-jayne-defeats-tatum-paxley-retains-wwe-womens-united-states-title-on-smackdown/l-intro-1796438976.jpg",
+            "alt": "Jacy Jayne mit dem Women's United States Title beim Einzug vor dem Fatal-Influence-Logo",
+            "credit": "Wrestling Inc.",
+            "license": "Artikelbild Wrestling Inc.",
+            "source": "https://www.wrestlinginc.com/2337002/wwe-smackdown-jacy-jayne-tatum-paxley-womens-united-states-title/"
+          }
+        }
+      ]
+    }
+  ]
+}
