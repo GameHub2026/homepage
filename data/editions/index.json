@@ -1,5 +1,41 @@
 [
   {
+    "nr": 60,
+    "date": "2026-12-07",
+    "updated": "2026-12-07T07:49:59+01:00",
+    "counts": {
+      "ki": 4,
+      "gaming": 5,
+      "film": 6,
+      "geschichte": 3,
+      "wwe": 4
+    },
+    "titles": [
+      "Neu im Fall Nvidia: Justizminister Blanche sieht keine Straftat, CIA-Chef Ratcliffe stichelt gegen Huang",
+      "WEF-Studie: KI schafft unterm Strich Jobs, aber jeder Siebte bleibt ohne Weiterbildung",
+      "Vom 100-Millionen-Start-up zum Abschalten: Vibe-Coding-Dienst Anything gibt seinen App-Baukasten auf",
+      "„Nicht unfehlbar“: Der Chef des KI-Detektors Pangram warnt vor blindem Vertrauen in sein Produkt",
+      "Neu zum abgesagten Next Fest: Indie-Studios stehen vor dem Aus, weil ihre Planung an Valves Festival hing",
+      "Krebskranker Fan durfte The Elder Scrolls 6 spielen: Bethesda holte ihn ins Studio",
+      "„Null KI-Assets“: Tabletop-Simulator-Erfinder wehrt sich gegen Vorwürfe zum großen 2.0-Update",
+      "Arkham Horror: Das Kartenspiel kommt 2027 als digitale Fassung, „Karte für Karte“",
+      "15.000 Zeilen für eine Nebenfigur: Stephen Root über seine Arbeit an GTA 6",
+      "Kinokasse: „Sunrise on the Reaping“ knackt die halbe Milliarde, Pedro Pascals „Behemoth!“ floppt",
+      "Kritiker in Los Angeles küren „Possible Love“, heute kommen die Golden-Globe-Nominierungen",
+      "Neu bei DC: David Corenswet äußert sich zu seiner Zukunft als Superman, „ich erfahre es als Letzter“",
+      "British Independent Film Awards: „I See Buildings Fall Like Lightning“ gewinnt, Favorit „Elsinore“ geht leer aus",
+      "Elijah Wood über „The Hunt for Gollum“: „Ein tieferer Blick in Gollums Psyche“",
+      "Florence Pugh will Bond-Bösewicht werden, Denis Villeneuve „meditiert darüber“",
+      "Töpfe mit Inhalt: In einem Grenzort im Sinai steht der Alltag von vor 2600 Jahren noch da, wo er verlassen wurde",
+      "Chinas „verlorene Jahrtausende“: Die Menschen waren wohl da, ihre Spuren wurden weggeschwemmt",
+      "Beim Sport entdeckt: Polizist findet 3000 Jahre alte Kriegerstele in der Extremadura",
+      "Neu zu Bronson Reed: Spendenaktion für seine Familie nähert sich 400.000 Dollar, Fans verärgert über fehlende Raw-Würdigung",
+      "Raw heute: Vertragsunterzeichnung für Page gegen Gable, fünf Tage vor Wrestlepalooza in Perth",
+      "Neu zu AEW Revolution: WWE will WrestleMania laut Bericht nicht verlegen, Meltzer sieht 40.000 Fans als Erfolg",
+      "John Cena Classic am 14. Dezember: Cena erklärt, wie er auf die Idee kam"
+    ]
+  },
+  {
     "nr": 59,
     "date": "2026-12-06",
     "updated": "2026-12-06T07:51:34+01:00",

@@ -1,0 +1,584 @@
+{
+  "nr": 60,
+  "date": "2026-12-07",
+  "intro": "Montag nach einem ruhigen Wochenende: Im Fall Nvidia nimmt der US-Justizminister den Konzern in Schutz, während der CIA-Chef stichelt, und das Weltwirtschaftsforum rechnet vor, wie KI den Arbeitsmarkt umbaut. Bei Film und Serien laufen die Kritikerpreise an, heute Nachmittag folgen die Golden-Globe-Nominierungen. Dazu ein Krieger-Stein aus der Bronzezeit, den ein Polizist beim Joggen fand, und WWE vor Wrestlepalooza in Perth.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Neu im Fall Nvidia: Justizminister Blanche sieht keine Straftat, CIA-Chef Ratcliffe stichelt gegen Huang",
+          "lead": "US-Justizminister Todd Blanche hat Nvidia am Sonntag ausdrücklich in Schutz genommen. Zugleich berichten US-Medien, Jensen Huangs Sicherheitsfreigabe sei längst erloschen, und der CIA-Chef äußert sich vieldeutig.",
+          "body": [
+            "Todd Blanche trat am Sonntag in mehreren politischen Talkshows auf und erklärte, er sehe keine Hinweise auf strafbares Verhalten von Nvidia. „Ich habe es wiederholt gesagt und sage es heute Morgen noch einmal: Wir haben keine Beweise dafür, dass Nvidia gegen unsere Strafgesetze verstößt, und wir betrachten das Unternehmen als guten Unternehmensbürger“, sagte er in der NBC-Sendung „Meet the Press“. Nach dem, was er in den Anhörungen gesehen habe, glaube er nicht, dass Nvidia oder Jensen Huang Gesetze gebrochen hätten. Blanche war früher Strafverteidiger von Donald Trump, der als Verbündeter Huangs gilt.",
+            "Das Justizministerium führe allerdings mehrere Ermittlungen, die klären sollen, wie die Server nach China gelangen. Nach Blanches Lesart sind dabei Dritte die Täter: „Um das zu schaffen, müssen sie Nvidia anlügen.“ Zu Alice Huang, der Managerin der Firma Megaspeed, mit der Jensen Huang nach eigenen Angaben eine Affäre hatte, sagte Blanche in „Face the Nation“: „Ich weiß nicht einmal, ob sie eine Spionin ist.“",
+            "In der vergangenen Woche klang das im Kongress ganz anders. Ausschussvorsitzende im Repräsentantenhaus warfen Huang „vorsätzliche Blindheit“ gegenüber seiner Rolle für die nationale Sicherheit vor, Senatorin Elizabeth Warren deutete an, er habe den Kongress belogen und gehöre angeklagt. Damit stellt sich die Regierung demonstrativ vor den Konzern, während Geheimdienst und Kongress eine ganz andere Tonlage anschlagen.",
+            "Neu ist auch ein Bericht von CBS News, über den heise berichtet. Demnach besaß Huang eine Sicherheitsfreigabe der Stufe „Q“, die unter anderem Zugang zu Einrichtungen der Atomforschung erlaubt und von der National Nuclear Security Administration erteilt wird. Sie sei mit seinem zeitweiligen Ausscheiden als Nvidia-Chef erloschen und seither nicht erneuert worden, berichten drei anonyme Quellen. Mit einer solchen Freigabe gehen Meldepflichten einher, laut Senatorin Catherine Cortez Masto auch für intime Beziehungen zu Ausländern. Huang hatte im Senat eingeräumt, die Beziehung nicht gemeldet zu haben, seine Anwälte hätten das für unnötig gehalten.",
+            "CIA-Direktor John Ratcliffe wurde laut New York Times am Wochenende beim Reagan National Defense Forum gefragt, was mit ihm geschähe, wenn er eine Beziehung zu einer Chinesin mit Kontakten zu einem chinesischen Geheimdienst hätte. Seine Antwort: „Wahrscheinlich dasselbe, was gerade mit Jensen passiert.“ Ratcliffe sagte außerdem, mehrere Dienste hätten versucht, Alice Huang ausfindig zu machen. Gegen Megaspeed hat die US-Regierung inzwischen ein Handelsverbot verhängt."
+          ],
+          "highlight": "Damit stellt sich die Regierung demonstrativ vor den Konzern, während Geheimdienst und Kongress eine ganz andere Tonlage anschlagen.",
+          "assessment": [
+            "Der Justizminister einer Regierung, deren Präsident mit Huang befreundet ist, erklärt den Fall öffentlich für strafrechtlich erledigt, während die eigenen Behörden noch ermitteln. Das ist bemerkenswert offen und dürfte die Demokraten im Kongress eher anstacheln als beruhigen.",
+            "Spannender als Blanches Freispruch vorab ist Ratcliffes Satz. Wenn der CIA-Chef den Fall mit seiner eigenen Lage vergleicht, ist das kein Zufall. Innerhalb der Regierung gibt es offenbar zwei Lager, und Nvidia hängt davon ab, welches sich durchsetzt."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/" },
+            { "name": "heise online", "url": "https://www.heise.de/news/Raetsel-um-Jensen-Huangs-Sicherheitsfreigabe-und-Meldepflichten-11550986.html" }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+            "alt": "Todd Blanche hebt bei einer Anhörung im US-Senat die Hand zum Schwur",
+            "credit": "Win McNamee/Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+          }
+        },
+        {
+          "title": "WEF-Studie: KI schafft unterm Strich Jobs, aber jeder Siebte bleibt ohne Weiterbildung",
+          "lead": "Das Weltwirtschaftsforum erwartet bis 2032 weltweit 89 Millionen zusätzliche Stellen. Hinter dem positiven Saldo steckt ein gewaltiger Umbau, und die Lücke bei der Qualifizierung wird größer.",
+          "body": [
+            "Für den Future of Jobs Report 2027 hat das Weltwirtschaftsforum mehr als 1500 große Unternehmen aus 28 Branchen und 55 Volkswirtschaften befragt, die zusammen über 24 Millionen Menschen beschäftigen. Ergebnis: Bis 2032 rechnen die Arbeitgeber mit rund 217 Millionen neuen Stellen und 128 Millionen wegfallenden. Netto bleiben 89 Millionen Jobs übrig, insgesamt wird aber fast ein Viertel der untersuchten formalen Beschäftigung umgewälzt.",
+            "KI ist nicht der einzige Treiber, prägt die Erwartungen der Firmen aber stärker als jeder andere Einzeltrend. Sechs von zehn Befragten erwarten, dass KI bis 2032 ihr Wachstum beeinflusst, knapp vier Fünftel rechnen mit KI-Systemen in ihren Rollen. Der direkte Jobeffekt der Technik ist laut Studie überschaubar: Rund 19 Millionen geschaffenen stehen etwa 18 Millionen verdrängte Stellen gegenüber.",
+            "Am schnellsten wachsen spezialisierte Berufe in IT, Daten, Cybersicherheit und Energiewende. In absoluten Zahlen entstehen die meisten neuen Stellen aber in Berufen mit Händen und Menschen: Landarbeit mit plus zwölf Millionen, Bauhandwerk mit plus zehn Millionen, Pflege mit plus acht Millionen. Am stärksten schrumpfen Kassiererjobs mit minus elf Millionen, dazu Lagerkräfte und Verwaltungsassistenzen mit jeweils rund fünf Millionen. Auch bei Webentwicklern und Softwaretestern droht ein weiterer Rückgang.",
+            "Das größte Problem sehen die Autoren bei der Qualifizierung. Von 100 Beschäftigten brauchen bis 2032 voraussichtlich 64 eine Weiterbildung, 14 davon dürften leer ausgehen. In der Vorgängerstudie von 2025 waren es noch 59 und 11. Wer in einem schrumpfenden Beruf arbeitet, hat es zudem schwer: Rund 44 Prozent der Berufe, die einem aussterbenden Job ähneln, gehen selbst zurück, und etwa sechs von zehn Wechseln in wachsende Berufe erfordern einen Feldwechsel.",
+            "Die Studie deckt sich mit anderen Untersuchungen, nach denen generative KI keine Massenentlassungen auslöst, aber vor allem Berufseinsteiger trifft. Unternehmen sollen laut WEF mehr intern umschulen und Hochschulabschlüssen bis 2032 deutlich weniger Gewicht geben."
+          ],
+          "highlight": "Von 100 Beschäftigten brauchen bis 2032 voraussichtlich 64 eine Weiterbildung, 14 davon dürften leer ausgehen.",
+          "assessment": [
+            "Die Zahl 89 Millionen wird gern als Entwarnung zitiert werden. Wichtiger ist die Verschiebung: Die neuen Jobs entstehen auf dem Feld, auf dem Bau und in der Pflege, verloren gehen Bürojobs. Die Kassiererin wird nicht zur Pflegekraft, nur weil die Bilanz aufgeht.",
+            "Auffällig ist auch, dass Webentwickler und Softwaretester jetzt auf der Verliererseite stehen. Vor wenigen Jahren galten genau diese Berufe als sichere Zukunft."
+          ],
+          "sources": [
+            { "name": "heise online", "url": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html" }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/6/3/7/shutterstock_2263950523-1b6fa46bdc4e0641.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Symbolbild zum Wandel der Arbeitswelt durch KI",
+            "credit": "Fabio Principe/Shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/KI-treibt-Jobwandel-89-Millionen-Stellen-mehr-aber-grosse-Weiterbildungsluecke-11550898.html"
+          }
+        },
+        {
+          "title": "Vom 100-Millionen-Start-up zum Abschalten: Vibe-Coding-Dienst Anything gibt seinen App-Baukasten auf",
+          "lead": "Ein gutes Jahr nach einer Finanzierungsrunde mit 100 Millionen Dollar Bewertung stellt Anything sein KI-Werkzeug zum App-Bauen ein. Die Apps der Nutzer gehen im Januar offline.",
+          "body": [
+            "Das Start-up Anything aus San Francisco hat seine Nutzer am Wochenende per E-Mail informiert, dass es seinen KI-gestützten App-Baukasten einstellt. Der Editor wird am 11. Dezember abgeschaltet, das Hosting endet am 4. Januar 2027, dann gehen alle dort laufenden Apps offline. Bis zum 4. März können Nutzer ihre Projekte exportieren, danach werden Code, Datenbanken und andere Daten endgültig gelöscht. Anything empfiehlt den Umzug zum Konkurrenten Replit.",
+            "Anything gehört zu den sogenannten Vibe-Coding-Plattformen, bei denen man eine App in normaler Sprache beschreibt und die KI den Code schreibt. Die Gründer Dhruv Amin und Marcus Lowe hatten im vergangenen Jahr elf Millionen Dollar bei einer Bewertung von 100 Millionen eingesammelt, unter anderem von Bessemer Venture Partners und Uncork Capital. Damals hieß es, man habe zwei Wochen nach dem Start eine Umsatzrate von zwei Millionen Dollar erreicht. Für die Domain Anything.com zahlte die Firma zwei Millionen Dollar.",
+            "In diesem Jahr geriet Anything mit Apple aneinander, das die App des Start-ups zweimal aus dem App Store warf. Im August startete die Firma mit Skydive noch eine Plattform für KI-Agenten, auch die wird nun zum 4. Januar in ihrer bisherigen Form eingestellt. „Wir haben die schwere Entscheidung getroffen, Anything in eine neue Richtung zu führen. Es wird kein KI-App-Baukasten mehr sein“, heißt es in der Mail. Was stattdessen kommt, ist offen, Gründer und Investoren äußerten sich nicht.",
+            "Anything gibt auf seiner Website eine Gemeinschaft von 1,5 Millionen Nutzern an. Erst vor wenigen Tagen hatte das indische Vibe-Coding-Start-up Rocket aufgegeben, nachdem eine Finanzierungsrunde geplatzt war."
+          ],
+          "highlight": "Der Editor wird am 11. Dezember abgeschaltet, das Hosting endet am 4. Januar 2027, dann gehen alle dort laufenden Apps offline.",
+          "assessment": [
+            "Vibe Coding war eines der Schlagworte des Jahres, aber der Markt ist brutal eng. Wer nur eine Oberfläche über die Modelle der großen Anbieter legt, hat gegen Replit, Lovable und die Programmierwerkzeuge der KI-Labore selbst wenig in der Hand.",
+            "Die eigentliche Lehre betrifft die Nutzer: Wer seine App auf so einer Plattform hostet, baut auf fremdem Grund. Vier Wochen Vorlauf bis zum Abschalten sind für ein Geschäft, das darauf läuft, verdammt knapp."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+            "alt": "Startseite von Anything mit Eingabefeld vor einem Blumenfeld und einem alten Computermonitor",
+            "credit": "Anything (Screenshot)",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+          }
+        },
+        {
+          "title": "„Nicht unfehlbar“: Der Chef des KI-Detektors Pangram warnt vor blindem Vertrauen in sein Produkt",
+          "lead": "Pangram gilt vielen als Standardtest für KI-Texte. Nach einem Streit mit Eric S. Raymond räumt Firmenchef Max Spero ein, dass gemischte Texte die große Schwäche sind.",
+          "body": [
+            "Max Spero, Chef des Start-ups Pangram, hat auf X davor gewarnt, sein Werkzeug als unfehlbar zu behandeln. „Ich weiß, dass viele glauben, Pangram sei perfekt genau, und ich schätze den Glauben an uns, aber es ist immer am besten, auf die Daten zu schauen“, schrieb er. Sehr sicher sei man nur bei einer Sache: Wer ganz ohne KI schreibe, bekomme von Pangram 100 Prozent menschlich.",
+            "Weniger zuverlässig sei das Werkzeug in anderen Fällen. Vollständig von KI erzeugte Texte bekämen nicht immer 100 Prozent KI, und bei gemischten Texten, etwa wenn eine KI einen Entwurf schreibt und ein Mensch ihn überarbeitet, habe man „viel Raum für Verbesserungen“. Gemischte Texte seien derzeit der wichtigste Arbeitsschwerpunkt.",
+            "Auslöser war Eric S. Raymond, Programmierer und Autor von „The Cathedral and the Bazaar“. Er nannte Pangram „Betrug“ und „nutzlosen Müll“, nachdem das Blog LessWrong, das Beiträge durch Pangram filtert, Teile eines seiner Texte als KI-geschrieben eingestuft hatte. Raymond bestreitet das, räumte aber ein, vorher ein Recherchegespräch mit einem KI-Modell geführt zu haben. Spero vermutet, Pangram habe KI-Signale in Aufzählungen gesehen und den KI-Anteil überschätzt.",
+            "Der Streit hat Gewicht, weil Pangram immer häufiger als Prüfinstanz dient. Substack hat das Werkzeug im Sommer eingebunden, gerade hat Pangram eine Finanzierungsrunde über 50 Millionen Dollar unter Führung von Andreessen Horowitz verkündet. Im Literaturbetrieb gab es mehrere Fälle: Nachdem Pangram fast den gesamten Siegertext des Caine Prize als KI-generiert markiert hatte, prüfte das Komitee den Schreibprozess des simbabwischen Autors Simbarashe Kundizeza und sprach ihn frei. Der kenianische Autor Marcus Olang’ kritisiert, dass das förmliche Englisch aus Commonwealth-Schulen zunehmend als KI-Merkmal gelte."
+          ],
+          "highlight": "Gemischte Texte seien derzeit der wichtigste Arbeitsschwerpunkt.",
+          "assessment": [
+            "Es ist ungewöhnlich und ehrlich, dass ein Firmenchef die Grenzen seines Produkts so offen benennt. Das Problem liegt aber weniger bei Pangram als bei denen, die einen Wahrscheinlichkeitswert wie ein Urteil behandeln.",
+            "Gerade gemischte Texte sind inzwischen der Normalfall. Wenn ein Detektor genau dort schwächelt, sollte er nie allein über Preise, Verträge oder Noten entscheiden."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/" }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+            "alt": "Porträt von Pangram-Chef Max Spero",
+            "credit": "Pangram",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Neu zum abgesagten Next Fest: Indie-Studios stehen vor dem Aus, weil ihre Planung an Valves Festival hing",
+          "lead": "Valve hat das Steam Next Fest im Februar gestrichen. Ars Technica hat mit Entwicklern gesprochen, für die das nicht nur ein Marketingproblem ist, sondern eine Existenzfrage.",
+          "body": [
+            "Valve hatte die Februar-Ausgabe des Steam Next Fest abgesagt, weil man die Menge der Demos nicht rechtzeitig prüfen könne. Das Festival soll im Juni zurückkehren, mit neuen Werkzeugen für Entwickler und Spieler. Für viele kleine Studios kommt das zu spät, wie Gespräche von Ars Technica zeigen.",
+            "Das vierköpfige litauische Studio Imagination Port hatte für sein Spiel Encave gerade das letzte Marketingbudget in eine Reddit-Kampagne rund um das Februar-Festival gesteckt. „Damit haben wir unseren finanziellen Spielraum praktisch aufgebraucht“, sagt Entwickler Lukas Kleiza. Man werde die zusätzlich angeheuerten Leute wieder entlassen müssen. Don Bellenger vom Zwei-Personen-Team hinter Nectarmancer nennt ein Warten bis Juni „finanziell unmöglich“, man stehe „kurz vor der Insolvenz“.",
+            "Andere haben ihre Veröffentlichung extra für das Festival verschoben. Solo-Entwickler David Catuhe sagt über sein Spiel Cottage Core: „Das Spiel ist fertig. Ich habe den Start nur wegen des Next Fest verschoben.“ Nun überlege er, ob er noch einmal verschiebt oder ohne Festival startet. Okomotive, das zwölfköpfige Studio hinter Herdling, braucht sein nächstes Spiel PinKeep nach eigenen Angaben im ersten Quartal 2027 auf dem Markt, um weiterarbeiten zu können.",
+            "Das Next Fest ist von knapp 900 Demos im Juni 2023 auf 7240 im Oktober gewachsen, ein großer Teil des Zuwachses entfällt offenbar auf Spiele mit KI-Werkzeugen. Trotzdem sagen die Entwickler, sie kämpften lieber in einem überfüllten Festival um Aufmerksamkeit als gar keins zu haben. Selbst mit viel KI-Ramsch sei das Oktober-Festival um ein Vielfaches wirksamer gewesen als jede andere Veranstaltung, um Wunschlisten-Einträge zu sammeln."
+          ],
+          "highlight": "Trotzdem sagen die Entwickler, sie kämpften lieber in einem überfüllten Festival um Aufmerksamkeit als gar keins zu haben.",
+          "assessment": [
+            "Die Geschichte zeigt, wie abhängig die Indie-Szene von einem einzigen Schaufenster geworden ist. Wenn Valve einen Termin streicht, wackeln ganze Studios. Gesund ist das nicht, aber eine echte Alternative gibt es derzeit nicht.",
+            "Valve hätte die Flut an KI-Demos mit härteren Regeln eindämmen können, statt das Festival für alle abzusagen. Die Rechnung zahlen jetzt ausgerechnet die kleinen Teams, die mit der Schwemme gar nichts zu tun haben."
+          ],
+          "sources": [
+            { "name": "Ars Technica", "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/" }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cottagecore-1152x648.jpg",
+            "alt": "Szene aus dem Indie-Spiel Cottage Core von Solo-Entwickler David Catuhe",
+            "credit": "Deltakosh Studios",
+            "license": "Artikelbild Ars Technica",
+            "source": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/"
+          }
+        },
+        {
+          "title": "Krebskranker Fan durfte The Elder Scrolls 6 spielen: Bethesda holte ihn ins Studio",
+          "lead": "Ein junger Mann mit Ewing-Sarkom fürchtete, den Start von „The Elder Scrolls 6: Sentinel“ nicht mehr zu erleben. Bethesda flog ihn ein, Todd Howard empfing ihn.",
+          "body": [
+            "Vor einem Monat schrieb ein Nutzer namens kingvince1512 im Skyrim-Forum auf Reddit, er habe Ewing-Sarkom und wisse nicht, ob er die Veröffentlichung von The Elder Scrolls 6: Sentinel noch erlebe. Die Reihe sei seit seinem 15. Lebensjahr seine Art gewesen, mit Schmerz und Leid umzugehen.",
+            "Jemand bei Bethesda las den Beitrag. Vinnie und seine Frau wurden nach Maryland geflogen, bekamen eine Führung durch das Studio, lernten das Team kennen, und er durfte eine frühe Fassung von Sentinel spielen. Am Wochenende postete er ein Foto mit Bethesda-Chef Todd Howard. Gespielt habe er etwa eine Stunde und 40 Minuten, „sie ließen mich viel länger spielen als vorgesehen“.",
+            "Details darf er wegen einer Verschwiegenheitserklärung nicht nennen. Zur Magie sagte er nur, sie habe viel Spaß gemacht, auch wenn er auf sehr niedriger Stufe begonnen habe. Ob Sentinel Skyrim übertreffen könne, sei Ansichtssache, aber das Erste, was ihm auffiel, sei dieses Skyrim-Gefühl gewesen. „Alles, was ich gefragt habe, war schon eingeplant oder schon drin.“",
+            "Über Todd Howard schrieb er, dieser sei trotz der Vorbehalte im Internet einer der freundlichsten und entspanntesten Menschen, die er je getroffen habe, und spreche über das Spiel wie über eine echte Leidenschaft. Seine Frau ergänzte, das Schönste sei gewesen, seine Augen leuchten zu sehen."
+          ],
+          "highlight": "Gespielt habe er etwa eine Stunde und 40 Minuten, „sie ließen mich viel länger spielen als vorgesehen“.",
+          "assessment": [
+            "Eine schöne Geschichte, und eine, die Bethesda nebenbei gut aussehen lässt. Das schmälert die Geste nicht. Ein Studio, das sein wichtigstes Projekt sonst streng abschirmt, hat für einen Fan eine Ausnahme gemacht.",
+            "Als Vorschau taugt der Bericht naturgemäß wenig. Dass ein Fan nach knapp zwei Stunden mit einer frühen Fassung vom Skyrim-Gefühl spricht, ist trotzdem das erste echte Lebenszeichen von außen."
+          ],
+          "sources": [
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/" }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/Tvs3inu4TfiWKkqjFdZc4Q-2560-80.jpg",
+            "alt": "Bild aus der Ankündigung von The Elder Scrolls 6: Sentinel",
+            "credit": "Bethesda",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/"
+          }
+        },
+        {
+          "title": "„Null KI-Assets“: Tabletop-Simulator-Erfinder wehrt sich gegen Vorwürfe zum großen 2.0-Update",
+          "lead": "Das Update 2.0 für Tabletop Simulator ist in der öffentlichen Beta. Die Community wittert KI, der Erfinder widerspricht, lässt aber eine Frage offen.",
+          "body": [
+            "Berserk Games hatte im Januar ein riesiges Update für Tabletop Simulator angekündigt: eine komplett neue, anpassbare Oberfläche, einen Objekteditor, Unterstützung für 16 Spieler, besseres VR und eine überarbeitete Physik. Vergangene Woche erschien die Version 2.0 als öffentliche Beta. Statt Jubel gab es in den Steam-Diskussionen vor allem Vorwürfe, das Update sei mit KI entstanden. Von „vibecoded slop“ ist die Rede, die neue Oberfläche sehe aus wie von einem Sprachmodell entworfen.",
+            "Erfinder Jason Henry, bekannt als Knils, widersprach auf Reddit: „Tabletop Simulator hat null KI-Assets, im Spiel oder außerhalb. Deshalb gibt es auf unserer Steam-Seite keinen KI-Hinweis. Alles, was ihr seht, anfasst und spielt, wurde von talentierten menschlichen Händen gemacht.“",
+            "Ein Teil des Misstrauens dürfte von einer neuen Funktion kommen. Über eine Kommandozeile und das Model Context Protocol können Nutzer ihren eigenen KI-Assistenten anbinden, der beim Modden hilft, Werkzeuge findet und lästige Aufgaben automatisiert. Das Spiel selbst bringt also keine KI mit, öffnet sich aber für sie.",
+            "PC Gamer weist darauf hin, dass Henry ausdrücklich von KI-Assets spricht und nicht von KI insgesamt. Ob bei der Programmierung KI-Werkzeuge halfen, bleibt damit offen. Eine Anfrage dazu ließ Berserk Games bislang unbeantwortet. Ein Termin für die fertige Version 2.0 steht noch nicht fest."
+          ],
+          "highlight": "Ob bei der Programmierung KI-Werkzeuge halfen, bleibt damit offen.",
+          "assessment": [
+            "Der Fall zeigt, wie aufgeladen das Thema inzwischen ist. Schon eine schlichte, moderne Oberfläche reicht, damit Spieler KI vermuten. Studios müssen lernen, präziser zu kommunizieren, und Henrys sorgfältige Wortwahl wirkt eher wie ein Ausweichen als wie eine Klarstellung.",
+            "Fair ist aber auch: Steam verlangt die Offenlegung bei generierten Inhalten, nicht bei Programmierhilfen. Wer von Studios mehr will, sollte das von Valve fordern."
+          ],
+          "sources": [
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/" }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/7BKKib2p2SM8ETKW58K4RX-1920-80.jpg",
+            "alt": "Schachbrett in Tabletop Simulator",
+            "credit": "Berserk Games",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/"
+          }
+        },
+        {
+          "title": "Arkham Horror: Das Kartenspiel kommt 2027 als digitale Fassung, „Karte für Karte“",
+          "lead": "Das gefeierte kooperative Kartenspiel von Fantasy Flight Games bekommt eine digitale Umsetzung für bis zu vier Spieler. Ein Playtest ist geplant.",
+          "body": [
+            "Arkham Horror: Das Kartenspiel gilt als eines der besten kooperativen Brettspiele, ist aber mühsam auf den Tisch zu bringen. Der Aufbau dauert, und jeder Spieler muss aus Grundset und Erweiterungen ein eigenes Deck für seinen Ermittler bauen. Eine neue Digitalfassung soll das abnehmen. Laut Pressemitteilung setzt sie das Spiel „Karte für Karte und Regel für Regel“ um und passt die Abläufe für das Online-Spiel an.",
+            "Ein bis vier Spieler wählen aus 15 Ermittlern, bauen ein Deck und ziehen durch Szenarien voller lovecraftscher Schrecken, bei denen Gesundheit und Verstand auf dem Spiel stehen. Zum Start enthält die Digitalfassung das überarbeitete Grundset und die Erweiterung Das Vermächtnis von Dunwich, weitere Erweiterungen könnten als DLC folgen.",
+            "Entwickelt wird das Spiel von Tree Fort Games in Partnerschaft mit Fantasy Flight Games. Gründer Chris Fortier sagt, er spiele Arkham Horror fast so lange, wie er Videospiele baue, die Zusammenarbeit sei „ein wahr gewordener Traum“. Erscheinen soll die Digitalfassung 2027, eine Steam-Seite für die Wunschliste ist online, für einen Playtest kann man sich auf der offiziellen Website vormerken lassen."
+          ],
+          "highlight": "Laut Pressemitteilung setzt sie das Spiel „Karte für Karte und Regel für Regel“ um und passt die Abläufe für das Online-Spiel an.",
+          "assessment": [
+            "Für Fans ist das eine gute Nachricht. Gerade bei Arkham Horror scheitert es selten am Spiel, sondern an der Runde, die man erst zusammenbekommen muss. Online fällt diese Hürde weg.",
+            "Entscheidend wird das DLC-Modell. Wenn jeder Mitspieler dieselben Erweiterungen kaufen muss, um mitzuspielen, wird aus dem Vorteil schnell ein Ärgernis."
+          ],
+          "sources": [
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/" }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/4KwAaLtU2NfV6UySFU8eLf-1920-80.jpg",
+            "alt": "Ein Mann mit Schnurrbart und Brille spiegelt sich in einem Glas mit roter Flüssigkeit, in der ein Insekt treibt",
+            "credit": "Tree Fort Games/Fantasy Flight Games",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/"
+          }
+        },
+        {
+          "title": "15.000 Zeilen für eine Nebenfigur: Stephen Root über seine Arbeit an GTA 6",
+          "lead": "Der Emmy-Preisträger spielt in GTA 6 Jasons Boss Brian Heder. Für alle möglichen Begegnungen nahm er Tausende Zeilen zusätzlicher Dialoge auf.",
+          "body": [
+            "Stephen Root, bekannt aus „Barry“ und „Widow's Bay“, spielt in Grand Theft Auto 6 Brian Heder, Jasons Chef und Vermieter, der ihn im ersten Akt mit Drogenfahrten und anderen kleinen Jobs versorgt. Brian taucht nicht nur in der Hauptgeschichte auf, man kann ihn auch in Bars treffen oder anrufen.",
+            "In der Today Show wurde Root gefragt, wie er mit den vielen möglichen Verläufen der Geschichte umgehe. Seine Antwort: „15.000 Zeilen ADR.“ Gemeint sind zusätzlich aufgenommene Dialoge für alternative und optionale Szenen. „Du kannst zu mir kommen und an der Bar einen mit mir trinken, oder du sagst, heute will ich dich nicht sehen, wir sehen uns morgen. Für all das braucht es verschiedene Fassungen.“ Die eigentlichen Story-Dialoge sind in der Zahl offenbar nicht enthalten.",
+            "Gespielt hat Root GTA 6 selbst noch nicht, er will nach seiner Pressetour gemeinsam mit seinem Sohn einsteigen. Eine Merkwürdigkeit hat er schon entdeckt: Man könne sich im Spiel selbst anrufen. „Das ist sehr seltsam.“",
+            "Die Zahl passt zum Detailgrad des Spiels. Rockstars Animationschef hatte kürzlich erzählt, das Studio habe Monate an Animationen gearbeitet, wie Figuren verschiedene Gegenstände halten, und Spieler können mehr als tausend Gebäude in Leonida betreten."
+          ],
+          "highlight": "Seine Antwort: „15.000 Zeilen ADR.“",
+          "assessment": [
+            "Die Zahl erklärt, warum GTA 6 so lange gedauert hat und so teuer war. Diese Masse an Varianten für eine einzige Nebenfigur kann sich kaum ein anderes Studio leisten.",
+            "Zugleich zeigt sie, warum Rockstar auf echte Schauspieler setzt statt auf synthetische Stimmen. Die Lebendigkeit der Welt hängt an genau solchen Details."
+          ],
+          "sources": [
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/" }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/KAVCkMQ6m9p7Ayo6NQ3BdD-2560-80.jpg",
+            "alt": "Die GTA-6-Figur Brian Heder",
+            "credit": "Rockstar Games",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Kinokasse: „Sunrise on the Reaping“ knackt die halbe Milliarde, Pedro Pascals „Behemoth!“ floppt",
+          "lead": "Das Hunger-Games-Prequel bleibt in Nordamerika vorn und überschreitet weltweit 500 Millionen Dollar. Das Wochenende insgesamt war schwach, Tony Gilroys Musikerdrama geht unter.",
+          "body": [
+            "„The Hunger Games: Sunrise on the Reaping“ spielte am dritten Wochenende in Nordamerika 21,75 Millionen Dollar ein und blieb auf Platz eins. Dazu kamen 28,4 Millionen aus 85 Märkten im Ausland. Weltweit steht der Film damit bei 502,3 Millionen Dollar. Für Lionsgate ist es nach „Michael“, der die Milliarde übertraf, schon der zweite Film in diesem Jahr über einer halben Milliarde.",
+            "Universals „Violent Night 2“ startete nur auf Platz drei mit rund acht Millionen Dollar nach Deadlines Samstagsschätzung, etwa 40 Prozent unter dem ersten Teil. Platz zwei ging an „Focker In-Law“ mit 9,3 Millionen im zweiten Wochenende. Insgesamt war das Wochenende nach Thanksgiving mit rund 73,5 Millionen Dollar nur halb so stark wie der Rekord des Vorjahres.",
+            "Bitter lief es für „Behemoth!“. Searchlight brachte Tony Gilroys Film über einen Cellisten mit Pedro Pascal direkt in 2135 Kinos, IndieWire meldet einen Start mit 2,7 Millionen Dollar. Der Film soll 36 Millionen gekostet haben. Trotz guter Kritiken spielt er im Preisrennen bisher keine Rolle, und die Oscar-Akademie hat seine Filmmusik ausgeschlossen, weil sie von neun Komponisten stammt.",
+            "Für das Gesamtjahr sieht Deadline trotzdem gute Zahlen. Bis zur Marke von zehn Milliarden Dollar fehlen in Nordamerika noch 659 Millionen, das wäre der höchste Wert seit 2019. Am 18. Dezember starten „Avengers: Doomsday“ und „Dune: Part Three“ am selben Tag, Weihnachten fällt auf einen Freitag."
+          ],
+          "highlight": "Weltweit steht der Film damit bei 502,3 Millionen Dollar.",
+          "assessment": [
+            "„Sunrise on the Reaping“ zeigt, dass die Reihe nach wie vor trägt. Mit Glück hält sich das Prequel noch ein viertes Wochenende vorn, denn bis zum 18. Dezember kommt kaum Konkurrenz.",
+            "„Behemoth!“ ist ein Lehrstück, wie man einen anspruchsvollen Film verbrennt. Ein langsamer Start in wenigen Kinos hätte ihm Zeit gegeben. So wirkt der breite Start wie ein schneller Weg ins Heimkino."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/box-office-sunrise-on-the-reaping-sings-focker-in-law-1237241911/" },
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/" },
+            { "name": "IndieWire", "url": "https://www.indiewire.com/news/box-office/box-office-pedro-pascal-behemoth-flops-1235233557/" }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/The-Hunger-Games-Sunrise-on-the-Reaping-and-Violent-Night-2.jpg?w=1024",
+            "alt": "Szenen aus „The Hunger Games: Sunrise on the Reaping“ und „Violent Night 2“",
+            "credit": "Courtesy Everett Collection",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/"
+          }
+        },
+        {
+          "title": "Kritiker in Los Angeles küren „Possible Love“, heute kommen die Golden-Globe-Nominierungen",
+          "lead": "Die Los Angeles Film Critics Association zeichnet Lee Chang-dongs Drama als besten Film aus. Am Nachmittag deutscher Zeit werden die Nominierungen für die Golden Globes verkündet.",
+          "body": [
+            "Die Los Angeles Film Critics Association hat am Sonntag abgestimmt. Bester Film wurde „Possible Love“ des Koreaners Lee Chang-dong, auf Platz zwei kam „You Can See Everything“, die Dokumentation von Nathan Fielder und Lance Oppenheim über Elizabeth Holmes. Der Preis gilt als ordentlicher Oscar-Indikator: In den beiden Vorjahren gewannen „One Battle After Another“ und „Anora“ erst bei LAFCA und dann den Oscar.",
+            "Beste Regie ging an Ryusuke Hamaguchi für „All of a Sudden“. Die Hauptdarstellerpreise teilen sich Jeon Do-yeon für „Possible Love“ und Andrew Scott für „Elsinore“, bei den Nebenrollen gewannen Tao Okamoto („All of a Sudden“) und Sophie Okonedo („Mouse“). Bester nicht englischsprachiger Film wurde „La Gradiva“, beste Animation „Iron Boy“. Kurios: Den Musikpreis bekam ausgerechnet das neunköpfige Komponistenkollektiv von „Behemoth!“, dessen Musik die Oscar-Akademie gerade ausgeschlossen hat. Verliehen werden die Preise am 9. Januar.",
+            "Heute folgt der nächste große Termin. Cara Delevingne und Mike Colter verkünden die Golden-Globe-Nominierungen um 7.55 Uhr Ostküstenzeit, also um 13.55 Uhr deutscher Zeit, elf Kategorien werden anschließend in CBS Mornings vorgestellt. In 28 Kategorien gibt es je sechs Nominierte, nur beim Preis für Kino- und Kassenerfolg acht.",
+            "Die Verleihung moderiert zum dritten Mal Nikki Glaser, sie läuft am 10. Januar 2027 bei CBS und Paramount+. Sylvester Stallone erhält den Cecil B. DeMille Award."
+          ],
+          "highlight": "Der Preis gilt als ordentlicher Oscar-Indikator: In den beiden Vorjahren gewannen „One Battle After Another“ und „Anora“ erst bei LAFCA und dann den Oscar.",
+          "assessment": [
+            "LAFCA wählt gern international und eigenwillig. Dass mit Lee Chang-dong und Hamaguchi zwei asiatische Regisseure ganz oben stehen, sagt mehr über den Geschmack der Kritiker als über die Oscar-Chancen.",
+            "Interessant wird, ob die Globes heute einen klaren Favoriten erkennen lassen. Bisher wirkt das Rennen so offen wie selten."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/los-angeles-film-critics-association-2026-awards-winners-list-1237241916/" },
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-news/watch-2027-golden-globes-nominations-livestream-online-1236769197/" }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/LAFCA-Possible-Love.jpg?w=1024",
+            "alt": "Szene aus Lee Chang-dongs Film „Possible Love“",
+            "credit": "Courtesy Everett Collection/LAFCA",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/los-angeles-film-critics-association-2026-awards-winners-list-1237241916/"
+          }
+        },
+        {
+          "title": "Neu bei DC: David Corenswet äußert sich zu seiner Zukunft als Superman, „ich erfahre es als Letzter“",
+          "lead": "Nach dem Abgang von James Gunn und Peter Safran fragen sich Fans, wie es mit Superman weitergeht. Der Hauptdarsteller bleibt gelassen.",
+          "body": [
+            "David Corenswet hat sich erstmals zu seiner Zukunft als Superman geäußert, seit James Gunn und Peter Safran als Chefs der DC Studios abgelöst wurden. Corenswet spielte Clark Kent in Gunns „Superman“ von 2025 und erneut in der Fortsetzung „Man of Tomorrow“, die bereits gedreht ist.",
+            "„Solange die verschiedenen Kräfte, also meine großen Chefs, mein direkter Chef James und das Publikum, sich darauf einigen, dass ich derjenige sein sollte, nehme ich die Aufgabe demütig und verantwortungsvoll an“, sagte er Vanity Fair. „Es ist eine große Ehre, Supermans vorübergehender Vertreter auf der Erde zu sein. Die Leute reden ständig über alles Mögliche. Nur mit mir reden sie nie. Ich erfahre es als Letzter, und das ist mir ganz recht.“",
+            "Hintergrund ist der Umbau nach der Übernahme von Warner Bros. Discovery durch Skydance-Chef David Ellison. Die DC Studios leitet inzwischen der frühere Marvel-Manager Jeremy Latcham. Gunn schrieb zum Abschied, seine Zeit als Studiochef sei „gelinde gesagt anstrengend“ gewesen, er sei erleichtert, sich wieder ganz aufs Filmemachen konzentrieren zu können. Gerüchten, Skydance lasse „Man of Tomorrow“ umbauen, widersprach er: Niemand von Skydance habe den Film überhaupt gesehen."
+          ],
+          "highlight": "Nur mit mir reden sie nie.",
+          "assessment": [
+            "Corenswet sagt mit freundlichen Worten, dass er nichts weiß. Bemerkenswert ist, dass er Gunn weiterhin als seinen direkten Chef bezeichnet. Das deutet darauf hin, dass er seine Zukunft an „Man of Tomorrow“ und an Gunn knüpft, nicht an die neue Studioleitung.",
+            "Die eigentliche Frage ist, was Latcham und Skydance nach dem Start von „Man of Tomorrow“ vorhaben. Bis dahin bleibt alles Spekulation."
+          ],
+          "sources": [
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-news/david-corenswet-future-superman-james-gunn-dc-studios-exit-1236770383/" }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2025/07/Superman-publicity-H-2025.png?w=1296&h=730&crop=1",
+            "alt": "David Corenswet als Superman im Film von 2025",
+            "credit": "Courtesy of Warner Bros.",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/movies/movie-news/david-corenswet-future-superman-james-gunn-dc-studios-exit-1236770383/"
+          }
+        },
+        {
+          "title": "British Independent Film Awards: „I See Buildings Fall Like Lightning“ gewinnt, Favorit „Elsinore“ geht leer aus",
+          "lead": "Clio Barnards Coming-of-Age-Drama ist der große Sieger der BIFAs. Der mit zwölf Nominierungen gestartete Film mit Andrew Scott bekam keinen einzigen Preis.",
+          "body": [
+            "Bei den British Independent Film Awards im Londoner Roundhouse wurde am Sonntag „I See Buildings Fall Like Lightning“ von Clio Barnard als bester britischer Independentfilm ausgezeichnet. Barnard erhielt auch den Regiepreis. Mit den vorab vergebenen Handwerkspreisen kommt der Film auf fünf Auszeichnungen. Das Drehbuch stammt von Enda Walsh, zu sehen sind unter anderem Anthony Boyle, Joe Cole, Lola Petticrew, Daryl McCormack und Jay Lycurgo.",
+            "Leer aus ging „Elsinore“ von Simon Stone, der mit zwölf Nominierungen ins Rennen gegangen war. Darin spielt Andrew Scott den Schauspieler Ian Charleson, der am National Theatre den Hamlet gab, während er an AIDS starb.",
+            "Die größte Überraschung gab es bei den Hauptrollen. Jonathan Jules gewann für „Florid“ und setzte sich gegen Andrew Scott, Juliette Binoche, Erin Doherty und andere durch. Es war seine erste Nominierung. „Florid“, die Geschichte eines jungen Mannes, der mit inneren Stimmen kämpft, brachte Billy Lumby zudem den Preis für das beste Regiedebüt. Bester internationaler Film wurde „La Bola Negra“."
+          ],
+          "highlight": "Leer aus ging „Elsinore“ von Simon Stone, der mit zwölf Nominierungen ins Rennen gegangen war.",
+          "assessment": [
+            "Die BIFAs sind keine Oscar-Generalprobe, aber das Ergebnis ist ein Dämpfer für „Elsinore“. Andrew Scott hat zwar bei den Kritikern in Los Angeles gewonnen, in der Heimat aber verloren. Der Film dürfte trotzdem seine Saison haben.",
+            "Schön ist, dass mit Jonathan Jules ein völlig neuer Name gewinnt. Genau dafür sind solche Preise da."
+          ],
+          "sources": [
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-news/bifa-awards-2026-winners-i-see-buildings-fall-like-lightning-1236769414/" }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-24T113146.535.jpg?w=1440&h=810&crop=1",
+            "alt": "Ausgelassene Geburtstagsfeier in einem Pub in „I See Buildings Fall Like Lightning“",
+            "credit": "The Hollywood Reporter",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/movies/movie-news/bifa-awards-2026-winners-i-see-buildings-fall-like-lightning-1236769414/"
+          }
+        },
+        {
+          "title": "Elijah Wood über „The Hunt for Gollum“: „Ein tieferer Blick in Gollums Psyche“",
+          "lead": "Auf der CCXP in São Paulo verrät Elijah Wood erstmals, worum es im neuen Herr-der-Ringe-Film geht. Die Dreharbeiten sind abgeschlossen, Kinostart ist im Dezember 2027.",
+          "body": [
+            "Zum 25. Jahrestag von „Die Gefährten“ standen auf der CCXP in São Paulo Elijah Wood, Dominic Monaghan, Billy Boyd und John Rhys-Davies auf der Bühne. Wood spielt in Andy Serkis' „The Lord of the Rings: The Hunt for Gollum“ wieder Frodo. Warner Bros. bringt den Film am 17. Dezember 2027 ins Kino.",
+            "„Die Geschichte ist ein tieferer Blick in Gollums Psyche, und es geht darum, ihn aufzuspüren, bevor die Information, die er hat, also Bilbo und das Auenland, in die falschen Hände gerät“, sagte Wood. Es sei „wunderschön und passend“, dass Serkis eine Geschichte über seine eigene Figur inszeniere. Viele Leute aus der alten Crew seien wieder dabei gewesen, „die Band ist wieder zusammen“.",
+            "Wood drehte im Juli in Neuseeland, in den ersten Wochen der Produktion. Abgeschlossen wurde der Dreh erst vor wenigen Wochen. Neben Serkis als Gollum kehren Ian McKellen als Gandalf und Lee Pace als Thranduil zurück, neu dabei sind Kate Winslet, Jamie Dornan, Leo Woodall, Anya Taylor-Joy und Sam Heughan."
+          ],
+          "highlight": "„Die Geschichte ist ein tieferer Blick in Gollums Psyche, und es geht darum, ihn aufzuspüren, bevor die Information, die er hat, also Bilbo und das Auenland, in die falschen Hände gerät“, sagte Wood.",
+          "assessment": [
+            "Damit ist klar, dass der Film zwischen „Der Hobbit“ und „Die Gefährten“ spielt und die Jagd auf Gollum zeigt, die Tolkien nur andeutet. Das ist eine kluge Lücke, weil sie bekannte Figuren mit wenig festgelegter Handlung verbindet.",
+            "Frodos Rolle dürfte klein sein. Dass Wood trotzdem dabei ist, zeigt, wie sehr Warner auf die Nostalgie der alten Trilogie setzt."
+          ],
+          "sources": [
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-news/hunt-for-gollum-elijah-wood-new-lord-of-the-rings-plot-1236770457/" }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2022/08/MCDLOOF_EC265-H-2022.jpg?w=1296&h=730&crop=1",
+            "alt": "Szene aus der Herr-der-Ringe-Trilogie",
+            "credit": "Courtesy Everett Collection",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/movies/movie-news/hunt-for-gollum-elijah-wood-new-lord-of-the-rings-plot-1236770457/"
+          }
+        },
+        {
+          "title": "Florence Pugh will Bond-Bösewicht werden, Denis Villeneuve „meditiert darüber“",
+          "lead": "Noch nie hatte ein Bond-Film eine Frau als alleinige Hauptschurkin. Florence Pugh wirbt offen für die Rolle, der Regisseur reagiert amüsiert.",
+          "body": [
+            "Kurz nachdem Robert Pattinson als neuer 007 bekannt gegeben wurde, schickte Florence Pugh dem Regisseur von Bond 26 eine Nachricht. Das erzählte sie bei einer Veranstaltung der Zeitschrift Elle: „Glückwunsch, dass du deinen Bond gefunden hast. Gibt es Bösewichte in der Größe einer 1,63 Meter großen Frau?“ Pugh und Villeneuve kennen sich von „Dune: Part Three“.",
+            "Für das Magazin Time antwortete Villeneuve nun auf eine aufgezeichnete Botschaft von Pugh: „Ich weiß, ich weiß. Florence hat mir sehr deutlich gesagt, dass sie in den Geheimdienst Ihrer Majestät will. Ich meditiere darüber. Ich denke darüber nach. Wir werden sehen. Eins nach dem anderen. Ich liebe dich, Florence.“",
+            "Pugh ist nicht die Einzige, die sich bewirbt. Olivia Colman sagt seit Jahren in jedem Interview, sie wolle M spielen, und auch Rufus Sewell erklärte, er könne „auch ein Bösewicht sein“. In der Geschichte der Reihe gab es viele Femmes fatales, aber nie eine Frau als alleinige Hauptgegnerin."
+          ],
+          "highlight": "Ich meditiere darüber.",
+          "assessment": [
+            "Das ist vor allem Promo-Geplänkel, aber ein charmantes. Villeneuve hat Pugh in Dune bereits besetzt und weiß, was sie kann. Ein klares Nein klingt jedenfalls anders.",
+            "Dass Bond nach sechzig Jahren erstmals gegen eine Frau als Hauptgegnerin antreten könnte, wäre eine Neuerung, die zur neuen Ära passen würde."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/denis-villeneuve-florence-pugh-bond-villain-1237242153/" }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/05/GettyImages-2212198211.jpg?w=1024",
+            "alt": "Florence Pugh bei einer Veranstaltung",
+            "credit": "Daniel Zuchnik/Variety via Getty Images",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/denis-villeneuve-florence-pugh-bond-villain-1237242153/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "Töpfe mit Inhalt: In einem Grenzort im Sinai steht der Alltag von vor 2600 Jahren noch da, wo er verlassen wurde",
+          "lead": "Nach 16 Jahren Pause wird in Tell el-Ghaba wieder gegraben. Die Archäologen fanden Gefäße, die noch ihre ursprünglichen Sedimente enthalten.",
+          "body": [
+            "Tell el-Ghaba im Norden des Sinai war zwischen der Mitte des 10. und dem Ende des 7. Jahrhunderts vor Christus bewohnt, in der Dritten Zwischenzeit und der frühen Saitenzeit. Der Ort lag im östlichen Nildelta am pelusischen Nilarm und am sogenannten Horusweg, der Ägypten mit der Levante verband.",
+            "Gegraben wurde dort seit 1995, ursprünglich von argentinischen Forschungseinrichtungen. Seit 2024 leitet die Ägyptologin Eva Amanda Calomino die Mission, die heute an der Universität Granada angesiedelt ist. Im Oktober 2026 fand die elfte Grabungssaison statt, die erste seit 2010. Sie ist nach eigenen Angaben derzeit die einzige internationale archäologische Mission im Nordsinai.",
+            "Im Mittelpunkt stand das Gebäude K, ein Lehmziegelbau. Die Archäologen legten weitere Mauern, präparierte Böden sowie Öfen und Herdstellen frei. Unter den Schichten, die von Zerstörung und Aufgabe des Ortes zeugen, lag ein Depot zerbrochener Keramikgefäße, das das Team in 3D rekonstruierte. Eine weitere Gruppe von Gefäßen stand noch an Ort und Stelle, einige davon mit ihrem ursprünglichen Inhalt. Ein Gefäß ruhte auf einer Konstruktion aus großen Scherben und einem Lehmsockel an einer Wand.",
+            "Die Gefäße mit Sedimenten wurden bewusst nicht gereinigt, damit spätere Analysen zeigen können, was darin aufbewahrt, verarbeitet oder zubereitet wurde. Das Projekt soll klären, wie die Lage an der Grenze Haushalte, Produktion und Kontakte im östlichen Mittelmeer prägte."
+          ],
+          "highlight": "Die Gefäße mit Sedimenten wurden bewusst nicht gereinigt, damit spätere Analysen zeigen können, was darin aufbewahrt, verarbeitet oder zubereitet wurde.",
+          "assessment": [
+            "Keine Goldmaske, kein Königsgrab, und gerade deshalb wertvoll. Die ägyptische Archäologie weiß viel über Tempel und Tote und erstaunlich wenig darüber, wie gewöhnliche Menschen gekocht und gewirtschaftet haben.",
+            "Die Entscheidung, die Inhalte unangetastet zu lassen, ist klug. Rückstandsanalysen werden immer besser, und was man heute wegputzt, ist für immer verloren."
+          ],
+          "sources": [
+            { "name": "Archaeology News Online Magazine", "url": "https://archaeologymag.com/2026/12/exceptionally-preserved-pottery-in-tell-el-ghaba/" },
+            { "name": "La Brújula Verde", "url": "https://www.labrujulaverde.com/en/2026/12/in-a-2600-year-old-egyptian-family-home-in-the-sinai-archaeologists-find-pottery-that-still-holds-traces-of-its-original-contents/" }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/preserved-pottery-tell-el-ghaba-1.jpg",
+            "alt": "Freigelegte Keramikgefäße in einem Lehmziegelbau in Tell el-Ghaba",
+            "credit": "Archäologische Mission Tell el-Ghaba (AMTG)",
+            "license": "Artikelbild Archaeology News Online Magazine",
+            "source": "https://archaeologymag.com/2026/12/exceptionally-preserved-pottery-in-tell-el-ghaba/"
+          }
+        },
+        {
+          "title": "Chinas „verlorene Jahrtausende“: Die Menschen waren wohl da, ihre Spuren wurden weggeschwemmt",
+          "lead": "Für die Zeit vor 7000 bis 4000 Jahren wirkt Südwestchina fast menschenleer. Eine neue Studie aus Yunnan sagt: Nicht die Menschen fehlen, sondern die Erde, in der ihre Spuren lagen.",
+          "body": [
+            "Während entlang von Gelbem Fluss und Jangtse vor etwa 7000 bis 4000 Jahren Ackerbaukulturen blühten, haben Archäologen im Hochland von Yunnan kaum Fundstellen aus dieser Zeit gefunden. Diese Lücke wird als „missing millennia“ bezeichnet und zeigt sich auch auf dem südostasiatischen Festland. Mit dem Klima lässt sie sich nicht erklären, Ostasien war in dieser Zeit warm und feucht.",
+            "Ein Team der Shandong University und der Washington University in St. Louis hat in der Fachzeitschrift Archaeological Research in Asia eine andere Erklärung vorgelegt. Untersucht wurde Haimenkou, eine Feuchtbodensiedlung am Jian-See auf 2200 Metern Höhe, bewohnt von etwa 4500 bis 2300 vor heute. Die Forscher zogen sieben Sedimentkerne von bis zu elf Metern Tiefe. Die Spuren der Siedlung lagen bis zu sieben Meter tief.",
+            "In vielen Kernen fehlen die Schichten von etwa 7200 bis 3400 vor heute, genau die verlorenen Jahrtausende. Ältere Sedimente enthalten aber Phytolithen von Wildgräsern, Schilf und Hirse. Das deutet darauf hin, dass schon vor Haimenkou Menschen am See lebten, vermutlich in Bauten aus Bambus, Schilf und Blättern, die schnell verrotten.",
+            "Ab etwa 3400 vor heute rodeten die Bewohner Kiefernwälder für Felder. Die kahlen Hänge erodierten, ältere Sedimente rutschten ab und mit ihnen die frühen Spuren. Eine Probe liegt sogar verkehrt herum in der Schichtenfolge: ein 3800 Jahre altes Datum zwischen zwei 3400 Jahre alten. Die Autoren raten, den Sedimenten zu folgen und tiefer zu graben. Die Erklärung bleibt eine Hypothese."
+          ],
+          "highlight": "In vielen Kernen fehlen die Schichten von etwa 7200 bis 3400 vor heute, genau die verlorenen Jahrtausende.",
+          "assessment": [
+            "Der Gedanke ist einfach und überzeugend: Fehlende Funde heißen nicht fehlende Menschen. Gerade in steilen, waldreichen Regionen frisst die Erosion die Vergangenheit.",
+            "Ob sich die Hypothese hält, hängt davon ab, ob man die weggeschwemmten Schichten irgendwo findet. Bis dahin ist es eine gute Arbeitsanleitung, kein Beweis."
+          ],
+          "sources": [
+            { "name": "Archaeology News Online Magazine", "url": "https://archaeologymag.com/2026/12/southwest-chinas-missing-millennia-may-be-buried/" }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/chinas-missing-millennia-1.jpg",
+            "alt": "Landschaft am Jian-See in Yunnan, Fundort der Siedlung Haimenkou",
+            "credit": "Archaeology News Online Magazine",
+            "license": "Artikelbild Archaeology News Online Magazine",
+            "source": "https://archaeologymag.com/2026/12/southwest-chinas-missing-millennia-may-be-buried/"
+          }
+        },
+        {
+          "title": "Beim Sport entdeckt: Polizist findet 3000 Jahre alte Kriegerstele in der Extremadura",
+          "lead": "Ein Beamter der Guardia Civil erkannte in einem Viehgatter bei Jerez de los Caballeros einen gravierten Grabstein aus der Bronzezeit. Er kommt ins Museum nach Badajoz.",
+          "body": [
+            "Ein Beamter der spanischen Guardia Civil war im Oktober außer Dienst beim Training im Freien unterwegs, als er bei Jerez de los Caballeros in der Extremadura auf einen auffälligen Stein stieß. Er erkannte ihn als archäologischen Fund und meldete ihn nach dem regionalen Denkmalschutzgesetz.",
+            "Es handelt sich um eine Kriegerstele aus graviertem Granit, rund 90 Zentimeter hoch, etwa 40 Zentimeter breit und tief und knapp 450 Kilo schwer. Solche Grabmarkierungen stammen aus der sogenannten vortartessischen Zeit im Südwesten der Iberischen Halbinsel, diese ist etwa 3000 Jahre alt. Im Zentrum zeigt sie konzentrische Kreise, die einen Schild darstellen, weitere Linien könnten Waffen sein. Oben finden sich womöglich Reste einer Inschrift. Bekannt sind rund 270 solcher Stelen.",
+            "Der Stein lag nicht an seinem ursprünglichen Ort, er war in einem Viehgatter wiederverwendet worden. Am 30. November bargen Fachleute die Stele, um sie vor Witterung und Plünderern zu schützen. Sie kam ins Archäologische Provinzmuseum Badajoz, wo sie untersucht, restauriert und katalogisiert wird. Ausgestellt werden soll sie im kommenden Jahr."
+          ],
+          "highlight": "Im Zentrum zeigt sie konzentrische Kreise, die einen Schild darstellen, weitere Linien könnten Waffen sein.",
+          "assessment": [
+            "Ein schönes Beispiel dafür, wie viel Archäologie noch offen herumliegt, verbaut in Mauern und Gattern. Dass der Fund im Museum landet, verdankt sich einem aufmerksamen Menschen, der wusste, was er sah, und es meldete.",
+            "Kriegerstelen sind eines der großen Rätsel der späten Bronzezeit Iberiens. Jede neue mit möglicher Inschrift ist für die Forschung ein Gewinn."
+          ],
+          "sources": [
+            { "name": "The History Blog", "url": "https://www.thehistoryblog.com/archives/77509" }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Tartessian_Warrior_Steles.jpg/1280px-Tartessian_Warrior_Steles.jpg",
+            "alt": "Ausgestellte Kriegerstelen aus dem Südwesten der Iberischen Halbinsel (nicht der neue Fund)",
+            "credit": "G41rn8",
+            "license": "CC BY-SA 4.0",
+            "source": "https://commons.wikimedia.org/w/index.php?curid=76927801"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Neu zu Bronson Reed: Spendenaktion für seine Familie nähert sich 400.000 Dollar, Fans verärgert über fehlende Raw-Würdigung",
+          "lead": "Eine frühere WWE-Wrestlerin sammelt für Reeds Witwe und Kinder, viele WWE-Stars spenden fünfstellig. Zugleich wächst die Kritik am Umgang der Firma mit seinem Tod.",
+          "body": [
+            "Die frühere WWE- und TNA-Wrestlerin Steph De Lander hat eine GoFundMe-Seite für die Familie des verstorbenen Bronson Reed, bürgerlich Jermaine Haley, gestartet. Ziel sind 400.000 Dollar, laut Wrestling Inc waren am Sonntag bereits 365.780 Dollar von mehr als 1500 Spendern zusammengekommen. Reed hinterlässt seine Frau Paige, eine Tochter und ein Kind, das noch zur Welt kommen soll.",
+            "Unter den Spendern sind viele WWE-Kollegen. Logan Paul, Reeds Partner in The Vision, gab 25.000 Dollar, Gunther ebenfalls 25.000, Becky Lynch 10.000. Ein anonymer Spender überwies 50.000 Dollar. Auch Randy Orton, Charlotte Flair, Rhea Ripley, Kevin Owens, Bayley und LA Knight spendeten, außerdem Will Ospreay, die Young Bucks und Ricochet.",
+            "Reed war am 27. November gestorben. Laut Wrestling Inc hatte er sich bei Crown Jewel im Match gegen Oba Femi, bei dem er durch zwei Tische krachte, Rippenbrüche und eine Nierenverletzung zugezogen, WWE sprach von „medizinischen Komplikationen“. Femi wird seither im Netz angefeindet.",
+            "Bei vielen Fans kommt nicht gut an, dass WWE Reed in der jüngsten Raw-Ausgabe nicht würdigte und The Vision nicht einmal in der Show auftrat. AEW, NJPW und TNA hatten Tribute gesendet. Cageside Seats schreibt von einer „furchtbaren PR-Woche“ für WWE und verweist darauf, dass Triple H als Chefbooker das hätte verhindern können."
+          ],
+          "highlight": "Ziel sind 400.000 Dollar, laut Wrestling Inc waren am Sonntag bereits 365.780 Dollar von mehr als 1500 Spendern zusammengekommen.",
+          "assessment": [
+            "Die Spendenaktion zeigt, wie beliebt Reed in den Kabinen weltweit war, über Firmengrenzen hinweg. Dass Kollegen mehr tun als die Firma selbst, ist ein Bild, das WWE nicht gefallen kann.",
+            "Die Anfeindungen gegen Oba Femi sind dagegen schlicht unanständig. Ein Unfall im Ring macht den Gegner nicht zum Schuldigen."
+          ],
+          "sources": [
+            { "name": "Wrestling Inc", "url": "https://www.wrestlinginc.com/2337363/wwe-tna-steph-de-lander-gofundme-late-bronson-reed-jermaine-haley/" },
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/wwe/490386/wwe-stock-report-dec-2026-no-raw-tribute-bronson-reed-penta-hot-big-cass-loser-jax-returns" },
+            { "name": "Wrestling Inc", "url": "https://www.wrestlinginc.com/2337375/bully-ray-oba-femi-replacement-wwe-wrestlemania-roman-reigns-royce-keys/" }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/former-wwe-tna-star-launches-gofundme-to-support-family-of-the-late-bronson-reed/l-intro-1796584058.jpg",
+            "alt": "Ein Wrestler hebt im Scheinwerferlicht den Zeigefinger nach oben",
+            "credit": "Wrestling Inc",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2337363/wwe-tna-steph-de-lander-gofundme-late-bronson-reed-jermaine-haley/"
+          }
+        },
+        {
+          "title": "Raw heute: Vertragsunterzeichnung für Page gegen Gable, fünf Tage vor Wrestlepalooza in Perth",
+          "lead": "Bei Raw wird das Intercontinental-Titelmatch für Wrestlepalooza am Samstag offiziell gemacht. Roman Reigns dürfte 2026 nicht mehr auftauchen, die Fehde mit The 946 läuft trotzdem weiter.",
+          "body": [
+            "Wrestlepalooza findet am Samstag, 12. Dezember, in der RAC Arena in Perth statt. Wegen der Zeitverschiebung beginnt die Show um 7 Uhr Ostküstenzeit, also um 13 Uhr deutscher Zeit. Erstes offizielles Match ist Ethan Page gegen Chad Gable um den Intercontinental-Titel. Page hatte Gable den Titel bei Raw am 2. November abgenommen, indem er dessen Verletzung gezielt angriff und einen freigelegten Ringpfosten nutzte. GM Adam Pearce setzte das Rückmatch an, obwohl Page es vermeiden wollte.",
+            "Bei der heutigen Raw-Ausgabe, in Deutschland in der Nacht auf Dienstag, wird der Vertrag unterzeichnet. Außerdem treten Bayley und Stephanie Vaquer gegen The Judgment Day an, offenbar gegen Raquel Rodriguez und Roxanne Perez, und Sol Ruca trifft auf Lyra Valkyria.",
+            "Pearce deutete in seiner Vorschau an, dass auch The Bloodline und The 946 zum Thema werden: „Ihr habt bemerkt, dass ich The Bloodline und The 946 nicht einmal erwähnt habe, das heißt, ich habe alle Hände voll zu tun.“ Roman Reigns scheint nach Einschätzung von Cageside Seats für den Rest des Jahres raus zu sein. Royce Keys hat sich als nächster Herausforderer für Reigns' World Heavyweight Championship etabliert, nach dem Stuhlangriff seiner Gruppe auf Reigns am Ende der letzten Raw-Ausgabe."
+          ],
+          "highlight": "Wrestlepalooza findet am Samstag, 12. Dezember, in der RAC Arena in Perth statt.",
+          "assessment": [
+            "Page gegen Gable ist ein solides, aber kein großes Hauptmatch. Wrestlepalooza braucht noch Zugpferde, und die Show muss in dieser Woche viel aufbauen.",
+            "Spannender ist die Reigns-Geschichte. Wenn er pausiert, muss die Fehde ohne ihn tragen. Das ist eine Chance für Royce Keys, sich als echter Herausforderer zu beweisen."
+          ],
+          "sources": [
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/wwe/490475/adam-pearce-has-his-hands-full-with-the-bloodline-and-the-946" },
+            { "name": "WWE.com", "url": "https://www.wwe.com/shows/wrestlepalooza/2026/ethan-page-vs-chad-gable" }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/gettyimages-2302825345.jpg?quality=90&strip=all&crop=0%2C7.0501670635016%2C100%2C85.899665872997&w=1200",
+            "alt": "Szene aus Monday Night Raw",
+            "credit": "Getty Images",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/490475/adam-pearce-has-his-hands-full-with-the-bloodline-and-the-946"
+          }
+        },
+        {
+          "title": "Neu zu AEW Revolution: WWE will WrestleMania laut Bericht nicht verlegen, Meltzer sieht 40.000 Fans als Erfolg",
+          "lead": "AEW plant seine Stadionshow am selben Wochenende wie WrestleMania 43. WWE will laut Wrestling Observer nicht ausweichen, um nicht schwach zu wirken.",
+          "body": [
+            "Die Ankündigung von AEW, Revolution 2027 im SoFi Stadium in Inglewood am selben Wochenende wie WrestleMania 43 in Saudi-Arabien zu veranstalten, hat WWE laut Berichten kalt erwischt. Nach dem Wrestling Observer, zitiert von Cageside Seats, ist eine Verlegung von WrestleMania nun noch unwahrscheinlicher, weil WWE sonst so wirken würde, als laufe sie vor der Herausforderung davon. Diese Angaben stammen aus einem Bericht und sind unbestätigt.",
+            "Zudem verspüre WWE Druck, die WrestleMania-Termine offiziell zu machen, bevor AEW am 21. Dezember den Ticketverkauf für Revolution startet.",
+            "Dave Meltzer hat im Observer auch eingeordnet, woran AEW sich messen lassen muss. Entscheidend sei nicht die Zahl der Zuschauer an den Bildschirmen, sondern wie viele Menschen ins Stadion kommen. Das SoFi Stadium fasste bei WrestleMania 39 rund 67.000 Menschen pro Nacht. Meltzer glaubt nicht, dass AEW in die Nähe kommt, hält aber 40.000 Zuschauer für einen großen Erfolg. Der bisherige AEW-Rekord in den USA liegt knapp unter 29.000, aufgestellt bei All In Texas 2025. Alles unter 30.000 wäre aus seiner Sicht ein Rückschritt."
+          ],
+          "highlight": "Meltzer glaubt nicht, dass AEW in die Nähe kommt, hält aber 40.000 Zuschauer für einen großen Erfolg.",
+          "assessment": [
+            "Hier geht es um Stolz auf beiden Seiten. WWE hat sportlich nichts zu befürchten, eine Show in Saudi-Arabien und eine in Los Angeles sprechen ohnehin unterschiedliche Zuschauer an.",
+            "Für AEW ist das Risiko viel größer. Ein halbleeres Stadion am WrestleMania-Wochenende würde jahrelang als Bild bleiben. Meltzers Zahlen zeigen, wie schmal der Grat ist."
+          ],
+          "sources": [
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/rumor-round-up/490503/rumor-roundup-dec-7-2026-wwe-wont-change-wrestlemania-date-will-ospreay-injury-adam-copeland-aew" },
+            { "name": "Wrestling Inc", "url": "https://www.wrestlinginc.com/2337391/aew-revolution-2027-wwe-wrestlemania-dave-meltzer-assesses-decision-run-against/" }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-assesses-decision-to-run-aew-revolution-against-wwe-wrestlemania/l-intro-1796604362.jpg",
+            "alt": "AEW-Chef Tony Khan lächelt in die Kamera",
+            "credit": "Wrestling Inc",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2337391/aew-revolution-2027-wwe-wrestlemania-dave-meltzer-assesses-decision-run-against/"
+          }
+        },
+        {
+          "title": "John Cena Classic am 14. Dezember: Cena erklärt, wie er auf die Idee kam",
+          "lead": "Ein Jahr nach seinem Abschied aus dem Ring wird Cena zum Veranstalter. Vorbild ist Arnold Schwarzeneggers Sportfestival, die Fans stimmen über den Sieger ab.",
+          "body": [
+            "Der John Cena Classic findet am 14. Dezember im ESPN Wide World of Sports Complex statt, die Matches hat Cena bereits bestätigt. Auf der German Film Comic Con erzählte er, wie es zu der Idee kam.",
+            "„Ich bin letztes Jahr am 13. Dezember zurückgetreten, und sie wollten die ganze Show mit Videoeinspielern und Rückblicken machen, was für ein Live-Publikum langweilig gewesen wäre“, sagte Cena. Er habe vorgeschlagen, neue Talente gegen die besten Stars antreten zu lassen. „Es hat funktioniert. Wir haben Namen wie Sol Ruca, Oba Femi und Je'Von Evans vorgestellt.“",
+            "Nach seinem Rücktritt habe er überlegt, wie er nützlich sein könne. „Wrestling liebe ich, und ich bin gern Fan, aber kann ich mehr als ein Fan sein?“ Vorbild sei Arnold Schwarzeneggers Arnold Classic, bei dem er als Gesicht auftritt und die Athleten antreten. Die Vorlage seines Abschiedsabends, NXT-Talente gegen aktuelle Stars, habe er zu einer eigenen Veranstaltung gemacht. „Der Clou, den ich mir ausgedacht habe: Die Fans stimmen ab, wer die Meisterschaft gewinnt.“"
+          ],
+          "highlight": "„Der Clou, den ich mir ausgedacht habe: Die Fans stimmen ab, wer die Meisterschaft gewinnt.“",
+          "assessment": [
+            "Cena hat eine Rolle gefunden, die zu ihm passt: Er gibt seinen Namen, die Jungen bekommen die Bühne. Der Abend im letzten Jahr hat gezeigt, dass das funktionieren kann.",
+            "Das Abstimmungsformat ist ein Risiko. Fans wählen gern ihre Lieblinge, nicht unbedingt die, die WWE aufbauen will. Gerade das könnte den Abend aber interessant machen."
+          ],
+          "sources": [
+            { "name": "Fightful", "url": "https://www.fightful.com/wrestling-news/john-cena-explains-what-inspired-him-to-pitch-john-cena-classic-to-the-creative" }
+          ],
+          "image": {
+            "url": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02165106/dchicenaclassic2026_01_yt.jpg?v=20261207031646",
+            "alt": "Ankündigungsbild zum John Cena Classic 2026",
+            "credit": "Fightful",
+            "license": "Artikelbild Fightful",
+            "source": "https://www.fightful.com/wrestling-news/john-cena-explains-what-inspired-him-to-pitch-john-cena-classic-to-the-creative"
+          }
+        }
+      ]
+    }
+  ]
+}
