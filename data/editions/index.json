@@ -1,5 +1,42 @@
 [
   {
+    "nr": 61,
+    "date": "2026-12-08",
+    "updated": "2026-12-08T07:50:53+01:00",
+    "counts": {
+      "ki": 4,
+      "gaming": 5,
+      "film": 6,
+      "geschichte": 4,
+      "wwe": 4
+    },
+    "titles": [
+      "Neu im Fall Nvidia: Ein geheimes Abkommen mit Pekings Kartellbehörde half wohl DeepSeek",
+      "Tumbler Ridge: OpenAI will Klagen abweisen lassen, Richterin macht die ChatGPT-Protokolle öffentlich",
+      "Metas KI-Agent Muse startet in Deutschland: Er erledigt Aufgaben selbst, auch wenn das Handy aus ist",
+      "Am Preis gescheitert: SpaceX und Tesla blasen die Fusion ab",
+      "Über 200 Studios in vier Jahren geschlossen, fast alle in Nordamerika und Europa",
+      "Britisches Parlament startet Untersuchung zur Lage der Spielebranche",
+      "Neben Victor Hugo und Proust: Rockstar schenkt Frankreichs Nationalbibliothek ein GTA-6-Archiv",
+      "Keine BlizzCon 2027: Blizzard legt ein Jahr Pause ein und kommt im November 2028 zurück",
+      "„Möglicherweise“ generative KI: EA rudert bei Marvel's Iron Man nach vager Steam-Angabe zurück",
+      "Golden-Globe-Nominierungen: „The Odyssey“ führt mit neun, A24 räumt ab, „Dune: Part Three“ geht fast leer aus",
+      "Erste Globe-Nominierung seit seinem Protest: Tom Cruise kommt zur Verleihung",
+      "400 Millionen Dollar frisches Geld: A24 ist jetzt fünf Milliarden wert",
+      "„The Simpsons vs. The Future“: Der zweite Simpsons-Film hat einen Titel und parodiert im Teaser die Avengers",
+      "Sheridan, Howard, Renner und Astin vor dem Kongress: Hollywood kämpft um die Bundes-Filmförderung",
+      "„Das könnte uns umbringen“: Harry-Potter-Showrunnerin kann keine jährliche Staffel versprechen",
+      "Goldene Kränze und ein Kult für Dionysos: Riesiger Grabhügel in Rumänien gibt seine Geheimnisse preis",
+      "150 Meter Holzfundament unter der Adria: Taucher entdecken prähistorischen Bau vor Kroatien",
+      "Kohlebergbau unterhöhlt die Chinesische Mauer: Satellitendaten zeigen Absenkungen bei Shenmu",
+      "100.000 Feuersteine: Neandertaler kehrten 170.000 Jahre lang an denselben Werkplatz in Nordfrankreich zurück",
+      "Raw: The 946 überfällt Seth Rollins, Royce Keys trägt den gestohlenen Titel, Rollins sucht einen Partner für Wrestlepalooza",
+      "Vertragsunterzeichnung eskaliert: Ethan Page beleidigt Chad Gables Familie, Gable geht auf ihn los",
+      "Rey Mysterios Abschiedstour beginnt früher: Letzter Auftritt im Madison Square Garden am 26. Dezember",
+      "100 Millionen Dollar für ein neues Performance Center: Orlando gibt WWE Steuervergünstigungen"
+    ]
+  },
+  {
     "nr": 60,
     "date": "2026-12-07",
     "updated": "2026-12-07T07:49:59+01:00",

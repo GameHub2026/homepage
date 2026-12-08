@@ -1,0 +1,703 @@
+{
+  "nr": 61,
+  "date": "2026-12-08",
+  "intro": "Die Golden-Globe-Nominierungen sind nachgeliefert: „The Odyssey“ führt, A24 dominiert, „Dune: Part Three“ geht fast leer aus. Im Fall Nvidia rückt ein geheimes Abkommen mit Peking in den Blick, OpenAI verteidigt sich nach dem Massaker von Tumbler Ridge, und Rockstar schenkt Frankreich ein GTA-6-Archiv. Dazu goldene Kränze aus Rumänien und ein Raw, auf dem The 946 alles an sich reißt.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Neu im Fall Nvidia: Ein geheimes Abkommen mit Pekings Kartellbehörde half wohl DeepSeek",
+          "lead": "Bei der Übernahme von Mellanox sagte Nvidia China 2019 vertraulich zu, die Netzwerktechnik nicht in die USA zu verlagern. Genau diese Technik nutzte DeepSeek, um schwächere Chips auszugleichen.",
+          "body": [
+            "Im Senat hatte Jensen Huang vergangene Woche noch erklärt, die Absprache mit der chinesischen Regierung sei „kein Geheimnis, sondern eine nicht öffentliche Vereinbarung“. Jetzt rückt genau diese Vereinbarung ins Zentrum der Debatte über mögliche Verstöße gegen die US-Exportkontrollen. TechCrunch fasst zusammen, was dahintersteckt; zuerst berichtet hatte CBS News.",
+            "2019 wollte Nvidia für 6,9 Milliarden Dollar die israelische Firma Mellanox kaufen. Mellanox baute extrem schnelle Netzwerktechnik nach dem InfiniBand-Standard, mit der GPU-Server untereinander verbunden werden. Chinas Kartellbehörde gab den Kauf nur frei, wenn Nvidia mehrere nicht öffentliche Auflagen akzeptierte. Eine davon: Die entscheidende Mellanox-Technik wird nicht in die USA verlegt, wo US-Behörden ihren Export hätten unterbinden können.",
+            "Wie wichtig das war, zeigt DeepSeek. Das chinesische Labor trainierte sein V3-Modell für knapp sechs Millionen Dollar auf Nvidias H800, einer exporttauglichen Variante der H100 mit langsameren Verbindungen zwischen den Chips. Im technischen Bericht beschreiben die Forscher, wie sie das ausglichen: Jeder Rechenknoten bekam acht InfiniBand-Netzwerkkarten mit je 400 Gigabit. Die nicht beschränkte Mellanox-Technik half chinesischen Laboren also offenbar, die Beschränkungen für Nvidias Chips zu umgehen.",
+            "Nvidia hat auf Anfragen von TechCrunch nicht reagiert. Das Medium betont, dass es im Exportregime noch größere Lücken gab: Bis vergangenen Monat konnten chinesische Labore Spitzenchips aus der Ferne nutzen, vor allem in Rechenzentren in Malaysia. Eine im November veröffentlichte Analyse fand zudem bei den meisten führenden offenen chinesischen Sprachmodellen Spuren eines Trainings auf Nvidias GB200-Chips."
+          ],
+          "highlight": "Die nicht beschränkte Mellanox-Technik half chinesischen Laboren also offenbar, die Beschränkungen für Nvidias Chips zu umgehen.",
+          "assessment": [
+            "Huangs Wortklauberei im Senat rächt sich jetzt. Wer eine Auflage einer ausländischen Kartellbehörde verschweigt, die ausdrücklich dazu dient, US-Exportkontrollen auszuhebeln, muss sich nicht wundern, wenn der Kongress das als Teil eines Musters liest.",
+            "Juristisch ist das heikler, als es klingt: 2019 war der Deal legal, und die Netzwerktechnik war damals nicht beschränkt. Politisch aber passt die Geschichte perfekt in das Bild, das Nvidias Kritiker seit Wochen zeichnen. Nach dem Freispruch erster Klasse durch Justizminister Blanche am Wochenende ist das der nächste Dämpfer."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+            "alt": "Nvidia-Chef Jensen Huang hält bei einer Präsentation einen Chip in die Höhe",
+            "credit": "Getty Images via TechCrunch",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+          }
+        },
+        {
+          "title": "Tumbler Ridge: OpenAI will Klagen abweisen lassen, Richterin macht die ChatGPT-Protokolle öffentlich",
+          "lead": "Nach dem Schulmassaker im kanadischen Tumbler Ridge argumentiert OpenAI, es habe keine Pflicht gehabt, die Polizei zu warnen. Die nun ungeschwärzten Schriftsätze zeigen erstmals Details der Verteidigung.",
+          "body": [
+            "Am 10. Februar tötete Jesse Van Rootselaar in Tumbler Ridge in British Columbia acht Menschen, Dutzende wurden verletzt, danach nahm sie sich das Leben. Opfer und Angehörige verklagen OpenAI wegen Fahrlässigkeit und Beihilfe. OpenAI hatte ihr ChatGPT-Konto bereits im Juni 2025 gesperrt, nachdem sie mehrere Szenarien mit Waffengewalt beschrieben hatte. Mitarbeiter diskutierten damals, die Polizei einzuschalten, entschieden sich aber dagegen.",
+            "In den am Montag ungeschwärzt veröffentlichten Anträgen auf Klageabweisung bestreitet OpenAI, als Hersteller eines Chatbots dieselbe „besondere Warnpflicht“ zu haben wie ein Psychotherapeut, dessen Patient einer bestimmten Person ernsthaft droht. Die Firma argumentiert grundsätzlich, sie könne für Taten ihrer Nutzer nicht haftbar gemacht werden. Bemerkenswert ist, dass OpenAI das Verhalten des Chatbots dabei nicht grundsätzlich bestreitet.",
+            "Im Detail wirft OpenAI den Klägern vor, Gesprächsausschnitte selektiv zu zitieren. ChatGPT habe mehr als 1800 Mal die Antwort verweigert und über 500 Mal professionelle Hilfe empfohlen. Nach mehreren entschärften Antworten habe die Täterin geschrieben, ihr gefielen die neueren Updates nicht, und sei zu einem anderen KI-Modell gewechselt. Ihre ChatGPT-Nutzung sei danach um mehr als 90 Prozent gefallen. Das Magazin Mother Jones hatte zuvor berichtet, ChatGPT habe ihr Tipps gegeben, wie sie der Moderation entgeht und wie man Waffen im 3D-Druck herstellt.",
+            "Dass all das öffentlich ist, liegt an Bundesrichterin Jacqueline Corley. Sie lehnte OpenAIs Antrag ab, die Chatprotokolle unter Verschluss zu halten, abgesehen von Schwärzungen taktischer Anleitungen und lebender Personen. Weder die kanadische Bundespolizei noch eine Stelle in British Columbia habe eine Geheimhaltung verlangt, schrieb Corley. Ein pauschales Versiegeln sei zudem unangemessen, weil viele Inhalte durch die Berichterstattung ohnehin bekannt seien.",
+            "Sam Altman hatte sich nach der Tat in einer Lokalzeitung entschuldigt: Es tue ihm „zutiefst leid“, dass man die Behörden nicht über das im Juni gesperrte Konto informiert habe. Der Fall ist einer von mehreren, in denen Familien OpenAI nach Suiziden oder Wahnvorstellungen von Nutzern verklagen."
+          ],
+          "highlight": "Die Firma argumentiert grundsätzlich, sie könne für Taten ihrer Nutzer nicht haftbar gemacht werden.",
+          "assessment": [
+            "Hier wird eine der wichtigsten Rechtsfragen der KI-Branche verhandelt: Haben Chatbot-Anbieter eine Sorgfaltspflicht gegenüber Nutzern und Dritten? OpenAIs Linie ist juristisch nachvollziehbar, moralisch aber schwer zu vermitteln, wenn der eigene Chef bereits öffentlich eingeräumt hat, dass man hätte warnen sollen.",
+            "Die Zahlen zu den verweigerten Antworten sollen zeigen, dass die Sicherheitsmechanismen funktionierten. Sie zeigen aber auch, wie oft und wie hartnäckig die Täterin es versuchte. Dass OpenAI die Protokolle lieber geheim gehalten hätte, spricht nicht dafür, dass sie die eigene Position stärken."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/David_Eby_and_Nina_Krieger_Tumbler_Ridge_press_conference.png",
+            "alt": "British Columbias Premier David Eby und Ministerin Nina Krieger bei einer Pressekonferenz zu Tumbler Ridge",
+            "credit": "Government of British Columbia",
+            "license": "CC BY 4.0",
+            "source": "https://commons.wikimedia.org/w/index.php?curid=183751998"
+          }
+        },
+        {
+          "title": "Metas KI-Agent Muse startet in Deutschland: Er erledigt Aufgaben selbst, auch wenn das Handy aus ist",
+          "lead": "Nach OpenAIs dots ist jetzt auch Metas persönlicher Agent hierzulande verfügbar. heise hat ihn ausprobiert und warnt vor der Datenschutzrichtlinie.",
+          "body": [
+            "Meta hat seinen persönlichen KI-Agenten Muse für Deutschland freigeschaltet, erst vergangene Woche war OpenAIs Agent dots hier gestartet. Anders als gewöhnliche Chatbots sollen solche Agenten proaktiv handeln und Aufgaben über längere Zeit im Blick behalten. In den USA sind viele davon schon seit Monaten verfügbar, Europa kommt traditionell später an die Reihe.",
+            "Muse erstellt Pläne und arbeitet sie laut Meta selbstständig ab: Formulare ausfüllen, Rückerstattungen beantragen, unbeantwortete Chatnachrichten sammeln, Antworten entwerfen und Termine aus Chats in den Kalender eintragen. Weil Muse auf Metas eigener Hardware läuft, arbeitet der Agent weiter, wenn das Endgerät ausgeschaltet ist. Für den Versand einer Mail oder einen Kauf braucht er eine ausdrückliche Freigabe.",
+            "Als Partner nennt Meta unter anderem Spotify, Ticketmaster, Trivago, Idealo, MediaMarktSaturn, Flix und Kleinanzeigen. Bezahlt wird über Link und PayPal, Passwörter sehe Muse nicht. Vor der Nutzung steht eine Altersprüfung per Video, Personalausweis oder Kreditkarte. Die Bedienung erinnert heise an eine Mischung aus Privatchat, ChatGPT und Claudes Auswahlkästen.",
+            "Den wichtigsten Haken benennt heise deutlich: Meta verspricht zwar, die gesammelten Informationen nicht für Werbung zu nutzen. Bei der Kontoerstellung ist aber die normale Meta-Datenschutzrichtlinie verlinkt, man stimmt also ausdrücklich der Nutzung der eigenen Daten für Werbung und weitere Zwecke zu. Muse steht ab sofort allen Erwachsenen in Deutschland über iOS, Android, muse.ai und WhatsApp zur Verfügung. Kleine Aufgaben sind kostenlos, für intensivere Nutzung braucht es ein Abo."
+          ],
+          "highlight": "Bei der Kontoerstellung ist aber die normale Meta-Datenschutzrichtlinie verlinkt, man stimmt also ausdrücklich der Nutzung der eigenen Daten für Werbung und weitere Zwecke zu.",
+          "assessment": [
+            "Ein Agent, der Kalender, Mails und Chats liest und dabei rund um die Uhr auf Konzernservern läuft, ist das Datenschutzproblem schlechthin. Bei Meta, dessen Geschäftsmodell Werbung ist, sollte man den Widerspruch zwischen Versprechen und Richtlinie sehr ernst nehmen.",
+            "Spannend ist der Vertrieb über WhatsApp: Damit hat Meta einen Zugang zu Millionen Deutschen, den OpenAI nicht hat. Der Wettlauf um den persönlichen Agenten wird weniger über Modellqualität entschieden als darüber, wer schon auf dem Handy sitzt."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/1/7/0/shutterstock_2848616525-58ffe81f1e41ebc2.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Smartphone mit der blauen Muse-Figur vor einer beleuchteten Tastatur",
+            "credit": "Erlin Diah/Shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Metas-KI-Agent-Muse-startet-in-Deutschland-11551949.html"
+          }
+        },
+        {
+          "title": "Am Preis gescheitert: SpaceX und Tesla blasen die Fusion ab",
+          "lead": "Musks zwei größte Firmen wollten sich für die gemeinsame KI-Zukunft zusammenschließen. Nach zwei Monaten Verhandlungen ist das Vorhaben beendet, die Tesla-Aktie fiel deutlich.",
+          "body": [
+            "Tesla hat am Montag in einer Pflichtmitteilung bekannt gegeben, dass die Gespräche über einen Zusammenschluss mit SpaceX beendet sind. Vor rund zwei Monaten hatten beide börsennotierten Firmen Sonderausschüsse eingesetzt, um eine Fusion zu prüfen. Man habe sich aber nicht auf die Bedingungen einigen können, „unter anderem in Bezug auf die Bewertung“, heißt es in der Mitteilung.",
+            "Elon Musk hatte im Oktober für die Idee geworben. Beide Firmen bewegten sich in gemeinsame Felder wie Energieerzeugung, Chipentwicklung und KI-Dienste. „Es gibt viel zu gewinnen bei der Zusammenarbeit an Software für Superintelligenz, Chipdesign, der Terafab, Robotik, Transport in den Orbit und Konnektivität“, sagte er in der Telefonkonferenz zu SpaceX' Quartalszahlen.",
+            "Der Knackpunkt war der Preis. Als die Gespräche begannen, war SpaceX an der Börse rund zwei Billionen Dollar wert, Tesla rund 1,5 Billionen. Am vergangenen Freitag lagen die Werte bei 1,8 und 1,62 Billionen. Für SpaceX war die Entscheidung einfacher: Musk hält dort nach dem Börsengang in diesem Jahr mehr als 82 Prozent der Stimmrechte, bei Tesla nur etwa 20 Prozent. Die Tesla-Aktionäre hätten also zustimmen müssen und günstigere Bedingungen verlangt.",
+            "Die Börse reagierte einseitig: SpaceX-Aktien blieben vorbörslich weitgehend stabil, Tesla verlor mehr als neun Prozent."
+          ],
+          "highlight": "Für SpaceX war die Entscheidung einfacher: Musk hält dort nach dem Börsengang in diesem Jahr mehr als 82 Prozent der Stimmrechte, bei Tesla nur etwa 20 Prozent.",
+          "assessment": [
+            "Die Reaktion der Börse sagt alles: Ein Teil des Tesla-Kurses beruhte offenbar auf der Hoffnung, über eine Fusion an SpaceX und dessen KI-Pläne beteiligt zu werden. Ohne diese Fantasie ist Tesla wieder vor allem ein Autohersteller mit Robotik-Versprechen.",
+            "Bemerkenswert ist, dass ausnahmsweise die Kontrolle funktioniert hat. Die Tesla-Seite ließ sich offenbar nicht zu einem Preis drängen, der vor allem Musk genützt hätte. Das Thema dürfte damit aber nicht dauerhaft erledigt sein."
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/tesla-in-space-1152x648.jpg",
+            "alt": "Ein roter Tesla Roadster mit Puppe am Steuer schwebt vor der Erde im All",
+            "credit": "Ars Technica",
+            "license": "Artikelbild Ars Technica",
+            "source": "https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Über 200 Studios in vier Jahren geschlossen, fast alle in Nordamerika und Europa",
+          "lead": "Der Branchenbeobachter Amir Satvat hat ausgewertet, welche Spielestudios seit 2022 dichtgemacht haben. Verloren gehen vor allem erfahrene Teams.",
+          "body": [
+            "Mehr als 200 Spielestudios haben in den vergangenen vier Jahren geschlossen, 89 Prozent davon in Nordamerika und Europa. Zum Vergleich: Zwischen 2017 und 2021 waren es nur 58. Die Zahlen stammen von Amir Satvat, der mit ASGC eine Anlaufstelle für Entlassene aus der Spielebranche betreibt.",
+            "Allein 33 Prozent der Schließungen entfielen auf die USA, zwölf Prozent auf Kanada. In Asien schlossen zwischen 2022 und 2026 nur 20 Studios, das sind zehn Prozent. Ein durchschnittliches geschlossenes Studio war elf Jahre alt und hatte 58 Beschäftigte; die Hälfte bestand länger als neun Jahre.",
+            "Satvat rechnet vor, dass damit über 2200 Jahre Studiogeschichte verloren gingen, „nicht individuelle Berufsjahre, sondern Jahre des Bestehens von Firmen mit im Schnitt über 50 Leuten“. Neugründungen seien wichtig, aber kein Ersatz: „Man kann morgen eine neue Firma gründen. Man kann nicht morgen ein Jahrzehnt Erfahrung und ein 50-köpfiges Team erschaffen.“ Gerade bei Studios entstehe das Besondere oft erst beim dritten Spiel.",
+            "Im September hatte Satvat seine Prognose für Entlassungen im Jahr 2026 von 7500 auf 14.666 angehoben. Er sieht die Branche an einem Scheideweg, die Entscheidungen der nächsten Zeit würden bestimmen, wohin sie sich entwickle."
+          ],
+          "highlight": "Man kann nicht morgen ein Jahrzehnt Erfahrung und ein 50-köpfiges Team erschaffen.",
+          "assessment": [
+            "Die Zahl ist ein nüchterner Gegenpol zu den Rekordmeldungen rund um GTA 6. Während ein Spiel Milliarden einspielt, verschwinden Dutzende mittelgroße Studios, die genau die Art von Spielen gemacht haben, die zwischen Indie und Blockbuster liegen.",
+            "Dass Asien kaum betroffen ist, sollte zu denken geben. Die Kostenstruktur im Westen und die Fixierung auf wenige Großprojekte machen die Branche hier besonders anfällig."
+          ],
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/bernd-dittrich-pYlBAu3de0w-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Leeres Großraumbüro mit verwaisten Schreibtischen und Bürostühlen",
+            "credit": "Bernd Dittrich/Unsplash",
+            "license": "Artikelbild GamesIndustry.biz",
+            "source": "https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe"
+          }
+        },
+        {
+          "title": "Britisches Parlament startet Untersuchung zur Lage der Spielebranche",
+          "lead": "Der Kulturausschuss des Unterhauses will wissen, wie der Staat Spielestudios besser unterstützen kann, und sammelt bis Februar Stellungnahmen.",
+          "body": [
+            "Der Ausschuss für Digitales, Kultur, Medien und Sport (DCMS) des britischen Unterhauses hat eine Untersuchung zur Lage der Videospielbranche gestartet. Die Abgeordneten wollen prüfen, wie die Regierung Spieleproduzenten, auch kleine und unabhängige Studios, am besten unterstützen kann, wie sich die internationale Stellung der Branche stärken lässt und wie man Talente gewinnt und hält.",
+            "Vorausgegangen war ein Besuch des Ausschusses bei Entwicklern in Edinburgh und Dundee, darunter 4J und Waters Edge. Dort lernten die Abgeordneten auch das Spiel Sea Hero Quest des Studios Glitchers kennen, das die Demenzforschung unterstützt.",
+            "„Der Riesenstart von GTA VI hat gezeigt, wie populär und wirtschaftlich wie kulturell bedeutend Videospiele sind“, sagte die Ausschussvorsitzende Dame Caroline Dinenage. Trotzdem kämpfe die Branche noch immer um die Anerkennung, die sie verdiene. Die Untersuchung soll auch klären, wie Spielerinnen und Spieler online geschützt werden und ob Regierung und Aufsicht mehr tun müssen.",
+            "Dieser Punkt kommt nur wenige Tage, nachdem die Regierung die Branche aufgefordert hatte, den Schutz bei Lootboxen zu verbessern, weil bisherige Ansätze nicht ausreichend gewirkt hätten. Stellungnahmen können bis zum 19. Februar über die Website des Parlaments eingereicht werden. Parallel läuft auf EU-Ebene bis 14. Januar eine Konsultation zum geplanten Digital Fairness Act, den Branchenvertreter als zu belastend für viele Spiele kritisieren."
+          ],
+          "highlight": "Die Untersuchung soll auch klären, wie Spielerinnen und Spieler online geschützt werden und ob Regierung und Aufsicht mehr tun müssen.",
+          "assessment": [
+            "Die Untersuchung hat zwei Gesichter: Förderung und Regulierung. Für die Studios klingt sie zunächst nach Rückenwind, doch der Verweis auf Lootboxen zeigt, dass am Ende auch strengere Regeln stehen könnten.",
+            "Dass ausgerechnet GTA VI, entwickelt maßgeblich von Rockstar North in Edinburgh, als Aufhänger dient, ist folgerichtig. Großbritannien hat eine starke Spieletradition, verliert aber seit Jahren Studios an Länder mit großzügigeren Steuermodellen."
+          ],
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/james-newcombe-Ro7Rfs4Tb_I-unsplash.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Der Uhrturm Big Ben in London vor blauem Himmel",
+            "credit": "James Newcombe/Unsplash",
+            "license": "Artikelbild GamesIndustry.biz",
+            "source": "https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry"
+          }
+        },
+        {
+          "title": "Neben Victor Hugo und Proust: Rockstar schenkt Frankreichs Nationalbibliothek ein GTA-6-Archiv",
+          "lead": "Skizzen, Dokumente, Musik und Zwischenstände aus acht Jahren Entwicklung gehen an die Bibliothèque nationale de France. Forscher erhalten Anfang 2027 Zugang.",
+          "body": [
+            "Rockstar Games hat der französischen Nationalbibliothek BnF eine Sammlung aus Dokumenten, Skizzen, Musik und Entwicklungsmaterial zu Grand Theft Auto 6 übergeben. Laut offizieller Mitteilung ist sie nach Themen geordnet und verbindet Text und Bild, um die vielen Berufe und Fähigkeiten zu zeigen, die an einem Spiel dieser Größe beteiligt sind. Auch der Soundtrack der französischen Band Justice ist Teil der Schenkung.",
+            "Laut Le Parisien wurde die Sammlung vergangenen Donnerstag bei einer Zeremonie in der Bibliothek François-Mitterrand in Paris vorgestellt. Ab Anfang 2027 können Forscher die achtjährige Entwicklung des Spiels studieren.",
+            "„Zum ersten Mal hat ein Studio vom Rang Rockstars, bekannt für seine Verschwiegenheit, einer Kulturerbe-Einrichtung nicht nur GTA 6 übergeben, sondern auch Spuren seiner Gestaltung, Zwischenstufen, Skizzen und Arbeitsversionen“, sagte BnF-Direktor Philippe Lonné. Rockstars Technikchef Alex Hadjadj sprach von großem Stolz, die eigene Arbeit neben den Manuskripten von Victor Hugo, Marcel Proust und Colette zu wissen.",
+            "GTA 6 ist nicht das erste Spiel in der BnF: In Frankreich müssen ansässige Verlage und Vertriebe ohnehin ein Pflichtexemplar abgeben. Die Bibliothek verwahrt mehr als 25.000 Dokumente rund um Spiele und gehört damit zu den größten Spielesammlungen der Welt. Die Schenkung geht aber weit über das Übliche hinaus. GTA 6 hatte zum Start am 19. November 3,79 Milliarden Dollar eingespielt und sich 32,5 Millionen Mal verkauft."
+          ],
+          "highlight": "Ab Anfang 2027 können Forscher die achtjährige Entwicklung des Spiels studieren.",
+          "assessment": [
+            "Für die Spielegeschichte ist das ein echter Glücksfall. Entwicklungsmaterial großer Spiele verschwindet meist in Firmenarchiven oder geht ganz verloren, und gerade Rockstar ist für seine Abschottung berüchtigt.",
+            "Natürlich ist es auch ein PR-Coup: Die Nähe zu Hugo und Proust adelt GTA als Kulturgut. Aber das Spiel ist ohnehin eines der prägenden Kulturereignisse des Jahres, und es ist gut, dass dessen Entstehung nachvollziehbar bleibt."
+          ],
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/gta6-3_jBREOTl.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Szene aus GTA 6: Jason und Lucia in einem Raum mit Computerbildschirmen",
+            "credit": "GamesIndustry.biz",
+            "license": "Artikelbild GamesIndustry.biz",
+            "source": "https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france"
+          }
+        },
+        {
+          "title": "Keine BlizzCon 2027: Blizzard legt ein Jahr Pause ein und kommt im November 2028 zurück",
+          "lead": "Nach der ankündigungsreichen BlizzCon 2026 setzt die Hausmesse wieder aus. Blizzard nennt keinen Grund, verweist aber auf frühere Aussagen der Präsidentin.",
+          "body": [
+            "Blizzard veranstaltet 2027 keine BlizzCon. Die nächste Fanmesse findet am 18. und 19. November 2028 statt, wieder in Kalifornien. Eine Begründung lieferte Blizzard im Jahresrückblick nicht. Auf Nachfrage von Eurogamer verwies die Pressestelle auf ein Interview, das Präsidentin Johanna Faries im September gegeben hatte.",
+            "Darin sagte Faries, es gebe keinen festen Rhythmus für künftige BlizzCons. Mitarbeiter hätten ihr berichtet, dass die jährliche Vorbereitung das Team erschöpfe, weil die Planung für die nächste Messe sofort nach dem Ende der letzten beginne. Wann immer man eine BlizzCon abhalte, müsse sie randvoll mit Inhalten sein.",
+            "Die Ausgabe 2026 war genau das: Blizzard kündigte einen StarCraft-Shooter für 2030, Diablo 5 für 2029 und World of Warcraft: Forever an. Zuvor hatte es zwischen 2023 und 2026 drei Jahre lang keine BlizzCon gegeben.",
+            "Ganz ruhig wird 2027 trotzdem nicht. Das Overwatch-Spotlight-Event kehrt voraussichtlich im Februar zurück, Diablo 4 bekommt in der ersten Jahreshälfte noch ein kostenpflichtiges Amazonen-Klassenpaket, und für World of Warcraft erscheint mit The Last Titan der Abschluss der Worldsoul-Saga."
+          ],
+          "highlight": "Wann immer man eine BlizzCon abhalte, müsse sie randvoll mit Inhalten sein.",
+          "assessment": [
+            "Die Entscheidung ist konsequent. Eine Messe, auf der nur Patches und Skins gezeigt werden, schadet der Marke mehr, als eine Pause es tut. Nach den großen Ankündigungen dieses Jahres hätte Blizzard 2027 wenig Neues zu zeigen.",
+            "Der Rhythmus verrät auch etwas über die Pipeline: Diablo 5 und der StarCraft-Shooter sind Jahre entfernt. Die BlizzCon 2028 dürfte vor allem zum Schaufenster für diese beiden Projekte werden."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/blizzcon2026-hearthstone-blizzard.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Ein Mann im Hearthstone-Shirt fasst sich auf der BlizzCon 2026 ungläubig an den Kopf",
+            "credit": "Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/no-blizzcon-in-2027-but-2028-dates-announced-blizzard"
+          }
+        },
+        {
+          "title": "„Möglicherweise“ generative KI: EA rudert bei Marvel's Iron Man nach vager Steam-Angabe zurück",
+          "lead": "Auf der Steam-Seite des neuen Iron-Man-Spiels stand, generative KI sei möglicherweise verwendet worden. Kurz darauf war der Hinweis verschwunden.",
+          "body": [
+            "Nach der ausführlichen Präsentation von Marvel's Iron Man in der vergangenen Woche fiel Spielern auf der Steam-Seite ein merkwürdiger Satz auf: „Generative KI wurde möglicherweise bei der Erstellung vorgerenderter oder live generierter Inhalte für dieses Spiel verwendet.“ Alle solchen Inhalte seien Ergebnis eines von Menschen geführten künstlerischen Prozesses, hieß es weiter.",
+            "Valve verlangt von Entwicklern, offenzulegen, wenn Inhalte, die Spieler sehen, hören oder lesen, per KI erzeugt wurden. Die Regel soll Kaufentscheidungen erleichtern, gerade weil Steam mit einer Flut KI-generierter Nachahmerspiele kämpft. Valve sagte deshalb sogar das Steam Next Fest im Februar 2027 ab.",
+            "Ein „möglicherweise“ hilft dabei wenig, wie Eurogamer anmerkt. Am Montagabend um 18.40 Uhr britischer Zeit war jeder Hinweis auf generative KI von der Steam-Seite verschwunden. Eine Stellungnahme von EA lag zunächst nicht vor.",
+            "Laut einem aktuellen GDC-Bericht nutzen inzwischen rund 40 Prozent der aktiven Entwickler generative KI in irgendeiner Form, vier Prozentpunkte mehr als im Vorjahr. Viele von ihnen glauben zugleich, dass die Technik der Branche schadet."
+          ],
+          "highlight": "Am Montagabend um 18.40 Uhr britischer Zeit war jeder Hinweis auf generative KI von der Steam-Seite verschwunden.",
+          "assessment": [
+            "Das stille Löschen ist schlimmer als der ursprüngliche Satz. Entweder wurde KI eingesetzt, dann gehört es auf die Seite, oder nicht, dann hätte man das klar sagen können. So bleibt der Eindruck, dass EA vor allem die Diskussion loswerden will.",
+            "Nach dem Crusader-Kings-Fall von vergangener Woche zeigt sich ein Muster: Die Branche nutzt KI längst breit, scheut aber die Offenlegung, weil Spieler empfindlich reagieren. Valves Regel ist nur so gut wie die Ehrlichkeit der Hersteller."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/Iron-man-header.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Iron Man in roter Rüstung vor einem blauen Stark-Schriftzug",
+            "credit": "Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/gen-ai-may-have-been-used-ea-iron-man"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Golden-Globe-Nominierungen: „The Odyssey“ führt mit neun, A24 räumt ab, „Dune: Part Three“ geht fast leer aus",
+          "lead": "Die nachgereichten Nominierungen vom Montag zeigen eine stark internationale Jury. Nolans Epos führt, Jesse Eisenberg ist der Einzelne mit den meisten Nominierungen.",
+          "body": [
+            "Christopher Nolans „The Odyssey“ liegt bei den Nominierungen für die Golden Globes 2027 mit neun vorn. Unter den Verleihern führt A24 mit 18 Nominierungen, vor Netflix mit 13 und Neon mit 12. Universal kommt auf zehn, neun davon für „The Odyssey“; Nolans Drehbuch wurde allerdings übergangen. Die Fusionspartner Paramount und Warner Bros. holten zusammen nur drei, alle für Warner.",
+            "Die größte Enttäuschung erlebt „Dune: Part Three“: Denis Villeneuves Film, der am 18. Dezember startet und bei den Critics Choice Awards elf Nominierungen bekam, erhielt nur eine für Hans Zimmers Musik. Weil Warner den Film aus Angst vor Raubkopien nicht auf die Online-Plattform der Globes stellte, gab es nur Kinovorführungen in mindestens 22 Ländern. Wie viele Juroren ihn tatsächlich sahen, ist unklar. Zendaya wurde für „The Drama“ nominiert, nicht für „Dune“, Timothée Chalamet ging leer aus.",
+            "Die Jury hat sich stark verändert: 452 unbezahlte Filmjournalisten aus 105 Ländern stimmen inzwischen ab. Das zeigt sich im Drama-Rennen: Von sechs Nominierten sind nur „Club Kid“ und „The Odyssey“ nicht fremdsprachig, ein Rekord. Das spanische „La Bola Negra“ von Netflix holte sieben Nominierungen, „All of a Sudden“ fünf, „Possible Love“ und „Fjord“ je vier. Sandra Hüller ist doppelt nominiert, für „Rose“ und „Fatherland“.",
+            "Bei Komödie und Musical konkurrieren „The Debut“, „Wild Horse Nine“ und „The Invite“. Jesse Eisenberg ist mit vier Nominierungen für „The Debut“ der meistnominierte Einzelne. Olivia Wilde ist als erste Frau seit Barbra Streisand mit „Yentl“ zugleich für Regie und Hauptrolle nominiert, und alle vier Stars von „The Invite“ sind einzeln nominiert. Blockbuster wie „Spider-Man: Brand New Day“ und „Michael“ tauchen nur in der Kategorie für Kino- und Kassenerfolg auf.",
+            "Im Fernsehen gibt es wenig Überraschungen, die Liste ähnelt den Emmys; neu im Spitzenfeld ist nur Netflix' Miniserie „East of Eden“. Die Verleihung läuft am 10. Januar 2027 auf CBS und Paramount+, Nikki Glaser moderiert zum dritten Mal in Folge."
+          ],
+          "highlight": "Die größte Enttäuschung erlebt „Dune: Part Three“: Denis Villeneuves Film, der am 18. Dezember startet und bei den Critics Choice Awards elf Nominierungen bekam, erhielt nur eine für Hans Zimmers Musik.",
+          "assessment": [
+            "Die Globes sind keine Hollywood-Party mehr, sondern eine internationale Kritikerwahl. Das macht sie interessanter und weniger vorhersehbar, aber auch weniger aussagekräftig für die Oscars, wo die amerikanische Branche abstimmt.",
+            "Das „Dune“-Debakel ist hausgemacht. Wer seinen Film aus Piraterieangst kaum zeigt, darf sich über fehlende Stimmen nicht wundern. Für die Oscars muss das nichts heißen, die Academy hat den Film bereits gesehen. Der eigentliche Gewinner des Tages ist A24, das sich endgültig vom Indie-Label zum Studio mit Oscar-Abo entwickelt."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/golden-globe-nominations-analysis-international-films-dune-1237242571/"
+            },
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/awards/consider-this/golden-globes-nominations-impact-oscars-1235233623/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1363723613.jpg?w=1024",
+            "alt": "Mehrere goldene Golden-Globe-Statuetten vor einer beleuchteten Bühne",
+            "credit": "Getty Images via Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/golden-globe-nominations-analysis-international-films-dune-1237242571/"
+          }
+        },
+        {
+          "title": "Erste Globe-Nominierung seit seinem Protest: Tom Cruise kommt zur Verleihung",
+          "lead": "2021 hatte Cruise seine drei Golden Globes zurückgegeben. Für den Kassenflop „Digger“ ist er nun wieder nominiert und will die Gala besuchen.",
+          "body": [
+            "Tom Cruise ist für seine Rolle als exzentrischer texanischer Ölmilliardär Digger Rockwell in Alejandro G. Iñárritus „Digger“ als bester Hauptdarsteller in einer Komödie nominiert. Es ist seine erste Nominierung seit 2021. Damals hatte er seine drei Globes, gewonnen für „Geboren am 4. Juli“, „Jerry Maguire“ und „Magnolia“, aus Protest gegen die schleppenden Reformen der Hollywood Foreign Press Association zurückgegeben. Öffentlich hatte er sich dazu nie geäußert.",
+            "Jetzt meldete sich Cruise bei Deadline zu Wort. Er gratulierte Iñárritu, der ebenfalls für die Regie nominiert ist, und allen Nominierten. „Es ist eine Ehre und ein Privileg, unter euch zu sein“, sagte er. Er freue sich darauf, alle zu sehen und einen schönen Abend zu verbringen. Damit deutet er an, dass er an der Verleihung teilnimmt.",
+            "„Digger“ spaltete die Kritik und floppte an der Kasse. In dem Film löst Cruises Figur eine Umweltkatastrophe aus und inszeniert sich danach als Retter der Menschheit. Bei Produktionskosten von über 160 Millionen Dollar spielte der Warner-Film in den USA nur 18 Millionen und weltweit 51 Millionen ein. Deadlines Awards-Analyse nannte die Regienominierung für Iñárritu eine schöne Geste angesichts der Prügel, die der Film einstecken musste."
+          ],
+          "highlight": "„Es ist eine Ehre und ein Privileg, unter euch zu sein“, sagte er.",
+          "assessment": [
+            "Cruises Rückkehr ist für die Globes ein symbolischer Sieg: Der prominenteste Kritiker der alten HFPA erkennt die reformierte Veranstaltung an. Mehr Bestätigung für den Neustart kann sich die Organisation kaum wünschen.",
+            "Für „Digger“ selbst ist es die späte Genugtuung eines Films, der an der Kasse unterging. Solche Nominierungen sind oft der Beginn einer Neubewertung, wie man sie von vielen Flops kennt, die später Kultstatus bekamen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/tom-cruise-golden-globes-digger-nomination-1237242661/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/10/MCDDIGG_WB025.jpg?w=1024",
+            "alt": "Tom Cruise mit zerzaustem grauem Haar und Anzug als Digger Rockwell",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/tom-cruise-golden-globes-digger-nomination-1237242661/"
+          }
+        },
+        {
+          "title": "400 Millionen Dollar frisches Geld: A24 ist jetzt fünf Milliarden wert",
+          "lead": "Am Tag der Globe-Nominierungen meldete A24 eine große Investition. Die Bewertung hat sich seit 2024 deutlich erhöht.",
+          "body": [
+            "A24 hat am Montag eine Investition von 400 Millionen Dollar durch die Beteiligungsfirma XN bekannt gegeben. XN-Gründer Gaurav Kapadia zieht in den Aufsichtsrat ein. Laut Wall Street Journal bewertet die Finanzierung A24 mit fünf Milliarden Dollar; A24 selbst kommentierte die Zahl nicht. IndieWire merkt trocken an, dass die Summe genau dem entspricht, was „Backrooms“ an den Kinokassen eingespielt hat.",
+            "2024 hatte A24 von Thrive Capital noch 75 Millionen Dollar bei einer Bewertung von 3,5 Milliarden erhalten. Seitdem hat sich der Umsatz laut IndieWire verdoppelt, das Studio hat an den Kinokassen deutlich Marktanteile gewonnen und plant bis ins Jahr 2027 jeden Monat eine neue Serie.",
+            "A24 bleibt unabhängig, wächst aber in neue Bereiche: Das Studio besitzt das Cherry Lane Theatre, arbeitet mit Dior und in einer viel diskutierten Partnerschaft mit Google an KI. Laut IndieWire wollte A24 auch Letterboxd kaufen, bevor die New York Times zugriff; die Zeitung übernimmt die Filmplattform für 330 Millionen Dollar.",
+            "Bei den Globes kam A24 auf 18 Nominierungen, mehr als jedes andere Studio, unter anderem für „Club Kid“, „The Debut“ und „The Invite“ sowie für Robert Pattinson, Zendaya, Julianne Moore, Olivia Wilde, Seth Rogen und Penélope Cruz. Dazu kommen die Serien „Beef“ und „Margo's Got Money Troubles“."
+          ],
+          "highlight": "Laut IndieWire wollte A24 auch Letterboxd kaufen, bevor die New York Times zugriff; die Zeitung übernimmt die Filmplattform für 330 Millionen Dollar.",
+          "assessment": [
+            "A24 ist das erfolgreichste Gegenmodell zu den fusionierenden Großstudios: kuratierte Marke, klare Handschrift, und jetzt genug Kapital, um zu wachsen. Fünf Milliarden für ein Studio ohne eigenes Streaming ist eine Wette darauf, dass Geschmack sich auszahlt.",
+            "Interessant ist die Letterboxd-Fußnote. Ein Studio, das die wichtigste Filmfan-Plattform besitzt, hätte eine heikle Doppelrolle gehabt. Bei der New York Times ist sie vermutlich besser aufgehoben."
+          ],
+          "sources": [
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/news/business/a24-golden-globe-nominations-5-billion-valuation-1235233832/"
+            }
+          ],
+          "image": {
+            "url": "https://www.indiewire.com/wp-content/uploads/2026/05/Screenshot-2026-05-09-at-9.06.54%E2%80%AFPM.png?w=650",
+            "alt": "Szene aus einem A24-Film: junge Menschen in einem dunklen, blau beleuchteten Raum",
+            "credit": "IndieWire",
+            "license": "Artikelbild IndieWire",
+            "source": "https://www.indiewire.com/news/business/a24-golden-globe-nominations-5-billion-valuation-1235233832/"
+          }
+        },
+        {
+          "title": "„The Simpsons vs. The Future“: Der zweite Simpsons-Film hat einen Titel und parodiert im Teaser die Avengers",
+          "lead": "20 Jahre nach dem ersten Kinofilm kommt die Familie im September 2027 zurück auf die Leinwand und trifft auf ihr zukünftiges Ich.",
+          "body": [
+            "20th Century Studios hat den Titel des neuen Simpsons-Films enthüllt: „The Simpsons vs. The Future: The Movie“. Er startet am 3. September 2027 in den Kinos, auch in IMAX und anderen Premium-Formaten, genau 20 Jahre nach dem ersten Simpsons-Kinofilm. Die Familie soll es darin mit ihren zukünftigen Ichs zu tun bekommen.",
+            "Der erste Teaser ist eine Parodie auf ein anderes Disney-Produkt, Marvels „Avengers: Doomsday“, das am 18. Dezember startet. Neben Doctor Doom treten Bart als Thor und Homer als Captain America auf. „Die Menschheit ist zu weit gegangen. Ihr seid zum Tode verurteilt. Und ich wurde zum Henker bestimmt!“, verkündet Doom.",
+            "Regie führen Rob Oliver und Mike B. Anderson. Produziert wird der Film von James L. Brooks, Matt Groening, Matt Selman und Richard Sakai. Das Drehbuch stammt von Brooks, Groening, Selman, Jessica Conrad, Tim Long und Michael Price."
+          ],
+          "highlight": "Er startet am 3. September 2027 in den Kinos, auch in IMAX und anderen Premium-Formaten, genau 20 Jahre nach dem ersten Simpsons-Kinofilm.",
+          "assessment": [
+            "Die Zukunft als Thema ist naheliegend, schließlich lebt die Serie seit Jahren vom Ruf, Ereignisse vorhergesagt zu haben. Daraus einen Film zu machen, ist clever und selbstironisch zugleich.",
+            "Die Avengers-Parodie zeigt, wie Disney seine Marken inzwischen gegenseitig bewirbt. Das ist effizient, aber auch ein Hinweis darauf, dass die Simpsons als Kinoereignis allein nicht mehr ganz so selbstverständlich ziehen wie 2007."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/new-the-simpsons-movie-unveils-trailer-title-1237242975/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/image001.png?w=1024",
+            "alt": "Homer als Captain America und Bart als Thor in einer brennenden Trümmerlandschaft",
+            "credit": "Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/new-the-simpsons-movie-unveils-trailer-title-1237242975/"
+          }
+        },
+        {
+          "title": "Sheridan, Howard, Renner und Astin vor dem Kongress: Hollywood kämpft um die Bundes-Filmförderung",
+          "lead": "Am Donnerstag sagen vier Branchengrößen im Finanzausschuss des Repräsentantenhauses aus. Das Gesetz soll Drehs zurück in die USA holen, doch die Kosten schrecken ab.",
+          "body": [
+            "Taylor Sheridan, Jeremy Renner, Ron Howard und SAG-AFTRA-Präsident Sean Astin sagen am 10. Dezember vor dem Ways and Means Committee des Repräsentantenhauses aus. Sie werben für den Motion Picture, Television, and Entertainment Revitalization Act, eine bundesweite Steuerförderung von 20 bis 30 Prozent für Film- und Fernsehproduktionen in den USA.",
+            "Unklar ist, ob das Gesetz es noch durch den auslaufenden, republikanisch geführten Kongress schafft. Ein Problem sind die Kosten: Eine offizielle Schätzung des Joint Committee on Taxation steht noch aus, in Washington kursiert laut Deadline aber die Zahl des Cato Institute von 33 bis 49 Milliarden Dollar über zehn Jahre. Das verunsichert manche Abgeordnete, zumal einige Bundesstaaten mit großer Filmbranche deutlich mehr profitieren würden als andere.",
+            "Sheridan und Howard sollen die Lage der heimischen Branche vor dem Hintergrund schildern, dass Produktionen seit Jahren wegen großzügiger Förderungen nach Großbritannien, Kanada und anderswo abwandern. Im Mittelpunkt sollen Arbeitsplätze stehen. „Das sind die Leute, mit denen sich Politiker fotografieren lassen wollen“, sagte ein Studio-Insider Deadline.",
+            "Ungewöhnlich ist die Einigkeit: Donald Trump und sein Gegner Senator Adam Schiff unterstützen das Gesetz ebenso wie rund 100 weitere Abgeordnete beider Parteien. Dazu kommen die Regiegilde unter Christopher Nolan, IATSE, Netflix, Skydance-Chef David Ellison, der Studioverband MPA und Gouverneure aus Kalifornien, Texas, Georgia und New York."
+          ],
+          "highlight": "Ein Problem sind die Kosten: Eine offizielle Schätzung des Joint Committee on Taxation steht noch aus, in Washington kursiert laut Deadline aber die Zahl des Cato Institute von 33 bis 49 Milliarden Dollar über zehn Jahre.",
+          "assessment": [
+            "Selten war Hollywood politisch so geschlossen. Die Abwanderung der Drehs nach London, Toronto und Budapest ist real, und Los Angeles leidet sichtbar unter der Produktionsflaute.",
+            "Trotzdem ist die Rechnung heikel: Bis zu 49 Milliarden Dollar für eine Branche voller Milliardenkonzerne ist in Zeiten der Debatte um Lebenshaltungskosten schwer zu verkaufen. Die Starparade ist deshalb vor allem ein Versuch, das Zeitfenster vor dem Machtwechsel im Januar zu nutzen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/federal-film-tax-backers-testimony-cost-1237243425/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/Ron-Howard-and-Taylor-Sheridan.jpg?w=1024",
+            "alt": "Ron Howard und Taylor Sheridan, dazwischen die Kuppel des US-Kapitols",
+            "credit": "Getty Images via Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/federal-film-tax-backers-testimony-cost-1237243425/"
+          }
+        },
+        {
+          "title": "„Das könnte uns umbringen“: Harry-Potter-Showrunnerin kann keine jährliche Staffel versprechen",
+          "lead": "Kurz vor dem Start an Weihnachten dämpft Francesca Gardiner die Erwartungen an den Rhythmus der HBO-Serie. Das Problem: Die Kinderdarsteller werden älter.",
+          "body": [
+            "Die Harry-Potter-Serie startet am ersten Weihnachtsfeiertag mit den ersten beiden Folgen auf HBO. Ob danach jedes Jahr eine neue Staffel folgt, kann Showrunnerin Francesca Gardiner nicht garantieren. „Wir würden gern eine Staffel pro Jahr machen, das wäre großartig, aber es könnte uns umbringen. Wir arbeiten so schnell wir können“, sagte sie bei einer Pressekonferenz in den Warner Bros. Studios Leavesden auf eine Frage von Deadline.",
+            "Gardiner, früher Autorin bei „Succession“, verglich die Lage mit dem Hogwarts-Express: Man sitze alle im Zug und baue während der Fahrt die Gleise. Man wolle die Qualität halten und allen ein Mindestmaß an Work-Life-Balance ermöglichen, „das ist besonders für die Kinder wichtig“.",
+            "Zugleich räumte sie ein, dass HBO schnell sein muss, weil die Kinderdarsteller für die Geschichte jung bleiben müssen. „Es wäre sehr seltsam, wenn wir einen 32-jährigen Harry Potter hätten“, scherzte sie. Hauptdarsteller Dominic McLaughlin ist derzeit zwölf. In den Büchern ist Harry im ersten Schuljahr elf und im letzten Band 17.",
+            "Die Aussagen fallen in eine Zeit, in der Zuschauer die langen Pausen zwischen Staffeln zunehmend kritisieren, etwa bei „House of the Dragon“ oder „Severance“."
+          ],
+          "highlight": "„Wir würden gern eine Staffel pro Jahr machen, das wäre großartig, aber es könnte uns umbringen.",
+          "assessment": [
+            "Gardiner ist ehrlich, und das ist sympathisch. Aber genau hier liegt das Grundproblem des ganzen Projekts: Sieben Staffeln mit Kinderdarstellern, die real altern, verlangen einen Takt, den moderne Prestigeserien praktisch nie schaffen.",
+            "Wenn HBO zwischen den Staffeln zwei Jahre braucht, wird aus dem elfjährigen Harry schnell ein junger Erwachsener, bevor er überhaupt in die Pubertät der Bücher kommt. Die Serie muss sich daran messen lassen, ob sie diesen Wettlauf gewinnt."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/harry-potter-francesca-gardiner-hbo-season-a-year-1237236835/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2268339692-e1796130644104.jpg?w=1024",
+            "alt": "Showrunnerin Francesca Gardiner vor einer HBO-Max-Wand",
+            "credit": "Getty Images via Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/harry-potter-francesca-gardiner-hbo-season-a-year-1237236835/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "Goldene Kränze und ein Kult für Dionysos: Riesiger Grabhügel in Rumänien gibt seine Geheimnisse preis",
+          "lead": "In Mangalia am Schwarzen Meer haben Archäologen das größte bekannte Hügelgrab der antiken Griechenstadt Kallatis geöffnet. Darin lagen sechs vergoldete Kränze.",
+          "body": [
+            "Archäologen des Nationalen Geschichtsmuseums Rumäniens haben in einem rund 2200 Jahre alten Grabhügel sechs kranzförmige Kronen aus vergoldeter Bronze gefunden. Der Hügel liegt in Mangalia an der Schwarzmeerküste, dem antiken Kallatis. Die im sechsten Jahrhundert vor Christus gegründete Hafenstadt gehörte im vierten und dritten Jahrhundert zu den reichsten griechischen Städten der Region.",
+            "Die Movila Dulcești genannte Anlage ist das größte der seit 2017 kartierten Hügelgräber von Kallatis. Die Grabkammer lag fast zehn Meter unter der Erde, der Hügel darüber war rund zwölf Meter hoch und hatte etwa 70 Meter Durchmesser, ungefähr die Länge eines Fußballfelds. Vom Meer aus war er vermutlich jahrhundertelang als Landmarke zu sehen.",
+            "Schon 2025 fanden die Forscher drei Kränze, die Myrte und Efeu nachbilden: Bronzeblätter mit Goldüberzug auf einem Holzträger, dazu vergoldete Beeren aus Keramik. In zwei Sarkophagen aus Kalkstein und Marmor lagen ein Jugendlicher von 16 bis 18 Jahren und ein Kind von acht bis elf Jahren. Im Oktober öffnete das Team dann die Steintür zur innersten Kammer und fand drei weitere Kränze, vier Feuerstellen und mehrere Hinweise auf Dionysos.",
+            "Die Feuerstellen vor dem Eingang dienten wohl als Altäre. In der Asche lagen verbrannte Jakobsmuscheln, Symbole für Fruchtbarkeit und Unsterblichkeit, sowie kleine Tonobjekte, die auf Dionysos und Persephone verweisen. Der Hügel wurde schon in der Antike geplündert, danach aber wiederhergestellt und weiter für Totenrituale mit Fleisch und Wein genutzt. „Es war 18.05 Uhr am 13. Oktober 2026, und das Team verstummte plötzlich vor Ergriffenheit“, schrieb Grabungsleiterin Maria-Magdalena Ștefan über die Öffnung.",
+            "Das Grab gehörte vermutlich einer wohlhabenden griechischen Familie aus Kallatis. Die meisten Hügelgräber der Stadt sind im vergangenen Jahrhundert dem Wachstum von Mangalia zum Opfer gefallen. Movila Dulcești ist der erste antike Grabhügel Rumäniens, der systematisch mit modernen Methoden ausgegraben wird."
+          ],
+          "highlight": "Movila Dulcești ist der erste antike Grabhügel Rumäniens, der systematisch mit modernen Methoden ausgegraben wird.",
+          "assessment": [
+            "Ein schöner Fund, der eine oft übersehene Seite der griechischen Welt zeigt. Die Kolonien am Schwarzen Meer waren keine Randposten, sondern reiche Städte mit eigener Elite, die sich mit Prunkgräbern verewigte.",
+            "Besonders aufschlussreich ist die Nutzung nach der Plünderung: Das Grab blieb ein Ritualort, an dem man mit den Toten aß und trank. Dass ausgerechnet dieser Hügel als erster modern untersucht wird, während die meisten anderen überbaut sind, zeigt, wie viel hier schon verloren ist."
+          ],
+          "sources": [
+            {
+              "name": "Live Science",
+              "url": "https://www.livescience.com/archaeology/gold-covered-wreaths-discovered-in-lavish-2-200-year-old-burial-mound-the-length-of-a-football-field-in-romania"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/pshUSSsKp5Qw8wEtt8PnoW-1920-80.png",
+            "alt": "Ein grün oxidierter, vergoldeter Bronzekranz mit Blättern und Beeren auf Erde",
+            "credit": "National History Museum of Romania",
+            "license": "Artikelbild Live Science",
+            "source": "https://www.livescience.com/archaeology/gold-covered-wreaths-discovered-in-lavish-2-200-year-old-burial-mound-the-length-of-a-football-field-in-romania"
+          }
+        },
+        {
+          "title": "150 Meter Holzfundament unter der Adria: Taucher entdecken prähistorischen Bau vor Kroatien",
+          "lead": "In fünf Metern Tiefe vor Pakoštane liegen sorgfältig angeordnete Baumstämme, die einst wohl einen Steinbau trugen. Wie alt sie sind, soll nun die Radiokarbonmethode klären.",
+          "body": [
+            "Bei Pakoštane-Punta an der kroatischen Küste haben Taucher eine ausgedehnte prähistorische Struktur dokumentiert. Rund fünf Meter unter Wasser liegen regelmäßig angeordnete Holzstämme, die vermutlich einen Oberbau aus Stein trugen. Die Anlage ist auf etwa 150 Metern Länge sichtbar, ausgegraben wurde bisher aber nur ein kleiner Abschnitt.",
+            "Schon dieser Teil zeigt sorgfältige Planung: Die regelmäßige Anordnung der Stämme spricht dafür, dass viel Arbeitskraft und Organisation nötig waren. Die Taucher bargen außerdem prähistorische Keramik. Sie belegt menschliche Aktivität, erlaubt aber keine genaue Datierung. Holzproben sind zur Radiokarbondatierung im Labor.",
+            "Dass das Holz überhaupt erhalten ist, liegt am Meeresboden. An Land zersetzen Sauerstoff und Organismen Holz rasch, im sauerstoffarmen Sediment unter Wasser kann es Jahrtausende überdauern. Damit bietet sich die seltene Gelegenheit, Bautechniken prähistorischer Menschen direkt zu studieren.",
+            "Die Untersuchung gehört zum Projekt „Versunkene neolithische Fundstätten in der Unterwasserzone der kroatischen Adria“, gefördert von der Kroatischen Wissenschaftsstiftung und geleitet von Mate Parica von der Universität Zadar. Nach der letzten Eiszeit stieg der Meeresspiegel und überflutete Teile der einst bewohnten Ostküste der Adria. Wozu der Bau diente, ist noch offen."
+          ],
+          "highlight": "Die regelmäßige Anordnung der Stämme spricht dafür, dass viel Arbeitskraft und Organisation nötig waren.",
+          "assessment": [
+            "Unterwasserarchäologie an der Adria liefert seit Jahren spannende Ergebnisse, weil der Meeresspiegelanstieg ganze Küstenlandschaften konserviert hat. Ein 150 Meter langes Fundament ist ein ungewöhnlich großes Bauwerk für die Jungsteinzeit, falls sich die Datierung bestätigt.",
+            "Bis die Radiokarbondaten vorliegen, sollte man vorsichtig bleiben. Spannend wird vor allem die Frage, ob es sich um eine Siedlung, einen Damm oder etwas ganz anderes handelt."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology News",
+              "url": "https://archaeologymag.com/2026/12/wooden-foundation-beneath-croatias-adriatic-sea/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/wooden-foundation-croatias-adriatic-1.webp",
+            "alt": "Zwei Taucher vermessen am Meeresgrund eine Reihe alter Holzstämme",
+            "credit": "Archaeology News",
+            "license": "Artikelbild Archaeology News",
+            "source": "https://archaeologymag.com/2026/12/wooden-foundation-beneath-croatias-adriatic-sea/"
+          }
+        },
+        {
+          "title": "Kohlebergbau unterhöhlt die Chinesische Mauer: Satellitendaten zeigen Absenkungen bei Shenmu",
+          "lead": "Eine Radarstudie hat die Ming-Mauer über einem der großen Kohlefelder Nordchinas vermessen. Die meisten Abschnitte sind stabil, einige Türme sinken aber immer schneller.",
+          "body": [
+            "Untertagebergbau in der Provinz Shaanxi beschädigt Abschnitte der Großen Mauer aus der Ming-Zeit. Forscher werteten 39 Radaraufnahmen des Satelliten Sentinel-1A aus den Jahren 2020 bis 2023 aus. Untersucht wurde die Mauer bei Shenmu über dem Kohlefeld Shenfu, wo der Abbau große unterirdische Hohlräume hinterlassen hat.",
+            "Im Fokus stand die Hauptmauer Dabian, 84,9 Kilometer lang mit 223 Bauteilen wie Wach- und Signaltürmen. Insgesamt ist der Boden weitgehend stabil: In einem Streifen von je einem Kilometer beiderseits der Mauer zeigten über 85 Prozent der auswertbaren Daten keine oder nur geringe Verformung. Nur 0,74 Prozent erlebten starke Verformung von zehn Millimetern oder mehr pro Jahr, das betrifft 801 Meter Mauer.",
+            "Diese kleinen Bereiche sind aber gefährlich. Im Nordosten fanden die Forscher rund 200 Meter von der Mauer entfernt eine Senke, die um gut 30 Millimeter pro Jahr absinkt. In einem Abschnitt wechselte die Bewegung auf 400 Metern von leichter Hebung zu starker Absenkung. Solche ungleichmäßigen Verformungen setzen Stampflehmmauern besonders zu, weil sich Spannungen am Fuß sammeln und Risse entstehen.",
+            "Am stärksten betroffen ist ein Wachturm in Qingcaogou, der um 16,66 Millimeter pro Jahr absinkt, insgesamt 57,36 Millimeter, und zwar immer schneller. Alle Problemzonen liegen über Hohlräumen und Einsturzgebieten, daneben stehen Kohleaufbereitungsanlagen und Abraumhalden. Die Forscher fordern, die gefährdeten Abschnitte zu sichern, ein Frühwarnsystem einzurichten, eine Schutzzone um die Mauer zu ziehen und neue Bergwerke dort streng zu kontrollieren. Einschränkend merken sie an, dass Bodenmessungen zum Abgleich fehlten."
+          ],
+          "highlight": "Am stärksten betroffen ist ein Wachturm in Qingcaogou, der um 16,66 Millimeter pro Jahr absinkt, insgesamt 57,36 Millimeter, und zwar immer schneller.",
+          "assessment": [
+            "Die Studie zeigt das klassische Dilemma zwischen Rohstoffwirtschaft und Denkmalschutz, nur in größerem Maßstab. Die Mauer ist nicht flächig bedroht, aber gerade die punktuellen, beschleunigten Absenkungen sind das, was Lehmbauten zum Einsturz bringt.",
+            "Satellitenradar ist hier ein starkes Werkzeug, weil es Kilometer von Mauer gleichzeitig überwachen kann. Ob China den Empfehlungen folgt und Bergbau am Weltkulturerbe begrenzt, ist die eigentliche Frage."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology News",
+              "url": "https://archaeologymag.com/2026/12/ming-great-wall-sections-in-china-coal-mining/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/ming-great-wall-sections-1.jpg",
+            "alt": "Die Chinesische Mauer schlängelt sich über grüne Bergrücken",
+            "credit": "Archaeology News",
+            "license": "Artikelbild Archaeology News",
+            "source": "https://archaeologymag.com/2026/12/ming-great-wall-sections-in-china-coal-mining/"
+          }
+        },
+        {
+          "title": "100.000 Feuersteine: Neandertaler kehrten 170.000 Jahre lang an denselben Werkplatz in Nordfrankreich zurück",
+          "lead": "In Ruyaulcourt haben französische Archäologen 246 Konzentrationen bearbeiteter Feuersteine freigelegt, verteilt über neun Schichten.",
+          "body": [
+            "Ein Team um Jean-Luc Locht vom französischen Institut für präventive Archäologie (Inrap) hat bei Ruyaulcourt in Nordfrankreich rund 100.000 bearbeitete Feuersteine geborgen. Sie stammen aus 246 Konzentrationen auf einer Fläche von etwa 37.000 Quadratmetern in einer feuersteinreichen Gegend.",
+            "Die Funde verteilen sich auf neun archäologische Schichten. Daraus schließen die Forscher, dass Neandertaler den Platz zwischen etwa 250.000 und 80.000 Jahren vor heute immer wieder aufsuchten, um dort Werkzeuge herzustellen.",
+            "Gefertigt wurden vor allem Abschläge, Klingen und Spitzen. Die wenigen Faustkeile vom Fundort entstanden dagegen vermutlich anderswo, denn die Abfälle, die bei ihrer Herstellung anfallen würden, fehlen. Zuerst hatte Gizmodo über die Grabung berichtet."
+          ],
+          "highlight": "Daraus schließen die Forscher, dass Neandertaler den Platz zwischen etwa 250.000 und 80.000 Jahren vor heute immer wieder aufsuchten, um dort Werkzeuge herzustellen.",
+          "assessment": [
+            "Die Zahlen sind beeindruckend: Ein Ort, der über 170.000 Jahre immer wieder als Werkstatt diente, zeigt, wie gut Neandertaler ihre Landschaft und ihre Rohstoffe kannten. Das passt zum Bild planvoll handelnder Menschen, das die Forschung seit Jahren zeichnet.",
+            "Spannend ist auch das Detail mit den Faustkeilen: Sie wurden offenbar fertig mitgebracht. Das deutet auf Werkzeuge hin, die man über weite Strecken bei sich trug, während Abschläge und Spitzen direkt am Rohstoff entstanden."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology Magazine",
+              "url": "https://archaeology.org/news/2026/12/07/neanderthal-flintknapping-site-investigated-in-france/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261207-France-Flint-Knapping-Concentration-Excavation.jpg",
+            "alt": "Zwei Archäologen mit Schutzhelmen legen eine Konzentration von Feuersteinen frei",
+            "credit": "Archaeology Magazine",
+            "license": "Artikelbild Archaeology Magazine",
+            "source": "https://archaeology.org/news/2026/12/07/neanderthal-flintknapping-site-investigated-in-france/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Raw: The 946 überfällt Seth Rollins, Royce Keys trägt den gestohlenen Titel, Rollins sucht einen Partner für Wrestlepalooza",
+          "lead": "Die Gruppe um Royce Keys bestimmte die Show in Toledo von Anfang bis Ende. Am Samstag in Perth tritt Rollins mit einem noch unbekannten Partner gegen zwei Mitglieder an.",
+          "body": [
+            "Raw kam am Montag aus dem Huntington Center in Toledo, Ohio. Schon zu Beginn saß The 946 in Adam Pearces Büro. Royce Keys trug den World-Heavyweight-Titel, den er Roman Reigns vergangene Woche gestohlen hatte. Pearce stellte klar, dass ein geraubter Gürtel niemanden zum Champion mache und er nur über die offenen Strafen reden wolle.",
+            "Dann kam Seth Rollins zum Ring. Jaida Parker hielt ihm das Mikrofon hin, ließ aber nicht los, und The 946 griff ihn von hinten an. Niemand kam ihm zu Hilfe, später zeigte die Show Bilder, wie Keys ihm den Titelgürtel ins Gesicht schlug. Im Verlauf des Abends störte die Gruppe auch Rey Mysterios Auftritt zum Abschied, griff einen Produzenten an, und Carmelo Hayes stand backstage mit einem Reifenheber über dem am Boden liegenden Dragon Lee.",
+            "Pearce kündigte an, dass Rollins bei Wrestlepalooza am Samstag in Perth mit einem Partner gegen zwei Mitglieder von The 946 antritt. Wer der Partner ist, wisse er selbst nicht. Im Hauptkampf gewann The 946 (Keys, Hayes, Cruz Montana, Lucien Price, Bronco Nima) ein Zehn-Mann-Match gegen Rey Mysterio, El Grande Americano, Rey Fenix, Penta und Je'Von Evans. Evans sprang für Dragon Lee ein, der nach dem Angriff nicht freigegeben war. Keys pinnte Rey Fenix nach seinem Finisher.",
+            "Die weiteren Ergebnisse: Bayley und Stephanie Vaquer besiegten Raquel Rodriguez und Roxanne Perez, nachdem Liv Morgan vom Ring verwiesen worden war. Lyra Valkyria zwang Sol Ruca mit dem Bulldog Choke zur Aufgabe. Dominik Mysterio schlug LA Knight mit einem Einroller und Griff an die Hose, danach verpasste Knight JD McDonagh seinen Finisher. Nächste Woche kämpfen Bayley und Vaquer um eine Titelchance.",
+            "Wrestlepalooza läuft am Samstag aus Australien, die erste Stunde und die Vorshow werden auch auf ESPN gezeigt. Wegen der Zeitverschiebung beginnt die Hauptshow um 7 Uhr Ostküstenzeit, also um 13 Uhr deutscher Zeit."
+          ],
+          "highlight": "Pearce kündigte an, dass Rollins bei Wrestlepalooza am Samstag in Perth mit einem Partner gegen zwei Mitglieder von The 946 antritt.",
+          "assessment": [
+            "The 946 wird gerade mit aller Macht als Bedrohung aufgebaut, und die Bilder funktionieren: eine Gruppe, die Büros besetzt, Kameras wegstößt und Legenden umzingelt. Das Problem benennt Cageside Seats treffend: Nach der Niederlage bei War Games fällt es schwer zu glauben, dass sie am Ende mehr sind als Material für Reigns' Rückkehr.",
+            "Der mysteriöse Partner ist der eigentliche Aufhänger für Perth. Eine Überraschung mit Gewicht, vielleicht sogar ein Rückkehrer, könnte Wrestlepalooza aufwerten. Ein Notnagel aus dem Mittelfeld würde die Fehde dagegen weiter verwässern."
+          ],
+          "sources": [
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/07/wwe-raw-results-12-7-kellers-report-on-sol-ruca-vs-lyra-valkyria-in-ic-title-match-bayley-stephanie-vaquer-vs-roxanne-perez-raquel-rodriguez-ethan-page-and-chad-gable-contract-sign/"
+            },
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2338929/wwe-raw-royce-keys-946-10-man-tag-team-main-event/"
+            },
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/490585/raw-recap-reactions-dec-7-2026-nobodys-safe-but-everything-is-meh"
+            },
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2338833/wwe-wrestlepalooza-2026-espn-first-hour-broadcast/"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/011_RAW_12072026CM_152268.jpg?quality=90&strip=all&crop=0,3.4613147178592,100,93.077370564282",
+            "alt": "The 946 steht nach dem Angriff auf Seth Rollins im Ring, Royce Keys mit Titelgürtel",
+            "credit": "Cageside Seats",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/490585/raw-recap-reactions-dec-7-2026-nobodys-safe-but-everything-is-meh"
+          }
+        },
+        {
+          "title": "Vertragsunterzeichnung eskaliert: Ethan Page beleidigt Chad Gables Familie, Gable geht auf ihn los",
+          "lead": "Vor dem Intercontinental-Titelmatch bei Wrestlepalooza zog Page Gables Frau und Kinder in die Fehde. Am Ende blutete Gable aus der gebrochenen Nase.",
+          "body": [
+            "Schon die Ankunft war Programm: Ethan Page fuhr mit vier Frauen vor, Chad Gable mit seiner Familie, drei davon in „Gable's Girls“-Shirts. Im Ring sollten beide den Vertrag für ihr Intercontinental-Titelmatch am Samstag in Perth unterschreiben.",
+            "Page spottete über Gables gebrochene Nase, die dieser als Ehrenabzeichen bezeichnete. Der Champion prahlte, WWE fliege ihn erster Klasse nach Australien, während Gable den Titel früher in Bingohallen und Bars verteidigt habe. Gable konterte, man könne ihn auch zum Gepäck packen, er werde ihn trotzdem verprügeln. Dann zielte Page auf Gables Familie in der ersten Reihe, nannte die Kinder „durchschnittlich aussehend“ und die Frau „unterdurchschnittlich“.",
+            "Page entschuldigte sich scheinbar, unterschrieb und ging zu Gables Familie. Als er fragte, wie es sich anfühle, endlich zu einem echten Mann aufzusehen, griff Gable ihn von hinten an, warf ihn über den Tisch und setzte den Ankle Lock an. Page rammte Gable mit der verletzten Nase gegen den Ringpfosten, prügelte vor den Augen der Kinder auf ihn ein und hielt danach den Titelgürtel in die Höhe.",
+            "Das Match ist eines von vier angesetzten Kämpfen bei Wrestlepalooza. Außerdem verteidigt Sami Zayn den Undisputed-WWE-Titel gegen Kevin Owens, Tiffany Stratton trifft im Kampf um den Frauentitel auf Chelsea Green, und Gunther bekommt es mit Finn Bálors Alter Ego „The Demon“ zu tun."
+          ],
+          "highlight": "Page rammte Gable mit der verletzten Nase gegen den Ringpfosten, prügelte vor den Augen der Kinder auf ihn ein und hielt danach den Titelgürtel in die Höhe.",
+          "assessment": [
+            "Klassisches Wrestling-Handwerk: Ein arroganter Champion, ein bodenständiger Herausforderer und eine Familie, die man nicht beleidigt. Page ist als Fiesling inzwischen richtig gut, und Gable hat genau die Glaubwürdigkeit, die so eine Geschichte braucht.",
+            "Für Perth ist das wohl das Match mit der klarsten Emotion. Gable mit Familie im Rücken gegen einen Champion, der ihm alles genommen hat, das schreit nach einem Titelwechsel, auch wenn WWE gern länger hinauszögert."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2337739/wwe-raw-december-7-2026-results/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/wwe-raw-results-12726-w-live-updates/l-intro-1796701984.jpg",
+            "alt": "Ethan Page breitet beim Einzug zwischen jubelnden Fans die Arme aus",
+            "credit": "Wrestling Inc",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2337739/wwe-raw-december-7-2026-results/"
+          }
+        },
+        {
+          "title": "Rey Mysterios Abschiedstour beginnt früher: Letzter Auftritt im Madison Square Garden am 26. Dezember",
+          "lead": "Mysterio beendet seine Karriere am 12. Juni im Aztekenstadion. Vorher will WWE ihn in mehreren Städten ein letztes Mal zeigen.",
+          "body": [
+            "Rey Mysterio hört im kommenden Jahr auf, sein letztes Match bestreitet er am 12. Juni im Estadio Azteca in Mexiko-Stadt. Für Fans, die dort nicht hinkommen, stellt WWE nun eine Abschiedstour zusammen. Eigentlich hatte Mysterio gesagt, die Tour beginne mit der großen Raw-Ausgabe am 4. Januar, doch es geht schon diesen Monat los.",
+            "WWE kündigte an, dass der Hall of Famer am 26. Dezember im Rahmen der Holiday-Live-Tour ein letztes Mal im Madison Square Garden in New York antritt. Dazu kommen weitere Stationen der Holiday-Tour, die WWE als letzte Auftritte Mysterios in den jeweiligen Städten bewirbt.",
+            "Bei Raw sprach Mysterio am Montag über die Tour und versprach „die besten Auftritte der nächsten sechs Monate am Stück“. Kurz darauf unterbrachen ihn Jaida Parker und Royce Keys von The 946. Im Hauptkampf stand Mysterio dann mit Rey Fenix, Penta, El Grande Americano und Je'Von Evans gegen The 946 im Ring und verlor, Royce Keys pinnte Fenix."
+          ],
+          "highlight": "WWE kündigte an, dass der Hall of Famer am 26. Dezember im Rahmen der Holiday-Live-Tour ein letztes Mal im Madison Square Garden in New York antritt.",
+          "assessment": [
+            "Eine Abschiedstour über ein halbes Jahr ist für Mysterio verdient. Kaum ein Wrestler hat so viele Generationen von Fans geprägt, und der Garden ist der richtige Ort für einen Abschied von der US-Ostküste.",
+            "Dass er bei Raw gleich als Ziel von The 946 auftaucht, ist erzählerisch geschickt. Am Ende muss die Tour aber ihn feiern und nicht vor allem die Neuen aufbauen."
+          ],
+          "sources": [
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/490567/wwe-announces-new-stops-rey-mysterio-retirement-tour-madison-square-garden"
+            },
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/07/wwe-raw-results-12-7-kellers-report-on-sol-ruca-vs-lyra-valkyria-in-ic-title-match-bayley-stephanie-vaquer-vs-roxanne-perez-raquel-rodriguez-ethan-page-and-chad-gable-contract-sign/"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/gettyimages-2304364500.jpg?quality=90&strip=all&crop=0%2C10.852336924521%2C100%2C78.295326150957&w=1200",
+            "alt": "Rey Mysterio mit Maske und Mikrofon bei Monday Night Raw",
+            "credit": "Craig Melvin/WWE via Getty Images",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/490567/wwe-announces-new-stops-rey-mysterio-retirement-tour-madison-square-garden"
+          }
+        },
+        {
+          "title": "100 Millionen Dollar für ein neues Performance Center: Orlando gibt WWE Steuervergünstigungen",
+          "lead": "Der Stadtrat hat bis zu sieben Millionen Dollar an Anreizen gebilligt. WWE will neben dem Inter&Co Stadium ein großes Trainings- und Eventzentrum bauen.",
+          "body": [
+            "Der Stadtrat von Orlando hat laut Fightful Steuervergünstigungen von bis zu sieben Millionen Dollar für ein neues WWE Performance Center im Stadtteil Parramore genehmigt. Geplant ist ein Gebäude mit knapp 100.000 Quadratfuß, gut 9000 Quadratmetern, direkt neben dem Inter&Co Stadium. Die Investition soll rund 100 Millionen Dollar betragen.",
+            "Laut den Stadtvertretern entstehen 75 bis 100 Arbeitsplätze, darunter 50 Stellen mit einem Durchschnittsgehalt von 118.000 Dollar. Das Zentrum soll mindestens 24 öffentliche Veranstaltungen mit Ticketverkauf pro Jahr ausrichten. Nach einem Bericht von Fox 35 sieht der Vertragsentwurf außerdem sechs Jugend- und zwei Familienveranstaltungen pro Jahr vor, und mindestens 15 Prozent der Bauaufträge sollen an kleine und lokale Firmen gehen.",
+            "WWE will das Gebäude für 30 Jahre pachten. Kommissarin Shan Rose, die Parramore vertritt, rechnet mit einem Baubeginn in der zweiten Jahreshälfte 2027 und einer Eröffnung 2030. Anwohner und Geschäftsleute erwarten mehr Laufkundschaft, aber auch mehr Verkehr. Das bisherige Performance Center liegt ebenfalls in Orlando und ist Austragungsort der wöchentlichen NXT-Shows und der NXT-Großveranstaltungen."
+          ],
+          "highlight": "Das Zentrum soll mindestens 24 öffentliche Veranstaltungen mit Ticketverkauf pro Jahr ausrichten.",
+          "assessment": [
+            "Der Umzug in die Innenstadt ist mehr als ein Neubau. Ein Zentrum mit Studio, Fanzone und regelmäßigen Ticket-Events macht aus der Talentschmiede einen festen Veranstaltungsort, ähnlich wie WWE es mit NXT ohnehin schon betreibt.",
+            "Für TKO ist das typisch: Die Stadt trägt einen Teil der Kosten, WWE bekommt eine moderne Spielstätte. Ob sich die Anreize für Orlando lohnen, hängt davon ab, ob die versprochenen Jobs und Veranstaltungen tatsächlich kommen."
+          ],
+          "sources": [
+            {
+              "name": "Fightful",
+              "url": "https://www.fightful.com/wrestling-news/orlando-city-council-approves-tax-incentives-for-100-million-wwe-performance-center"
+            },
+            {
+              "name": "Fox 35 Orlando",
+              "url": "https://www.fox35orlando.com/news/what-massive-new-wwe-facility-would-mean-downtown-orlando"
+            },
+            {
+              "name": "Spectrum News 13",
+              "url": "https://mynews13.com/fl/orlando/news/2026/11/18/wwe-plans-to-build-performance-venue-in-downtown-orlando"
+            }
+          ],
+          "image": {
+            "url": "https://s7d2.scene7.com/is/image/TWCNews/wwe_proposes_performance_center_downtown_n13_111826_1795043859322",
+            "alt": "Ein Anhänger mit NXT- und Performance-Center-Logos vor dem Inter&Co Stadium",
+            "credit": "Spectrum News 13",
+            "license": "Artikelbild Spectrum News 13",
+            "source": "https://mynews13.com/fl/orlando/news/2026/11/18/wwe-plans-to-build-performance-venue-in-downtown-orlando"
+          }
+        }
+      ]
+    }
+  ]
+}
