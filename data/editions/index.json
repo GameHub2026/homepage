@@ -1,5 +1,41 @@
 [
   {
+    "nr": 62,
+    "date": "2026-12-09",
+    "updated": "2026-12-09T07:49:31+01:00",
+    "counts": {
+      "ki": 4,
+      "gaming": 5,
+      "film": 6,
+      "geschichte": 4,
+      "wwe": 3
+    },
+    "titles": [
+      "Neu zur NSA-Warnung: Anthropic verbietet Claude, an Angriffen auf gängige Verschlüsselung zu forschen",
+      "„Die Menschheit hat die Kontrolle verloren“: Microsoft fordert Gesetze gegen die gefährlichsten KI-Fähigkeiten",
+      "New York Times verklagt Musks KI-Sparte: Grok soll Nachrichten in Echtzeit abgreifen",
+      "Neu im Fall Nvidia: Anklage wegen Chips für 2,5 Milliarden Dollar, die an Megaspeed gehen sollten",
+      "BAFTA-Longlist: GTA 6 führt mit zwölf Nennungen, „Horses“ ist trotz Steam-Rauswurf dabei",
+      "Zehn Jahre Arbeit, ein Monat Early Access: Das Studio des früheren Blizzard-Kreativchefs Rob Pardo schließt",
+      "Deutscher Entwicklerpreis: „Anno 117“ ist das beste deutsche Spiel, ein Berliner Solo-Entwickler holt drei Preise",
+      "Letzter Bestelltermin: Neue PS5-Spiele auf Disc gibt es nur, wenn Verlage bis 1. Dezember 2027 ordern",
+      "Angst vor Hackern: Valve schaltet den Online-Koop von Portal 2 ab",
+      "Frank Miller ist tot: Der Schöpfer von „Sin City“, „300“ und „The Dark Knight Returns“ wurde 69",
+      "Rekord für „Beyond the Spider-Verse“: 272,5 Millionen Abrufe für den ersten Trailer in 24 Stunden",
+      "Matt Reeves bleibt bei Warner Bros.: Neuer Exklusivvertrag für den „Batman“-Regisseur",
+      "„Scream 8“ nimmt Form an: Isabel May kehrt zurück, die Winters inszenieren",
+      "Jordan Peeles nächster Film kommt: Dreharbeiten bei Universal im Sommer 2027",
+      "Jeremy Leven ist tot: Der Drehbuchautor von „Wie ein einziger Tag“ wurde 85",
+      "Weihrauch vor fast 7000 Jahren: Nomaden in Arabien räucherten schon 1000 Jahre früher als gedacht",
+      "Von einem NS-Archäologen ausgegraben, in Halle wiedergefunden: Deutschland gibt 8000 Steinzeitfunde an Griechenland zurück",
+      "Wo die Gladiatoren trainierten: Rom öffnet den Ludus Magnus neben dem Kolosseum",
+      "Jahrzehntelang zu einer Fälschung gebetet: Gestohlene Madonna aus dem 15. Jahrhundert kehrt nach Nepi zurück",
+      "Neu zu Bronson Reed: Rechtsmedizin nennt stumpfe Verletzung des Oberkörpers als Todesursache",
+      "NXT vor TLC: Wren Sinclair zwingt Izzi Dame zur Aufgabe, DarkState fordert die AAA-Trio-Meister",
+      "Neu zum Performance Center: Orlando bekommt eine WrestleMania und einen Royal Rumble"
+    ]
+  },
+  {
     "nr": 61,
     "date": "2026-12-08",
     "updated": "2026-12-08T07:50:53+01:00",
