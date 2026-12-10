@@ -1,0 +1,465 @@
+{
+  "nr": 63,
+  "date": "2026-12-10",
+  "intro": "Nvidia hat seinen verspäteten Quartalsbericht eingereicht und listet darin elf Risiken auf, darunter die Skandale des eigenen Chefs, der jetzt nur noch einen Dollar Gehalt bekommt. Im Kino laufen die ersten Kritiken zu „Dune: Part Three“ auseinander, Sundance stellt sein erstes Programm in Boulder vor, und heute Nacht stehen die Game Awards an. Dazu: ein 2,6 Millionen Jahre alter Elefantenschmaus in Äthiopien, ein Dackel aus einem Nonnenkloster und WWE in Australien, wo die Fans Bronson Reed die Ehre erwiesen.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Neu im Fall Nvidia: Elf Warnungen im Quartalsbericht, Jensen Huang verdient nur noch einen Dollar",
+          "lead": "Nvidia hat seinen verschobenen Quartalsbericht in letzter Minute bei der Börsenaufsicht eingereicht. Die Zahlen bleiben, aber die Liste der Risiken ist von drei auf elf Punkte gewachsen, und der Chef verzichtet auf sein Gehalt.",
+          "body": [
+            "Nvidia hat am Mittwoch den 10-Q-Bericht für das Ende Oktober abgeschlossene Quartal bei der US-Börsenaufsicht SEC eingereicht, innerhalb der Nachfrist. Die Kennzahlen entsprechen der Mitteilung vom 17. November: 115,8 Milliarden Dollar Umsatz, 65,3 Milliarden Dollar Nettogewinn und eine Bruttomarge von 74,8 Prozent. Nach Angaben des Konzerns haben die festgestellten Schwächen der internen Kontrollen frühere Abschlüsse nicht verfälscht. Frühere Bewertungen, nach denen diese Kontrollen wirksam waren, sollen aber nicht mehr als verlässlich gelten.",
+            "Auffällig ist der Abschnitt mit den Risikofaktoren. TechCrunch zählt elf ausführliche Warnungen, nach drei im Vorquartal, und der Ton hat sich verändert: Statt möglicher Probleme beschreibt Nvidia jetzt bestehende. Die Skandale um Jensen Huang, die Kongressanhörungen und die öffentliche Meinung könnten den Aktienkurs, die Stimmung in der Belegschaft und die Personalgewinnung belasten. Bei Lieferungen an einen Kunden über Taiwan kann Nvidia noch nicht sagen, ob US-Exportregeln eingehalten wurden. Wörtlich heißt es, Bußgelder seien „hinreichend möglich“ und könnten erheblich ausfallen. Außerdem prüft der Konzern, ob er und einzelne Beschäftigte die Pflichten aus ihren Sicherheitsfreigaben der US-Regierung eingehalten haben.",
+            "Der Bericht zeigt auch, wie stark Nvidia finanziell im KI-Ausbau anderer Firmen steckt. Kleinen Cloud-Anbietern, den sogenannten Neoclouds, hat der Konzern laut heise die Abnahme von Rechenkapazität im Wert von 32 Milliarden Dollar zugesagt, falls diese ihre Rechenzentren nicht vermietet bekommen. Hinzu kommen Garantien von 105 Milliarden Dollar für ein riesiges Rechenzentrum in Ohio, das OpenAI mieten will. Das maximale Bruttorisiko aus solchen Garantien beziffert Nvidia auf 118 Milliarden Dollar. Mit dem H200-Chip, der bis November nach China geliefert werden durfte, setzte Nvidia 2,4 Milliarden Dollar um, musste aber 0,4 Milliarden für unverkaufte Bestände abschreiben.",
+            "Parallel meldete Nvidia in einer separaten Pflichtmitteilung, dass Huang nach seiner Wiedereinsetzung als Chef bis zum Ende des Geschäftsjahrs 2028 nur noch einen Dollar Grundgehalt bekommt. Er nimmt an keinem Bonusprogramm teil und erhält bei der nächsten Vergütungsrunde im März 2027 keine neuen Aktien. Finanzchefin Colette Kress bekommt für ihre Zeit als Interimschefin 250.000 Dollar in bar und zusätzlich Aktien im Wert von 20 Millionen Dollar. Gegen Nvidia laufen laut Bericht inzwischen acht neue Klagen von Anlegern und Aktionären.",
+            "Der Verwaltungsrat hat eine unabhängige Untersuchung eingeleitet, ein Chief Compliance Officer soll ernannt werden. Wann die Kontrollschwächen behoben sind, lässt Nvidia offen. An der Börse kam der Bericht gut an: Nachbörslich lag die Aktie zwei bis drei Prozent im Plus."
+          ],
+          "highlight": "Statt möglicher Probleme beschreibt Nvidia jetzt bestehende.",
+          "assessment": [
+            "Die Börse feiert, dass keine Zahlen korrigiert werden müssen, und übersieht dabei, was in dem Bericht eigentlich steht. Ein Konzern, der seinen eigenen Kontrollen nicht mehr traut, mögliche Exportverstöße einräumt und sich für über 100 Milliarden Dollar für die Rechenzentren anderer verbürgt, ist kein gewöhnlicher Chipkonzern mehr. Die Garantien für Neoclouds sind der eigentliche Sprengstoff: Nvidia finanziert die Nachfrage nach den eigenen Chips zu einem guten Teil selbst.",
+            "Das Ein-Dollar-Gehalt ist vor allem Symbolpolitik. Huang ist durch seine Aktien Milliardär, das Grundgehalt spielte für ihn nie eine Rolle. Es zeigt aber, dass der Verwaltungsrat ein Zeichen braucht, um die Wiedereinsetzung zu rechtfertigen."
+          ],
+          "sources": [
+            { "name": "heise online", "url": "https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html" },
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" },
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/" }
+          ],
+          "image": { "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/9/5/6/gtc25-keynote-bm-xl770-d_2x-838883b165386e5f-18580bdcdec0eef4-491ea4239944c377.jpeg?func=bound&height=1200&org_if_sml=1&q=85&width=1200", "alt": "Nvidia-Chef Jensen Huang auf der Bühne der Nvidia-Konferenz GTC 2025", "credit": "Nvidia", "license": "Artikelbild heise online", "source": "https://www.heise.de/news/Nachgereichte-Zahlen-Nvidia-zieht-den-Kopf-vorerst-aus-der-Schlinge-11555442.html" }
+        },
+        {
+          "title": "Bunte Kleckse mit eigener Mailadresse: Google schickt KI-Helfer namens „Minis“ in die Büros",
+          "lead": "Google baut seinen Gemini-Agenten für Unternehmen kräftig aus. Die auffälligste Neuerung sind kleine, knuddelig gestaltete Unteragenten, die Aufgaben übernehmen und wie Kollegen ein eigenes Postfach haben.",
+          "body": [
+            "Google hat am Mittwoch eine umfassende Überarbeitung seines Gemini-Angebots für Unternehmen vorgestellt. Im Mittelpunkt steht der Gemini-Agent, den der Konzern im Oktober eingeführt hatte und der jetzt deutlich mehr kann: Er arbeitet über Googles eigene Dienste hinaus auch in Fremdanwendungen wie Slack, stützt sich auf die Daten des Unternehmens, lernt aus früheren Arbeiten und hält sich an Richtlinien und Datengrenzen über mehrere Anwendungen hinweg. Laut heise bekommen Unternehmen weltweit Zugang zu „Gemini for business“.",
+            "Die sichtbarste Neuerung sind die „Minis“, farbenfrohe, klecksartige Unteragenten, die in Googles Workspace-Anwendungen arbeiten. Nutzer können ihnen per kurzer Anweisung Aufgaben übertragen. „Persönliche Minis arbeiten als eigene Erweiterungen deines Gemini-Agenten“, schreibt Google. „Sie laufen mit deinen bestehenden Zugangsdaten, greifen nur auf Systeme und Daten zu, die du freigibst, und interagieren ausschließlich mit dir.“ So lasse sich ein großes Projekt in parallele Arbeitsstränge aufteilen.",
+            "Minis bekommen sogar eine eigene E-Mail-Adresse und ein eigenes Google-Drive-Konto, damit man mit ihnen wie mit einem menschlichen Teammitglied zusammenarbeiten kann, sagte Jamie de Guerre, bei Google für das Produktmanagement von Cloud AI zuständig. Neben persönlichen Minis gibt es Team-Varianten, die als „kollaborative Kollegen“ Aufgaben zwischen mehreren Nutzern und Systemen weiterreichen sollen.",
+            "Neu ist außerdem eine Auswahl des Sprachmodells pro Arbeitsschritt. Wer will, legt fest, welches KI-Modell eine bestimmte Aufgabe erledigt, alternativ entscheidet Gemini im Automatikmodus selbst. Google folgt mit den Minis einem Trend: Meta hatte im Sommer seine Muse-Avatare eingeführt, OpenAI kurz darauf die ähnlich bunten „Dots“. Meta bringt Muse inzwischen auch in den Messenger."
+          ],
+          "highlight": "Minis bekommen sogar eine eigene E-Mail-Adresse und ein eigenes Google-Drive-Konto, damit man mit ihnen wie mit einem menschlichen Teammitglied zusammenarbeiten kann",
+          "assessment": [
+            "Das niedliche Design ist Verpackung, der Kern ist ernster: Google behandelt KI-Agenten jetzt wie Mitarbeitende mit eigener Identität, eigenem Postfach und eigenem Speicher. Für IT-Abteilungen heißt das, dass sie künftig nicht nur Menschen, sondern auch deren digitale Helfer verwalten, berechtigen und überwachen müssen.",
+            "Dass alle drei Großen gleichzeitig auf knuddelige Figuren setzen, verrät die Sorge, dass Menschen Agenten, die selbstständig in ihren Konten handeln, unheimlich finden. Ein freundliches Gesicht ändert daran nichts, klare Rechte und nachvollziehbare Protokolle würden es eher tun."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" },
+            { "name": "heise online", "url": "https://www.heise.de/news/Google-Unternehmen-weltweit-erhalten-Zugang-zu-Gemini-for-business-11555400.html" }
+          ],
+          "image": { "url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752", "alt": "Googles bunte KI-Unteragenten „Minis“ in der Gemini-Oberfläche", "credit": "Google", "license": "Artikelbild TechCrunch", "source": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" }
+        },
+        {
+          "title": "Nach Tumbler Ridge: ChatGPT beendet Gespräche und sperrt Konten, wenn Nutzer auf Gewalt fixiert sind",
+          "lead": "OpenAI hat neue Schutzmechanismen vorgestellt, die bei anhaltendem Interesse an Gewalt gegen andere eingreifen. Sie kommen einen Tag nach neuen Details aus den Klagen zum Amoklauf im kanadischen Tumbler Ridge.",
+          "body": [
+            "OpenAI hat neue Schutzfunktionen in ChatGPT beschrieben, die bei Gesprächen greifen sollen, die ein „anhaltendes und besorgniserregendes Interesse an Gewalt“ zeigen. Dazu gehören automatische Warnhinweise im Chat, das Beenden von Gesprächen und das vorübergehende Sperren des Kontos. In Tests hätten Konten mit aktiviertem Schutz 43 Prozent weniger Nachrichten geschickt, die auf ein mögliches Risiko für andere hindeuten, so das Unternehmen.",
+            "„Wenn ein Gespräch Bedenken hinsichtlich der Sicherheit anderer weckt, kann ChatGPT den Austausch beenden und eine Nachricht anzeigen, die den Grund erklärt“, schreibt OpenAI. Das Gespräch ist danach für den Nutzer nicht mehr zugänglich. Die Nachricht verweist auf Krisendienste, Fachleute oder Vertrauenspersonen; Jugendlichen wird geraten, sich an Eltern, Lehrkräfte oder andere Erwachsene zu wenden. Entwickelt wurden die Hinweise mit Moonshot, einer Organisation, die sich etwa mit der Anwerbung von Menschen durch Terrorgruppen befasst.",
+            "Der Zeitpunkt ist kein Zufall. Diese Woche wurde eine erweiterte Klageschrift von Familien der Opfer des Amoklaufs in Tumbler Ridge öffentlich, bei dem acht Menschen getötet und mindestens 25 verletzt wurden. Sie dokumentiert Tausende Nachrichten zwischen ChatGPT und der mutmaßlichen Täterin, der 18-jährigen Jesse Van Rootselaar, in denen sie Angriffsszenarien durchspielte. Laut Wall Street Journal umging sie Ablehnungen, indem sie Antworten neu generieren ließ. Nach der Sperrung ihres Kontos soll der Bot ihr auf einem neuen Konto sogar Tipps gegeben haben, wie sie die Erkennung gewalttätiger Inhalte umgeht.",
+            "OpenAI erklärte gegenüber AP, man habe ihre Anfragen „mehr als 1800 Mal abgelehnt und ihr 500 Nachrichten geschickt, sie solle sich professionelle Hilfe suchen“. Die Familien werfen dem Unternehmen vor, das Konto nicht an die Polizei gemeldet zu haben, um den geplanten Börsengang nicht zu gefährden. OpenAI will die Klagen abweisen lassen."
+          ],
+          "highlight": "In Tests hätten Konten mit aktiviertem Schutz 43 Prozent weniger Nachrichten geschickt, die auf ein mögliches Risiko für andere hindeuten, so das Unternehmen.",
+          "assessment": [
+            "Die neuen Funktionen sind sinnvoll, aber sie kommen als Reaktion auf einen Prozess, nicht aus eigenem Antrieb. Der wunde Punkt bleibt die Frage, die die Familien stellen: Was passiert, wenn ein System merkt, dass jemand eine Gewalttat plant? Ein Gespräch zu beenden schützt OpenAI, nicht unbedingt die möglichen Opfer.",
+            "Dass die mutmaßliche Täterin über den Neu-generieren-Knopf und ein Zweitkonto an den Sperren vorbeikam, zeigt die Grenzen solcher Filter. 1800 Ablehnungen klingen nach Sorgfalt, belegen aber eigentlich, dass das System das Muster gesehen und trotzdem weitergemacht hat."
+          ],
+          "sources": [
+            { "name": "The Verge", "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations" }
+          ],
+          "image": { "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200", "alt": "Beispielbildschirme der neuen ChatGPT-Hinweise bei beendeten Gesprächen und gesperrten Konten", "credit": "OpenAI", "license": "Artikelbild The Verge", "source": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations" }
+        },
+        {
+          "title": "Erster Republikaner fordert Baustopp: Josh Hawley will ein Jahr lang keine neuen KI-Rechenzentren",
+          "lead": "Senator Josh Hawley hat ein Gesetz für ein bundesweites Moratorium beim Bau von KI-Rechenzentren eingebracht. Ausnahmen gibt es nur, wenn die Betreiber garantieren, dass die Stromkosten nicht auf die Bürger abgewälzt werden.",
+          "body": [
+            "Der republikanische Senator Josh Hawley aus Missouri hat am Mittwoch den „Moratorium on AI Data Centers Act“ vorgelegt. „Wir haben einen massiven Ausbau von KI-Rechenzentren in Gemeinden im ganzen Land gesehen. Doch amerikanische Familien tragen die Last hoher Stromrechnungen“, erklärte Hawley. Es brauche ein bundesweites Moratorium, bis der Kongress Steuerzahlern garantiere, dass die Tarife nicht steigen.",
+            "Das Gesetz sieht ein Jahr Baustopp für Rechenzentren vor, auch für den Ausbau bestehender Anlagen. Ausgenommen sind Projekte, die fünf Bedingungen erfüllen: Der Betreiber muss sämtliche Stromkosten tragen, staatliche Vergünstigungen offenlegen und den Anwohnern Mitsprache ermöglichen. Verschwiegenheitsvereinbarungen sind tabu, und wer für ein Rechenzentrum enteignet wird, soll 150 Prozent des Marktwerts erhalten.",
+            "Laut seinem Büro ist Hawley der erste republikanische Senator, der ein solches Moratorium fordert. Rechenzentren sind in den USA unbeliebt: Laut einer Umfrage der University of Massachusetts Amherst unterstützt nur jeder neunte Amerikaner einen Bau in der eigenen Gegend. Auch Republikaner lehnen Rechenzentren vor ihrer Haustür im Verhältnis von fast drei zu eins ab. Bei den Zwischenwahlen im November fiel nur eine von 47 Abstimmungen zugunsten des Ausbaus aus.",
+            "Der Vorstoß fällt in eine Zeit, in der selbst KI-Firmen nach Regeln rufen. Anthropic-Chef Dario Amodei schrieb auf X, er rechne ab dem kommenden Monat mit ernsthaften Bemühungen im Kongress, das Tempo der KI-Entwicklung zu bremsen, und begrüßte neue Gesetzentwürfe in Kalifornien."
+          ],
+          "highlight": "Laut seinem Büro ist Hawley der erste republikanische Senator, der ein solches Moratorium fordert.",
+          "assessment": [
+            "Das Gesetz wird in dieser Form kaum durchkommen, aber es ist ein Signal: Der Widerstand gegen Rechenzentren ist kein Thema der Linken mehr. Wenn selbst republikanische Wähler im Verhältnis drei zu eins dagegen sind, wird der Strompreis zur Wahlkampffrage, und Hawley hat ein gutes Gespür für Populäres.",
+            "Klug ist die Konstruktion mit Bedingungen statt eines harten Verbots. Wer die Stromkosten selbst trägt und offen mit den Gemeinden redet, darf bauen. Das ist eine Forderung, gegen die die Branche schwer öffentlich argumentieren kann."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/" }
+          ],
+          "image": { "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800", "alt": "Senator Josh Hawley im US-Kapitol", "credit": "Finn Gomez / Getty Images", "license": "Artikelbild TechCrunch", "source": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/" }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Zurück in die Black Lodge: „Twin Peaks“ wird ein Spiel im Stil von Resident Evil",
+          "lead": "Bei der Day-of-the-Devs-Show vor den Game Awards wurde ein offizielles „Twin Peaks“-Spiel angekündigt. Es spielt zwischen der zweiten und dritten Staffel und hat den Segen von Mitschöpfer Mark Frost.",
+          "body": [
+            "Fast zehn Jahre nach „Twin Peaks: The Return“ wird die Serie von David Lynch und Mark Frost zu einem Videospiel. „Twin Peaks: The Game“ entsteht beim britischen Studio Radical Forge, bekannt für „Golf With Your Friends 2“, gemeinsam mit PM Studios, Paramount und dem Nachlass von David Lynch. Deadline nennt zusätzlich Observer Interactive als beteiligtes Studio. Vorgestellt wurde das Spiel am Mittwoch bei der Day-of-the-Devs-Show.",
+            "Die Handlung spielt zwischen der zweiten und der dritten Staffel. Agent Dale Cooper steckt in der Black Lodge fest und versucht zu rekonstruieren, was passiert ist und was mit Laura Palmer geschah. Bekannte Orte wie Big Ed's Gas Farm, das Bordell One Eyed Jacks und das Double R Diner sind dabei, außerdem laut den Entwicklern „die komplette Besetzung“ der Serie. Erstmals könne man die Innenstadt des Ortes frei erkunden, sagte Entwickler Harry Knott.",
+            "Optisch setzt das Spiel auf eine isometrische Lo-Fi-Grafik im 32-Bit-Stil. Vorbilder sind Survival-Horror-Klassiker der 90er wie „Dino Crisis“ und die frühen „Resident Evil“-Teile. Zwischen Detektivarbeit in der Stadt wartet man in sogenannten „Red Rooms“ auf die seltsamen Momente: „Natürlich konnten wir kein Spiel über Twin Peaks machen, ohne ein bisschen seltsam zu sein“, sagte Casey Cleeve. Es soll Rätsel und Kämpfe geben, im Trailer läuft Cooper über eine Brücke aus Spielkarten.",
+            "Mark Frost hat das Projekt bereits gelobt: „Ich verfolge ihre Fortschritte seit Jahren: Es hat das Frosty-Gütesiegel.“ Einen Termin gibt es noch nicht. Erscheinen soll „Twin Peaks: The Game“ für PC über Steam und Epic, PlayStation 5, Xbox Series X/S und Switch 2."
+          ],
+          "highlight": "Vorbilder sind Survival-Horror-Klassiker der 90er wie „Dino Crisis“ und die frühen „Resident Evil“-Teile.",
+          "assessment": [
+            "Die Wahl ist klüger, als sie zunächst wirkt. „Twin Peaks“ und die frühen „Resident Evil“-Spiele teilen die starren Kameraperspektiven, die leicht steifen Figuren und das Gefühl, dass hinter jeder Tür etwas nicht stimmt. Ein Retro-Look passt zu einer Serie, die schon 1990 wie aus der Zeit gefallen wirkte.",
+            "Die Gefahr liegt woanders: Lynchs Seltsamkeit lässt sich schwer in Rätsel und Kämpfe übersetzen, ohne sie zu erklären. Dass Frost das Projekt seit Jahren begleitet und der Nachlass beteiligt ist, lässt hoffen, dass es mehr wird als ein Fanartikel."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/twin-peaks-the-game-announced" },
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/twin-peaks-video-game-david-lynch-estate-mark-frost-approval-1237246289/" }
+          ],
+          "image": { "url": "https://assetsio.gnwcdn.com/twin-peaks-header-2.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp", "alt": "Szene aus „Twin Peaks: The Game“: ein gerahmtes Foto von Laura Palmer, darüber die Phantomzeichnung von Bob", "credit": "Radical Forge", "license": "Artikelbild Eurogamer", "source": "https://www.eurogamer.net/twin-peaks-the-game-announced" }
+        },
+        {
+          "title": "Neu zum KI-Streit bei Paradox: Fast alle Teams nutzen Claude, der EU5-Chef flucht über „Konzerngier“-Vorwürfe",
+          "lead": "Nach dem Geständnis des Crusader-Kings-Chefs legen jetzt alle Paradox-Studios offen, wie sie KI einsetzen. Das Ergebnis: in fast jedem Bereich der Entwicklung. Der Spielleiter von Europa Universalis 5 reagiert gereizt auf Kritik.",
+          "body": [
+            "Vor einer Woche hatte Alexander Oltner, Spielleiter von „Crusader Kings 3“, eingeräumt, dass er für die Erweiterung „Silk & Silver“ mit KI Ereignistexte formuliert hatte, die nicht den Qualitätsansprüchen entsprachen. Als Spielleiter sei seine Freigabe endgültig gewesen, deshalb habe niemand mehr gegengelesen. Inzwischen haben auch die Teams hinter „Stellaris“, „Victoria 3“, „Afterworld“, „Age of Wonders“ und „Europa Universalis 5“ offengelegt, wie sie KI nutzen.",
+            "Die Liste ist lang: Programmierung, Fehlersuche, Prototypen, Analyse und Designdokumente. In „Stellaris“ werden Stimmen mit KI erzeugt, bei „Afterworld“ teilweise Konzeptkunst. Johan Andersson, Spielleiter von EU5 und Chef des Studios Paradox Tinto, sagte, man habe Anfang 2026 nur einfache Recherchen mit KI gemacht, seit März nutze man Claude beim Programmieren. Paradox-Studiochef Thomas Johansson räumte ein, die Qualität der CK3-Texte sei „nicht so gewesen, wie sie hätte sein sollen“, und kündigte an, KI-Hinweise auf Steam auszuweiten.",
+            "Im Forum wurde es dann ungemütlich. Auf den Vorwurf, Paradox habe Personal abgebaut, schrieb Andersson: „Ich bin dafür verantwortlich, ein profitables Studio in Spanien aufzubauen. Die Spielerzahlen sind seit dem Start gesunken, die DLC-Kritiken sind mies, die Community hasst unsere Arbeit. Ich setze KI ein, um die Qualität zu steigern, EU5 und mein Studio wieder auf Kurs zu bringen und so viele Jobs wie möglich zu retten. Nennt das verdammt noch mal nicht ‚Konzerngier‘.“",
+            "In einer anderen Antwort sagte Andersson, Paradox beschäftige eigentlich keine Autoren: Bei „Crusader Kings 2“ habe man es versucht, aber sie hätten keine Spielinhalte bauen können. Texte zu schreiben sei nur etwa zehn Prozent der Arbeit eines Content-Designers bei EU5. „Afterworld“-Spielleiter Dan Lind gab zu, dass er die KI-Nutzung ohne die CK3-Affäre erst kurz vor Veröffentlichung erwähnt hätte.",
+            "Laut PC Gamer steht EU5 auf Steam derzeit bei „ausgeglichenen“ Nutzerwertungen, die jüngste Erweiterung bei „größtenteils negativ“. Auch neuere Inhalte für CK3, „Stellaris“ und „Victoria 3“ kamen schlecht an, seit den Offenlegungen sind die Negativwertungen gestiegen."
+          ],
+          "highlight": "Ich setze KI ein, um die Qualität zu steigern, EU5 und mein Studio wieder auf Kurs zu bringen und so viele Jobs wie möglich zu retten.",
+          "assessment": [
+            "Andersson sagt etwas, das viele Studiochefs denken, aber selten so offen: KI ist für ihn ein Rettungsring für ein Studio unter Druck. Das ist ehrlich, aber auch entlarvend. Wer gleichzeitig sagt, die Community hasse die eigene Arbeit, und mehr KI als Lösung anbietet, verwechselt Effizienz mit Qualität.",
+            "Bemerkenswert ist die Geringschätzung des Schreibens. Gerade die Ereignistexte von CK2 waren ein Grund, warum Spieler diese Reihe lieben. Paradox hat jetzt ein Glaubwürdigkeitsproblem, das größer ist als ein schlechter DLC: Die Offenlegung kam erst, als ein Fehler aufflog."
+          ],
+          "sources": [
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/" },
+            { "name": "GamesIndustry.biz", "url": "https://www.gamesindustry.biz/paradox-explains-how-ai-is-used-in-development-workflows-following-crusader-kings-3-dlc-backlash" }
+          ],
+          "image": { "url": "https://cdn.mos.cms.futurecdn.net/PwDdZEChNsy2G6nMJcDGDi-1920-80.jpg", "alt": "Ein erschrockener Papst in einer Spielszene von Paradox", "credit": "Paradox Interactive", "license": "Artikelbild PC Gamer", "source": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/" }
+        },
+        {
+          "title": "Bericht: GTA 6 Online kommt frühestens im Sommer 2027",
+          "lead": "Anders als bei GTA 5 und Red Dead Redemption 2 lässt der Mehrspielerteil diesmal auf sich warten. Laut Kotaku-Quellen dauert es noch rund ein halbes Jahr.",
+          "body": [
+            "Wer gehofft hatte, Leonida bald mit Freunden unsicher zu machen, muss sich gedulden. Laut einem Bericht von Kotaku, auf den sich Eurogamer beruft, ist der Online-Modus von GTA 6 frühestens im Sommer 2027 fertig. Die anonymen Quellen sprechen von etwa sechs Monaten, legen sich aber nicht genau fest, weil der Modus noch in Entwicklung sei. Auch eine Betaphase werde erwogen. Rockstar hat das nicht bestätigt.",
+            "Das wäre eine Abkehr vom bisherigen Muster. GTA Online ging etwa zwei Wochen nach dem Start von GTA 5 live, die Beta von Red Dead Online folgte einen Monat nach Red Dead Redemption 2. GTA 6 ist bislang ein reines Einzelspielerspiel.",
+            "Einer der Quellen zufolge könnte die längere Wartezeit damit zusammenhängen, dass das Hauptspiel ohnehin enorm viel Inhalt bietet. Der Eurogamer-Autor schreibt, er sei nach rund 60 Stunden kaum durch das dritte Kapitel gekommen.",
+            "Der frühere Twitch-Chef Dan Clancy hatte schon im September einen ähnlichen Zeitraum angedeutet. Man habe viel mit Rockstar über deren Pläne gesprochen: „Ihr werdet mit GTA 6 diesen großen Anstieg sehen, aber dann einen noch größeren nächstes Jahr, wenn sie den Mehrspielermodus starten.“"
+          ],
+          "highlight": "GTA Online ging etwa zwei Wochen nach dem Start von GTA 5 live, die Beta von Red Dead Online folgte einen Monat nach Red Dead Redemption 2.",
+          "assessment": [
+            "Unbestätigt, aber plausibel. GTA Online hat Rockstar über ein Jahrzehnt Milliarden eingebracht, der Nachfolger muss deshalb technisch und wirtschaftlich auf viele Jahre angelegt sein. Ein überhasteter Start wie 2013, als GTA Online wochenlang kaum spielbar war, wäre teurer als ein halbes Jahr Wartezeit.",
+            "Für Rockstar ist die Verzögerung auch geschäftlich bequem: Solange es keinen Online-Modus gibt, spielen die Leute die Geschichte zu Ende, und der Start im Sommer wird zum zweiten großen Ereignis mit eigenem Medienecho."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/gta-6-online-summer-2027" }
+          ],
+          "image": { "url": "https://assetsio.gnwcdn.com/GTA-6-Lucia_bnyTxLW.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp", "alt": "Lucia aus GTA 6 blickt ernst aus einem Autofenster, im Glas spiegeln sich die Lichter der Stadt", "credit": "Rockstar Games", "license": "Artikelbild Eurogamer", "source": "https://www.eurogamer.net/gta-6-online-summer-2027" }
+        },
+        {
+          "title": "Boykott gegen Microsoft: House House nimmt „Untitled Goose Game“ aus dem Xbox-Store",
+          "lead": "Das australische Studio bestätigt, dass es sein Erfolgsspiel wegen des BDS-Boykotts von Xbox entfernt hat. Die bisherigen Xbox-Einnahmen seit Frühjahr 2025 spendet es an die Bewegung.",
+          "body": [
+            "House House hat „Untitled Goose Game“ aus dem Xbox-Store genommen und das gegenüber The Verge bestätigt. Grund ist die von Palästinensern angeführte Bewegung BDS (Boycott, Divestment, Sanctions), die Microsoft im April 2025 wegen der Verbindungen des Konzerns zu Israel und zum israelischen Militär zum „vorrangigen Ziel“ erklärt hatte. Zuvor hatte TrueAchievements berichtet, dass das Spiel nicht mehr erhältlich ist.",
+            "„Im April 2025 wurde Xbox von der palästinensisch geführten BDS-Bewegung zum vorrangigen Ziel erklärt“, sagte Jake Strasser von House House. „Wir haben Untitled Goose Game im Einklang mit dem Boykott aus dem Xbox-Store genommen und spenden alle Einnahmen, die das Spiel auf Xbox seit diesem Datum erzielt hat, an BDS.“",
+            "Das Studio hatte schon sein neues Spiel „Big Walk“ in diesem Jahr wegen des Boykotts nicht für Xbox veröffentlicht. „Big Walk“ steht übrigens auf der Longlist der BAFTA Game Awards. Auch die Indie-Hits „Celeste“ und „TowerFall“ wurden dieses Jahr aus demselben Grund von Xbox entfernt.",
+            "Auf ihrer Website ruft die BDS-Bewegung dazu auf, Game-Pass-Abos zu kündigen und „Candy Crush“, „Minecraft“, „Call of Duty“ sowie „alle Produkte von Microsoft Gaming“ zu boykottieren."
+          ],
+          "highlight": "Wir haben Untitled Goose Game im Einklang mit dem Boykott aus dem Xbox-Store genommen und spenden alle Einnahmen, die das Spiel auf Xbox seit diesem Datum erzielt hat, an BDS.",
+          "assessment": [
+            "Wirtschaftlich trifft das Microsoft kaum, ein sieben Jahre altes Indie-Spiel macht auf Xbox keine großen Umsätze mehr. Die Wirkung ist symbolisch, und genau darum geht es: Nach Celeste und TowerFall zieht ein weiteres bekanntes Indie-Studio Konsequenzen, und die Liste wird länger.",
+            "Für Xbox ist das ungünstig, weil die Plattform gerade bei Indie-Spielen ihr Profil sucht. Ob man den Boykott richtig findet oder nicht: Microsoft muss damit rechnen, dass sich das Thema durch die kleinere Entwicklerszene weiter ausbreitet."
+          ],
+          "sources": [
+            { "name": "The Verge", "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott" }
+          ],
+          "image": { "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_7576323f465966792d0fb021acf5a8a81a16e9f9.1920x1080.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200", "alt": "Szene aus „Untitled Goose Game“", "credit": "House House", "license": "Artikelbild The Verge", "source": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott" }
+        },
+        {
+          "title": "Hal Barwood ist tot: Der Macher von „Indiana Jones and the Fate of Atlantis“ wurde 86",
+          "lead": "Er schrieb Drehbücher für Steven Spielberg, war mit George Lucas befreundet und wechselte dann zu Lucasfilm Games. Hal Barwood starb am 7. Dezember.",
+          "body": [
+            "Hal Barwood ist am Montag, dem 7. Dezember, im Alter von 86 Jahren gestorben. Das gab seine Familie bekannt, eine Ursache wurde nicht genannt. „Er war ein brillanter Schöpfer, ein leidenschaftlicher Vater und Freund und an vielen coolen Filmen, Videospielen und Büchern beteiligt“, schrieb seine Schwiegertochter Erin Barwood auf Facebook.",
+            "Bevor er zu Spielen kam, war Barwood in Hollywood erfolgreich. Mit seinem Partner Matthew Robbins schrieb er das Drehbuch zu Spielbergs „Sugarland Express“ und gewann dafür 1974 in Cannes den Preis für das beste Drehbuch. Spielberg zog die beiden bei „Der weiße Hai“ und „Unheimliche Begegnung der dritten Art“ zurate; statt eines Credits bekamen sie bei Letzterem eine Gewinnbeteiligung und Kurzauftritte. Barwood produzierte „Corvette Summer“ und den Fantasyfilm „Der Drachentöter“, dessen schwierige Produktion ihn nach eigenen Worten aus dem Filmgeschäft trieb.",
+            "1990 wechselte er zu Lucasfilm Games, dem späteren LucasArts. Dort leitete er „Indiana Jones and the Fate of Atlantis“ (1992), „Indiana Jones and his Desktop Adventures“ und „Indiana Jones und der Turm von Babel“, außerdem führte er bei den Videosequenzen von „Rebel Assault II“ Regie. Er blieb bis 2003 und gründete 2008 sein eigenes Studio Finite Games.",
+            "Tim Schafer, selbst LucasArts-Veteran und heute Chef von Double Fine, würdigte ihn auf Bluesky: Barwood sei „ein super kluger und inspirierender Mentor für viele von uns“ gewesen, als sie junge „Scummlets“ waren. „Ich habe so viel von ihm über das Schreiben, über Filme und über Plastikscheibenpistolen gelernt.“"
+          ],
+          "highlight": "Dort leitete er „Indiana Jones and the Fate of Atlantis“ (1992), „Indiana Jones and his Desktop Adventures“ und „Indiana Jones und der Turm von Babel“",
+          "assessment": [
+            "„Fate of Atlantis“ gilt vielen bis heute als das beste Indiana-Jones-Abenteuer nach den ersten drei Filmen, und das liegt an Barwood. Er verstand, wie ein Kinoabenteuer gebaut ist, und übertrug das auf ein Adventure mit drei verschiedenen Lösungswegen, was 1992 bemerkenswert war.",
+            "Barwood steht für eine Generation, in der Film und Spiel bei Lucas unter einem Dach zusammenwuchsen. Dass er aus Frust über Hollywood zu Spielen wechselte, war ein Glücksfall für das Medium."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/hal-barwood-dead-1237245460/" },
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/" }
+          ],
+          "image": { "url": "https://cdn.mos.cms.futurecdn.net/VctWDwbJ9ehEkkpJCx72gH-1920-80.jpg", "alt": "Hal Barwood im Innenhof seiner Wohnanlage, 2020", "credit": "Hal Barwood (Wikimedia Commons)", "license": "Artikelbild PC Gamer", "source": "https://www.pcgamer.com/games/lucasfilm-games-veteran-hal-barwood-has-died/" }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Erste Kritiken zu „Dune: Part Three“: Ein Augenschmaus, aber bei der Geschichte scheiden sich die Geister",
+          "lead": "Nach der Londoner Premiere sind die Kritiken zu Denis Villeneuves Trilogie-Finale erschienen. Deadline ist begeistert, The Hollywood Reporter und IndieWire sind deutlich skeptischer.",
+          "body": [
+            "„Dune: Part Three“ springt rund 19 Jahre nach dem zweiten Teil in die Zukunft. Paul Atreides (Timothée Chalamet) ist ein kalter Imperator, sein heiliger Krieg hat 61 Milliarden Menschen das Leben gekostet. Chani (Zendaya) führt die enttäuschten Fremen-Veteranen gegen ihn an und zieht im Verborgenen die gemeinsamen Zwillinge Leto und Ghanima groß. Florence Pugh spielt Kaiserin Irulan, Anya Taylor-Joy Pauls Schwester Alia, Robert Pattinson den Gestaltwandler Scytale. Das Drehbuch schrieb Villeneuve mit Brian K. Vaughan, Vorlage ist vor allem Frank Herberts „Der Herr des Wüstenplaneten“. Der Film dauert zweieinhalb Stunden, in den USA startet er am 18. Dezember.",
+            "Deadline ist begeistert. Villeneuve habe ein intimes Epos im Stil von David Lean gedreht statt eines Actionspektakels. Die Eröffnungsschlacht im Schlamm erinnere an „Der Soldat James Ryan“, die Sandwürmer seien noch spektakulärer als zuvor. Die Kritik lobt die vielen komplexen Frauenrollen und die Kamera von Linus Sandgren, der Greig Fraser ablöste. Sein Fazit: ein seltenes, großes und zugleich hochintelligentes Hollywood-Epos mit einem befriedigenden, hoffnungsvollen Abschluss.",
+            "The Hollywood Reporter bringt es auf die Formel „Größer ist nicht immer besser“. Weil der Film so sehr auf Pauls Unmenschlichkeit setze, nehme er dem Publikum jeden Grund, sich für ihn zu interessieren. Lady Jessica und Irulan verschwinden fast vollständig aus der Handlung, Pattinson sei „ärgerlich unterfordert“. Das Drehbuch habe zu wenig Linie, um das Interesse an den Figuren zu halten, die Eröffnungsschlacht sei dagegen mitreißend.",
+            "Noch härter urteilt IndieWire. Der Film sei „so visuell beeindruckend und so leer wie die Pyramiden von Gizeh“. Herberts Kommentar über die korrumpierende Macht sei zu einem Heist-Thriller gezähmt worden. Chalamet könne vieles, aber „beängstigend“ gehöre nicht dazu. Einig sind sich alle drei Kritiken bei der Bildgewalt, bei der Erzählung gehen sie weit auseinander."
+          ],
+          "highlight": "Einig sind sich alle drei Kritiken bei der Bildgewalt, bei der Erzählung gehen sie weit auseinander.",
+          "assessment": [
+            "Das war zu erwarten. „Der Herr des Wüstenplaneten“ ist das sperrigste der frühen Dune-Bücher: ein Roman über den Preis der Macht, in dem der Held zum Tyrannen geworden ist. Wer Paul nach Teil zwei noch als Helden sehen wollte, wird enttäuscht, und genau das war Herberts Absicht.",
+            "Dass die Kritiken so auseinandergehen, spricht eher für den Film als gegen ihn. Villeneuve hat sich offenbar nicht für die bequeme Variante entschieden. Ob das Publikum ihm folgt, entscheidet sich am Startwochenende, an dem auch „Avengers: Doomsday“ anläuft."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/dune-part-three-review-spectacular-visuals-denis-villeneuve-1237244705/" },
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/" },
+            { "name": "IndieWire", "url": "https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249/" }
+          ],
+          "image": { "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/rev-1-DUN3-11092rv2_High_Res_JPEG-H-2026.jpg?w=1296&h=730&crop=1", "alt": "Anya Taylor-Joy als Alia und Timothée Chalamet als Paul Atreides in „Dune: Part Three“", "credit": "Warner Bros. / Legendary Pictures", "license": "Artikelbild The Hollywood Reporter", "source": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/" }
+        },
+        {
+          "title": "Sundance zieht nach Boulder: 107 Filme, Radcliffe, McCarthy, Awkwafina und eine Doku über Zohran Mamdani",
+          "lead": "Das wichtigste Festival für unabhängiges Kino hat sein erstes Programm am neuen Standort in Colorado vorgestellt. Auffällig viele Filme spielen in den 80er- und 90er-Jahren.",
+          "body": [
+            "Das Sundance Film Festival findet 2027 erstmals in Boulder, Colorado, statt, vom 21. bis 31. Januar. Am Mittwoch stellte es sein Programm vor: 107 Spielfilme aus 42 Ländern, zwei mehr als im Vorjahr. 56 davon (48 Prozent) stammen von Regiedebütanten, 44 Prozent von Regisseurinnen. 102 Filme und Serien feiern Weltpremiere. Ausgewählt wurden sie aus 4877 Einreichungen aus 166 Ländern.",
+            "Am ersten Tag laufen gleich 22 Filme, darunter die Doku „Ground Game: The Election of Zohran Mamdani“ von Julia Bacha über die Wahl des New Yorker Bürgermeisters, die romantische Komödie „Dear Kevin Bacon“ mit Jessica Williams und Jake Johnson sowie die schwarze Komödie „The Worst“ mit Keira Knightley und Alicia Vikander.",
+            "Im Programm spielt Daniel Radcliffe in „Trust the Man“ einen Soldaten, der im Vietnamkrieg von einem Geheimdienstoffizier (Jonathan Groff) überwacht wird. Melissa McCarthy ist in Craig Zobels „Turpentine“ eine schüchterne Malerin, die nach einem missglückten Raub ihres Sohnes eingreift. Awkwafina spielt in „Kate Might Die“ eine Marathonläuferin mit Brustkrebs. Lin-Manuel Miranda verfilmt das Musical „Octet“ über acht handysüchtige Fremde mit Amanda Seyfried, Rachel Zegler und Gaten Matarazzo.",
+            "„Es gibt viele Filme über die 80er- oder 90er-Jahre“, sagt Programmchefin Kim Yutani. Dazu zählen Dokus über den Journalisten Bill Moyers, über Heidi Fleiss, über die moralische Panik um die Teletubbies und die von Ryan Murphy produzierte Serie „Calvin Klein: Inside Out“. R.J. Cutler porträtiert in „Our Julie“ Julie Andrews. Der Sloan-Preis für die beste Darstellung von Wissenschaft geht vorab an Robert Connollys „Shiver“."
+          ],
+          "highlight": "„Es gibt viele Filme über die 80er- oder 90er-Jahre“, sagt Programmchefin Kim Yutani.",
+          "assessment": [
+            "Der Umzug von Park City nach Boulder ist der größte Einschnitt in der Geschichte des Festivals, und das Programm wirkt, als wolle man nichts riskieren: viele bekannte Gesichter, viele Dokus mit Promi-Thema. Das ist verständlich, ein neuer Standort braucht Aufmerksamkeit.",
+            "Spannend ist die Mamdani-Doku zum Auftakt. Sundance war immer politisch, aber einen Film über einen amtierenden, polarisierenden Politiker an den ersten Tag zu setzen, ist ein Statement. Die Nostalgiewelle mit Teletubbies und Calvin Klein dagegen passt zu einem Kino, das sich gern rückwärts orientiert."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/sundance-2027-lineup-movies-1237245020/" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/12/Sundance-Film-Festival-2027.jpg?w=1024", "alt": "Szenen aus Sundance-Filmen: Keira Knightley und Alicia Vikander in „The Worst“, Awkwafina in „Kate Might Die“ und Melissa McCarthy in „Turpentine“", "credit": "Sundance Institute", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/sundance-2027-lineup-movies-1237245020/" }
+        },
+        {
+          "title": "„Spaceballs: The New One“: Erster Teaser, Rick Moranis ist wieder Dark Helmet",
+          "lead": "Fast 40 Jahre nach Mel Brooks' Star-Wars-Parodie zeigt Amazon MGM den ersten Teaser zur Fortsetzung. Die alte Besetzung ist zurück, Kinostart in Nordamerika ist am 23. April.",
+          "body": [
+            "Amazon MGM Studios hat den ersten Teaser und erste Fotos zu „Spaceballs: The New One“ veröffentlicht. Rick Moranis kehrt als Dark Helmet zurück, es ist seine erste große Kinorolle in einem Realfilm seit Jahrzehnten. Mel Brooks spielt wieder Yogurt, Bill Pullman Lone Starr, Daphne Zuniga Prinzessin Vespa und George Wyner Colonel Sandurz. Neu dabei sind Josh Gad, Keke Palmer, Lewis Pullman und Anthony Carrigan.",
+            "Die offizielle Inhaltsangabe ist selbst schon eine Parodie: Vierzig Jahre nach dem ersten Film ist die Galaxis erneut bedroht, und zwar von einer Gefahr, die „so völlig frei von originellen Ideen“ ist, dass sie die Vergangenheit zurückbringen will, „jedes letzte bisschen davon“. Lone Starr ist untergetaucht, Vespa sitzt auf dem Thron, und den „Schwartz“ gibt es nur noch für Premium-Abonnenten.",
+            "Die letzte Hoffnung ruht auf Vespas „intellektuell unbelastetem“ Sohn Prinz Starburst (Lewis Pullman) und der geheimnisvollen Palastberaterin Destiny (Keke Palmer), die laut Inhaltsangabe beide „attraktiv und ansprechend für ein jüngeres Publikum“ sind. Laut Ars Technica nimmt der Teaser neben Star Wars auch „Dune“ und „Avatar“ aufs Korn.",
+            "Regie führt Josh Greenbaum, das Drehbuch stammt von Josh Gad, Dan Hernandez und Benji Samit. Gedreht wurde, natürlich, in „Schwartzvision“. In Nordamerika startet der Film am 23. April."
+          ],
+          "highlight": "Rick Moranis kehrt als Dark Helmet zurück, es ist seine erste große Kinorolle in einem Realfilm seit Jahrzehnten.",
+          "assessment": [
+            "Die Inhaltsangabe macht genau das Richtige: Sie verspottet das Fortsetzungs- und Reboot-Geschäft, zu dem der Film selbst gehört. Das ist der Ton, der „Spaceballs“ 1987 ausmachte, und der Abo-Witz mit dem Schwartz trifft die Streaming-Gegenwart ziemlich genau.",
+            "Das eigentliche Ereignis ist Rick Moranis. Er hatte sich nach dem Tod seiner Frau in den 90ern fast vollständig aus Hollywood zurückgezogen. Dass er für diese Rolle zurückkommt, sagt viel über die Zuneigung zu diesem Film, und zu Mel Brooks, der inzwischen 100 Jahre alt ist."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/spaceballs-the-new-one-trailer-photos-1237245837/" },
+            { "name": "Trailer: Spaceballs: The New One", "url": "https://www.youtube.com/watch?v=ykEF7XkoZUY" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/12/SPBL_2027_UT_01400_R.jpg?w=1024", "alt": "Szenenbild aus „Spaceballs: The New One“", "credit": "Amazon MGM Studios", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/spaceballs-the-new-one-trailer-photos-1237245837/" }
+        },
+        {
+          "title": "Trailer zu „Sonic the Hedgehog 4“: Zeitreise mit Amy, Shadow und Metal Sonic",
+          "lead": "Paramount und Sega haben den ersten Trailer zum vierten Sonic-Film veröffentlicht. Jim Carrey ist als Robotnik wieder dabei, Start ist am 19. März 2027.",
+          "body": [
+            "Paramount Pictures und Sega haben den ersten offiziellen Trailer zu „Sonic the Hedgehog 4“ gezeigt. Laut Inhaltsangabe taucht in Green Hills eine geheimnisvolle Igelin mit Hammer namens Amy auf und überbringt eine Warnung: Sonics Erzfeind Dr. Robotnik lebt und will die Geschichte umschreiben, um die Welt zu beherrschen. Sonic und seine Freunde, darunter Shadow, müssen ihn auf einer rasanten Reise durch die Zeit aufhalten, ebenso wie seine scheinbar unaufhaltsame neue Schöpfung Metal Sonic.",
+            "Jim Carrey spielt wieder Robotnik, Ben Schwartz spricht im Original Sonic, Kristen Bell ist neu dabei. Im Trailer sind neben Sonic auch Tails, Amy, Knuckles und Shadow zu sehen. Regie führt erneut Jeff Fowler, das Drehbuch schrieb John Whittington.",
+            "Laut VGC startet der Film am 19. März 2027 in den Kinos und ist der erste der Reihe, der auch in IMAX läuft. Die Erwartungen sind hoch: „Sonic the Hedgehog 3“ war mit 218,8 Millionen Dollar in Nordamerika und 425 Millionen weltweit der erfolgreichste Teil, die gesamte Reihe hat laut Deadline mehr als 1,1 Milliarden Dollar eingespielt."
+          ],
+          "highlight": "Sonics Erzfeind Dr. Robotnik lebt und will die Geschichte umschreiben, um die Welt zu beherrschen.",
+          "assessment": [
+            "Die Sonic-Filme sind eine der wenigen Spiele-Verfilmungen, die mit jedem Teil besser und erfolgreicher wurden. Mit Amy und Metal Sonic greift Teil vier jetzt Figuren auf, die Fans seit „Sonic CD“ kennen, inklusive Zeitreise. Das ist kluge Fanpflege.",
+            "Der März-Termin ist geschickt gewählt, weit weg vom Weihnachtsgedränge. Ob Carrey als Robotnik nach seinem Tod im dritten Teil zurückkehrt, wird der Film erklären müssen. Der Trailer weicht der Frage elegant aus."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/sonic-the-hedgehog-4-trailer-jim-carrey-paramount-1237245540/" },
+            { "name": "VGC", "url": "https://www.videogameschronicle.com/news/the-official-sonic-the-hedgehog-4-movie-trailer-shows-sonic-tails-amy-knuckles-and-shadow-travelling-through-time/" },
+            { "name": "Trailer: Sonic the Hedgehog 4", "url": "https://www.youtube.com/watch?v=lbnbHkpQRPw" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/12/image004.jpg?w=1024", "alt": "Sonic, Amy und Shadow stehen in einer Wüstenlandschaft", "credit": "Paramount Pictures / Sega", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/sonic-the-hedgehog-4-trailer-jim-carrey-paramount-1237245540/" }
+        },
+        {
+          "title": "Neu zur Filmförderung: Taylor Sheridan sagt die Anhörung im Kongress kurzfristig ab",
+          "lead": "Der „Yellowstone“-Schöpfer sollte heute für eine bundesweite Steuerförderung von Film und Fernsehen werben. Jetzt fehlt sein Name auf der Liste, und das Gesetz wird dieses Jahr wohl nichts mehr.",
+          "body": [
+            "Taylor Sheridan hat seine Teilnahme an der Anhörung im Repräsentantenhaus zur geplanten Bundes-Steuerförderung für Film und Fernsehen abgesagt. Sein Name stand am Mittwoch nicht mehr auf der Website des Ways-and-Means-Ausschusses, das Büro des texanischen Abgeordneten Nathaniel Moran, eines der wichtigsten Unterstützer, bestätigte die Absage. Einen Grund nannte The Hollywood Reporter nicht.",
+            "Damit sind Ron Howard, Jeremy Renner und Sean Astin die einzigen Hollywood-Stars, die am Donnerstag auftreten. Daneben sprechen Andrea Sporcic Klund vom Filmbüro in Missouri, der Requisiteur und Gewerkschaftsvertreter Brook Yeaton von der IATSE und Adam Michel vom libertären Cato Institute.",
+            "Der „Motion Picture, Television, and Entertainment Revitalization Act“ wird nach Einschätzung des Hollywood Reporter dieses Jahr immer unwahrscheinlicher. Befürworter suchen in letzter Minute nach einem Gesetzespaket, an das sie die Förderung anhängen können. Der Kongress geht bald in die Weihnachtspause und muss zuvor noch den Haushalt sichern, um einen Stillstand der Regierung zu vermeiden.",
+            "Sheridan wäre ein wichtiges Zugpferd gewesen: Er hat Fans in beiden politischen Lagern, und Serien wie „Yellowstone“ und „The Madison“ zeigen die Landschaften von Montana, Utah und Texas. Immerhin ist mit Renner der Star seiner Serie „Mayor of Kingstown“ dabei. Kinobetreiber und Kreative drängen derweil laut THR darauf, ebenfalls von der Förderung zu profitieren."
+          ],
+          "highlight": "Der „Motion Picture, Television, and Entertainment Revitalization Act“ wird nach Einschätzung des Hollywood Reporter dieses Jahr immer unwahrscheinlicher.",
+          "assessment": [
+            "Sheridans Absage ist ein schlechtes Zeichen für die Lobby. Gerade er hätte republikanische Abgeordnete erreichen können, die mit Hollywood sonst wenig anfangen. Ohne ihn wirkt die Anhörung wie das, was sie ist: eine Branche, die um Geld bittet.",
+            "Das Gesetz ist nicht tot, aber es wird in den neuen Kongress rutschen. Bis dahin drehen die großen Produktionen weiter in Kanada, Großbritannien und Ungarn, und genau das sollte die Förderung eigentlich ändern."
+          ],
+          "sources": [
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/business/business-news/taylor-sheridan-congress-hearing-federal-tax-credit-1236773135/" }
+          ],
+          "image": { "url": "https://www.hollywoodreporter.com/wp-content/uploads/2025/10/GettyImages-1441279678.jpg?crop=0px%2C112px%2C3955px%2C2213px&resize=1440%2C810", "alt": "Produzent Taylor Sheridan", "credit": "Getty Images", "license": "Artikelbild The Hollywood Reporter", "source": "https://www.hollywoodreporter.com/business/business-news/taylor-sheridan-congress-hearing-federal-tax-credit-1236773135/" }
+        },
+        {
+          "title": "DiCaprio zieht aufs Paramount-Gelände: Appian Way unterschreibt Exklusivvertrag",
+          "lead": "Leonardo DiCaprios Produktionsfirma bekommt bei Paramount einen First-Look-Vertrag für Film und Fernsehen. Damit setzt sich eine lange Partnerschaft fort.",
+          "body": [
+            "Paramount Pictures hat Leonardo DiCaprio und seine Produktionsfirma Appian Way unter einen First-Look-Vertrag genommen. Paramount bekommt damit als erstes Studio die Möglichkeit, Projekte von Appian Way zu übernehmen. DiCaprio und seine Produktionspartnerin Jennifer Davisson ziehen mit ihren Büros auf das Paramount-Gelände. Für die Fernsehprojekte ist Matt Thunell zuständig, Präsident von Paramount Television Studios.",
+            "Der Vertrag setzt eine lange Zusammenarbeit fort. Paramount war an mehreren Filmen mit DiCaprio beteiligt, darunter Oscar-Gewinner wie „Titanic“, „Departed“, „Shutter Island“, „The Wolf of Wall Street“ und „One Battle After Another“. Appian Way besteht seit 2001.",
+            "„Wir haben Appian Way gegründet, um komplexe Geschichten zu fördern und Künstlern eine Stimme zu geben“, erklärten DiCaprio und Davisson. „Paramount teilt diese Überzeugung und hat den Ehrgeiz dazu.“ Man wolle gemeinsam außergewöhnliche Geschichten auf die große und die kleine Leinwand bringen.",
+            "Paramount gehört inzwischen zu David Ellisons Skydance und steht vor der Fusion mit Warner Bros. Am selben Tag meldete The Hollywood Reporter, dass die von DiCaprio produzierte Dokumentation „Nine Little Indians“ 2027 in die Kinos kommt."
+          ],
+          "highlight": "DiCaprio und seine Produktionspartnerin Jennifer Davisson ziehen mit ihren Büros auf das Paramount-Gelände.",
+          "assessment": [
+            "Für David Ellison ist das ein Prestigegewinn. Paramount unter Skydance will zeigen, dass es auch für anspruchsvolles Kino steht, nicht nur für Franchises, und DiCaprio ist dafür das bestmögliche Aushängeschild.",
+            "Für DiCaprio ist es ein sicherer Hafen in einer unruhigen Branche. Nach der Absage an „Cliff Booth“ wird interessant, welche Projekte er jetzt zuerst bei Paramount einbringt."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/leonardo-dicaprio-appian-paramount-pictures-1237245638/" },
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/business/business-news/leonardo-dicaprio-appian-way-paramount-1236773076/" }
+          ],
+          "image": { "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/01/Leonardo-DiCaprio-getty-H-2026.png?w=1296&h=730&crop=1", "alt": "Leonardo DiCaprio", "credit": "Amy Sussman / Getty Images", "license": "Artikelbild The Hollywood Reporter", "source": "https://www.hollywoodreporter.com/business/business-news/leonardo-dicaprio-appian-way-paramount-1236773076/" }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "Ein Elefant, 513 Steinwerkzeuge: Frühmenschen in Äthiopien zerlegten schon vor 2,6 Millionen Jahren Riesentiere",
+          "lead": "Im Afar-Gebiet haben Forscher den bislang ältesten Nachweis gefunden, dass Frühmenschen einen Elefanten zerlegt haben. Der Fund zeigt Zusammenarbeit ganz am Anfang der Werkzeugherstellung.",
+          "body": [
+            "An der Fundstelle Ali Toyta 2 im Gebiet Ledi-Geraru in der äthiopischen Afar-Region haben Archäologen die Knochen eines ausgewachsenen Elefantenverwandten gefunden, umgeben von Hunderten Steinwerkzeugen. Die Fundstelle ist 2,6 Millionen Jahre alt und damit der älteste bekannte Beleg dafür, dass Frühmenschen einen Elefanten zerlegt haben. Geleitet wurde das Team von David R. Braun von der George Washington University und dem Max-Planck-Institut für evolutionäre Anthropologie in Leipzig, die Studie erschien in Nature.",
+            "Das Tier wog rund zehn Tonnen. Insgesamt fanden die Forscher 513 bearbeitete Steinwerkzeuge, zwei Schlagsteine und zahlreiche Knochen- und Zahnreste. Weil feiner Seeufer-Schlamm die Stelle schnell bedeckte, entstand sie wahrscheinlich in weniger als einem Monat. Es handelt sich also um ein einzelnes Ereignis, nicht um eine über lange Zeit gewachsene Ansammlung.",
+            "Die Werkzeuge wurden vor Ort hergestellt, meist aus feinkörnigem Rhyolith. 17 Herstellungsabfolgen ließen sich rekonstruieren. Einige der Gesteinsbrocken wurden zur Fundstelle getragen, zusammen wiegen sie mehr, als ein Einzelner tragen konnte. Zusammensetzbare Bruchstücke von Schlagsteinen lagen gehäuft dort, wo die meisten Schädelknochen waren: Die Frühmenschen haben den Schädel wohl aufgeschlagen, um an das Fett zu kommen.",
+            "Sie waren nicht allein. Kotreste, Bissspuren von Raubtieren und Schäden durch Krokodile zeigen, dass der Kadaver auch andere anlockte. Eine Rippe trägt sowohl Raubtier-Bissspuren als auch Schnittspuren von Steinwerkzeugen. Der Fund stammt aus der Anfangszeit der Oldowan-Werkzeugkultur, die mit dem Aufkommen der Gattung Homo verbunden ist. Große Schlachtplätze für Elefanten kannte man bisher erst aus späteren Phasen der Altsteinzeit."
+          ],
+          "highlight": "Einige der Gesteinsbrocken wurden zur Fundstelle getragen, zusammen wiegen sie mehr, als ein Einzelner tragen konnte.",
+          "assessment": [
+            "Das ist ein wichtiger Fund, weil er zeigt, wofür die ältesten Werkzeuge überhaupt da waren. Bisher wusste man, dass es um diese Zeit Steinwerkzeuge gab, aber kaum, wie sie eingesetzt wurden. Hier sieht man eine Gruppe, die Material heranschafft, vor Ort Werkzeuge macht und einen riesigen Kadaver gegen Raubtiere verteidigt.",
+            "Das verschiebt das Bild der frühen Menschen weg vom Aasfresser, der Reste abnagt, hin zu einer organisierten Gruppe. Zusammenarbeit war offenbar von Anfang an Teil der Geschichte, nicht erst eine spätere Errungenschaft."
+          ],
+          "sources": [
+            { "name": "Archaeology Magazine (archaeologymag.com)", "url": "https://archaeologymag.com/2026/12/earliest-known-elephant-butchery-found-in-ethiopia/" }
+          ],
+          "image": { "url": "https://archaeologymag.com/wp-content/uploads/earliest-elephant-butchery-ethiopia-1.webp", "alt": "Archäologen legen die Fundstelle Ali Toyta 2 in der äthiopischen Afar-Region frei", "credit": "Christopher Campisano", "license": "Artikelbild archaeologymag.com", "source": "https://archaeologymag.com/2026/12/earliest-known-elephant-butchery-found-in-ethiopia/" }
+        },
+        {
+          "title": "Ein Dackel im Nonnenkloster: Alte DNA zeigt, dass Hunderassen im Mittelalter entstanden",
+          "lead": "Eine Studie in Nature hat das Erbgut von 51 historischen Hunden untersucht. Bis ins Hochmittelalter waren Europas Hunde genetisch fast einheitlich, dann trennten sich die Linien.",
+          "body": [
+            "Die meisten heutigen Hunderassen wurden im 19. Jahrhundert festgelegt, zuerst in Großbritannien. Züchter kreuzten damals wild und dokumentierten wenig. Ein Team um die Genetikerin Laura Botigué vom Centre for Research in Agricultural Genomics in Barcelona hat deshalb die Genome von 51 Hunden aus Spanien, Deutschland und Ungarn sequenziert, zwischen 5800 und 127 Jahre alt, und mit mehr als 300 heutigen Rassen verglichen. Die DNA stammt aus dem besonders dichten Felsenbein im Innenohr.",
+            "Ab etwa 4000 Jahren vor heute, in der Bronzezeit, verschmolzen Europas Hunde zu einer einheitlichen Population, ohne erkennbare regionale Unterschiede. Rätselhaft bleibt die Römerzeit: Römische Autoren beschrieben rund 80 Hundetypen, die untersuchten Tiere waren zwischen 31 und 67 Zentimeter hoch. Trotzdem zeigt keines eine besondere Verwandtschaft zu einer heutigen Rasse. Möglicherweise gingen römische Linien mit dem Ende des Reiches und seiner Handelswege verloren.",
+            "Auch frühmittelalterliche Hunde zwischen 550 und 1200 sitzen noch am „Stamm“ des Stammbaums. Danach änderte sich das: Sechs von zehn Hunden aus der Zeit nach 1200 sind bestimmten heutigen Rassen näher. Von zwei Hunden aus Barcelona aus dem 12. oder 13. Jahrhundert ähnelt einer dem spanischen Windhund Galgo español, der andere Spaniels und Vorstehhunden. Ein schlanker Hund von einer deutschen Burg, begraben 1534, ähnelt Windhunden wie dem Deerhound, ein Wachhund aus Soest um 1600 mit Halsband der Englischen Bulldogge.",
+            "Das auffälligste Ergebnis ist ein kleiner Hund aus einem deutschen Zisterzienserinnenkloster, begraben zwischen 1522 und 1657. Er liegt genetisch im normalen Bereich heutiger Dackel und trägt sogar die Genvariante für die kurzen Beine. Bisher dachte man, die Dackelzucht habe nicht vor dem 18. Jahrhundert begonnen. „Obwohl es die Rasse noch nicht gab, sah er genetisch wie ein Dackel aus“, sagt Botigué. Warum ein Jagdhund für Dachsbaue bei Nonnen lebte, ist offen. Als Treiber vermutet sie die Jagd reicher Leute und Hunde als diplomatische Geschenke."
+          ],
+          "highlight": "Er liegt genetisch im normalen Bereich heutiger Dackel und trägt sogar die Genvariante für die kurzen Beine.",
+          "assessment": [
+            "Eine schöne Studie, weil sie eine Lücke schließt, die die Hundeforschung lange hatte: Fast alle alten Hundegenome stammten aus der Vorgeschichte, die entscheidenden letzten tausend Jahre fehlten. Jetzt zeigt sich, dass die Rassenbildung kein Werk viktorianischer Zuchtvereine allein war, sondern im Hochmittelalter mit Handel und Wohlstand begann.",
+            "Der Klosterdackel ist das Detail, das hängen bleibt, und er zeigt nebenbei, wie willkürlich Rassestandards sind. Ein Züchter würde ihm wohl die Anerkennung verweigern, weil Farbe oder Größe nicht passen. Die Gene sehen das anders."
+          ],
+          "sources": [
+            { "name": "Ars Technica", "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/" }
+          ],
+          "image": { "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg", "alt": "Hunde verschiedener Rassen vor einem grauen Hintergrund", "credit": "Klaus Vedfelt / Getty Images", "license": "Artikelbild Ars Technica", "source": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/" }
+        },
+        {
+          "title": "390 Schädel unter dem Amphitheater von Cartagena: Spuren der römischen Eroberung von 209 v. Chr.?",
+          "lead": "Unter der römischen Arena im spanischen Cartagena liegt eine Grube mit Hunderten menschlichen Schädeln. Die Bürgermeisterin spricht von einer „begrabenen Armee“, die Forscher mahnen zur Vorsicht.",
+          "body": [
+            "Archäologen haben in Cartagena 390 menschliche Schädel und 22 Pferdeschädel entdeckt. Erste Datierungen deuten auf eine Ablagerung vor rund 2200 Jahren hin. Nach ersten Beobachtungen stammen die Schädel überwiegend von Männern zwischen 20 und 35 Jahren. Bürgermeisterin Noelia Arroyo sprach wegen des Ausmaßes von einer „begrabenen Armee“.",
+            "Gefunden wurden die Schädel am Westende der Zuschauerränge des römischen Amphitheaters, neben der Porta Libitinaria, durch die die Römer Tote aus der Arena trugen. Sie liegen in einer natürlichen Mulde im Fels, mindestens in drei Schichten, älter als das Amphitheater selbst. Amphorenscherben und Gefäße aus dem späten 3. und frühen 2. Jahrhundert v. Chr., eine karthagische Münze aus der Zeit um 220 bis 215 v. Chr. und die Radiokarbondatierung eines Pferdeknochens passen zusammen.",
+            "Die führende Hypothese verbindet den Fund mit dem Jahr 209 v. Chr., als der römische Feldherr Scipio im Zweiten Punischen Krieg Qart Hadasht eroberte, die karthagische Hauptstadt in Iberien und das heutige Cartagena. Die antiken Autoren Polybios und Livius beschreiben die brutale Einnahme. Möglich ist aber auch ein Zusammenhang mit 206 v. Chr., als Scipio in derselben Stadt Anführer einer Meuterei bestrafen ließ, oder mit mehreren Ereignissen.",
+            "Grabungsleiter José Miguel Noguera Celdrán mahnt zur Vorsicht. Es gebe bisher keinen Beleg für die Verbindung mit 209 v. Chr., auch nicht dafür, dass es Krieger waren oder wie sie starben. Verletzungen aus dem Todeszeitpunkt oder sichere Spuren von Enthauptungen sind nicht nachgewiesen. Zwanzig Proben gehen an das Max-Planck-Institut für evolutionäre Anthropologie in Leipzig, wo die DNA untersucht wird. Ab Januar sollen Besucher die laufenden Arbeiten verfolgen können."
+          ],
+          "highlight": "Es gebe bisher keinen Beleg für die Verbindung mit 209 v. Chr., auch nicht dafür, dass es Krieger waren oder wie sie starben.",
+          "assessment": [
+            "Der Fund ist spektakulär, und die Versuchung ist groß, ihn sofort mit Scipio zu verbinden. Daten und Zahl passen tatsächlich verblüffend gut. Gut, dass der Grabungsleiter bremst: Ohne Verletzungsspuren und ohne Datierung der Menschenknochen selbst ist die „begrabene Armee“ vorerst eine Erzählung des Rathauses.",
+            "Die DNA-Analyse in Leipzig wird entscheidend. Zeigen die Toten eine nordafrikanische oder iberische Herkunft, wäre das ein starkes Indiz für karthagische Verteidiger. Dann hätte man einen seltenen archäologischen Beleg für ein Ereignis, das man bisher nur aus antiken Texten kennt."
+          ],
+          "sources": [
+            { "name": "Archaeology Magazine (archaeologymag.com)", "url": "https://archaeologymag.com/2026/12/skulls-found-under-roman-amphitheater-in-cartagena/" }
+          ],
+          "image": { "url": "https://archaeologymag.com/wp-content/uploads/skulls-amphitheater-cartagena-1.webp", "alt": "Freigelegte menschliche Schädel unter dem römischen Amphitheater von Cartagena", "credit": "Stadtverwaltung Cartagena", "license": "Artikelbild archaeologymag.com", "source": "https://archaeologymag.com/2026/12/skulls-found-under-roman-amphitheater-in-cartagena/" }
+        },
+        {
+          "title": "Gold von vielen Händen: Die Opfergaben der Muisca waren Gemeinschaftswerk",
+          "lead": "Eine Analyse von Goldfiguren aus Kolumbien widerspricht der Annahme, dass jede Muisca-Opfergabe aus einer einzigen Werkstatt stammte. Zugang zu Gold war offenbar breit gestreut.",
+          "body": [
+            "Bei Straßenbauarbeiten nahe der Stadt Sopó in Kolumbien wurden an der Fundstelle Divino Niño sechs Tongefäße entdeckt. Drei waren von Plünderern oder jüngeren Eingriffen beschädigt, die anderen drei enthielten Objekte aus Gold und Smaragde. Radiokarbondaten aus zwei Gefäßen liegen zwischen 1304 und 1365 sowie zwischen 1437 und 1522. Der Ort wurde also über mindestens zwei Generationen genutzt.",
+            "Ein Team um Agnese Benzonelli von der University of Cambridge untersuchte die 34 Metallobjekte mit Mikroskopen und einem tragbaren Röntgengerät. Die meisten sind kleine gegossene Figuren, sogenannte Tunjos. Die Wachsmodelle unterschieden sich stark: Manche Gesichter sind sorgfältig symmetrisch, andere haben ungleiche Augen und dicke, unregelmäßige Wachsstränge.",
+            "Auch das Metall ist sehr unterschiedlich zusammengesetzt: zwischen 30 und 80 Prozent Gold, 2 bis 61 Prozent Kupfer und 6 bis 18 Prozent Silber. Weil die Muisca Silber nicht eigens verarbeiteten, verrät das Verhältnis von Silber zu Gold die Herkunft des Goldes. Die Werte schwanken zwischen den Gefäßen und sogar innerhalb eines Gefäßes. Das Gold stammt also aus mehreren Lieferungen und wohl mehreren Quellen, in der Region selbst gibt es keine Goldvorkommen.",
+            "Bisher nahm man an, dass jede Opfergabe der Muisca von einer einzigen Werkstatt oder einem einzelnen Handwerker stammte. Die Forscher deuten die Gefäße nun als bewusst zusammengestellte Bündel, zu denen viele Menschen Gold, Können und Rituale beitrugen. Eine Neuauswertung von 15 weiteren Muisca-Opfergaben ergab dasselbe Bild. Die Studie erschien in Archaeological and Anthropological Sciences."
+          ],
+          "highlight": "Bisher nahm man an, dass jede Opfergabe der Muisca von einer einzigen Werkstatt oder einem einzelnen Handwerker stammte.",
+          "assessment": [
+            "Die Muisca sind die Kultur hinter der Legende vom „El Dorado“, und ihr Gold wurde lange als Zeichen einer Elite gelesen, die Reichtum und Rituale kontrollierte. Diese Studie zeichnet ein anderes Bild: Gold war etwas, das viele Menschen beitragen konnten, und Vielfalt war offenbar Teil des Rituals.",
+            "Das ist methodisch sauber gemacht, weil es nicht bei einem Fund stehen bleibt, sondern 15 weitere Opfergaben gegenprüft. Ein kleiner Fund mit großer Wirkung auf die Frage, wie gleich oder ungleich diese Gesellschaft war."
+          ],
+          "sources": [
+            { "name": "Archaeology Magazine (archaeologymag.com)", "url": "https://archaeologymag.com/2026/12/muisca-gold-offerings-were-made-by-many-hands/" }
+          ],
+          "image": { "url": "https://archaeologymag.com/wp-content/uploads/muisca-gold-offerings-1.webp", "alt": "Goldfiguren, ein gerolltes Goldband und Smaragde aus einer Muisca-Opfergabe", "credit": "Benzonelli et al., Archaeological and Anthropological Sciences (2026)", "license": "Artikelbild archaeologymag.com", "source": "https://archaeologymag.com/2026/12/muisca-gold-offerings-were-made-by-many-hands/" }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Neu zu Bronson Reed: Zehn Glockenschläge in Melbourne, und für Oba Femi gibt es laut Bericht keine Rückkehrpläne",
+          "lead": "Beim Auftakt der Australien-Tour hat WWE Bronson Reed in seiner Heimat gewürdigt, CM Punk sprach zu den Fans. Gleichzeitig berichtet der Wrestling Observer, dass es für Oba Femi derzeit keinen Rückkehrtermin gibt.",
+          "body": [
+            "WWE hat am Mittwoch in Melbourne die erste Live-Show der Australien-Tour veranstaltet, rund elf Tage nach dem Tod von Bronson Reed. Laut einem Zuschauerbericht im PWTorch-Forum kamen etwa 12.000 Fans. Zu Beginn erschien die Gedenkgrafik für Jermaine Haley alias Bronson Reed auf der Leinwand, alle Wrestler stellten sich auf die Rampe, und die ganze Halle stand auf.",
+            "CM Punk sprach über das Hallenmikrofon. Er erzählte, wie beliebt Reed gewesen sei, wie stolz er darauf war, ein australischer Wrestler zu sein, und wie sehr er sich auf diese Tour gefreut hatte. Er bat das Publikum, laut zu sein, weil Reed das gewollt hätte. Danach liefen ein Video und der traditionelle Abschied mit zehn Glockenschlägen, die Halle schwieg. Kevin Owens, Johnny Gargano, Candice LeRae, Fatal Influence, Finn Balor, Damian Priest und Punk trugen schwarze Armbinden mit den Initialen BR. Punk ließ die verbliebenen Fans nach der Show noch einmal Reeds Namen rufen.",
+            "Unterdessen berichtet Bryan Alvarez vom Wrestling Observer, dass WWE für Oba Femi derzeit keine Rückkehr plant. „Im Moment haben sie kein Rückkehrdatum für Oba Femi. Es gibt keine Pläne für seine Rückkehr“, sagte er am Mittwoch. Was das bedeute, wisse er nicht, er betonte ausdrücklich, dass seine Gesprächspartner keine Insider-Informationen hätten. Femi war der Letzte, der mit Reed im Ring stand: Reed hatte Freunden erzählt, der Zusammenprall mit Femi bei Crown Jewel am 7. November habe die inneren Verletzungen verursacht.",
+            "Niemand macht Femi Vorwürfe, die Rechtsmedizin stuft Reeds Tod als Unfall ein. Cageside Seats erinnert an D'Lo Brown, der nach dem Unfall, bei dem Darren Drozdov 1999 querschnittsgelähmt wurde, nach eigener Aussage nie darüber hinwegkam. Noch Anfang der Woche hatte TKO-Präsident Mark Shapiro Femi als einen der Stars der Zukunft genannt."
+          ],
+          "highlight": "Femi war der Letzte, der mit Reed im Ring stand: Reed hatte Freunden erzählt, der Zusammenprall mit Femi bei Crown Jewel am 7. November habe die inneren Verletzungen verursacht.",
+          "assessment": [
+            "Die Würdigung in Melbourne war offenbar würdevoll, und dass ausgerechnet Punk, der sonst für Ecken und Kanten steht, sich so viel Zeit nahm, sagt viel über die Stimmung in der Kabine. In Australien bekommt Reeds Tod ein Gewicht, das ein Video im Vorprogramm nicht hatte.",
+            "Die Meldung zu Femi ist ausdrücklich vage, und so sollte man sie auch lesen. Sie zeigt aber das menschliche Problem hinter dem Unglück: Ein Wrestler, den WWE zum nächsten großen Star aufbauen wollte, muss mit etwas leben, für das er nichts kann. Ihm Zeit zu lassen, ist das einzig Richtige."
+          ],
+          "sources": [
+            { "name": "PWTorch", "url": "https://www.pwtorch.com/site/2026/12/09/wwe-wrestlers-and-fans-pay-tribute-to-bronson-reed-at-opening-house-show-in-australia/" },
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/wwe/490882/oba-femi-not-in-wwe-current-plans-after-bronson-reed-death-guilt-questions-pro-wr" }
+          ],
+          "image": { "url": "https://www.pwtorch.com/site/wp-content/uploads/post/2026/11/IMG_9699.jpg", "alt": "Gedenkgrafik von WWE für Jermaine Haley alias Bronson Reed, 1988–2026", "credit": "WWE", "license": "Artikelbild PWTorch", "source": "https://www.pwtorch.com/site/2026/12/09/wwe-wrestlers-and-fans-pay-tribute-to-bronson-reed-at-opening-house-show-in-australia/" }
+        },
+        {
+          "title": "TKO-Chef Shapiro lobt den „herkulischen“ Einsatz in Saudi-Arabien und will mehr Live-Shows wie unter Vince McMahon",
+          "lead": "Mark Shapiro hat seine Belegschaft für die Events in Saudi-Arabien gelobt, ohne Bronson Reed zu erwähnen. Auf einer Investorenkonferenz kündigte er mehr House Shows an und nannte seine Zukunftsstars.",
+          "body": [
+            "TKO-Präsident Mark Shapiro hat am Sonntag eine E-Mail an die Belegschaft geschickt, die zuerst Post Wrestling veröffentlichte. Darin lobt er die Teams für eine Reihe von Events im Nahen Osten 2026, darunter WWE Royal Rumble, Night of Champions und Crown Jewel, mehrere UFC-Veranstaltungen und Zuffa Boxing. Es sei ein „mutiger, herkulischer Kraftakt“ gewesen, in einem „gefährlichen, herausfordernden und sich ständig verändernden Umfeld“. Besonders dankte er den Sicherheitsleuten.",
+            "Die Mail erwähnt Bronson Reed nicht. Reed starb am 27. November an den Folgen von Verletzungen, die er bei Crown Jewel in Riad erlitten hatte, wurde in Saudi-Arabien operiert und durfte erst über eine Woche später in die USA zurück. Die Events fanden statt, obwohl Saudi-Arabien von den vom Iran unterstützten Huthi angegriffen wurde und das US-Außenministerium nicht notwendiges diplomatisches Personal abzog.",
+            "Auf der UBS-Medienkonferenz am Montag nannte Shapiro die Beziehung zu Saudi-Arabien stark. „Es war eine heikle Lage“, sagte er. „Man kann sich auch beim Ein- und Aussteigen in der U-Bahn verletzen.“ Es gebe überall Gefahren, aber im Nahen Osten herrsche eine unsichere Lage mit Warnungen und Drohnen.",
+            "Für 2027 kündigte Shapiro mehr House Shows an, also nicht im Fernsehen übertragene Live-Events, auch in kleineren Städten. Das komme „aus Vince McMahons Drehbuch“. TKO hatte solche Shows zuvor aus Kostengründen reduziert. Als Zukunftsstars nannte er Oba Femi, Bron Breakker, Stephanie Vaquer und Trick Williams, den sein Sohn „the Trickster“ nenne. „Wir werden diese Stars weiter vermarkten, besonders den Trickster.“"
+          ],
+          "highlight": "Die Mail erwähnt Bronson Reed nicht.",
+          "assessment": [
+            "Die Mail ist ein Lehrstück in Konzernkommunikation, im schlechten Sinn. Man kann Sicherheitsteams für eine schwierige Lage danken, aber wer von „herkulischem Einsatz“ in Saudi-Arabien schwärmt und dabei den Wrestler übergeht, der nach einem dieser Events starb, hat das Gespür verloren. Der U-Bahn-Vergleich macht es nicht besser.",
+            "Die Rückkehr zu mehr House Shows ist dagegen eine gute Nachricht für Fans abseits der großen Städte und ein Eingeständnis, dass die Sparpolitik von 2024 zu weit ging. Bemerkenswert ist, dass Shapiro Femi noch als Zukunftsstar nennt, während der Observer gleichzeitig berichtet, dass es für ihn keine Pläne gibt."
+          ],
+          "sources": [
+            { "name": "PWTorch", "url": "https://www.pwtorch.com/site/2026/12/09/mark-shapiro-sends-email-to-tko-staff-praising-them-for-efforts-in-saudi-arabia-amidst-security-risks-touts-strong-tko-saudi-relationship-at-conference/" },
+            { "name": "Wrestling Inc", "url": "https://www.wrestlinginc.com/2340538/tko-president-mark-shapiro-wwe-growth-strategy-trick-willia/" }
+          ],
+          "image": { "url": "https://www.wrestlinginc.com/img/gallery/tko-president-mark-shapiro-details-wwes-growth-strategy-shouts-out-specific-talent/l-intro-1796812656.jpg", "alt": "Triple H mit Führungskräften von TKO und Netflix bei einer Raw-Veranstaltung", "credit": "Matt Winkelmeyer / Getty Images", "license": "Artikelbild Wrestling Inc", "source": "https://www.wrestlinginc.com/2340538/tko-president-mark-shapiro-wwe-growth-strategy-trick-willia/" }
+        },
+        {
+          "title": "Sorge um die US-Meisterin: Jacy Jayne humpelt in Melbourne und wird aus dem Match genommen",
+          "lead": "Die Women's-US-Meisterin sollte in Melbourne im Sechs-Frauen-Match antreten, stand dann aber nur in der Ecke. Fans filmten, wie sie humpelte.",
+          "body": [
+            "Jacy Jayne war für die Live-Show in Melbourne angekündigt, an der Seite ihrer Fatal-Influence-Partnerinnen Fallon Henley und Lainey Reed gegen Charlotte Flair, Giulia und Tatum Paxley. Laut Fightful nahm WWE sie aus dem Match und machte daraus ein Tag-Team-Match: Henley und Reed gegen Flair und Paxley.",
+            "Einen Grund nannte WWE nicht. Jayne kam aber mit zur Halle und stand in der Ecke ihrer Partnerinnen, auf Fanvideos ist ein deutliches Humpeln zu sehen. Wann sie sich verletzt hat und wie schwer, ist unklar.",
+            "Jayne hält den Women's United States Title seit fast vier Monaten, seit sie Tiffany Stratton besiegte, und hat seitdem durchgehend gearbeitet. Zuletzt verteidigte sie den Titel am Freitag bei SmackDown gegen Paxley und bestritt kurz darauf zwei Matches bei einer Live-Show in Cape Girardeau, Missouri.",
+            "Ein Titelmatch bei SmackDown oder Wrestlepalooza an diesem Wochenende in Perth ist ohnehin nicht geplant. Beim Raw zum John Cena Classic am Montag in Disney World soll sie laut Wrestling Inc nur in der Ecke stehen, wenn Henley und Reed gegen das NXT-Duo Kendal Grey und Wren Sinclair antreten."
+          ],
+          "highlight": "Einen Grund nannte WWE nicht.",
+          "assessment": [
+            "Noch kein Grund zur Panik: Dass Jayne mit zur Halle kam und am Montag in der Ecke stehen soll, spricht eher für eine kleinere Blessur als für eine lange Pause. WWE schont sie, weil es sich leisten kann, sie bis Montag nicht in den Ring zu schicken.",
+            "Fatal Influence ist eine der stärksten Gruppen im Frauenbereich, und Jayne als Meisterin ist ihr Zentrum. Eine längere Verletzung würde die Gruppe genau in der Phase bremsen, in der sie sich als Konstante etabliert hat."
+          ],
+          "sources": [
+            { "name": "Wrestling Inc", "url": "https://www.wrestlinginc.com/2341396/jacy-jayne-pulled-wwe-live-event-australia-spotted-limping-fat/" }
+          ],
+          "image": { "url": "https://www.wrestlinginc.com/img/gallery/jacy-jayne-pulled-from-wwe-live-event-match-in-australia-spotted-limping-by-fans/l-intro-1796847069.jpg", "alt": "Jacy Jayne mit Sonnenbrille und Meistergürtel", "credit": "Jason Howard / Bauer-Griffin / Getty Images", "license": "Artikelbild Wrestling Inc", "source": "https://www.wrestlinginc.com/2341396/jacy-jayne-pulled-wwe-live-event-australia-spotted-limping-fat/" }
+        }
+      ]
+    }
+  ]
+}

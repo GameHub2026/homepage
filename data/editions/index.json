@@ -1,5 +1,41 @@
 [
   {
+    "nr": 63,
+    "date": "2026-12-10",
+    "updated": "2026-12-10T07:49:36+01:00",
+    "counts": {
+      "ki": 4,
+      "gaming": 5,
+      "film": 6,
+      "geschichte": 4,
+      "wwe": 3
+    },
+    "titles": [
+      "Neu im Fall Nvidia: Elf Warnungen im Quartalsbericht, Jensen Huang verdient nur noch einen Dollar",
+      "Bunte Kleckse mit eigener Mailadresse: Google schickt KI-Helfer namens „Minis“ in die Büros",
+      "Nach Tumbler Ridge: ChatGPT beendet Gespräche und sperrt Konten, wenn Nutzer auf Gewalt fixiert sind",
+      "Erster Republikaner fordert Baustopp: Josh Hawley will ein Jahr lang keine neuen KI-Rechenzentren",
+      "Zurück in die Black Lodge: „Twin Peaks“ wird ein Spiel im Stil von Resident Evil",
+      "Neu zum KI-Streit bei Paradox: Fast alle Teams nutzen Claude, der EU5-Chef flucht über „Konzerngier“-Vorwürfe",
+      "Bericht: GTA 6 Online kommt frühestens im Sommer 2027",
+      "Boykott gegen Microsoft: House House nimmt „Untitled Goose Game“ aus dem Xbox-Store",
+      "Hal Barwood ist tot: Der Macher von „Indiana Jones and the Fate of Atlantis“ wurde 86",
+      "Erste Kritiken zu „Dune: Part Three“: Ein Augenschmaus, aber bei der Geschichte scheiden sich die Geister",
+      "Sundance zieht nach Boulder: 107 Filme, Radcliffe, McCarthy, Awkwafina und eine Doku über Zohran Mamdani",
+      "„Spaceballs: The New One“: Erster Teaser, Rick Moranis ist wieder Dark Helmet",
+      "Trailer zu „Sonic the Hedgehog 4“: Zeitreise mit Amy, Shadow und Metal Sonic",
+      "Neu zur Filmförderung: Taylor Sheridan sagt die Anhörung im Kongress kurzfristig ab",
+      "DiCaprio zieht aufs Paramount-Gelände: Appian Way unterschreibt Exklusivvertrag",
+      "Ein Elefant, 513 Steinwerkzeuge: Frühmenschen in Äthiopien zerlegten schon vor 2,6 Millionen Jahren Riesentiere",
+      "Ein Dackel im Nonnenkloster: Alte DNA zeigt, dass Hunderassen im Mittelalter entstanden",
+      "390 Schädel unter dem Amphitheater von Cartagena: Spuren der römischen Eroberung von 209 v. Chr.?",
+      "Gold von vielen Händen: Die Opfergaben der Muisca waren Gemeinschaftswerk",
+      "Neu zu Bronson Reed: Zehn Glockenschläge in Melbourne, und für Oba Femi gibt es laut Bericht keine Rückkehrpläne",
+      "TKO-Chef Shapiro lobt den „herkulischen“ Einsatz in Saudi-Arabien und will mehr Live-Shows wie unter Vince McMahon",
+      "Sorge um die US-Meisterin: Jacy Jayne humpelt in Melbourne und wird aus dem Match genommen"
+    ]
+  },
+  {
     "nr": 62,
     "date": "2026-12-09",
     "updated": "2026-12-09T07:49:31+01:00",
