@@ -1,5 +1,42 @@
 [
   {
+    "nr": 64,
+    "date": "2026-12-11",
+    "updated": "2026-12-11T07:50:03+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 5,
+      "geschichte": 4,
+      "wwe": 4
+    },
+    "titles": [
+      "Time kürt Dario Amodei zur Person des Jahres 2026",
+      "Neu im Fall Nvidia: Nach der dritten Anhörung wollen Abgeordnete beider Parteien Huang loswerden",
+      "„Rücksichtsloses Tempo“: Google-Ingenieur kündigt nach 14 Jahren aus Sorge um KI-Sicherheit",
+      "Geld fehlt: Nscale stoppt den Bau des Rechenzentrums für Anthropic in West Virginia",
+      "Bescheid vom Algorithmus: Bundesregierung will vollautomatische Verwaltungsakte per Gesetz erlauben",
+      "Game Awards 2026: „GTA VI“ ist Spiel des Jahres, „Big Walk“ holt drei Preise",
+      "Lady Gaga spielt in „The Witcher 4“: Die Statthalterin von Cintra frisst Leichen",
+      "FromSoftware kündigt „Armored Core: Prisoner's Vigil“ an, „The Duskbloods“ kommt am 18. März",
+      "Zurück nach Rapture: „BioShock“ bekommt ein Remake und einen neuen Teil namens „Memento Mori“",
+      "Neu zum Xbox-Boykott: House House ruft auf der Game-Awards-Bühne zur Kündigung von Game Pass auf",
+      "James Cameron wechselt zu Skydance: Exklusivvertrag für Film und Fernsehen",
+      "„Fallout“ Staffel 3 kommt im Sommer 2027, erster Blick auf Liberty Prime",
+      "Erster komplett KI-generierter Kinofilm in den USA: IndieWire verreißt „Gods Don't Give Gifts“",
+      "„Alle haben abgelehnt“: Adam McKay findet keinen Sender für seine Epstein-Serie mit Laura Dern",
+      "Robert Pattinson erfuhr von seiner Bond-Rolle nur 20 Minuten vor der Ankündigung",
+      "Zwei Heerlager im Wald: In Böhmen tauchen Spuren von Karls des Großen Feldzug auf",
+      "Rötel auf Pferderippen: Neandertaler in Niedersachsen bearbeiteten vor 51.000 Jahren Felle mit Ocker",
+      "Rinder auf Fernreise: Isotopen zeigen, wie die römische Armee in Britannien versorgt wurde",
+      "Fisch, Hirse und Wein am Gemeinschaftsherd: Wie Bronzezeit-Dörfer an der Adria zusammen aßen",
+      "SmackDown heute in Perth: Cody Rhodes gegen Baron Corbin, morgen steigt Wrestlepalooza",
+      "NXT TLC am Samstag: Waller gegen Rook, Jordan gegen Grey im Leitermatch und ein Fünfkampf mit Tischen",
+      "WWE trifft Marvel: „Worlds Collide: Doomsday“ läuft parallel zu AEW Dynamite",
+      "Nick Khan zum Saudi-Geld: Turki Al-Sheikh sei „voll dabei“"
+    ]
+  },
+  {
     "nr": 63,
     "date": "2026-12-10",
     "updated": "2026-12-10T07:49:36+01:00",

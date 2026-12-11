@@ -1,0 +1,491 @@
+{
+  "nr": 64,
+  "date": "2026-12-11",
+  "intro": "Die Nacht der Game Awards prägt diese Ausgabe: „GTA VI“ ist Spiel des Jahres, Lady Gaga spielt in „The Witcher 4“ eine Menschenfresserin, und FromSoftware wie 2K haben neue Spiele gezeigt. Außerdem kürt Time den Anthropic-Chef Dario Amodei zur Person des Jahres, Jensen Huang verliert nach der dritten Anhörung auch Rückhalt bei den Republikanern, und James Cameron wechselt zu Skydance. Dazu gibt es Spuren von Karls des Großen Feldzug nach Böhmen und den Ausblick auf das große WWE-Wochenende in Perth.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Time kürt Dario Amodei zur Person des Jahres 2026",
+          "lead": "Das US-Magazin ehrt den Chef von Anthropic, ein Jahr nachdem es die „Architekten der KI“ gemeinsam ausgezeichnet hatte. Die Wahl stößt nicht überall auf Zustimmung.",
+          "body": [
+            "Time hat Dario Amodei, den Chef des KI-Unternehmens Anthropic, zur Person des Jahres 2026 ernannt. Chefredakteur Sam Jacobs begründet die Wahl damit, dass die größten Geschichten des Jahres immer wieder zu den rasant wachsenden Fähigkeiten der KI zurückführten und „bemerkenswert oft“ zu Amodei selbst. Erst im Vorjahr hatte Time eine Gruppe von „Architekten der KI“ zur Person des Jahres gemacht, zu der Amodei schon gehörte.",
+            "Jacobs zählt die Stationen des Jahres auf: Im Februar stritt Anthropic mit dem Pentagon über den Einsatz seiner Technik im Krieg. Claude wird inzwischen von mehr als der Hälfte der Fortune-500-Unternehmen genutzt. Im Frühjahr kündigte Anthropic das Modell Mythos an, im Sommer legte Amodei in der Debatte über außer Kontrolle geratene KI-Agenten den ausführlichsten Plan vor, wie sich die Branche anpassen soll. Am 19. November ging das Unternehmen an die Nasdaq, mit einem Startwert von 1,5 Billionen Dollar. Time weist selbst darauf hin, dass Salesforce zu den Anthropic-Investoren zählt; dessen Chef Marc Benioff gehört das Magazin.",
+            "Die Titelgeschichte von Billy Perrigo stützt sich nach Angaben des Magazins auf Dutzende Stunden Gespräche mit mehr als 40 Menschen, darunter Mitgründer, Konkurrenten, frühere Mitarbeiter und Regierungsvertreter. Sie zeichnet den 43-Jährigen als Widerspruch: ein widerwilliger Geschäftsmann an der Spitze eines der am schnellsten wachsenden Unternehmen der Welt, ein Tech-Mogul, der Tech-Moguln nicht mag, ein Forscher, der die stärksten KI-Systeme trainiert und zugleich vor dem Aussterben der Menschheit warnt. Sein Vermögen schätzt Time auf rund 28 Milliarden Dollar. Im Interview vom 30. November nannte Amodei seine Milliardärskollegen eine „Kabale“.",
+            "Time hält auch fest, dass Anthropic KI einsetzt, um die eigene KI-Forschung zu beschleunigen, obwohl Amodei selbst davor warnt, dass genau diese Praxis außer Kontrolle geraten kann. Wenn er recht behalte, schreibt Jacobs, seien es nur noch Monate, bis KI beginne, sich selbst zu verbessern.",
+            "Kritik kam prompt. Der Hollywood Reporter fragt in einem Kommentar, ob Amodei die schlechteste oder nur die seltsamste Wahl seit Langem sei. Er sei vor allem gut darin gewesen, Schlagzeilen zu machen, etwa mit seinem Nein an das Verteidigungsministerium, nachdem er den Militärdeal über Palantir zuvor selbst eingefädelt hatte. Amodei habe nicht die Ereignisse des Jahres am stärksten geprägt, sondern am stärksten, wie über die kommenden Jahre nachgedacht werde."
+          ],
+          "highlight": "Chefredakteur Sam Jacobs begründet die Wahl damit, dass die größten Geschichten des Jahres immer wieder zu den rasant wachsenden Fähigkeiten der KI zurückführten und „bemerkenswert oft“ zu Amodei selbst.",
+          "assessment": [
+            "Zuerst ein Hinweis in eigener Sache: Dieses Heft wird mit Claude geschrieben, einem Produkt von Anthropic. Die folgende Einordnung ist deshalb mit entsprechender Vorsicht zu lesen.",
+            "In der Sache hat die Kritik des Hollywood Reporter einen wahren Kern: Zwei KI-Titel in zwei Jahren zeigen, dass Time das Thema für das prägende der Zeit hält, und die Auszeichnung belohnt auch die Fähigkeit, Debatten zu setzen. Gleichzeitig ist die Titelgeschichte alles andere als eine Lobeshymne, sie nimmt die Widersprüche ausdrücklich ins Visier. Wer wissen will, wie das Jahr 2026 aus Sicht eines großen Magazins aussah, bekommt hier eine ziemlich klare Antwort: Es war das Jahr, in dem KI vom Zukunftsthema zur Machtfrage wurde."
+          ],
+          "sources": [
+            { "name": "Time", "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/" },
+            { "name": "Time (Begründung)", "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/" },
+            { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/news/general-news/dario-amodei-time-person-of-the-year-won-read-cover-1236774376/" }
+          ],
+          "image": { "url": "https://static.time.com/v3/assets/bltea6093859af6183b/blt81d7d37670e2a07c/6b1a9b97d0ef4363fe4ed7eb/social-main.jpg?branch=production&width=2133&quality=75&auto=webp&crop=16:9", "alt": "Porträt von Dario Amodei, den Kopf auf die Hand gestützt", "credit": "Time", "license": "Artikelbild Time", "source": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/" }
+        },
+        {
+          "title": "Neu im Fall Nvidia: Nach der dritten Anhörung wollen Abgeordnete beider Parteien Huang loswerden",
+          "lead": "Jensen Huang hat im Geheimdienstausschuss ein neues Kontrollmodell gegen Chip-Schmuggel vorgestellt. Überzeugt hat er damit kaum jemanden, und die Aktie ist wieder dort, wo sie vor seiner Rückkehr stand.",
+          "body": [
+            "Nvidia-Chef Jensen Huang musste sich am Donnerstag zum dritten Mal innerhalb von gut einer Woche den Fragen des US-Kongresses stellen, diesmal hinter verschlossenen Türen im Geheimdienstausschuss des Repräsentantenhauses. Danach zweifelten Republikaner wie Demokraten offen an seiner Eignung. Der Republikaner Pat Fallon sagte laut ABC News, die Naivität des Nvidia-Chefs sei „bemerkenswert und verblüffend“, er wisse nicht, ob sie strafbar sei. Er und der Demokrat Jason Crow meinten, Huang solle nicht Chef bleiben. Der ranghöchste Demokrat im Ausschuss, Jim Himes, sprach von einer „Katastrophe für die Spionageabwehr“.",
+            "In seiner Eingangserklärung, die Bloomberg veröffentlichte, kündigte Huang ein „durchgängiges Compliance-Geschäftsmodell“ an. Nvidia will regionalen Cloud-Anbietern künftig komplette Computersysteme statt einzelner Teile liefern und deren Eigentümer bleiben. Die Anbieter müssen alle Endkunden offenlegen und, wo nötig, Lizenzen beim Handelsministerium einholen. Nvidia will die Anlagen zudem vor Ort prüfen und verlangt von allen Neocloud-Kunden außerhalb der USA die Überwachungssoftware Fleet Intelligence. Den neuesten Chip Vera Rubin sollen regionale Anbieter nur noch unter diesen Regeln bekommen.",
+            "„Ein Cloud-Anbieter kann keine Systeme weiterverkaufen, die ihm nicht gehören“, sagte Huang. Mit diesem Modell hätte sich der Fall Megaspeed verhindern lassen. Er räumte ein, dass Nvidia-Chips nach China umgeleitet worden seien. Seine Affäre mit Alice Huang, Managerin bei Megaspeed und mutmaßlich chinesische Spionin, nannte er einen „ernsten persönlichen Fehler“, der auch mangelndes Sicherheitsbewusstsein zeige, ebenso wie der Umgang mit seinen Geräten, die er mit nach China genommen hatte. Beweise für eine Kompromittierung habe er nicht gesehen.",
+            "Fallon reichte das nicht: Warum Huang das nicht schon vor 15, 20 oder 25 Jahren getan habe? Er handle reaktiv statt vorausschauend. Senator Mark Warner will Huang im Januar erneut vorladen.",
+            "An der Börse ist der Effekt von Huangs Rückkehr verpufft. Die Aktie schloss am Donnerstag bei 125,57 Dollar, 5,5 Prozent im Minus und nur vier Cent über dem Stand vor seiner Wiedereinsetzung am 23. November. Die Rally, die damals fast eine Billion Dollar an Wert brachte, ist komplett weg. Nvidia hatte am Vortag im verspäteten Quartalsbericht neue Risiken offengelegt, und Huangs Gehalt war auf einen Dollar gekürzt worden."
+          ],
+          "highlight": "Die Aktie schloss am Donnerstag bei 125,57 Dollar, 5,5 Prozent im Minus und nur vier Cent über dem Stand vor seiner Wiedereinsetzung am 23. November.",
+          "assessment": [
+            "Das neue Modell ist inhaltlich nicht dumm: Wer Eigentümer der Hardware bleibt, kontrolliert sie. Aber es kommt in der denkbar schlechtesten Lage, nämlich als Reaktion auf einen Skandal, in dem der Chef persönlich verstrickt ist. Dass ein Republikaner, der nach eigenen Worten als Unterstützer in die Anhörung ging, danach Huangs Abgang fordert, ist das eigentliche Signal.",
+            "Die Börse hat ihr Urteil schon gesprochen: Die Wiedereinsetzung unter Druck des Weißen Hauses hat nichts stabilisiert. Mit einer weiteren Anhörung im Januar und offenen Fragen zu Huangs Sicherheitsfreigaben ist schwer vorstellbar, dass er das Frühjahr an der Spitze übersteht."
+          ],
+          "sources": [
+            { "name": "heise online", "url": "https://www.heise.de/news/Nach-Anhoerung-Abgeordnete-beider-Parteien-wollen-Nvidia-Chef-Huang-loswerden-11556990.html" },
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/" },
+            { "name": "The Verge", "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing" },
+            { "name": "TechCrunch (Aktie)", "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/" }
+          ],
+          "image": { "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200", "alt": "Jensen Huang, umringt von Sicherheitsleuten, auf dem Weg zur Anhörung im Kongress", "credit": "Tom Williams/CQ-Roll Call, Inc via Getty Images", "license": "Artikelbild The Verge", "source": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing" }
+        },
+        {
+          "title": "„Rücksichtsloses Tempo“: Google-Ingenieur kündigt nach 14 Jahren aus Sorge um KI-Sicherheit",
+          "lead": "Jeff Klingner wirft Google vor, das Versprechen gebrochen zu haben, keine KI für autonome Waffen zu entwickeln. Er reiht sich in eine wachsende Liste von Aussteigern aus den großen KI-Laboren ein.",
+          "body": [
+            "Jeff Klingner, seit 14 Jahren Ingenieur bei Google, hat am Donnerstag öffentlich gekündigt. Er gehe, weil das Unternehmen sein Versprechen gebrochen habe, keine KI für autonome Waffen zu entwickeln, und weil ihn das „rücksichtslose Tempo der KI-Entwicklung bei Google und anderen führenden Laboren“ alarmiere. „Wenn KI benutzt wird, um KI zu verbessern, geht alles schneller, als wir es bewältigen können“, schreibt er in seinem Kündigungsbrief. Ihn beunruhigten vor allem die Möglichkeit künstlich erzeugter Pandemien und die wirtschaftlichen und sozialen Folgen.",
+            "Intern habe er gesehen, wie enorme Mittel in Modelle und Werkzeuge für KI-gestütztes und agentisches Programmieren flossen. Die meisten Tokens und die besten Modelle seien stets an die Gemini-Forschungsteams gegangen. „Google beteiligt sich am verrückten Wettlauf um selbstverbessernde KI“, schreibt Klingner. Eine interne Gemeinschaft für KI-Sicherheit, der er beitrat, sei folgenlos geblieben: „Nichts davon schien einen wichtigen Unterschied zu machen.“",
+            "Auch beim Thema Waffen fühlt er sich getäuscht. Google hatte 2018 zugesagt, keine KI für Waffen zu bauen, deren Hauptzweck die Verletzung von Menschen ist. 2025 veröffentlichte der Konzern neue KI-Grundsätze ohne dieses Verbot, und in diesem Jahr unterschrieb er einen Vertrag, das Pentagon mit KI zu beliefern.",
+            "Klingner sagt, er kündige aus Solidarität mit Jacob Coxon, Alex Turner, Sofia Liguori und anderen, die dem Aufruf des KI-Pioniers Yoshua Bengio gefolgt seien und die großen Labore verlassen hätten. Erst Anfang der Woche hatte der frühere Anthropic-Forscher Gavin Weinberg erklärt, er sei im September aus ähnlichen Gründen gegangen und kämpfe nun bei der Organisation Encode für KI-Regulierung."
+          ],
+          "highlight": "„Wenn KI benutzt wird, um KI zu verbessern, geht alles schneller, als wir es bewältigen können“, schreibt er in seinem Kündigungsbrief.",
+          "assessment": [
+            "Ein einzelner Ingenieur, der nicht mehr nah an der Forschung arbeitete, bringt Google nicht ins Wanken. Interessant ist das Muster: Die Abgänge kommen inzwischen aus allen großen Laboren, und sie kreisen immer um dasselbe Thema, die selbstverbessernde KI. Dass ausgerechnet am Tag, an dem Time Amodei für seine Warnungen ehrt, ein Google-Mann mit derselben Warnung hinschmeißt, zeigt, wie weit Rhetorik und Praxis in der Branche auseinanderliegen.",
+            "Der Hinweis auf die gestrichene Waffenklausel ist der härteste Teil des Briefs. Er erinnert daran, dass Selbstverpflichtungen der Konzerne genau so lange halten, wie sie geschäftlich nicht stören."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" }
+          ],
+          "image": { "url": "https://techcrunch.com/wp-content/uploads/2026/12/Google-at-night.jpg?w=1024", "alt": "Google-Schriftzug an einem Bürogebäude bei Nacht", "credit": "Stanislav Kogiku/SOPA Images/LightRocket", "license": "Artikelbild TechCrunch", "source": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" }
+        },
+        {
+          "title": "Geld fehlt: Nscale stoppt den Bau des Rechenzentrums für Anthropic in West Virginia",
+          "lead": "Das Monarch-Projekt mit geplanten acht Gigawatt pausiert, bis eine neue Finanzierung steht. Dahinter steckt auch, dass Nvidia als „Bank“ der Branche ausfällt.",
+          "body": [
+            "Der britische Rechenzentrumsentwickler Nscale legt seinen Monarch Compute Campus in West Virginia auf Eis. Man beginne „ein kontrolliertes Herunterfahren der Arbeiten“, die Arbeit werde vorübergehend ruhen, während man die Projektfinanzierung kläre, schrieb Nscale auf der Facebook-Seite des Projekts. Die Anlage ist auf acht Gigawatt ausgelegt.",
+            "Eigentlich sollte die Baustelle nur über die Feiertage ruhen, nun dürfte die Pause bis ins Jahr 2027 reichen. Nscale hofft, im ersten Quartal eine neue Finanzierung abzuschließen, doch die aktuelle Marktlage koste Zeit. Den für November geplanten Börsengang hatte das Unternehmen bereits ins nächste Jahr verschoben.",
+            "Nscale sollte etwa ein Drittel der anfänglichen Kapazität von 1,38 Gigawatt an Anthropic liefern. Anthropic hatte angekündigt, bis zu 45 Milliarden Dollar für die Nutzung von Nvidia-Chips in Monarch auszugeben.",
+            "Der Stopp fällt in eine Zeit, in der Nvidia seine Finanzierungsstrategie überdenkt. Der Chipkonzern hatte vielen Rechenzentrumsprojekten als Rückhalt gedient, was ihm den Spitznamen „Bank of Nvidia“ einbrachte. In diesem Jahr soll Nvidia mehr als 40 Milliarden Dollar in andere KI-Firmen investiert haben. Im verspäteten Quartalsbericht warnte der Konzern nun, dass Neocloud-Partner Verzögerungen bei der Kapitalbeschaffung und Probleme mit Land, Strom und Bauzeiten hätten. Solche Kreisfinanzierungen nähren die Sorge, dass eine platzende KI-Blase besonders heftig ausfallen könnte."
+          ],
+          "highlight": "Nscale sollte etwa ein Drittel der anfänglichen Kapazität von 1,38 Gigawatt an Anthropic liefern.",
+          "assessment": [
+            "Das ist der erste greifbare Dominostein der Nvidia-Krise außerhalb von Nvidia selbst. Solange der Chipkonzern als Bürge einsprang, ließen sich auch gigantische Projekte finanzieren. Fällt er aus, merken Geldgeber plötzlich, wie viel Risiko in diesen Baustellen steckt.",
+            "Für Anthropic ist ein Drittel von Monarch verkraftbar, für das Bild der Branche ist die Meldung schlecht: Ausgerechnet am Tag des Time-Titels zeigt sie, dass die physische Grundlage des KI-Booms auf wackligem Kredit steht."
+          ],
+          "sources": [
+            { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" },
+            { "name": "heise online", "url": "https://www.heise.de/news/KI-Rechenzentrum-Nscale-stoppt-Bauarbeiten-fuer-Anthropic-11546147.html" }
+          ],
+          "image": { "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308533876.jpeg?resize=1200,800", "alt": "Großbaustelle eines Rechenzentrums neben Wohnhäusern, im Hintergrund ein Kraftwerk", "credit": "Jim Watson / AFP / Getty Images", "license": "Artikelbild TechCrunch", "source": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" }
+        },
+        {
+          "title": "Bescheid vom Algorithmus: Bundesregierung will vollautomatische Verwaltungsakte per Gesetz erlauben",
+          "lead": "Das Kabinett hat eine Reform des Verwaltungsverfahrensgesetzes beschlossen. KI soll Behörden helfen, Massenverfahren dürfen ganz ohne Menschen entschieden werden, und Anträge gelten nach drei Monaten als genehmigt.",
+          "body": [
+            "Das Bundeskabinett hat am Mittwoch einen Entwurf zur Fortentwicklung des Verwaltungsverfahrensgesetzes auf den Weg gebracht. Damit soll im allgemeinen Verwaltungsrecht erstmals eine breite Grundlage für den Einsatz künstlicher Intelligenz und für vollautomatische Verwaltungsakte entstehen. Behörden dürfen KI unterstützend nutzen, solange Amtsträger die abschließende Entscheidung selbst treffen.",
+            "Vollautomatisch dürfen künftig begünstigende Bescheide in gleichartigen Massenverfahren ergehen, ohne dass jedes Fachgesetz das eigens erlauben muss. Selbst bei Ermessensspielraum ist das möglich, wenn die Behörde dem Antrag entspricht, keine Rechte Dritter berührt sind und der Spielraum durch Verwaltungsvorschriften eng begrenzt ist. Solche Bescheide müssen als vollautomatisch gekennzeichnet und durch Kontrollen wie Risikomanagementsysteme abgesichert werden. Antragsteller können angeben, dass sie eine Bearbeitung durch Menschen wünschen.",
+            "Damit zieht der Bund engere Grenzen als Bayern, das KI-Unterstützung oder automatische Entscheidungen auch in sensiblen Fällen wie Kindeswohlgefährdung ermöglicht, und als Österreich, das Bescheide ohne menschliches Zutun bereits erlaubt hat.",
+            "Zweiter Kern ist die Genehmigungsfiktion: Ein beantragter Bescheid soll grundsätzlich nach drei Monaten als erteilt gelten, wenn die Behörde nicht reagiert. Fordert sie binnen eines Monats keine Unterlagen nach, gelten diese als vollständig. Ausgenommen sind etwa Waffen-, Sprengstoff-, Arzneimittel-, Asyl- und Aufenthaltsrecht. Zudem soll die nationale Pflicht entfallen, ab 20 Beschäftigten einen Datenschutzbeauftragten zu benennen.",
+            "Die Regierung rechnet mit Entlastungen von rund 86 Millionen Euro jährlich für die Wirtschaft und 379 Millionen Euro für die Verwaltung. Digitalstaatssekretär Markus Richter spricht von „einer der modernsten KI-Regelungen für Verwaltungsverfahren weltweit“. Die wichtigsten Teile sollen am 1. Januar 2028 greifen, zuvor müssen Bundesrat und Bundestag zustimmen."
+          ],
+          "highlight": "Ein beantragter Bescheid soll grundsätzlich nach drei Monaten als erteilt gelten, wenn die Behörde nicht reagiert.",
+          "assessment": [
+            "Für den Alltag ist die Genehmigungsfiktion vermutlich wichtiger als die KI. Sie dreht die Beweislast um: Nicht mehr der Bürger wartet auf die Behörde, sondern die Behörde muss sich rühren. Das ist ein echter Kulturwandel, falls die Ausnahmen nicht so lange wachsen, bis kaum etwas übrig bleibt.",
+            "Bei der Automatisierung ist der Ansatz vernünftig vorsichtig: nur begünstigende Bescheide, Kennzeichnungspflicht und ein Recht auf einen Menschen. Ob das in der Praxis trägt, hängt davon ab, wie gut die Kontrollsysteme sind. Die Rechnung mit 379 Millionen Euro Ersparnis klingt nach Optimismus aus dem Ministerium."
+          ],
+          "sources": [
+            { "name": "heise online", "url": "https://www.heise.de/news/KI-in-der-Verwaltung-Bund-will-vollautomatische-Bescheide-per-Gesetz-erlauben-11556280.html" }
+          ],
+          "image": { "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/533139562_1e5defd3f1.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200", "alt": "Digital leuchtende Deutschlandkarte mit Ländergrenzen auf dunkelblauem Grund", "credit": "bluefish_ds / Shutterstock.com", "license": "Artikelbild heise online", "source": "https://www.heise.de/news/KI-in-der-Verwaltung-Bund-will-vollautomatische-Bescheide-per-Gesetz-erlauben-11556280.html" }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Game Awards 2026: „GTA VI“ ist Spiel des Jahres, „Big Walk“ holt drei Preise",
+          "lead": "Rockstars Rekordspiel räumt in Los Angeles fast alle großen Kategorien ab. Daneben glänzen House House, Pokémon Pokopia und ein Ocarina-of-Time-Remake.",
+          "body": [
+            "„Grand Theft Auto VI“ hat bei den 13. Game Awards im Peacock Theater in Los Angeles den Hauptpreis als Spiel des Jahres gewonnen. Für die Reihe ist es eine Premiere: GTA V war 2013 erschienen, ein Jahr bevor es die Game Awards gab. Das Spiel, das laut Deadline in weniger als 24 Stunden nach dem Start im November 3,79 Milliarden Dollar umsetzte, holte außerdem die Preise für Regie, Erzählung, Musik, Audio und bestes Action-Adventure. Manni L. Perez, die Lucia spielt, wurde für die beste Darstellung ausgezeichnet.",
+            "Perez nutzte ihre Rede für ein Lob menschlicher Handarbeit: Der Erfolg sei ein Beweis dafür, was passiere, wenn „echte Künstler, echte Menschen“ zusammenarbeiteten. Rockstar habe mehr als 5000 Beschäftigte, die jahrelang Tag für Tag daran gearbeitet hätten. Rob Nelson von Rockstar North dankte bei der Regie-Auszeichnung dem Team und nannte es selten in der Branche, dass so viele Leute seit Jahrzehnten zusammen an Spielen arbeiten. Eröffnet wurde die Show von Michael McDonald und The Weeknd mit einem Medley aus GTA-VI-Songs.",
+            "Zweiter großer Gewinner war das Studio House House: „Big Walk“ wurde als bestes Indie-Spiel, bestes Multiplayer-Spiel und in der Kategorie Games for Impact ausgezeichnet. „Pokémon Pokopia“ gewann in beiden Kategorien, in denen es nominiert war, bestes Familienspiel und beste Simulation/Strategie. Das Remake „The Legend of Zelda: Ocarina of Time“ holte den Preis für die Art Direction.",
+            "Weitere Gewinner: „Phantom Blade Zero“ (Action), „The Blood of Dawnwalker“ (Rollenspiel), „Marvel Tōkon: Fighting Souls“ (Kampfspiel), „Star Wars: Galactic Racer“ (Sport/Rennen), „Crimson Desert“ (Community-Support), „Orbitals“ (bestes Indie-Debüt) und „Where Winds Meet“ (Mobile). Als laufendes Spiel gewann überraschend „The Witcher 3“, der erste Game Award für das Spiel seit rund einem Jahrzehnt. Meisterwartet ist „The Witcher 4“, die beste Adaption ist der „Resident Evil“-Film, Content Creator des Jahres wurde iShowSpeed."
+          ],
+          "highlight": "„Grand Theft Auto VI“ hat bei den 13. Game Awards im Peacock Theater in Los Angeles den Hauptpreis als Spiel des Jahres gewonnen.",
+          "assessment": [
+            "Eine Überraschung ist das nicht, eher eine Pflichtübung. Bemerkenswerter ist, wie die Gewinner den Abend genutzt haben: Perez' Rede über „echte Menschen“ war erkennbar eine Botschaft in die laufende KI-Debatte der Branche, und sie kam an. Dass das teuerste Spiel aller Zeiten als Beweis für menschliche Kreativität gefeiert wird, ist eine interessante Wendung.",
+            "Der eigentliche Gewinner abseits von Rockstar ist House House. Ein kleines Studio, das ein Spiel ohne Xbox-Fassung macht und drei Preise holt, zeigt, dass die Game Awards trotz aller Trailer-Show noch etwas mit Spielen zu tun haben."
+          ],
+          "sources": [
+            { "name": "VGC", "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/" },
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/gta-vi-heists-game-of-year-at-the-2026-game-awards-1237247517/" }
+          ],
+          "image": { "url": "https://www.videogameschronicle.com/files/2026/12/grand-theft-auto-6-game-of-the-year.jpg", "alt": "Collage aus Szenen von Grand Theft Auto VI mit dem Spiellogo in der Mitte", "credit": "Rockstar Games / VGC", "license": "Artikelbild VGC", "source": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/" }
+        },
+        {
+          "title": "Lady Gaga spielt in „The Witcher 4“: Die Statthalterin von Cintra frisst Leichen",
+          "lead": "Mit einem Überraschungsauftritt bei den Game Awards stellte der Popstar ihre erste Videospielrolle vor. CD Projekt Red zeigte dazu einen neuen Trailer mit weiteren Figuren.",
+          "body": [
+            "Lady Gaga ist überraschend bei den Game Awards auf die Bühne gekommen, um ihre Rolle in „The Witcher 4“ vorzustellen. Sie spielt Aurelia Vanderhoff, die Statthalterin von Cintra. „Sie ist eine kühne und mächtige Herrscherin mit exquisitem Modegeschmack“, sagte Gaga. „Aber hinter dieser königlichen Fassade lauert ein dunkles und wildes Monster. Es ist ziemlich offensichtlich, warum ich mich damit identifizieren kann.“",
+            "Im neuen Trailer verbringt Aurelia einen Großteil ihrer Leinwandzeit damit, eine Leiche zu verspeisen, wie PC Gamer trocken festhält. Game Director Sebastian Kalemba sagte dem Magazin, sie sei eine äußerst wichtige Figur für den Cintra-Handlungsbogen, sehr mächtig und klug, „aber auch etwas, das Spieler noch nie erlebt haben“. Für Gaga, die bereits einen Oscar, einen Emmy und zahlreiche Grammys gewonnen hat, ist es offenbar die erste Videospielrolle.",
+            "Der Trailer zeigte weitere neue Figuren und laut PC Gamer auch einen Fanliebling aus „The Witcher 2“: den Elfen Iorveth. In „The Witcher 4“ kehrt laut offizieller Beschreibung die Sphärenkonjunktion zurück, die Magie der Welt beginnt sich aufzulösen, und Ciri wird zur professionellen Monsterjägerin. „Diese Welt braucht keine Auserwählte, sie braucht eine Hexerin“, heißt es.",
+            "„The Witcher 4“ gewann am selben Abend den Preis als meisterwartetes Spiel. Einen Erscheinungstermin gibt es weiterhin nicht. CD Projekt kündigte außerdem eine zweite Cyberpunk-Serie an, die Anthologie „Night City Stories“ bei Netflix, die Keanu Reeves persönlich auf der Bühne vorstellte."
+          ],
+          "highlight": "Sie spielt Aurelia Vanderhoff, die Statthalterin von Cintra.",
+          "assessment": [
+            "CD Projekt Red hat mit Keanu Reeves schon einmal bewiesen, wie gut ein Weltstar im Marketing funktioniert, und legt jetzt noch eine Schippe drauf. Gaga ist für ein Rollenspiel ein ungewöhnlicher Coup, und die Rolle einer kannibalischen Adligen passt erstaunlich gut zu ihrer Bühnenpersona.",
+            "Spannender als der Promi-Faktor ist die Frage, ob CDPR beim Start diesmal liefert. Nach dem verpatzten Cyberpunk-Launch hängt viel daran, dass „The Witcher 4“ mehr ist als ein Star-Trailer."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/lady-gaga-reveals-the-witcher-4-role-game-awards-1237247638/" },
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-the-witcher-4/" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/12/Lady-Gaga-The-Witcher-4.png?w=1024", "alt": "Lady Gaga als blasse Statthalterin Aurelia mit blutverschmiertem Mund in The Witcher 4", "credit": "CD Projekt Red", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/lady-gaga-reveals-the-witcher-4-role-game-awards-1237247638/" }
+        },
+        {
+          "title": "FromSoftware kündigt „Armored Core: Prisoner's Vigil“ an, „The Duskbloods“ kommt am 18. März",
+          "lead": "Das nächste Einzelspielerspiel des Elden-Ring-Studios ist ein Mech-Spiel mit verzweigter Geschichte. Für das Switch-2-Exklusivspiel gibt es endlich einen Termin.",
+          "body": [
+            "FromSoftware hat bei den Game Awards „Armored Core: Prisoner's Vigil“ angekündigt. Das Spiel soll 2027 für PC, PS5 und Xbox Series X/S erscheinen und ist das nächste Einzelspielerspiel des Studios. Regie führt erneut Masaru Yamamura, der schon „Armored Core 6: Fires of Rubicon“ verantwortete.",
+            "Das Studio beschreibt es als größten Teil der Reihe mit einer völlig neuen, verzweigten Geschichte. Spieler bauen ihre Mechs wieder aus Hunderten Teilen zusammen, mit mehr Kombinationsmöglichkeiten als bisher. Obwohl der Fokus auf dem Einzelspieler liegt, gibt es erstmals Koop über das „Remote Wingmate System“, auch plattformübergreifend.",
+            "Vor der Show war bereits ein Spiel mit dem Namen „Ghostlights“ durchgesickert, beschrieben als Mischung aus Elden Ring und Armored Core mit Kämpfen zu Fuß und im Mech. Nach dem ersten Blick auf das echte Spiel lag das Leak laut Eurogamer nicht ganz daneben.",
+            "Am selben Abend nannte FromSoftware auch den Termin für „The Duskbloods“: Das PvPvE-Actionrollenspiel erscheint am 18. März exklusiv für die Switch 2, nachdem es Ende Oktober verschoben worden war. Studiochef Hidetaka Miyazaki hatte zuletzt betont, man lege weiterhin großen Wert auf Einzelspieler-Inhalte."
+          ],
+          "highlight": "Das Spiel soll 2027 für PC, PS5 und Xbox Series X/S erscheinen und ist das nächste Einzelspielerspiel des Studios.",
+          "assessment": [
+            "„Fires of Rubicon“ hat 2023 gezeigt, dass Armored Core nach Jahren der Nische wieder ein großes Publikum findet. Dass FromSoftware direkt nachlegt, statt ein weiteres Soulslike zu machen, ist mutig und konsequent.",
+            "Mit „The Duskbloods“ im März und „Prisoner's Vigil“ später im Jahr wird 2027 ein dichtes Jahr für das Studio. Das Koop-System ist die spannendste Neuerung: Bisher war Armored Core immer eine ziemlich einsame Angelegenheit."
+          ],
+          "sources": [
+            { "name": "Eurogamer", "url": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026" },
+            { "name": "Eurogamer (Duskbloods)", "url": "https://www.eurogamer.net/the-duskbloods-switch-2-release-date-the-game-awards-2026" }
+          ],
+          "image": { "url": "https://assetsio.gnwcdn.com/HZOkWIebsAANJZR.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp", "alt": "Ein Kampfroboter feuert vor grellem Gegenlicht aus Armored Core: Prisoner's Vigil", "credit": "FromSoftware", "license": "Artikelbild Eurogamer", "source": "https://www.eurogamer.net/armored-core-prisoners-vigil-fromsoftware-the-game-awards-2026" }
+        },
+        {
+          "title": "Zurück nach Rapture: „BioShock“ bekommt ein Remake und einen neuen Teil namens „Memento Mori“",
+          "lead": "2K hat bei den Game Awards gleich zweimal BioShock gezeigt. Das Remake des Originals kommt Anfang 2028, der lange problembehaftete vierte Teil erst danach.",
+          "body": [
+            "Take-Two hat bei den Game Awards ein komplettes Remake des ersten „BioShock“ von 2007 gezeigt. Es entsteht bei Certain Affinity und soll Anfang 2028 erscheinen. Der Trailer zeigte reichlich Spielszenen und offenbar neue Sequenzen. Die Überraschung war allerdings etwas gedämpft, weil ein Leak im Microsoft Store die Ankündigung vorweggenommen hatte.",
+            "Kurz darauf folgte ein erster Teaser zum neuen Teil der Reihe: „BioShock: Memento Mori“. Wie gewohnt nähert sich eine Figur einem Leuchtturm, diesmal taucht dabei das Logo einer geheimnisvollen neuen Organisation auf. Das Spiel soll erst nach dem Remake erscheinen, also frühestens 2028.",
+            "Die Entwicklung bei Cloud Chamber gilt als schwierig. Im vergangenen Sommer hatte das Spiel laut Berichten eine interne Prüfung bei 2K nicht überzeugt, vor allem die Geschichte sollte überarbeitet werden. Studiochefin Kelley Gilmore musste gehen, Creative Director Hogarth de la Plante wechselte in eine Publishing-Rolle, und 2K bestätigte Entlassungen. 2K-Präsident David Ismailer schrieb damals, man verkleinere das Team, um zentrale Aspekte zu überarbeiten und dem Spiel mehr Zeit zu geben.",
+            "Ken Levine, der Schöpfer des ursprünglichen BioShock, meldete sich am selben Abend ebenfalls zurück: Sein erzählerischer Shooter „Judas“, 2022 bei den Game Awards angekündigt, bekam einen neuen Trailer mit Spielszenen und soll 2027 erscheinen."
+          ],
+          "highlight": "Es entsteht bei Certain Affinity und soll Anfang 2028 erscheinen.",
+          "assessment": [
+            "Die Reihenfolge verrät viel: Zuerst kommt das Remake, das kaum schiefgehen kann, dann der neue Teil, der schon einmal grundlegend umgebaut werden musste. 2K kauft sich damit Zeit und erinnert die Spieler zugleich daran, warum sie BioShock einmal geliebt haben.",
+            "Dass „Judas“ von Ken Levine und das neue BioShock ohne ihn am selben Abend auftauchen, hat eine gewisse Ironie. Wer das bessere BioShock-Erbe abliefert, könnte 2027 und 2028 eine der interessanteren Fragen der Branche werden."
+          ],
+          "sources": [
+            { "name": "Eurogamer (Memento Mori)", "url": "https://www.eurogamer.net/bioshock-4-game-awards-2k-reveal" },
+            { "name": "Eurogamer (Remake)", "url": "https://www.eurogamer.net/bioshock-remake-game-awards-reveal-trailer" },
+            { "name": "VGC (Judas)", "url": "https://www.videogameschronicle.com/news/judas-the-next-game-from-bioshock-creator-ken-levine-has-returned-with-a-trailer/" }
+          ],
+          "image": { "url": "https://assetsio.gnwcdn.com/Bioshock_HbphgmJ.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp", "alt": "Eine Gestalt in dunkler Kleidung in einer verschneiten, düsteren Szene aus BioShock: Memento Mori", "credit": "2K / Eurogamer", "license": "Artikelbild Eurogamer", "source": "https://www.eurogamer.net/bioshock-4-game-awards-2k-reveal" }
+        },
+        {
+          "title": "Neu zum Xbox-Boykott: House House ruft auf der Game-Awards-Bühne zur Kündigung von Game Pass auf",
+          "lead": "Mitgründer Jake Strasser nutzte die Dankesrede für „Big Walk“ für einen politischen Appell. Das Studio hatte schon „Untitled Goose Game“ aus dem Xbox-Store genommen.",
+          "body": [
+            "Jake Strasser, Mitgründer des australischen Studios House House, hat bei den Game Awards zum Boykott von Xbox aufgerufen. Er nahm gerade den Preis in der Kategorie Games for Impact für „Big Walk“ entgegen. Zunächst widmete er den Preis allen, die in dem Spiel eine Bedeutung gefunden hätten: „Wir haben nur den Tisch gedeckt. Was die Spieler mitbringen, macht Big Walk besonders.“",
+            "Dann sagte er: „Ich könnte hier nicht über unseren Einfluss aufeinander und auf die Welt sprechen, ohne das zu sagen: Free Palestine. Es gibt Dinge, die wir gemeinsam tun können, um diesen Völkermord zu beenden: Kündigt euer Game-Pass-Abo. Boykottiert Xbox-Spiele. Free Palestine.“",
+            "House House hatte kürzlich „Untitled Goose Game“ aus dem Xbox-Store entfernt, „Big Walk“ ist gar nicht erst für Xbox erschienen. Microsoft gehört zu den Unternehmen, die von der Boykottbewegung BDS ins Visier genommen werden.",
+            "Laut The Verge bekam schon das erste „Free Palestine“ rund 25 Sekunden Applaus, die Hauptübertragung auf YouTube verfolgten zu diesem Zeitpunkt allein 1,6 Millionen Menschen. Moderator Geoff Keighley beendete den Moment mit einem knappen Glückwunsch. Strasser setzte sich danach laut Berichten direkt gegenüber vom Xbox-Team in den Saal. „Big Walk“ war mit drei Preisen der zweitgrößte Gewinner des Abends nach „GTA VI“."
+          ],
+          "highlight": "Jake Strasser, Mitgründer des australischen Studios House House, hat bei den Game Awards zum Boykott von Xbox aufgerufen.",
+          "assessment": [
+            "Politische Reden bei den Game Awards sind nicht neu, aber ein direkter Boykottaufruf gegen einen der großen Plattformbetreiber auf dessen eigener Bühne ist eine neue Stufe. Die Show lebt von exklusiven Ankündigungen großer Verlage wie Microsoft, das macht den Moment heikel für Veranstalter Geoff Keighley.",
+            "House House zieht damit konsequent durch, was mit dem Rückzug von „Untitled Goose Game“ begann. Ob man den Aufruf teilt oder nicht: Ein Studio, das bewusst auf eine ganze Plattform verzichtet und trotzdem drei Preise gewinnt, kann sich diese Haltung leisten. Die meisten anderen könnten es nicht."
+          ],
+          "sources": [
+            { "name": "PC Gamer", "url": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/" },
+            { "name": "The Verge", "url": "https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards" }
+          ],
+          "image": { "url": "https://cdn.mos.cms.futurecdn.net/phCfLGu7pwPELiwbWc6ax9-1920-80.png", "alt": "Jake Strasser von House House hält auf der Bühne der Game Awards den Preis in die Höhe", "credit": "The Game Awards", "license": "Artikelbild PC Gamer", "source": "https://www.pcgamer.com/games/puzzle/big-walk-developer-sounds-off-at-the-game-awards-free-palestine-cancel-your-game-pass-subscription-boycott-xbox-games/" }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "James Cameron wechselt zu Skydance: Exklusivvertrag für Film und Fernsehen",
+          "lead": "Nach Matt Reeves und Leonardo DiCaprio holt David Ellison binnen drei Tagen den nächsten großen Namen. Cameron soll zwei Blockbuster inszenieren, die Zukunft von „Avatar“ ist offen.",
+          "body": [
+            "James Cameron und seine Firma Lightstorm Entertainment haben einen exklusiven Film- und Fernsehvertrag mit Skydance unterschrieben. Skydance-Chef David Ellison verkündete die Partnerschaft am Donnerstag auf X. Cameron soll originale Stoffe und Franchises für Kino und Fernsehen entwickeln, schreiben und produzieren und zwei große Kino-Eventfilme selbst inszenieren. Er bekommt Zugriff auf die Marken und Rechte von Warner Bros. und Paramount, die inzwischen zu Skydance gehören.",
+            "Für Skydance ist es der dritte große Talentvertrag in drei Tagen: Am Dienstag blieb Matt Reeves bei Warner Bros., am Mittwoch zog Leonardo DiCaprio mit Appian Way zu Paramount. Cameron hatte die Fusion von Paramount und Warner Bros. öffentlich unterstützt und sich klar gegen die Übernahmepläne von Netflix gestellt.",
+            "„Ich glaube an Davids Vision für ein neues Hollywood“, erklärte Cameron. Lightstorm plane „eine Phase der Produktivität im nächsten Jahrzehnt, wie es sie seit den frühesten Jahren meiner Karriere nicht gegeben hat“, mit Filmen, die er selbst inszeniere, und solchen, die er schreibe und produziere, für das Kino und für Event-Serien im Streaming. Beide teilten das Bekenntnis zum Kino und die Vision, Technik in den Dienst von Schauspielern und Künstlern zu stellen.",
+            "Für „Avatar“ ändert sich laut Deadline vorerst nichts Grundlegendes: Cameron kann weiter an Teil 4 und 5 mitarbeiten, die Disney für den 21. Dezember 2029 und den 19. Dezember 2031 eingeplant hat. Offen ist, wer Regie führt. Cameron hatte schon angedeutet, die Reihe abgeben zu wollen, und das Weltkriegsdrama „Ghosts of Hiroshima“ als möglichen nächsten Film genannt. „Avatar: Fire and Ash“ spielte 1,49 Milliarden Dollar ein, fast eine Milliarde weniger als „The Way of Water“.",
+            "Mit Ellison verbindet Cameron eine längere Geschichte: Skydance produzierte und finanzierte „Terminator: Genisys“ (2015) und „Terminator: Dark Fate“ (2019). Zuletzt brachte Paramount Camerons 3D-Konzertfilm mit Billie Eilish ins Kino. Seine Filme haben zusammen rund 10,3 Milliarden Dollar eingespielt."
+          ],
+          "highlight": "Cameron soll originale Stoffe und Franchises für Kino und Fernsehen entwickeln, schreiben und produzieren und zwei große Kino-Eventfilme selbst inszenieren.",
+          "assessment": [
+            "Ellison baut sein Studio sichtbar um große Namen herum, und Cameron ist der größte, den man in Hollywood haben kann. Nach Reeves und DiCaprio ist das eine Botschaft an die Branche: Wer ans Kino glaubt, soll bei Skydance landen, nicht bei Netflix.",
+            "Für Disney ist das unangenehm. „Avatar“ bleibt zwar dort, aber der kreative Kopf sitzt jetzt beim Konkurrenten, und die schwächeren Zahlen von „Fire and Ash“ machen die Entscheidung über Teil 4 nicht leichter. Ich würde darauf wetten, dass Cameron „Avatar“ künftig nur noch begleitet und seine eigene Regiezeit für neue Stoffe nutzt."
+          ],
+          "sources": [
+            { "name": "IndieWire", "url": "https://www.indiewire.com/news/breaking-news/james-cameron-skydance-big-film-tv-deal-1235235486/" },
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/avatar-future-james-cameron-skydance-1237246932/" }
+          ],
+          "image": { "url": "https://www.indiewire.com/wp-content/uploads/2025/06/2136248622.jpg?w=650", "alt": "James Cameron vor einer Pressewand", "credit": "Getty Images", "license": "Artikelbild IndieWire", "source": "https://www.indiewire.com/news/breaking-news/james-cameron-skydance-big-film-tv-deal-1235235486/" }
+        },
+        {
+          "title": "„Fallout“ Staffel 3 kommt im Sommer 2027, erster Blick auf Liberty Prime",
+          "lead": "Prime Video hat bei den Game Awards einen kurzen Ausblick auf die neue Staffel gezeigt. Der berühmte Kampfroboter aus den Spielen hat seinen Auftritt.",
+          "body": [
+            "Prime Video hat bei den Game Awards einen ersten Ausblick auf die dritte Staffel von „Fallout“ gezeigt und den Start für Sommer 2027 angekündigt. In dem 44 Sekunden langen Clip ist der Kampfroboter Liberty Prime zu sehen, eine Kultfigur aus den Spielen. „Du verstehst es immer noch nicht. Du bist hier draußen nicht mehr das Furchterregendste“, sagt eine Stimme.",
+            "Walton Goggins, der den Ghoul spielt, hatte im Oktober das Ende der Dreharbeiten in Südkalifornien bekanntgegeben. Prime Video hatte die dritte Staffel bereits im Mai 2025 verlängert, noch vor dem Start der zweiten Staffel im vergangenen Dezember.",
+            "Neben Goggins kehren Ella Purnell, Aaron Moten, Kyle MacLachlan, Moisés Arias und Frances Turner zurück. Neu dabei sind Aaron Paul, Manny Jacinto, Emily Mortimer und Thomasin McKenzie.",
+            "Die Serie basiert auf der Spielreihe von Bethesda und erzählt von einer Welt 200 Jahre nach der Atomkatastrophe, in der die Bewohner luxuriöser Schutzbunker in eine verstrahlte, bizarre und gewalttätige Außenwelt zurückkehren müssen."
+          ],
+          "highlight": "In dem 44 Sekunden langen Clip ist der Kampfroboter Liberty Prime zu sehen, eine Kultfigur aus den Spielen.",
+          "assessment": [
+            "Liberty Prime ist ein klares Signal an die Fans: Die Serie bedient sich immer selbstbewusster bei den bekanntesten Elementen der Spiele, nach New Vegas in Staffel 2 nun mit dem wohl ikonischsten Roboter der Reihe. Das kann wunderbar funktionieren, solange es nicht zur Abhakliste wird.",
+            "Der Abstand von anderthalb Jahren zwischen den Staffeln ist für heutige Verhältnisse fast schon schnell. Mit Aaron Paul und Thomasin McKenzie wird das Ensemble noch stärker."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622/" },
+            { "name": "Trailer: Fallout Staffel 3", "url": "https://www.youtube.com/watch?v=qw-dMjc7qKw" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/12/Fallout-3.jpg?w=1024", "alt": "Dreiteiliges Bild aus Fallout: der Ghoul, ein Soldat in Powerrüstung und Lucy", "credit": "Prime Video", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622/" }
+        },
+        {
+          "title": "Erster komplett KI-generierter Kinofilm in den USA: IndieWire verreißt „Gods Don't Give Gifts“",
+          "lead": "Ein Studio, das mit KI-Bildern im Netz groß wurde, bringt seinen Science-Fiction-Film auf die Leinwand. Die Kritik fällt vernichtend aus.",
+          "body": [
+            "„Gods Don't Give Gifts“ läuft derzeit auf einer Leinwand in Los Angeles, eine Woche lang, um sich für Preise zu qualifizieren. Ein breiter Kinostart ist für Januar geplant. Die Produktion wirbt damit, der erste Kinofilm in den USA zu sein, der vollständig aus KI-generierten Bildern besteht. Die Oscar-Akademie hat ihn für die Kategorie Animationsfilm bereits ausgeschlossen.",
+            "Hinter dem Film steht Gossip Goblin, ein kleines Studio, das mit KI-Videos und -Bildern von Kreaturen, Cyborgs und zerstörten Landschaften eine große Internet-Gefolgschaft aufgebaut hat. Regie führt Zack London. Der Film erzählt eine Sammlung von Science-Fiction-Geschichten aus einer Zukunft, in der eine zweite Menschheit kurz vor dem Aussterben steht.",
+            "IndieWire-Kritiker urteilt hart: Der Film sei so laienhaft und so langweilig erzählt, ohne jeden Fluss von einem Moment zum nächsten, dass er alle existenziellen Sorgen um eine Übernahme des professionellen Filmemachens durch KI vorerst zerstreuen dürfte. Fast zwei Stunden KI-Bilder anzusehen, sei erst unangenehm und dann ermüdend. Die überdetaillierten, sich wiederholenden Oberflächen, besonders die Haut mancher Figuren, hätten bei ihm eine Art Trypophobie geweckt.",
+            "Statt einer Welt sehe man ein „Karussell dumm aussehender Assets“. Jede Einstellung sei mit vergessenswerten Designs überladen, Bildgestaltung jenseits symmetrischer Großaufnahmen finde kaum statt. Als erster seiner Art werde der Film, falls weitere folgen, wohl einer der am schlampigsten zusammengesetzten bleiben."
+          ],
+          "highlight": "Die Produktion wirbt damit, der erste Kinofilm in den USA zu sein, der vollständig aus KI-generierten Bildern besteht.",
+          "assessment": [
+            "Ein historischer Moment, der sich wie ein Nicht-Ereignis anfühlt, und das ist vielleicht die beste Nachricht für Hollywood. Wenn der erste vollständig KI-generierte Film so aussieht, wie IndieWire ihn beschreibt, ist die Technik vom Ersatz für echtes Filmemachen noch weit entfernt.",
+            "Allerdings sollte man daraus nicht zu viel ableiten. Der erste Film einer Internet-Firma ist kein Maßstab für das, was große Studios mit denselben Werkzeugen in zwei, drei Jahren anstellen. Spannend wird der breite Start im Januar: Ob zahlendes Publikum dafür ins Kino geht, sagt mehr als jede Kritik."
+          ],
+          "sources": [
+            { "name": "IndieWire", "url": "https://www.indiewire.com/criticism/movies/gods-dont-give-gifts-ai-movie-review-1235234403/" }
+          ],
+          "image": { "url": "https://www.indiewire.com/wp-content/uploads/2026/12/GodsDontGiveGiftsReview.jpg.jpg?w=650", "alt": "KI-generierte Figur mit mechanischem Körper und runzliger Haut in einem Wald", "credit": "Courtesy Everett Collection", "license": "Artikelbild IndieWire", "source": "https://www.indiewire.com/criticism/movies/gods-dont-give-gifts-ai-movie-review-1235234403/" }
+        },
+        {
+          "title": "„Alle haben abgelehnt“: Adam McKay findet keinen Sender für seine Epstein-Serie mit Laura Dern",
+          "lead": "Die Miniserie über die Journalistin Julie K. Brown liegt bei Sony Pictures Television in der Entwicklung. Laut McKay hat jedes Studio, jeder Streamer und jeder Sender abgewunken.",
+          "body": [
+            "Monate nach der Ankündigung hat die Miniserie von Adam McKay und Laura Dern über den Fall Jeffrey Epstein noch keine Heimat. „Jedes einzelne Studio, jeder Streamer, jeder Sender hat abgelehnt“, sagte McKay im Podcast „Boiling Point“ der Los Angeles Times.",
+            "„In Hollywood gibt es ein Minenfeld von Themen, die man meiden muss, sonst bekommt man nie eine Finanzierung oder grünes Licht“, erklärte er. Je nach Studio oder Streamer würden viele niemals in die Nähe von Klima, Ungleichheit, globaler Destabilisierung oder Dark Money kommen. „Wir hatten Laura Dern, eine Oscar-Preisträgerin, als Julie K. Brown, die unerschrockene Journalistin. Wir hatten ein Traumteam.“",
+            "Die Serie basiert auf Browns Bestseller „Perversion of Justice: The Jeffrey Epstein Story“ und entsteht bei Sony Pictures Television. Sie erzählt, wie Brown als Reporterin des Miami Herald den geheimen Deal zwischen Epstein und Bundesstaatsanwälten aufdeckte, 80 Opfer ausfindig machte, wichtige Überlebende zum Reden brachte und so zu den Festnahmen von Epstein und Ghislaine Maxwell beitrug.",
+            "Das Drehbuch schrieb Sharon Hoffman („Mrs. America“, „House of Cards“), sie und Eileen Myers sind als Showrunnerinnen vorgesehen. McKay produziert über seine Firma Hyperobject Industries."
+          ],
+          "highlight": "„Jedes einzelne Studio, jeder Streamer, jeder Sender hat abgelehnt“, sagte McKay im Podcast „Boiling Point“ der Los Angeles Times.",
+          "assessment": [
+            "McKay ist kein neutraler Beobachter, er hat seit „Don't Look Up“ ein Faible für die These, Hollywood scheue unbequeme Themen. Aber in diesem Fall ist der Befund schwer zu ignorieren: Ein fertiges Drehbuch, eine Oscar-Preisträgerin und ein preisgekrönter Stoff, und trotzdem will niemand.",
+            "Die naheliegende Erklärung ist politische Vorsicht. Der Epstein-Komplex reicht bis ins Weiße Haus, und viele Medienkonzerne hängen gerade von Genehmigungen in Washington ab. Dass gute Geschichten deshalb liegen bleiben, ist ein ziemlich deutliches Zeichen für den Zustand der Branche."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/adam-mckay-everyone-passed-laura-dern-jeffrey-epstein-series-1237247251/" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/12/Laura-Dern-Adam-McKay.jpg?w=1024", "alt": "Laura Dern und Adam McKay nebeneinander auf zwei Porträtfotos", "credit": "Dan Steinberg/Variety/Penske Media via Getty Images", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/adam-mckay-everyone-passed-laura-dern-jeffrey-epstein-series-1237247251/" }
+        },
+        {
+          "title": "Robert Pattinson erfuhr von seiner Bond-Rolle nur 20 Minuten vor der Ankündigung",
+          "lead": "Der neue 007 musste das Geheimnis kaum hüten. Regisseur Denis Villeneuve nennt ihn ein „Chamäleon“.",
+          "body": [
+            "Robert Pattinson hat erzählt, dass er von seiner Besetzung als James Bond nur „20 Minuten“ vor der öffentlichen Bekanntgabe erfuhr. „Ich musste es nur etwa 20 Minuten geheim halten. Das war in Ordnung“, sagte er Sky News. „Und ich fuhr am Piccadilly Circus vorbei, und da war es auf der Werbetafel. Ich dachte: ‚Oh, okay, es passiert wirklich.‘“",
+            "Pattinson war im vergangenen Monat als neuer 007 in Denis Villeneuves Neustart der Reihe für Amazon MGM Studios vorgestellt worden, nach Jahren der Spekulation. Gerade erst hat er zudem eine Golden-Globe-Nominierung erhalten.",
+            "Villeneuve, der mit Pattinson auch „Dune: Part Three“ gedreht hat (Start am 18. Dezember), wollte nicht sagen, ob dessen Arbeit dort die Besetzung beeinflusst hat. „Das ist geheim, das darf ich nicht sagen“, sagte er. „Aber er ist ein Chamäleon. Manchmal sehe ich Robert in Filmen auf der Leinwand und erkenne ihn nicht. Er ist ein Akrobat als Schauspieler.“",
+            "Die Rollen von M und Q sowie des nächsten Bond-Girls und des Bösewichts sind noch nicht besetzt."
+          ],
+          "highlight": "Robert Pattinson hat erzählt, dass er von seiner Besetzung als James Bond nur „20 Minuten“ vor der öffentlichen Bekanntgabe erfuhr.",
+          "assessment": [
+            "Eine kleine Anekdote, die viel über die Bond-Maschinerie unter Amazon verrät: Selbst der Hauptdarsteller wurde erst im letzten Moment eingeweiht, damit nichts durchsickert. Das klingt eher nach Produktlaunch als nach Filmbesetzung.",
+            "Interessanter bleibt die offene Besetzung der Nebenrollen. Nach den Gerüchten der letzten Wochen um Florence Pugh als Gegenspielerin dürfte das der nächste große Bond-Moment werden."
+          ],
+          "sources": [
+            { "name": "Deadline", "url": "https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/" }
+          ],
+          "image": { "url": "https://deadline.com/wp-content/uploads/2026/12/P1091NTN-e1796945666543.jpg?w=1024", "alt": "Robert Pattinson im schwarzen Hemd vor grauem Hintergrund", "credit": "Deadline", "license": "Artikelbild Deadline", "source": "https://deadline.com/2026/12/robert-pattinson-james-bond-casting-20-minutes-before-announced-1237247389/" }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "Zwei Heerlager im Wald: In Böhmen tauchen Spuren von Karls des Großen Feldzug auf",
+          "lead": "Archäologen haben im Norden Tschechiens zwei Militärlager und Dutzende Metallfunde entdeckt. Sie passen zu den Feldzügen der Jahre 805 und 806.",
+          "body": [
+            "Archäologen haben im Bezirk Jičín im Norden Tschechiens seltene Spuren der Feldzüge Karls des Großen nach Böhmen entdeckt. In einem Wald fanden sie zwei Heerlager, nur wenige Hundert Meter vom Burgwall Češov entfernt. Die Forscher vermuten, dass die Lager angelegt wurden, um die von slawischen Verteidigern errichtete Befestigung anzugreifen. Gegraben wurde zwischen 2024 und 2026, berichtet die Tschechische Akademie der Wissenschaften.",
+            "Beide Lager waren rechteckig, etwa 270 Meter lang und rund 4,6 Hektar groß, jedes mit einem eigenen Graben von etwa zehn Metern Breite und drei Metern Tiefe. Metalldetektoren förderten in einem der Lager mehr als 60 Objekte zutage. Am häufigsten seien gegossene Bronzebeschläge von Gürteln und Pferdegeschirr sowie Sporen und Pfeilspitzen, sagte Jiří Unger vom Regionalmuseum Jičín. Fränkische und awarische Pfeilspitzen zeigen, wie vielfältig die Herkunft der Soldaten war.",
+            "Wann und warum der Burgwall Češov entstand, war lange umstritten. Manche dachten an die Eisenzeit, andere an den Dreißigjährigen Krieg. Radiokarbondaten zeigen nun, dass die bis zu fünf Meter hohen und rund vier Kilometer langen Wälle in einem einzigen Bauprojekt zwischen 790 und 820 errichtet wurden. Die Anlage war laut dem Archäologen Tomáš Mangel wohl keine Siedlung, sondern ein Refugium, eine Fluchtburg als Antwort auf eine akute militärische Bedrohung.",
+            "Die Chroniken berichten, dass Karl der Große, damals bereits Kaiser, 805 ein Heer unter seinem Sohn Karl dem Jüngeren nach Böhmen schickte und 806 einen weiteren Feldzug führte. Offiziell ging es um Strafe für Überfälle, tatsächlich auch um die Unterwerfung der heidnischen Slawen. Die Forscher betonen, dass die Verbindung zu Karls Heeren nur auf Datierung und Funden beruht, nicht auf einem direkten Beleg wie einer Inschrift. Die Arbeit stützte sich vor allem auf zerstörungsfreie Methoden wie Geophysik, Begehungen und Metallsuche."
+          ],
+          "highlight": "Radiokarbondaten zeigen nun, dass die bis zu fünf Meter hohen und rund vier Kilometer langen Wälle in einem einzigen Bauprojekt zwischen 790 und 820 errichtet wurden.",
+          "assessment": [
+            "Für die Frühgeschichte Böhmens ist das ein wichtiger Fund. Die Feldzüge von 805 und 806 kennt man aus fränkischen Quellen, also aus Sicht der Angreifer. Mit Češov gibt es nun eine Fluchtburg, die offenbar in aller Eile gegen genau diese Bedrohung gebaut wurde, und zwei Lager der Gegenseite direkt daneben.",
+            "Die Vorsicht der Forscher ist angebracht, aber das Gesamtbild ist stimmig: Datierung, fränkische und awarische Waffen, die Lage der Lager. Es wäre schon ein großer Zufall, wenn hier ein anderer Konflikt stattgefunden hätte."
+          ],
+          "sources": [
+            { "name": "Live Science", "url": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic" }
+          ],
+          "image": { "url": "https://cdn.mos.cms.futurecdn.net/p4Wd3R5wDJuqK5jXsgbf6T-1280-80.jpg", "alt": "Archäologen bei der Arbeit an einer Grabungsstelle in einem Laubwald", "credit": "Institute of Archaeology of the Czech Academy of Sciences", "license": "Artikelbild Live Science", "source": "https://www.livescience.com/archaeology/rare-traces-of-charlemagnes-ninth-century-invasions-of-bohemia-discovered-in-czech-republic" }
+        },
+        {
+          "title": "Rötel auf Pferderippen: Neandertaler in Niedersachsen bearbeiteten vor 51.000 Jahren Felle mit Ocker",
+          "lead": "Drei Knochenwerkzeuge aus Salzgitter-Lebenstedt belegen erstmals eine konkrete Verwendung des roten Farbstoffs. Die Rentierjagd diente offenbar nicht nur der Nahrung.",
+          "body": [
+            "Neandertaler im heutigen Niedersachsen haben vor mehr als 51.000 Jahren Tierhäute mit rotem Ocker bearbeitet. Das zeigt eine Studie an drei Knochenwerkzeugen vom Fundplatz Salzgitter-Lebenstedt, der seit 1952 untersucht wird. Geleitet hat die in Science Advances veröffentlichte Arbeit Sabine Gaudzinski-Windheuser von der Johannes Gutenberg-Universität Mainz.",
+            "Roter Ocker, eine eisenreiche Erde, findet sich an Neandertaler-Fundplätzen, die mindestens 250.000 Jahre alt sind. Vermutet wurde vieles: Klebstoff, Körperbemalung, Fellbearbeitung oder symbolische Zwecke. Bisher stützten sich diese Ideen aber auf Beobachtungen heutiger Jäger und Sammler und auf Experimente. Einen archäologischen Beleg für eine konkrete Funktion gab es nicht.",
+            "Die drei Werkzeuge bestehen aus Pferderippen. Gefunden wurden sie zusammen mit Hunderten Feuersteinartefakten und den Resten von mindestens 86 zerlegten Rentieren, aber nur acht Pferden. Die Neandertaler wählten gezielt lange, stark gebogene Rippen, die stabiler und elastischer sind als die von Rentieren. Abgerundete Kanten, Politur und feine Kratzer zeigen, dass mit ihnen wiederholt ein weiches Material gerieben wurde. Solche Glätter nennt man Lissoir, sie dienen der Fellbearbeitung.",
+            "Alle drei Werkzeuge tragen rötliche Spuren. Rasterelektronenmikroskopie und Röntgenspektroskopie wiesen in Rissen und Rillen eines Werkzeugs eisenreiches Material nach, das während der Benutzung in den Knochen gelangte. Warum der Ocker verwendet wurde, ist offen: zum Färben, Konservieren oder Schützen der Häute. Experimente haben gezeigt, dass Ocker Mikroorganismen hemmen kann, die Häute zersetzen.",
+            "Die meisten Rentiere wurden im Herbst erlegt, wenn ihr Fell am besten ist. „Bisher haben wir die Herbstjagd an diesem Ort vor allem als Nahrungsbeschaffung betrachtet“, sagte Gaudzinski-Windheuser. Die Werkzeuge deuten darauf hin, dass es auch um die Felle ging, wichtige Rohstoffe für Kleidung und Ausrüstung in einer Kaltphase der Eiszeit."
+          ],
+          "highlight": "Bisher stützten sich diese Ideen aber auf Beobachtungen heutiger Jäger und Sammler und auf Experimente.",
+          "assessment": [
+            "Die Studie ist ein schönes Beispiel dafür, wie viel in alten Grabungsfunden noch steckt. Die Rippen liegen seit den 1950er-Jahren in Sammlungen, erst moderne Mikroskopie macht die winzigen Ockerreste sichtbar.",
+            "Der größere Punkt: Ocker wird bei Neandertalern gern sofort als Beleg für Kunst oder Symbolik gelesen. Hier sieht man einen ganz praktischen Gebrauch im Alltag. Das schließt Symbolik nicht aus, erdet die Debatte aber angenehm."
+          ],
+          "sources": [
+            { "name": "Archaeology Magazine", "url": "https://archaeology.org/news/2026/12/10/neanderthals-processed-hides-with-red-ocher/" },
+            { "name": "Archaeology Mag", "url": "https://archaeologymag.com/2026/12/neanderthals-used-red-ochre-to-process-animal-hides/" }
+          ],
+          "image": { "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261210-Germany-Tools-Featured.jpg", "alt": "Drei bearbeitete Pferderippen aus Salzgitter-Lebenstedt, jeweils aus mehreren Ansichten", "credit": "MONREPOS/LEIZA", "license": "Artikelbild Archaeology Magazine", "source": "https://archaeology.org/news/2026/12/10/neanderthals-processed-hides-with-red-ocher/" }
+        },
+        {
+          "title": "Rinder auf Fernreise: Isotopen zeigen, wie die römische Armee in Britannien versorgt wurde",
+          "lead": "Eine Studie an mehr als 450 Tierknochen und Zähnen von 15 Fundorten zeigt ein flexibles, uneinheitliches Versorgungssystem an den Grenzen der Provinz.",
+          "body": [
+            "Die Soldaten der römischen Armee in Britannien aßen Fleisch von Tieren, die teils über große Entfernungen herangeschafft wurden. Ein Team um Richard Madgwick von der Universität Cardiff hat dafür Kohlenstoff-, Stickstoff- und Strontiumisotope in mehr als 450 Tierknochen und Zähnen untersucht. Sie stammen von 15 Fundorten in Südwales, am Hadrianswall in Nordengland und am Antoninuswall in Schottland.",
+            "Die Ergebnisse unterscheiden sich je nach Region. Die Soldaten am Hadrianswall und am Antoninuswall aßen Tiere, die im Grenzgebiet und im Norden Schottlands aufgezogen worden waren. Die Legion in der Festung Caerleon in Wales wurde dagegen mit Tieren aus dem Südwesten Englands versorgt.",
+            "Am weitesten reisten die Rinder. Auch Schafe, die auf guten Weiden gestanden hatten, wurden über große Strecken bewegt. Bei den Schweinen war die Haltung offenbar unterschiedlich.",
+            "„Unsere Ergebnisse zeigen, dass es kein formelles, standardisiertes Netzwerk und keine einheitliche Art der Viehhaltung gab“, sagte Madgwick. In der frühen Phase Britanniens seien flexible Strategien nötig gewesen, um die Armee an den Grenzen zu ernähren. Wer die Tiere aufzog und wie sie beschafft oder requiriert wurden, ist allerdings unbekannt."
+          ],
+          "highlight": "„Unsere Ergebnisse zeigen, dass es kein formelles, standardisiertes Netzwerk und keine einheitliche Art der Viehhaltung gab“, sagte Madgwick.",
+          "assessment": [
+            "Das Bild der römischen Armee als perfekt durchorganisierte Maschine hält sich hartnäckig. Diese Studie zeigt eher ein improvisiertes System, das sich nach den örtlichen Möglichkeiten richtete. Das passt zu einer Provinz, die lange ein unruhiges Grenzland blieb.",
+            "Spannend wäre die offene Frage nach den Lieferanten: Wenn Tiere aus dem Norden Schottlands an den Antoninuswall kamen, dann gab es offenbar Handel oder Abgaben über die Grenze hinweg, was das Verhältnis zwischen Rom und den Völkern jenseits der Mauern in ein anderes Licht rücken würde."
+          ],
+          "sources": [
+            { "name": "Archaeology Magazine", "url": "https://archaeology.org/news/2026/12/10/what-did-the-roman-army-in-britannia-eat/" }
+          ],
+          "image": { "url": "https://archaeology.org/wp-content/uploads/2026/12/News-20261210-Trajans-Column-Army-Scene.jpg", "alt": "Relief der Trajanssäule mit römischen Soldaten, einem Ochsenkarren und Vorräten", "credit": "Archaeology Magazine", "license": "Artikelbild Archaeology Magazine", "source": "https://archaeology.org/news/2026/12/10/what-did-the-roman-army-in-britannia-eat/" }
+        },
+        {
+          "title": "Fisch, Hirse und Wein am Gemeinschaftsherd: Wie Bronzezeit-Dörfer an der Adria zusammen aßen",
+          "lead": "Zwei Siedlungen in Italien zeigen, wie gemeinsames Kochen und Trinken über Jahrhunderte organisiert war und wie Eliten daraus später Festmähler machten.",
+          "body": [
+            "Archäologen haben zwei Küstendörfer der Mittleren und Jüngeren Bronzezeit an der italienischen Adria untersucht: Canale Anfora im Nordosten nahe der Lagune von Grado und Coppa Nevigata weiter südlich an einer ehemaligen Lagune. Beide bestanden über Jahrhunderte und hatten Gemeinschaftsherde sowie Freiflächen mit Herdstellen und Kuppelöfen. Untersucht wurden Aufbau und Pflege der Herde, Bodenproben unter dem Mikroskop und Rückstände in 24 Keramikscherben.",
+            "In Canale Anfora gab es anfangs einen gemeinsamen Ofen und kleinere Herde, die Böden wurden immer wieder gereinigt und erneuert. Verbrannte Fischgräten und Schuppen zeigen, dass Fisch bei niedriger Temperatur gegart wurde. Fast alle Gefäße enthielten Spuren von Hirse, dazu Milch, Fisch und Fruchtgetränke. Ein frühes Gefäß enthielt offenbar Wein, was die Gründung des Dorfes ins 16. Jahrhundert v. Chr. verlegen könnte, früher als gedacht. Ein Gefäß enthielt sogar eine Art Fischsoße, ähnlich dem späteren römischen Garum.",
+            "Später wirken die Herde in Canale Anfora hastig gebaut, was auf saisonale Treffen unter freiem Himmel hindeutet. Wein fand sich nun in allen Proben, vor allem in Trinkgeschirr. Am Ende verlagerte sich das Kochen in einen Raum mit eingefasstem Herd, ein Zeichen strengerer Kontrolle über die Verpflegung.",
+            "Coppa Nevigata setzte dagegen auf Schafe, Ziegen, Weizen und Gerste. Dort fanden sich 14 breite Röstflächen von je etwa zwei Metern Durchmesser, auf denen wohl Getreide haltbar gemacht wurde, insgesamt 70 Feuerstellen und Silos an den Mauern. In der Spätphase verschwinden die Röstflächen, Getreide wird in einzelnen Häusern gelagert, und Häuser stehen in einem festen Raster. Die Forscher deuten das als Aufstieg einer Elite, die gemeinsames Essen in Festmähler verwandelte, um ihre Macht zu festigen."
+          ],
+          "highlight": "Ein frühes Gefäß enthielt offenbar Wein, was die Gründung des Dorfes ins 16. Jahrhundert v. Chr. verlegen könnte, früher als gedacht.",
+          "assessment": [
+            "Herde klingen unspektakulär, sind aber eine der besten Quellen für soziale Ordnung. Wer kocht wo für wen, das verrät viel über Gleichheit und Macht. Die Studie zeigt zwei Dörfer, die auf verschiedenen Wegen zum selben Ergebnis kommen: vom gemeinsamen Herd zur kontrollierten Verpflegung.",
+            "Die Garum-ähnliche Fischsoße ist das hübscheste Detail. Sie erinnert daran, dass viele vermeintlich römische Erfindungen deutlich ältere Wurzeln im Mittelmeerraum haben."
+          ],
+          "sources": [
+            { "name": "Archaeology Mag", "url": "https://archaeologymag.com/2026/12/bronze-age-villages-on-adriatic-coast-shared-hearths/" }
+          ],
+          "image": { "url": "https://archaeologymag.com/wp-content/uploads/bronzeage-villages-shared-hearths-1.webp", "alt": "Freigelegte runde Herdstelle der Bronzezeit, umgeben von Steinen und Erde", "credit": "Archive of the Coppa Nevigata research project, Borgna et al., Journal of Archaeological Science: Reports", "license": "Artikelbild Archaeology Mag", "source": "https://archaeologymag.com/2026/12/bronze-age-villages-on-adriatic-coast-shared-hearths/" }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "SmackDown heute in Perth: Cody Rhodes gegen Baron Corbin, morgen steigt Wrestlepalooza",
+          "lead": "Die letzte Show vor dem Premium Live Event in Australien ist vorproduziert und läuft international live bei Netflix. Für Rhodes ist es ein Kurzbesuch.",
+          "body": [
+            "SmackDown kommt heute aus der RAC Arena in Perth. International läuft die Show ab 12 Uhr deutscher Zeit live bei Netflix, in den USA wird sie am Abend aufgezeichnet bei USA Network gezeigt. Es ist die letzte Ausgabe vor Wrestlepalooza, das morgen in derselben Halle stattfindet.",
+            "Im Hauptkampf trifft Cody Rhodes auf Baron Corbin. Corbin war bei Survivor Series zurückgekehrt und hatte Rhodes mit Hacksaw Jim Duggans legendärem Holzbalken niedergeschlagen, vergangene Woche kostete er ihn erneut ein Tag-Team-Match. Laut Berichten war Rhodes' Anwesenheit Teil der Verhandlungen, mit denen der Bundesstaat Western Australia die Tour für viel Geld nach Perth holte. Rhodes fliegt danach direkt zurück in die USA zum John Cena Classic und zu Worlds Collide.",
+            "Außerdem bestreitet Rapper Lil Yachty sein erstes Match bei SmackDown, gegen Damian Priest, den er vergangene Woche mit einem Kendo-Stick attackiert hatte. Priest hatte zuvor versucht, US-Meister Trick Williams zu verletzen. The Miz und Kit Wilson treffen auf ein Mystery-Team von General Manager Nick Aldis.",
+            "Für Wrestlepalooza stehen unter anderem WWE-Champion Sami Zayn gegen Kevin Owens, GUNTHER gegen Finn Bálor in seiner Demon-Gestalt und Seth Rollins mit einem noch unbekannten Partner gegen The 946 an. Offen ist auch, ob Lokalheldin Rhea Ripley in Australien auftaucht und wie es um US-Meisterin Jacy Jayne steht, die bei einer Houseshow humpelnd aus einem Match genommen worden war."
+          ],
+          "highlight": "Es ist die letzte Ausgabe vor Wrestlepalooza, das morgen in derselben Halle stattfindet.",
+          "assessment": [
+            "Rhodes gegen Corbin ist kein Kampf, für den man um die halbe Welt fliegt, und Cageside spottet zu Recht über das, was Western Australia für sein Geld bekommt. Die eigentliche Bühne ist morgen Wrestlepalooza, wo Zayn gegen Owens die emotional stärkste Geschichte hat.",
+            "Nach der Woche mit Bronson Reeds Tod ist die Stimmung bei dieser Tour ohnehin besonders. Ein Auftritt von Rhea Ripley würde in Perth für den größten Moment sorgen, und es wäre seltsam, wenn WWE darauf verzichtet."
+          ],
+          "sources": [
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/wwe/491020/wwe-smackdown-preview-dec-11-2026-australia-rhodes-corbin-priest-lil-yachty-mystery-team-miz" },
+            { "name": "Fightful", "url": "https://www.fightful.com/wrestling-news/wwe-smackdown-preview-start-time-how-to-watch-location-12-11" }
+          ],
+          "image": { "url": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/10210835/20261209_SD_Match_CodyBaron_16x9_fri.jpg?v=20261211020903", "alt": "Ankündigungsgrafik für das SmackDown-Match Cody Rhodes gegen Baron Corbin", "credit": "WWE", "license": "Artikelbild Fightful", "source": "https://www.fightful.com/wrestling-news/wwe-smackdown-preview-start-time-how-to-watch-location-12-11" }
+        },
+        {
+          "title": "NXT TLC am Samstag: Waller gegen Rook, Jordan gegen Grey im Leitermatch und ein Fünfkampf mit Tischen",
+          "lead": "Erstmals seit Heat Wave hat NXT wieder ein Premium Live Event. Zwei Haupttitel und drei weitere Gürtel stehen auf dem Spiel.",
+          "body": [
+            "NXT veranstaltet am Samstag, 12. Dezember, „Tables, Ladders & Chairs“, das erste Premium Live Event seit Heat Wave vor über drei Monaten. Um den NXT-Titel verteidigt Grayson Waller nach mehr als 100 Tagen als Champion gegen Mason Rook. Rook hatte schon einmal eine Titelchance, fiel aber verletzt aus, und Ärzte sagten ihm, er solle nie wieder kämpfen. Er kämpfte sich zurück, ließ sich freigeben und gewann ein Herausforderermatch gegen Shiloh Hill.",
+            "Bei den Frauen verteidigt Kelani Jordan den NXT-Titel gegen Kendal Grey in einem Tables-Ladders-and-Chairs-Match. Jordan hatte Grey den Titel bei Heat Wave abgenommen. Im Rematch am 17. November schien Grey sie im Knöchelhebel zur Aufgabe zu zwingen, doch Jordan ohrfeigte den Ringrichter und behielt den Titel durch Disqualifikation. General Manager Robert Stone ordnete daraufhin die neue Auflage mit Stipulation an.",
+            "Izzi Dame, als erste Frau zweimalige North-American-Meisterin, muss im ersten Fatal-Five-Way-Elimination-Tables-Match ihren Titel gegen Lizzy Rain, Kali Armstrong, Wren Sinclair und Ex-Meisterin Zaria verteidigen. Zilla Fatu fordert Jackson Drake, und die Tag-Team-Meister von The Vanity Project treffen in einem Dreikampf auf Hank & Tank sowie Romeo Moreno und Noam Dar.",
+            "Dazu verteidigen Los Perros del Mal ihre AAA-Trios-Titel gegen DarkState. Thea Hail, die sich nach einer Ansprache über ihre Alopezie den Kopf geschoren hatte, trifft auf die aufstrebende Blake Monroe, die ihr nach einem Match ihre abgeschnittenen Haare entgegengeworfen hatte."
+          ],
+          "highlight": "Um den NXT-Titel verteidigt Grayson Waller nach mehr als 100 Tagen als Champion gegen Mason Rook.",
+          "assessment": [
+            "Die Karte ist solide, aber nicht spektakulär. Die stärkste Geschichte hat Rook, ein Comeback gegen ärztlichen Rat ist klassischer Stoff. Trotzdem spricht viel dafür, dass Waller seinen Titel behält, ein Wechsel beim ersten Versuch wäre für NXT untypisch.",
+            "Das Leitermatch der Frauen dürfte der Höhepunkt werden. Jordan gegen Grey hatte schon zweimal gute Kämpfe, und mit Leitern und Stühlen bekommen beide die Bühne, die sie verdienen."
+          ],
+          "sources": [
+            { "name": "PWTorch", "url": "https://www.pwtorch.com/site/2026/12/10/nxt-tlc-preview-predictions-brandlers-look-at-grayson-waller-vs-mason-rook-for-nxt-title-kelani-jordan-vs-kendal-grey-for-nxt-title/" }
+          ],
+          "image": { "url": "https://www.pwtorch.com/site/wp-content/uploads/post/2026/12/Screenshot-2026-12-10-at-12.34.12-PM.png", "alt": "Grayson Waller mit dem NXT-Titel neben Mason Rook auf einer Ankündigungsgrafik", "credit": "WWE / PWTorch", "license": "Artikelbild PWTorch", "source": "https://www.pwtorch.com/site/2026/12/10/nxt-tlc-preview-predictions-brandlers-look-at-grayson-waller-vs-mason-rook-for-nxt-title-kelani-jordan-vs-kendal-grey-for-nxt-title/" }
+        },
+        {
+          "title": "WWE trifft Marvel: „Worlds Collide: Doomsday“ läuft parallel zu AEW Dynamite",
+          "lead": "Zum Kinostart von „Avengers: Doomsday“ veranstaltet WWE eine Sonderausgabe mit Stars aus Raw, SmackDown, NXT und AAA. Gesendet wird ausgerechnet zur Dynamite-Zeit.",
+          "body": [
+            "WWE und Marvel veranstalten gemeinsam eine Sonderausgabe von Worlds Collide unter dem Titel „Doomsday“. Aufgezeichnet wird am Dienstag, 15. Dezember, im ESPN Wide World of Sports Complex bei Orlando. Ausgestrahlt wird am Mittwoch, 16. Dezember, um 20 Uhr Ostküstenzeit in der ESPN-App für Abonnenten von ESPN Unlimited und bei Disney+. Marvels „Avengers: Doomsday“ kommt am 18. Dezember in die Kinos.",
+            "Der Sendetermin ist bemerkenswert, weil zur selben Zeit AEW Dynamite auf TBS beginnt. AEW zeigt an diesem Abend eine Doppelfolge mit Collision und ehrt Jim Ross in seinem Heimatstaat Oklahoma, mit Gastauftritten von Mick Foley und Sting.",
+            "Eine Kampfkarte gibt es noch nicht, auch die Länge der Show ist offen. Angekündigt sind unter anderem Cody Rhodes, Women's World Champion Liv Morgan, Tag-Team-Weltmeister Penta, Dominik Mysterio, Danhausen, Zaria, Tony D'Angelo und Mr. Iguana. Laut Cageside könnte CM Punk, der zuletzt drohte, seine Freunde gegen Rhodes und dessen Verbündete zu holen, dort eine Team-Herausforderung aussprechen.",
+            "In derselben Woche findet am selben Ort auch das John Cena Classic statt, bei dem Stars aus dem Hauptkader gegen NXT antreten."
+          ],
+          "highlight": "Der Sendetermin ist bemerkenswert, weil zur selben Zeit AEW Dynamite auf TBS beginnt.",
+          "assessment": [
+            "Das ist klassische Gegenprogrammierung, wie man sie aus den Zeiten der Monday Night Wars kennt, diesmal verpackt in einen Disney-Deal. Für WWE ist die Marvel-Kooperation ein Schaufenster in die Disney-Welt, für Disney Werbung für den wichtigsten Kinostart des Monats.",
+            "Dass ausgerechnet AEWs Ehrung für Jim Ross überlagert wird, wirkt kleinlich. Sportlich dürfte die Show eher ein buntes Spektakel als ein Pflichttermin werden, solange keine Karte steht."
+          ],
+          "sources": [
+            { "name": "Wrestling Inc", "url": "https://www.wrestlinginc.com/2342884/wwe-marvel-set-co-promote-worlds-collide-event/" },
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/wwe/491020/wwe-smackdown-preview-dec-11-2026-australia-rhodes-corbin-priest-lil-yachty-mystery-team-miz" }
+          ],
+          "image": { "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/codyrhodescmpunkpenta.jpg?quality=90&strip=all&crop=0,0.26131471785922,100,93.077370564282", "alt": "CM Punk, Cody Rhodes und Penta im Ring bei SmackDown", "credit": "WWE", "license": "Artikelbild Cageside Seats", "source": "https://www.cagesideseats.com/wwe/491020/wwe-smackdown-preview-dec-11-2026-australia-rhodes-corbin-priest-lil-yachty-mystery-team-miz" }
+        },
+        {
+          "title": "Nick Khan zum Saudi-Geld: Turki Al-Sheikh sei „voll dabei“",
+          "lead": "Der WWE-Präsident widerspricht Gerüchten, Saudi-Arabien ziehe sich aus dem Sport zurück. Der Zehnjahresvertrag mit WWE läuft bald aus.",
+          "body": [
+            "WWE-Präsident Nick Khan hat bei talkSPORT Boxing Gerüchten widersprochen, Saudi-Arabien wolle seine Ausgaben für Sport deutlich zurückfahren. Anlass war der Boxkampf zwischen Tyson Fury und Anthony Joshua in Cardiff, den Zuffa Boxing mitproduziert und Netflix überträgt. Zuffa wird im Wesentlichen von Dana White und Khan geführt und von Turki Al-Sheikh finanziert, dem Chef der saudischen Unterhaltungsbehörde.",
+            "„Er ist unser langfristiger Partner bei Zuffa Boxing, einer Box-Organisation, die schon für Jahre im Voraus finanziert ist“, sagte Khan. „Wenn überhaupt, setzt er auf Zuffa.“ Er verwies auf Berichte über Al-Sheikhs Interesse am englischen Fußballklub Derby County: Würde jemand, der kurz davor sei, ganz aus dem Sport auszusteigen, so etwas verhandeln? „Nein.“",
+            "Die Partnerschaft zwischen WWE und Al-Sheikh reiche acht Jahre zurück, „acht Jahre, in denen wir zusammen geliefert haben“. Er sei ein „phänomenaler Partner“, seine Grundhaltung sei Ja. „Er ist voll dabei mit uns“, sagte Khan.",
+            "Der Zehnjahresvertrag zwischen WWE und Saudi-Arabien begann 2018 und läuft nach WrestleMania 43 aus. Ob er zu ähnlichen Bedingungen verlängert wird, ist offen. TKO-Präsident Mark Shapiro hatte erst diese Woche in einer Mail an die Belegschaft den Einsatz in Saudi-Arabien gelobt."
+          ],
+          "highlight": "„Er ist voll dabei mit uns“, sagte Khan.",
+          "assessment": [
+            "Auffällig ist, worüber Khan spricht und worüber nicht: Er redet ausführlich über Boxen und Fußball, aber kaum über WWE. Das Bekenntnis zu Zuffa ist keine Garantie für eine Verlängerung des Wrestling-Deals, der für TKO jährlich viel Geld bringt.",
+            "Nach Shapiro diese Woche ist das schon die zweite Beruhigungspille aus der Konzernspitze in wenigen Tagen. So viel Beruhigung braucht man meist nur, wenn intern jemand nervös ist."
+          ],
+          "sources": [
+            { "name": "Cageside Seats", "url": "https://www.cagesideseats.com/wwe/491108/nick-khan-comments-saudi-arabia-government-cutting-business-ties-tko-wwe-zuffa-boxing-tyson" }
+          ],
+          "image": { "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/09/crownjewel2.jpg?quality=90&strip=all&crop=0,0.60345772416404,100,77.94941083237", "alt": "Siegerehrung bei einer WWE-Veranstaltung in Saudi-Arabien mit Gürtel und Ehrengästen im Ring", "credit": "WWE", "license": "Artikelbild Cageside Seats", "source": "https://www.cagesideseats.com/wwe/491108/nick-khan-comments-saudi-arabia-government-cutting-business-ties-tko-wwe-zuffa-boxing-tyson" }
+        }
+      ]
+    }
+  ]
+}
