@@ -1,5 +1,42 @@
 [
   {
+    "nr": 65,
+    "date": "2026-12-12",
+    "updated": "2026-12-12T07:38:17+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 6,
+      "geschichte": 4,
+      "wwe": 3
+    },
+    "titles": [
+      "OpenAI bringt GPT-6.3 Astra: Das Modell sieht und hört Videos direkt",
+      "Gefängnis für KI-Manager: Elizabeth Warren plant als Ausschusschefin den harten Kurs",
+      "Bitcoin-Schlüssel in 21 Sekunden: Google-Forscher rechnen einen Quantenangriff durch",
+      "Googles KI-Brillen im Test: Bequem, schick und mit denselben Datenschutzfragen wie bei Meta",
+      "Sechs Stockwerke gegen den Lärm: SpaceX baut eine Mauer um sein Kraftwerk für Colossus",
+      "Saudi-Arabiens Staatsfonds will EA und Savvy Games zu einem Konzern verschmelzen",
+      "Tencent schießt Ubisoft weitere 448 Millionen Euro zu",
+      "Neu zu „The Simpsons: Hit & Run“: Das Remake ist echt und kommt im Sommer 2027",
+      "„Knights of the Old Republic“-Remake meldet sich zurück, jetzt auch für Xbox und Switch 2",
+      "„Injustice 3“ ist offiziell und erscheint am 27. April 2027",
+      "Chalamet und Guadagnino zum dritten Mal: Universal sichert sich das Pearl-Harbor-Drama „Five Decembers“",
+      "„Dunesday“ kippt: US-Kinos streichen „Dune 3“-Vorstellungen zugunsten von „Avengers: Doomsday“",
+      "Neu zur Filmförderung: Hollywoods Steuerbonus ist für dieses Jahr praktisch gescheitert",
+      "„Lieber hören wir auf“: Beyond Fest will keine KI-Filme zeigen, Pew-Umfrage zeigt wachsende Ablehnung",
+      "J. K. Rowling bleibt der Weltpremiere der „Harry Potter“-Serie in London fern",
+      "Nachdrehs für „Superman 2“: Frank Grillo plaudert sie aus und spottet „Alle sind gefeuert“",
+      "Brot aus dem Boden: Indigene im Amazonas vergruben schon vor 750 Jahren Brotlaibe zum Gären",
+      "Vom Sklaven zum Priester, halb mumifiziert: Pompeji zeigt Marcus Venerius Secundio",
+      "Eine Römerstadt ohne Spaten: Bei Avellino zeichnet sich womöglich ein Amphitheater ab",
+      "Mit Armreifen, Halskette und Zepter: Im Iran wurde vor 4000 Jahren eine junge Ziege wie ein Mensch bestattet",
+      "SmackDown in Perth: Endlich ein würdiger Abschied von Bronson Reed, und CM Punk ist Rollins' Partner",
+      "Wrestlepalooza heute ab 13 Uhr: Zayn gegen Owens eröffnet die Show",
+      "Neu zu „Worlds Collide: Doomsday“: Sechs Matches stehen, Rhodes und Owens in Dreikämpfen"
+    ]
+  },
+  {
     "nr": 64,
     "date": "2026-12-11",
     "updated": "2026-12-11T07:50:03+01:00",

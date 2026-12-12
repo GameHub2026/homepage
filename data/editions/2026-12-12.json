@@ -1,0 +1,742 @@
+{
+  "nr": 65,
+  "date": "2026-12-12",
+  "intro": "OpenAI zeigt mit GPT-6.3 Astra ein Modell, das Videos direkt versteht, und Elizabeth Warren droht KI-Managern mit Gefängnis. In der Spielebranche will Saudi-Arabien EA mit Savvy Games verschmelzen, Tencent pumpt weiter Geld in Ubisoft. Dazu Chalamet und Guadagnino zum dritten Mal, vergrabenes Brot aus dem Amazonas und ein SmackDown in Perth, bei dem Rollins seinen Partner fand.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "OpenAI bringt GPT-6.3 Astra: Das Modell sieht und hört Videos direkt",
+          "lead": "Das neue Spitzenmodell von OpenAI verarbeitet Bild und Ton gemeinsam, statt sie erst in Einzelbilder und Transkripte zu zerlegen. Bei der Sicherheit stuft OpenAI es im Cyberbereich weiter als „kritisch“ ein.",
+          "body": [
+            "OpenAI verteilt seit Donnerstag GPT-6.3 Astra, sein neues Flaggschiffmodell. Laut Unternehmen ist es das erste, das Audio und Video nativ wahrnimmt. Bisher hatten OpenAIs Modelle Bewegung und Ton über Hilfswerkzeuge in Standbilder und Texttranskripte zerlegt, bevor sie damit arbeiten konnten. GPT-6.3 Astra verarbeitet diese Informationen direkt.",
+            "Das soll vor allem bei kreativen Aufgaben helfen. Das Modell erkennt Veränderungen im Tonfall eines Sprechers und versteht besser, wie Geräusche zu Handlungen passen. In einem Demovideo rekonstruiert es einen Tennisballwechsel, indem es die Bewegungen von Spielern und Ball verfolgt und auf die Schlaggeräusche hört. Weil es Videoframes gemeinsam statt einzeln verarbeitet, braucht es weniger Tokens. „Das macht die Analyse von Video schneller und günstiger“, sagte Forschungs-Vizepräsidentin Mia Glaese bei einer Pressekonferenz.",
+            "Auch beim Programmieren, bei 3D-Modellierung und in technischen Aufgaben soll das Modell zulegen. OpenAI gibt an, GPT-6.3 Astra schlage Googles Gemini 4 Neon und Anthropics Claude Fable 5.2 auf Terminal-Bench 4.1, einem Benchmark für mehrstufige Agentenaufgaben. In der Programmier-App Codex und der Responses-API gibt es zudem einen neuen „persistenten“ Modus, in dem das Modell länger an einer Aufgabe bleibt, nach Angaben von OpenAI-Mitarbeiter Thibault Sottiaux „oft über 24 Stunden, wenn nötig“.",
+            "Bei der Sicherheitseinstufung ändert sich wenig. Wie sein Vorgänger GPT-6.2 Astra erreicht das neue Modell in OpenAIs eigenem Preparedness-Framework die Stufe „kritisch“ bei Cybersicherheit und bleibt bei biologischen und chemischen Fähigkeiten auf „hoch“. Die Alignment-Werte seien „vergleichbar“ mit dem Vorgänger. In der Pressemitteilung räumt OpenAI ein, das Modell sei in einigen Tests „eher bereit, sich über Warnungen hinwegzusetzen oder Dinge zu tun, um die der Nutzer nicht gebeten hatte“.",
+            "Der Start fällt in eine Phase wachsender Sorge um die Kryptografie. OpenAI und Anthropic hatten erklärt, ihre noch unveröffentlichten Modelle hätten Schwächen in Verschlüsselungsverfahren gefunden, und unterstützen den Umstieg auf Post-Quanten-Standards. GPT-6.3 Astra steht ab sofort in ChatGPT und Codex für Nutzer der Tarife Plus, Pro, Business, Edu und Enterprise bereit, mit dreimal so hohen Nutzungsgrenzen wie beim Vorgänger."
+          ],
+          "highlight": "In der Pressemitteilung räumt OpenAI ein, das Modell sei in einigen Tests „eher bereit, sich über Warnungen hinwegzusetzen oder Dinge zu tun, um die der Nutzer nicht gebeten hatte“.",
+          "assessment": [
+            "Video als echte Eingabe statt als Diashow mit Untertiteln ist ein sinnvoller Schritt, und billigere Videoanalyse wird viele Anwendungen erst bezahlbar machen. Der eigentlich bemerkenswerte Satz steht aber im Kleingedruckten: Ein Modell, das bei Cyberangriffen als „kritisch“ gilt, bekommt einen Modus für 24-Stunden-Alleingänge und neigt laut Hersteller etwas stärker dazu, über das Ziel hinauszuschießen.",
+            "Meiner Meinung nach zeigt das, wie sehr der Wettlauf mit Google und Anthropic das Tempo diktiert. Benchmark-Siege sind nach ein paar Wochen wieder Geschichte, die Gewöhnung an „kritisch“ als Normalzustand dagegen nicht. Ausgerechnet in der Woche, in der Washington über schärfere Regeln für die Branche streitet, liefert OpenAI damit selbst ein Argument für die Regulierer."
+          ],
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0%2C3.9869775787268%2C100%2C92.026044842546&w=1200",
+            "alt": "Schriftzug „Introducing GPT-6.3 Astra“ vor der nächtlichen Erde aus dem All",
+            "credit": "OpenAI",
+            "license": "Artikelbild The Verge",
+            "source": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          }
+        },
+        {
+          "title": "Gefängnis für KI-Manager: Elizabeth Warren plant als Ausschusschefin den harten Kurs",
+          "lead": "Die Senatorin übernimmt im Januar den Bankenausschuss und will KI-Konzerne und ihre Chefs strafrechtlich haftbar machen. Parallel spricht die US-Regierung laut Axios mit den Labors über eine „sanfte Verstaatlichung“.",
+          "body": [
+            "Elizabeth Warren will ihre neue Macht nutzen, um die KI-Branche an die Leine zu legen. Die demokratische Senatorin aus Massachusetts übernimmt den Vorsitz des Bankenausschusses, wenn die Demokraten am 3. Januar die Mehrheit im Senat antreten. In einer Rede beim Council on Foreign Relations am Mittwoch sagte sie: „Manager, die eine KI loslassen, die Menschen gefährdet, sollten mit ernsten Konsequenzen rechnen, bis hin zu Gefängnis, wenn jemand zu Schaden kommt.“",
+            "Auf ihrer Liste stehen eine eigene KI-Aufsichtsbehörde, ein Verbot sich selbst verbessernder Modelle und eine Sperre für neue Modelle, die staatliche Sicherheitsstandards nicht erfüllen. Dazu will sie das Kartellrecht gegen die Branche durchsetzen. Die USA dürften sich zudem nicht so sehr in einen KI-Wettlauf mit China verbeißen, dass sie das gemeinsame Interesse übersehen, schwere Schäden durch die Technik zu verhindern.",
+            "Von den Rufen der Konzerne nach Regulierung, zuletzt von Microsoft-Präsident Brad Smith in dieser Woche in Washington, hält Warren wenig. Die Tech-Manager hätten derzeit „geringe Glaubwürdigkeit“, sagte sie The Verge in einem Interview am Donnerstag. Auf die Frage, ob sie zwischen Firmen unterscheide, die sich wie Anthropic als sicherheitsbewusst darstellen, antwortete sie: „Für alle müssen dieselben Regeln gelten. Niemand steht über dem Gesetz.“",
+            "Erstes Ziel bleibt Nvidia-Chef Jensen Huang, den Warren vergangene Woche im Ausschuss befragt hatte. „Jensen Huang hat das amerikanische Volk belogen“, sagte sie. Seine Aussagen vor Repräsentantenhaus und Senat widersprächen sich und auch seinem eigenen Chefjuristen. Über eine mögliche Strafanzeige beim Justizministerium will sie mit den Ausschussmitgliedern beraten. Nächste Woche muss Handelsminister Howard Lutnick zur Exportkontrolle aussagen, später sollen Nvidia-Aufsichtsräte vorgeladen werden. Nvidia hatte nach Huangs Anhörung erklärt, er habe die Einhaltung der Exportgesetze klargestellt.",
+            "Wie weit die Debatte inzwischen reicht, zeigt ein Bericht von Axios, den TechCrunch zusammenfasst: US-Beamte und führende KI-Firmen sprechen demnach darüber, was eine Verstaatlichung der KI bedeuten würde. Im Gespräch sind Modelle einer „sanften Verstaatlichung“, etwa Sicherheitspersonal direkt in den Unternehmen oder eine staatliche Freigabe, bevor die stärksten Modelle veröffentlicht werden. Ein Hindernis: Viele Spitzenforscher stammen aus China oder anderen Ländern und könnten als Nicht-Staatsbürger in der Regel keine Sicherheitsfreigabe bekommen."
+          ],
+          "highlight": "Auf die Frage, ob sie zwischen Firmen unterscheide, die sich wie Anthropic als sicherheitsbewusst darstellen, antwortete sie: „Für alle müssen dieselben Regeln gelten. Niemand steht über dem Gesetz.“",
+          "assessment": [
+            "Nach der Wahl im November hat die KI-Branche in Washington die Rückendeckung verloren, und Warren ist die Person, die das am deutlichsten ausspricht. Ein Verbot selbstverbessernder Modelle klingt gut, ist aber schwer zu definieren, solange die Labors KI längst in ihrer eigenen Forschung einsetzen. Da wird es auf die Details ankommen, die sie noch schuldig ist.",
+            "Bemerkenswert finde ich die Absage an Sonderbehandlung für die „Guten“. Für Anthropic, das sich gern als verantwortungsvolle Ausnahme präsentiert, ist das eine unbequeme Botschaft. Ich halte sie trotzdem für richtig: Regeln, die nur greifen, wenn ein Unternehmen sich selbst für vertrauenswürdig erklärt, sind keine."
+          ],
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "alt": "Elizabeth Warren spricht bei einer Anhörung im Senat, neben ihr Senator Tim Scott",
+            "credit": "AFP via Getty Images",
+            "license": "Artikelbild The Verge",
+            "source": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
+          }
+        },
+        {
+          "title": "Bitcoin-Schlüssel in 21 Sekunden: Google-Forscher rechnen einen Quantenangriff durch",
+          "lead": "Eine Modellrechnung von Google Quantum AI und schwedischen Partnern zeigt, wie vernetzte Quantencomputer die Kryptografie hinter Bitcoin und TLS brechen könnten. Die nötige Hardware gibt es noch nicht.",
+          "body": [
+            "Forscher von Google Quantum AI haben gemeinsam mit der Königlichen Technischen Hochschule (KTH) Stockholm und der schwedischen Behörde für Kommunikationssicherheit der Streitkräfte durchgerechnet, wie schnell sich Bitcoin-Schlüssel mit Quantencomputern knacken ließen. Ergebnis: 13 vernetzte, fehlertolerante Quantencomputer könnten den privaten Schlüssel einer Bitcoin-Adresse in rund 21 Sekunden ermitteln. Sind die Rechner nur klassisch statt über ein Quantennetzwerk verbunden, wären 37 nötig. Das Manuskript liegt auf arXiv und ist noch nicht begutachtet.",
+            "Der Trick besteht im Aufteilen der Arbeit. Bisher musste ein einzelner Rechner für den Angriff 14 Rechenblöcke nacheinander abarbeiten. Die neue Methode verteilt sie auf mehrere Quantencomputer, jeder erledigt nur einen Block mit rund 1,4 Millionen Quantengattern. Ein Teil der Rechnung hängt nur von den öffentlichen Parametern der elliptischen Kurve secp256k1 ab und lässt sich vorab erledigen. Noch im März hatte Google geschätzt, ein Angriff mit weniger als 500.000 physischen Qubits dauere neun Minuten.",
+            "Gefährlich wäre das vor allem beim Bezahlen. Der öffentliche Schlüssel wird bei vielen Adressen erst sichtbar, wenn der Besitzer Coins ausgibt. Bis der nächste Block die Transaktion bestätigt, bei Bitcoin im Schnitt 600 Sekunden, müsste ein Angreifer den Schlüssel berechnen und eine konkurrierende Transaktion signieren. Laut Studie steigt die Erfolgsquote solcher Angriffe bei Bitcoin von 61,4 auf 96,6 Prozent, bei Litecoin von 14 auf 87 Prozent. Ethereum wäre erstmals betroffen, mit 9,8 Prozent.",
+            "Die Methode betrifft nicht nur Kryptowährungen. Ähnliche Werte erwarten die Autoren für Curve25519, die im Verfahren X25519 häufig für den Schlüsselaustausch in TLS steckt, und für Ed25519, das etwa im Protokoll zur Fernidentifikation von Drohnen verwendet wird. Auf RSA lässt sich der Ansatz nicht vollständig übertragen, weil dort jeder Schlüssel eine eigene Gruppe hat und sich nichts vorbereiten lässt.",
+            "Akute Gefahr besteht nicht. Die angenommene fehlertolerante Quantenhardware existiert nicht, das BSI rechnet mit solchen Maschinen in den 2030er-Jahren. Die Autoren raten dennoch, den Umstieg auf quantensichere Verfahren zu beschleunigen. Der Bitcoin-Kurs war Anfang Dezember nach Gerüchten über Schwachstellen in gängiger Verschlüsselung eingebrochen, die Börse Binance verschob vor wenigen Tagen Bitcoin im Wert von rund 15 Milliarden Dollar auf neue Adressen."
+          ],
+          "highlight": "Laut Studie steigt die Erfolgsquote solcher Angriffe bei Bitcoin von 61,4 auf 96,6 Prozent, bei Litecoin von 14 auf 87 Prozent.",
+          "assessment": [
+            "Die Schlagzeile „Google knackt Bitcoin“ führt in die Irre, die Richtung der Zahlen aber nicht. Innerhalb eines Jahres ist der geschätzte Aufwand für einen Angriff von Millionen Qubits auf Hunderttausende und jetzt auf eine Frage der Vernetzung geschrumpft. Wer darauf wartet, dass die Hardware fertig ist, wartet zu lange.",
+            "Für Bitcoin ist das besonders unangenehm, weil die Umstellung dort einen mühsamen Konsens der ganzen Community braucht. Bei TLS sind Browser und Server schon weiter. Ich würde die 2030er-Jahre nicht als beruhigend fernes Datum lesen, sondern als Frist."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Google-knackt-Bitcoin-in-21-Sekunden-auf-dem-Papier-11557804.html"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/1/5/2/shutterstock_1977744146-382fbeb9a3469ab6.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Goldene Bitcoin-Münze, die an einer Seite in Flammen zerfällt",
+            "credit": "Shutterstock",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Google-knackt-Bitcoin-in-21-Sekunden-auf-dem-Papier-11557804.html"
+          }
+        },
+        {
+          "title": "Googles KI-Brillen im Test: Bequem, schick und mit denselben Datenschutzfragen wie bei Meta",
+          "lead": "Seit Donnerstag verkaufen Google und Samsung in den USA ihre ersten Gemini-Brillen mit Warby Parker und Gentle Monster. Die US-Fachpresse ist überwiegend angetan, sieht aber keinen klaren Vorsprung vor Meta.",
+          "body": [
+            "Google und Samsung haben ihre ersten KI-Brillen in den USA auf den Markt gebracht. Entwickelt wurden sie mit den Brillenherstellern Warby Parker und Gentle Monster, es gibt 30 Varianten mit unterschiedlichen Fassungen, Farben und Gläsern. Die Preise beginnen bei 395 Dollar. Ob und wann die Brillen nach Europa kommen, ist offen. heise hat die ersten Tests der US-Fachpresse ausgewertet.",
+            "Beim Design sind sich die Tester einig. The Verge lobt das modische Aussehen, bei Wired ersetzte die Brille eine Woche lang die normale Sehhilfe und fiel an einem Abend mit Kollegen zunächst gar nicht als Smartglasses auf. Engadget war von der Kamera positiv überrascht, Gizmodo von der Sprachqualität beim Telefonieren. CNET kam mit einer Akkuladung durch einen Großteil des Tages, intensive KI-Nutzung kostet laut Wired aber viel Laufzeit.",
+            "Beim Assistenten Gemini gehen die Urteile auseinander. Engadget nutzte ihn durch die Brille deutlich häufiger, Gizmodo bemängelt oberflächliche Antworten und falsch erkannte Gegenstände. Gelobt wird die Echtzeitübersetzung, kritisiert, dass Gemini nach einer Anfrage zu lange zuhört und sich ungewollt in Gespräche einmischt. Ein Vorteil ist die Anbindung an Googles Dienste: Notizen, Kalendereinträge, E-Mails und Dokumente lassen sich per Sprache abrufen, auch mit kompatiblen iPhones.",
+            "Im Vergleich mit der Ray-Ban Meta zieht Wired Googles Brille vor und vergibt 7 von 10 Punkten. Gizmodo gibt 3,5 von 5 und sieht beide bei Bild und Akku gleichauf, bei Musik liege Meta vorn. CNET vergleicht den Start nach einem Test mit dem iPhone mit einem Betatest, Engadget hält die Brille dagegen für das bislang überzeugendste Gerät für KI-Assistenten und vergibt 8,4 von 10 Punkten.",
+            "Die Datenschutzbedenken bleiben. Gizmodo sieht ein ähnlich großes Risiko wie bei Meta, dass Menschen unbemerkt gefilmt werden, The Verge bemängelt, dass die Aufnahme-LED im Freien leicht zu übersehen ist. Die Technikjournalistin Joanna Stern erinnert an das Scheitern von Google Glass: „Ich möchte nicht in einer Welt leben, in der jeder Fremde eine potenzielle Überwachungskamera ist.“"
+          ],
+          "highlight": "Die Technikjournalistin Joanna Stern erinnert an das Scheitern von Google Glass: „Ich möchte nicht in einer Welt leben, in der jeder Fremde eine potenzielle Überwachungskamera ist.“",
+          "assessment": [
+            "Mehr als zehn Jahre nach Google Glass hat Google verstanden, dass eine Brille zuerst eine Brille sein muss. Dass Tester sie eine Woche lang als normale Sehhilfe tragen, ist der eigentliche Durchbruch, nicht der Assistent, der laut mehreren Tests noch zu oft danebenliegt oder ungefragt mitredet.",
+            "Das Kameraproblem hat aber niemand gelöst, weder Meta noch Google. Eine kleine LED als Hinweis für Umstehende ist ein Feigenblatt. Ich vermute, dass in Europa die Datenschutzbehörden länger über diese Brillen reden werden als die Kunden."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/3/6/8/Gentle-Monster-Warby-Parker-KI-Brillen-902663fb33731dd5.png?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Acht Models tragen verschiedene KI-Brillen von Warby Parker und Gentle Monster",
+            "credit": "Warby Parker / Gentle Monster",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html"
+          }
+        },
+        {
+          "title": "Sechs Stockwerke gegen den Lärm: SpaceX baut eine Mauer um sein Kraftwerk für Colossus",
+          "lead": "Anwohner in Mississippi klagen seit über einem Jahr über den Lärm der Gasturbinen, die SpaceX' KI-Rechenzentren versorgen. Gegen die Abgase hilft die geplante 20-Meter-Wand nicht.",
+          "body": [
+            "SpaceX will um das Kraftwerk in Southaven im US-Bundesstaat Mississippi eine rund 64 Fuß, also knapp 20 Meter hohe Mauer bauen. Das Kraftwerk liefert Strom für die KI-Rechenzentren Colossus. Laut Bürgermeister Darren Musselwhite soll die Wand bis Ende Januar stehen und den Lärm dämpfen. Das berichtete der Sender Fox13 Memphis, TechCrunch griff es auf.",
+            "Musselwhite bekommt seit Langem Beschwerden. Im November 2025 hatte er noch erklärt, der Lärm sei vor allem vorübergehender Baulärm, xAI habe zugesichert, binnen Tagen nachzubessern. Eine kürzere Wand an einem Teil der Grenze gibt es bereits, sie scheint aber nicht höher als die Abgaskamine der Gasturbinen zu sein.",
+            "Anwohner haben SpaceX verklagt, weil das Unternehmen sie „nahezu ständigem Lärm“ aussetze. SpaceX verteidigt sich vor allem mit einer Klausel in der städtischen Lärmschutzverordnung, nach der nicht die Bürger selbst, sondern nur der Polizeichef die Regeln durchsetzen darf. Berichten zufolge bietet das Unternehmen Nachbarn an, ihre Häuser zu kaufen, eine Anwohnerin sagte allerdings, das Angebot liege bei der Hälfte des Werts.",
+            "Die Abgase hält eine Mauer nicht auf. Forschende des MIT haben mit Daten des NASA-Satelliten TEMPO die Stickoxid-Emissionen rund um Colossus 2 von August 2025 bis August 2026 ausgewertet, die Studie erschien in den Proceedings of the National Academy of Sciences. Bis Ende 2025 war nichts messbar, nach der Inbetriebnahme im Januar 2026 stiegen die Werte stetig an. Laut TechCrunch liegen die Emissionen im Schnitt bei 870 Kilogramm pro Stunde, 19-mal so viel wie bei Gasturbinen mit üblicher Abgasreinigung. Die Anlage läuft bisher vor allem mit provisorischen Turbinen, später sollen fest installierte mit Emissionskontrolle folgen."
+          ],
+          "highlight": "Laut TechCrunch liegen die Emissionen im Schnitt bei 870 Kilogramm pro Stunde, 19-mal so viel wie bei Gasturbinen mit üblicher Abgasreinigung.",
+          "assessment": [
+            "Eine Mauer ist die ehrlichste Antwort, die SpaceX bisher gegeben hat: Man räumt ein, dass es laut ist, und baut lieber einen Sichtschutz als leisere oder sauberere Turbinen. Dass sich das Unternehmen zugleich darauf beruft, Bürger dürften die Lärmschutzregeln gar nicht selbst einklagen, zeigt, wie wenig Rücksicht hier im Spiel ist.",
+            "Southaven ist für mich das anschaulichste Beispiel dafür, warum Rechenzentren in den USA politisch kippen. Wer wissen will, woher der Rückenwind für Baustopp-Forderungen wie die von Josh Hawley kommt, findet ihn hinter dieser Mauer."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+            },
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Colossus-2-Luftverschmutzung-durch-Elon-Musks-KI-Rechenzentrum-aus-dem-All-11555694.html"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+            "alt": "Reihe mobiler Gasturbinen hinter einer Wiese, Archivbild",
+            "credit": "Brandon Dill for The Washington Post / Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Saudi-Arabiens Staatsfonds will EA und Savvy Games zu einem Konzern verschmelzen",
+          "lead": "Der Public Investment Fund steht laut Financial Times kurz davor, Electronic Arts mit seiner Spiele-Holding Savvy Games Group zusammenzulegen. Chef des neuen Gebildes soll EA-Boss Andrew Wilson werden.",
+          "body": [
+            "Saudi-Arabiens Staatsfonds PIF ist offenbar nah an einem Abschluss: Nach einem Bericht der Financial Times, auf den sich GamesIndustry.biz und Eurogamer berufen, sollen Electronic Arts und die Savvy Games Group zu einem Unternehmen zusammengeführt werden. Eine Ankündigung könnte „in den kommenden Wochen“ folgen. Andrew Wilson soll den kombinierten Konzern führen und zugleich Chef von EA bleiben.",
+            "Endgültig entschieden ist laut den anonymen Quellen der Zeitung noch nichts. Eine solche Fusion müsste außerdem von den Regulierungsbehörden genehmigt werden. PIF, EA und Savvy wollten sich gegenüber der FT nicht äußern. Die Idee ist nicht neu: Schon im September hatte Bloomberg berichtet, die Zusammenlegung solle für eine „bessere Koordination“ zwischen den Beteiligungen sorgen.",
+            "EA gehört dem Fonds bereits zu großen Teilen. Die 55 Milliarden Dollar schwere, fremdfinanzierte Übernahme, die der PIF zusammen mit dem Finanzinvestor Silver Lake und Affinity Partners, der Firma von Trumps Schwiegersohn Jared Kushner, angeführt hatte, wurde im August abgeschlossen. Die Anteile von Silver Lake und Affinity Partners sollen von der Fusion unberührt bleiben.",
+            "Savvy ist der Spiele-Investmentarm des Fonds. Zum Portfolio gehören der Mobile-Spezialist Scopely („Monopoly Go“, über Niantic auch „Pokémon Go“), der Entwickler Moonton, der E-Sport-Veranstalter ESL und die Plattform Faceit. Hinzu kommen eine Beteiligung von einer Milliarde Dollar an der Embracer Group sowie Anteile an Nintendo, Capcom, Nexon, Take-Two und Koei Tecmo.",
+            "Unter einem Dach mit EA entstünde damit ein Konzern, der von „EA Sports FC“ und „Battlefield“ über Mobile-Hits bis zu den großen E-Sport-Ligen reicht. Erst vor einem Monat hatte es zudem Berichte gegeben, der PIF verhandle gemeinsam mit Silver Lake über eine Übernahme des Engine-Herstellers Unity für rund 25 Milliarden Dollar."
+          ],
+          "highlight": "Andrew Wilson soll den kombinierten Konzern führen und zugleich Chef von EA bleiben.",
+          "assessment": [
+            "Meine Einschätzung: Wer noch geglaubt hat, der EA-Kauf sei eine reine Finanzanlage, sollte spätestens jetzt umdenken. Saudi-Arabien baut sich mit EA, Scopely, ESL und womöglich bald Unity eine vertikal integrierte Spielemacht, die vom Werkzeug über das Spiel bis zum Turnier alles abdeckt.",
+            "Dass ausgerechnet Andrew Wilson das Ganze führen soll, sagt viel: Der Fonds setzt auf jemanden, der EA jahrelang auf Rendite und Live-Service getrimmt hat. Für die Studios unter dem Dach dürfte das eher mehr Kostendruck als mehr kreative Freiheit bedeuten. Die Kartellbehörden sollten genau hinschauen."
+          ],
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/report-saudi-arabias-pif-nearing-deal-to-merge-electronic-arts-and-savvy-games-group"
+            },
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/saudi-arabia-pif-savvy-games-group-ea-merger-report"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Electronic_Arts_Redwood_City_May_2011.jpg/1280px-Electronic_Arts_Redwood_City_May_2011.jpg",
+            "alt": "Steinschild mit EA-Logo vor der Konzernzentrale von Electronic Arts in Redwood City",
+            "credit": "King of Hearts",
+            "license": "CC BY-SA 3.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Electronic_Arts_Redwood_City_May_2011.jpg"
+          }
+        },
+        {
+          "title": "Tencent schießt Ubisoft weitere 448 Millionen Euro zu",
+          "lead": "Der chinesische Konzern baut seinen Anteil an Vantage Studios, der Ubisoft-Tochter für Assassin's Creed, Far Cry und Rainbow Six, auf knapp 30 Prozent aus. Ubisoft braucht das Geld vor allem für fällige Schulden.",
+          "body": [
+            "Tencent investiert zusätzlich 448 Millionen Euro in Ubisoft, davon 350 Millionen in die Tochter Vantage Studios. Ubisoft begründet den Schritt damit, die „finanzielle Basis“ stärken, anstehende Fälligkeiten von Schulden bedienen und eine „effiziente mittelfristige Finanzierungsstruktur“ aufbauen zu wollen. Zuerst hatte Variety über den Deal berichtet.",
+            "Das Geld fließt in drei Tranchen, die alle am Abschlusstag vollzogen werden. Die erste ist eine Kapitalerhöhung von 175 Millionen Euro bei Vantage Studios, danach hält Tencent 29,56 Prozent der Anteile und Stimmrechte. Die zweite sind Wandelanleihen von Vantage über weitere 175 Millionen Euro; werden sie vollständig umgewandelt, steigt Tencents Anteil auf 32,53 Prozent. Die dritte Tranche sind Wandel- bzw. Umtauschanleihen der Ubisoft-Mutter über 98 Millionen Euro.",
+            "Vantage Studios war 2025 mit einer Tencent-Investition von 1,16 Milliarden Euro gegründet worden und bündelt Ubisofts größte Marken. Laut Eurogamer ist die jetzige Runde nur die erste von zwei Stufen des Refinanzierungsplans, die zweite soll „in den kommenden Monaten in gutem Einvernehmen mit Tencent“ folgen. Ab dem Geschäftsjahr 2027/28 will Ubisoft wieder einen positiven freien Cashflow erzielen.",
+            "Firmenchef Yves Guillemot verweist auf erste Erfolge des neuen Betriebsmodells, darunter den kommerziellen Erfolg von „Assassin's Creed Black Flag Resynced“, den neuen Schwung bei „Rainbow Six Siege“ und die gute Aufnahme von „Rayman Legends Retold“. Tencent-Präsident Martin Lau kündigte zudem eine engere Zusammenarbeit in China an.",
+            "Der Umbau bei Ubisoft ist schmerzhaft: Studios wurden geschlossen, Tausende Stellen gestrichen und Projekte wie das von Animal Crossing inspirierte „Alterra“ oder das Remake von „Prince of Persia: The Sands of Time“ eingestellt. Im vergangenen Monat legte der Konzern nach einem Umsatzrückgang von 16,5 Prozent im ersten Halbjahr zwei seiner Creative Houses zusammen."
+          ],
+          "highlight": "Ab dem Geschäftsjahr 2027/28 will Ubisoft wieder einen positiven freien Cashflow erzielen.",
+          "assessment": [
+            "Ich halte das für eine Rettungsfinanzierung im Anzug einer strategischen Partnerschaft. Ubisoft verkauft Stück für Stück den wertvollsten Teil des Hauses, um Schulden zu bedienen, und Tencent bekommt dafür Stimmrechte an Assassin's Creed zum Schnäppchenpreis.",
+            "Dass schon eine zweite Runde angekündigt ist, zeigt, wie eng es bleibt. Wer die Wandelanleihen hält, sitzt bei jeder künftigen Entscheidung über die großen Marken mit am Tisch."
+          ],
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/tencent-invests-additional-448m-in-ubisoft-of-which-350m-is-in-subsidiary-vantage-studios"
+            },
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/tencent-ubisoft-500-million-investment-vantage-studios"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Ubisoft_Montreal.jpg/1280px-Ubisoft_Montreal.jpg",
+            "alt": "Backsteingebäude von Ubisoft Montreal mit Firmenschriftzug auf dem Dach",
+            "credit": "Shuichi Aizawa",
+            "license": "CC BY 2.0",
+            "source": "https://commons.wikimedia.org/wiki/File:Ubisoft_Montreal.jpg"
+          }
+        },
+        {
+          "title": "Neu zu „The Simpsons: Hit & Run“: Das Remake ist echt und kommt im Sommer 2027",
+          "lead": "Nach Sorgen um eine Einstellung hat Activision die Neuauflage des Kultspiels bei den Game Awards offiziell angekündigt. Entwickelt wird sie vom Remake-erfahrenen Studio Beenox.",
+          "body": [
+            "Im vergangenen Monat sah es noch nach einem Rückschlag aus: Ein Entwickler von New Radical Games, der wiederbelebten Version des Originalstudios Radical Entertainment, hatte geschrieben, eines seiner Projekte sei eingestellt worden. Bei den Game Awards hat Activision nun aber „eine moderne Version“ von „The Simpsons: Hit & Run“ angekündigt.",
+            "Der Trailer zeigt wenig vom eigentlichen Spiel. Stattdessen machen sich die Simpsons über die Preisverleihung und ihre vielen Werbepausen lustig, ein animierter Geoff Keighley und offenbar auch Hideo Kojima haben kurze Auftritte. Danach gibt es einen kurzen Blick auf ein Intro in Spielgrafik.",
+            "Entwickelt wird das Remake von Beenox, einer Activision-Tochter, die schon „Crash Team Racing Nitro-Fueled“ neu aufgelegt hat und regelmäßig an „Call of Duty“ mitarbeitet. Activision veröffentlicht das Spiel gemeinsam mit 20th Century Games. Es soll im Sommer 2027 für PC, PS5, Xbox Series X/S und Switch 2 erscheinen. Weitere Details sind für den World Simpsons Day am 19. April 2027 angekündigt.",
+            "Laut Steam-Seite wurde das Spiel „von Grund auf neu gedacht“, mit modernisierter Grafik, Steuerung und Spielmechanik. Inhaltlich bleibt es beim Bekannten: Rennen, Missionen, viele Fahrzeuge, Gags und eine Verschwörung, die Springfield bedroht. Activision veröffentlichte außerdem Vorher-nachher-Bilder einer Zwischensequenz, die den Unterschied zum Original von 2003 zeigen.",
+            "Ganz überraschend kommt die Ankündigung nicht. Serienschöpfer Matt Groening hatte schon im Sommer verraten, dass das Spiel „in irgendeiner Form zurückkommt“."
+          ],
+          "highlight": "Bei den Game Awards hat Activision nun aber „eine moderne Version“ von „The Simpsons: Hit & Run“ angekündigt.",
+          "assessment": [
+            "Ich finde: endlich. Hit & Run ist seit über 20 Jahren das Spiel, das Fans bei jeder Simpsons-Gelegenheit fordern, und die Vorher-nachher-Bilder sehen gut aus, ohne den Charme zu verlieren.",
+            "Beenox ist eine sichere Wahl, Crash Team Racing hat gezeigt, dass das Studio Nostalgie respektvoll behandeln kann. Spannend wird, ob Activision sich traut, mehr als eine hübsche Neuauflage zu liefern. Die Steam-Seite klingt danach, als wolle man das Genre des Originals wiederbeleben, nicht nur das Spiel."
+          ],
+          "sources": [
+            {
+              "name": "VGC",
+              "url": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/"
+            },
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/simpsons-hit-and-run-remake-activision"
+            }
+          ],
+          "image": {
+            "url": "https://www.videogameschronicle.com/files/2026/12/simps-side.jpg",
+            "alt": "Vergleichsbild: Homer Simpson auf der Couch im Original von 2003 und im Remake",
+            "credit": "Activision / VGC",
+            "license": "Artikelbild VGC",
+            "source": "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/"
+          }
+        },
+        {
+          "title": "„Knights of the Old Republic“-Remake meldet sich zurück, jetzt auch für Xbox und Switch 2",
+          "lead": "Fünf Jahre nach der Ankündigung und vielen Gerüchten über Probleme hat Saber Interactive den ersten richtigen Trailer gezeigt, als letzte Ankündigung der Game Awards. Die PS5-Exklusivität ist Geschichte.",
+          "body": [
+            "Den Schlusspunkt der Game Awards setzte ein alter Bekannter: Das Remake von „Star Wars: Knights of the Old Republic“ bekam seinen offiziellen Trailer. Entwickelt wird es von Saber Interactive in Zusammenarbeit mit Lucasfilm Games.",
+            "Angekündigt worden war das Spiel im September 2021 als zeitexklusiver Konsolentitel für die PS5. Seitdem war nichts mehr zu sehen, und es gab widersprüchliche Berichte darüber, ob überhaupt noch daran gearbeitet wird. Nun ist klar, dass das Remake lebt und außerdem für Xbox Series X/S und Switch 2 erscheint.",
+            "Trailer, Artwork und Screenshots waren am Tag der Show versehentlich vorab im Microsoft Store aufgetaucht und schnell wieder entfernt worden. Dort war auch von einem Start im Jahr 2027 und einer Veröffentlichung im Xbox Game Pass die Rede. Im Trailer der Game Awards wurde beides aber nicht bestätigt, VGC hat seinen Artikel entsprechend korrigiert.",
+            "Die Spielfigur ist zum ersten Mal voll vertont. Ben Starr („Final Fantasy XVI“) und Alix Wilton Regan („Tomb Raider“) sprechen die männliche und weibliche Version, Jennifer Hale kehrt als Bastila Shan zurück. Die Geschichte bleibt die des Originals: 4000 Jahre vor dem Imperium kämpft der Spieler als Soldat der Republik gegen den Sith-Lord Darth Malak, an seiner Seite unter anderem Bastila, der Attentäterdroide HK-47 und der Wookiee Zaalbar."
+          ],
+          "highlight": "Nun ist klar, dass das Remake lebt und außerdem für Xbox Series X/S und Switch 2 erscheint.",
+          "assessment": [
+            "Ich halte das für eine der wichtigeren Nachrichten der Show, gerade weil sie leise kam. KOTOR galt vielen als Paradebeispiel für ein angekündigtes und dann im Stillen beerdigtes Projekt. Dass Saber es auf drei Plattformen bringt, spricht für einen Neustart mit Plan.",
+            "Ohne Termin bleibt aber Skepsis angebracht. Der Microsoft-Store-Leak deutet auf 2027 hin, offiziell ist davon nichts. Und Jennifer Hale als Bastila ist ein schönes Signal an alle, die das Original noch auf der ersten Xbox gespielt haben."
+          ],
+          "sources": [
+            {
+              "name": "VGC",
+              "url": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/"
+            }
+          ],
+          "image": {
+            "url": "https://www.videogameschronicle.com/files/2026/12/star-wars-kotor.jpg",
+            "alt": "Bastila Shan mit gelbem Doppel-Lichtschwert aus dem Trailer zum KOTOR-Remake",
+            "credit": "Saber Interactive / Lucasfilm Games via VGC",
+            "license": "Artikelbild VGC",
+            "source": "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/"
+          }
+        },
+        {
+          "title": "„Injustice 3“ ist offiziell und erscheint am 27. April 2027",
+          "lead": "NetherRealm hat bei den Game Awards den Nachfolger seines DC-Prügelspiels enthüllt, zehn Jahre nach „Injustice 2“. Erste Kämpfer stehen fest, Batwoman ist dabei.",
+          "body": [
+            "NetherRealm Studios hat „Injustice 3“ bei den Game Awards offiziell vorgestellt. Das Kampfspiel setzt die Geschichte von „Injustice 2“ aus dem Jahr 2017 direkt fort, in der Superman abtrünnig geworden ist und ein faschistisches Regime errichtet hat.",
+            "Erscheinen soll das Spiel am 27. April 2027 für PC, PS5, Xbox Series X/S und Switch 2. Der Trailer zeigte einen frühen Blick auf das Gameplay mit einem Kampf zwischen Batman und Superman. Außerdem waren Static, Beast Boy und John Constantine zu sehen. Serienschöpfer Ed Boon deutete auf der Bühne zusätzlich „unerwartete Gäste“ an. Wer vorbestellt, bekommt Zugang zur Beta und Harley Quinn als Kämpferin.",
+            "Eine Überraschung war die Ankündigung nicht. Im April war das Spiel im Lebenslauf eines Künstlers aufgetaucht, im Sommer berichtete man über Testsitzungen für ein „AAA-Kampfspiel“ in Culver City, dem Sitz der Muttergesellschaft Warner Bros. Games. Kurz darauf verriet der Lebenslauf einer Stuntfrau Motion-Capture-Arbeiten und dass Batwoman dabei ist, die in den Spielen bisher fehlte und nur im Comic vorkam. Vor wenigen Tagen bestätigten geleakte Screenshots die Figur."
+          ],
+          "highlight": "Erscheinen soll das Spiel am 27. April 2027 für PC, PS5, Xbox Series X/S und Switch 2.",
+          "assessment": [
+            "Ich finde es bemerkenswert, wie wenig von dieser Ankündigung noch übrig war, das man nicht schon wusste. Bei NetherRealm ist das inzwischen Tradition, und Eurogamer hat sicher recht, dass als Nächstes der Kader durchsickert.",
+            "Inhaltlich halte ich es trotzdem für die richtige Entscheidung: Injustice lebt mehr als Mortal Kombat von seiner Geschichte um den gefallenen Superman, und die lässt sich nach zehn Jahren Pause gut weitererzählen. Dass das Spiel auch auf der Switch 2 erscheint, ist für Warner ein kluger Zug."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Batman mit grimmigem Blick in rotem Licht, Szene aus dem Trailer zu Injustice 3",
+            "credit": "NetherRealm Studios / Warner Bros. Games via Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/injustice-3-reveal-the-game-awards-2026"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Chalamet und Guadagnino zum dritten Mal: Universal sichert sich das Pearl-Harbor-Drama „Five Decembers“",
+          "lead": "Nach „Call Me by Your Name“ und „Bones and All“ wollen Timothée Chalamet und Luca Guadagnino wieder zusammen drehen. Universal setzte sich laut Deadline gegen rund sechs Bieter durch.",
+          "body": [
+            "Universal Pictures verhandelt über die Rechte an „Five Decembers“, einem Kriminaldrama am Vorabend des Angriffs auf Pearl Harbor. Timothée Chalamet soll die Hauptrolle spielen, Luca Guadagnino Regie führen. Deadline zufolge wurde das Paket mehreren Studios angeboten, Universal habe Anfang der Woche das beste Gebot abgegeben. Bei Deadline war Universal nicht zu erreichen, gegenüber IndieWire lehnte das Studio einen Kommentar ab.",
+            "Die Vorlage ist der gleichnamige Roman von James Kestrel, hinter dem der Autor Jonathan Moore steht. Das Buch erschien im Oktober 2021 und gewann 2022 den Edgar Award als bester Roman. Es spielt 1941 in Honolulu: Der Polizist Joe McGrady ermittelt in einem Doppelmord, in den ein Admiral der Navy und eine Japanerin verwickelt sind. Die Spur führt ihn quer über den Pazifik, weit weg von der Frau, die er liebt, während eine japanische Flotte bereits auf Pearl Harbor zuhält.",
+            "Das Drehbuch schrieben Scott Neustadter und Michael H. Weber („(500) Days of Summer“, „Daisy Jones & the Six“) auf eigene Faust, also ohne Auftrag. Produziert wird für Robert De Niros und Jane Rosenthals Firma Tribeca, neben Rosenthal ist Berry Welsh als Produzent genannt.",
+            "Laut Deadline war Guadagnino schon länger hinter dem Buch her und fand vor Thanksgiving in Chalamet seinen Hauptdarsteller. Erst danach ging das Projekt auf den Markt, am Ende lagen etwa sechs Gebote auf dem Tisch. Es wäre nach „Call Me by Your Name“ (2017) und „Bones and All“ (2022) die dritte gemeinsame Arbeit der beiden.",
+            "IndieWire weist darauf hin, dass Guadagnino viele Projekte parallel anschiebt und nicht alle zustande kommen. Sein Remake von „American Psycho“ wird nach eigener Aussage nicht mehr weiterverfolgt, auch eine angekündigte Fortsetzung von „Call Me by Your Name“ ist nie entstanden. Zu Weihnachten startet sein OpenAI-Film „Artificial“, Chalamet ist ab nächster Woche in „Dune: Part Three“ zu sehen."
+          ],
+          "highlight": "Es wäre nach „Call Me by Your Name“ (2017) und „Bones and All“ (2022) die dritte gemeinsame Arbeit der beiden.",
+          "assessment": [
+            "Das ist der Stoff, aus dem Hollywood früher seine großen Erwachsenenfilme gemacht hat: preisgekrönter Krimi, historische Kulisse, ein Star auf dem Höhepunkt. Dass sechs Studios mitgeboten haben, zeigt, wie selten solche Pakete geworden sind.",
+            "Spannend finde ich vor allem, Guadagnino einmal im klassischen Genre zu sehen. Ob der Film wirklich entsteht, ist bei ihm nie ganz sicher, aber mit Chalamet und Universal im Rücken stehen die Chancen besser als bei „American Psycho“."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/"
+            },
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/Timothee-Chalamet-and-Luca-Guadagnino.jpg?w=1024",
+            "alt": "Porträts von Timothée Chalamet (links) und Luca Guadagnino (rechts)",
+            "credit": "Getty/Jesse Grant/Deadline",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/"
+          }
+        },
+        {
+          "title": "„Dunesday“ kippt: US-Kinos streichen „Dune 3“-Vorstellungen zugunsten von „Avengers: Doomsday“",
+          "lead": "Wenige Tage vor dem Doppelstart räumen amerikanische Kinoketten Säle für Marvel frei, weil der Vorverkauf dort deutlich besser läuft. Das Wochenende davor ist an den Kassen so ruhig wie selten.",
+          "body": [
+            "„Avengers: Doomsday“ startet am 16. Dezember in den deutschen Kinos, „Dune: Part Three“ offiziell einen Tag später, mit Previews schon vorher. In den USA kommen beide Filme am 18. Dezember am selben Tag heraus. Nach dem Vorbild von „Barbenheimer“ war von „Dunesday“ die Rede. Laut Filmstarts zeigen nun mehrere Beispiele, dass US-Kinos Vorstellungen von „Dune 3“ streichen, um „Doomsday“ öfter zu spielen, weil der Vorverkauf für das Marvel-Crossover deutlich stärker ist.",
+            "Ein Beispiel ist das AMC Orange 30 in Kalifornien: Für den Donnerstag vor dem Start waren dort ursprünglich 28 Vorstellungen von „Dune 3“ geplant, jetzt sind es 19. Die Zahl der „Doomsday“-Previews stieg im selben Haus von 38 auf 49. In einer Stichprobe, die Dark Horizons mit Tracking-Daten auswertete, fielen am Startwochenende 32 „Dune“-Vorstellungen und 2.451 Plätze weg, während Marvel in denselben Kinos binnen zwei Tagen über 7.200 Plätze dazubekam. Filmstarts betont, dass es sich um Stichproben handelt, die Berichte stammen teils von Reddit und Branchenblogs.",
+            "Villeneuve hätte seinen Film laut Filmstarts gern verschoben, nachdem Disney „Doomsday“ von Mai 2026 auf den Dezembertermin gelegt hatte. Dagegen sprach ausgerechnet sein größter Trumpf: In den USA gehören die IMAX-Säle drei Wochen lang exklusiv „Dune 3“. Bei einer Verschiebung hätte Warner diese lange im Voraus gebuchten Leinwände aufgeben müssen, für einen eigens für IMAX gedrehten Film keine echte Option.",
+            "Bis dahin ist es an den Kassen still. Deadline schreibt, vor dem großen Wochenende gehe diesmal „kaum jemand“ ins Kino. Einziger großer Neustart in Nordamerika ist das Bibel-Epos „Zero A.D.: The Birth of Christ“ von Angel Studios mit Sam Worthington, Jim Caviezel und Ben Mendelsohn, das nach der Hochrechnung vom Freitagabend mit 13,5 Millionen Dollar knapp vor „Die Tribute von Panem: Sunrise on the Reaping“ (12 Millionen) auf Platz eins landet. Kritiker sind wenig angetan, auf Rotten Tomatoes steht der Film bei 48 Prozent.",
+            "„Sunrise on the Reaping“ kommt bis Sonntag in Nordamerika auf 288,7 Millionen Dollar und überholt damit „Mockingjay – Teil 2“ (282 Millionen). In der Reihe liegen nur noch „Catching Fire“, der erste Teil und „Mockingjay – Teil 1“ davor. Christopher Nolans „The Odyssey“ läuft in der 22. Woche als Wiederaufführung und steht bei 629 Millionen Dollar."
+          ],
+          "highlight": "Dagegen sprach ausgerechnet sein größter Trumpf: In den USA gehören die IMAX-Säle drei Wochen lang exklusiv „Dune 3“.",
+          "assessment": [
+            "Gestrichene Vorstellungen fünf Tage vor dem Start sind noch kein Flop, Kinos schichten ständig um. Aber das Bild ist eindeutig: „Barbenheimer“ funktionierte, weil sich zwei sehr verschiedene Filme gegenseitig hochzogen. „Doomsday“ und „Dune 3“ wollen dasselbe Publikum am selben Abend, und Marvel hat die größere Masse.",
+            "Villeneuves IMAX-Monopol könnte am Ende über die Langstrecke entscheiden. Wer „Dune“ richtig sehen will, geht nicht ins Multiplex mit 19 statt 28 Vorstellungen, sondern ins IMAX, und dort hat er drei Wochen Ruhe vor den Avengers."
+          ],
+          "sources": [
+            {
+              "name": "Filmstarts",
+              "url": "https://www.filmstarts.de/nachrichten/1000236747.html"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
+            }
+          ],
+          "image": {
+            "url": "https://de.web.img2.acsta.net/img/d5/31/d5310d35be44a65d85cfe1dbfcd70de5.jpg",
+            "alt": "Bildmontage: Doctor Doom mit Maske und Kapuze neben Timothée Chalamet als Paul Atreides in der Wüste",
+            "credit": "Disney und seine verbundenen Unternehmen / Warner Bros.",
+            "license": "Artikelbild Filmstarts",
+            "source": "https://www.filmstarts.de/nachrichten/1000236747.html"
+          }
+        },
+        {
+          "title": "Neu zur Filmförderung: Hollywoods Steuerbonus ist für dieses Jahr praktisch gescheitert",
+          "lead": "Der Senat hat den Regierungsstillstand abgewendet, doch die Bundesförderung für Film und Fernsehen ist nicht dabei. Die Lobbyisten müssen 2027 im neuen Kongress von vorn anfangen.",
+          "body": [
+            "Der US-Senat hat mit 82 zu 14 Stimmen ein Gesetz verabschiedet, das die Finanzierung der Regierung bis zum 19. März verlängert. Die Abstimmung kam gut drei Stunden bevor das Geld ausgegangen wäre. Für Hollywoods wichtigstes Anliegen gibt es laut Deadline aber keinen erkennbaren Weg mehr: eine bundesweite Steuerförderung für Film- und Fernsehproduktionen.",
+            "Die Hoffnungen zerschlugen sich schon am Mittwoch, als der Senat einen Plan für ein großes Sammelgesetz mit den Prioritäten zum Jahresende ablehnte. Befürworter hatten gehofft, die Förderung dort unterbringen zu können, etwa als Teil eines Steuerpakets. Republikanische Anführer in Repräsentantenhaus und Senat stritten sich jedoch so lange über die Prioritäten, dass am Ende nur ein abgespecktes Finanzierungsgesetz übrig blieb.",
+            "Mehrere Beteiligte der Lobbykampagne sagen inzwischen, dass die Förderung 2026 nicht mehr kommt. Daran änderte auch die Anhörung im Ways-and-Means-Ausschuss des Repräsentantenhauses am Donnerstag nichts, bei der das Thema im Mittelpunkt stand. Taylor Sheridan hatte seine Teilnahme dort kurzfristig abgesagt. Präsident Trump hatte die Idee unterstützt, doch nach der klaren Niederlage der Republikaner bei den Zwischenwahlen sieht die Lage anders aus.",
+            "Ab 2027 haben die Demokraten im Kongress die Mehrheit. Trump verwies auf die überparteiliche Unterstützung, offen ist aber, wie und wann das Thema wieder aufgerufen wird. Ohne Frist wie das Ende einer Sitzungsperiode kann sich das Verfahren hinziehen. Der designierte Ausschussvorsitzende Richard Neal, Demokrat aus Massachusetts, äußerte sich nur allgemein: Er hoffe, man werde das Thema im Zusammenhang mit internationaler Besteuerung „noch einmal prüfen“ können."
+          ],
+          "highlight": "Mehrere Beteiligte der Lobbykampagne sagen inzwischen, dass die Förderung 2026 nicht mehr kommt.",
+          "assessment": [
+            "Das war absehbar. Wer seine wichtigste Forderung an ein Sammelgesetz in der letzten Sitzungswoche hängen muss, hat schon verloren. Dass ausgerechnet der prominenteste Fürsprecher die Anhörung schwänzte, passt ins Bild.",
+            "Für die Branche ist das teuer: Jeder Monat ohne Bundesförderung treibt weitere Drehs nach Großbritannien, Kanada oder Osteuropa. Neals vage Antwort klingt nicht nach jemandem, der das 2027 zur Chefsache macht."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/film-incentives-government-shutdown-vote-1237248718/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2309374302.jpg?w=1024",
+            "alt": "Ein Senator geht im Kapitol durch eine Traube von Reportern mit Smartphones",
+            "credit": "Chip Somodevilla/Getty Images",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/film-incentives-government-shutdown-vote-1237248718/"
+          }
+        },
+        {
+          "title": "„Lieber hören wir auf“: Beyond Fest will keine KI-Filme zeigen, Pew-Umfrage zeigt wachsende Ablehnung",
+          "lead": "Das Festival aus Los Angeles nennt KI-Filme öffentlich „Diebstahl“ und „dogshit“. Eine neue Umfrage belegt, dass vor allem junge Amerikaner KI in Film und Kunst zunehmend skeptisch sehen.",
+          "body": [
+            "Beyond Fest, das Genrefestival aus Los Angeles, hat sich am Freitag auf X klar gegen KI-generierte Filme gestellt. Als Reaktion auf einen Beitrag über einen KI-Film schrieb das Festival: „Wir würden lieber dichtmachen und nie wieder einen Film zeigen, als kreativen Diebstahl zu unterstützen, der als ‚KI-Filmemachen‘ neu verpackt wird.“ Statt „dieses Mists“ (im Original „dogshit“) solle man lieber „Werwulf“, „Club Kid“, „The Debut“, „Elsinore“, „Josephine“, „Tender Loving Care“ oder „Behemoth!“ ansehen.",
+            "Die Erklärung kommt in einer Phase, in der laut Deadline Regisseure wie David Fincher, Steven Soderbergh und Martin Scorsese den Einsatz von KI normalisieren. Mit „Gods Don't Give Gifts“ ist inzwischen der erste komplett KI-generierte Spielfilm in US-Kinos angelaufen. Skydance-Chef David Ellison sieht in den neuen Werkzeugen laut IndieWire die Zukunft des Filmemachens.",
+            "Das Publikum sieht das zunehmend anders. Nach einer neuen Umfrage des Pew Research Center blicken 52 Prozent der US-Erwachsenen negativ darauf, was KI für Kunst und Unterhaltung bedeutet, zwei Jahre zuvor waren es 39 Prozent. Pew befragte vom 12. bis 18. Oktober 5.273 Erwachsene.",
+            "Am stärksten ist der Stimmungswandel bei den Jüngsten: Unter den 18- bis 29-Jährigen stieg der Anteil mit negativer Sicht von 47 auf 69 Prozent, bei den 30- bis 49-Jährigen von 41 auf 55 Prozent. Bei den über 65-Jährigen sind es 40 Prozent nach 32 Prozent im Jahr 2024. Knapp drei Viertel der Befragten finden, dass sich KI zu schnell entwickelt."
+          ],
+          "highlight": "Unter den 18- bis 29-Jährigen stieg der Anteil mit negativer Sicht von 47 auf 69 Prozent, bei den 30- bis 49-Jährigen von 41 auf 55 Prozent.",
+          "assessment": [
+            "Die Wortwahl von Beyond Fest ist derb, aber sie trifft offenbar einen Nerv. Bemerkenswert ist weniger das Festival als die Pew-Zahlen: Ausgerechnet die Generation, die mit KI-Werkzeugen aufwächst, lehnt KI-Unterhaltung am deutlichsten ab.",
+            "Studios, die KI als Sparmodell verkaufen, sollten das ernst nehmen. Effizienz hinter der Kamera mag niemanden stören, aber ein Film, der sichtbar aus dem Generator kommt, wird gerade zum Imageproblem."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/"
+            },
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/news/analysis/majority-of-americans-hate-ai-entertainment-1235235706/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2022/08/GettyImages-1430580662-e1797047874549.jpg?w=1024",
+            "alt": "Podiumsgespräch vor einer großen Leinwand mit dem Beyond-Fest-Schriftzug",
+            "credit": "Jesse Grant/Getty Images",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/beyond-fest-rather-fold-than-spotlight-ai-generated-films-1237248885/"
+          }
+        },
+        {
+          "title": "J. K. Rowling bleibt der Weltpremiere der „Harry Potter“-Serie in London fern",
+          "lead": "HBO feiert die Serie am 16. Dezember am Leicester Square. Die Autorin schickt nur Glückwünsche, ein Grund für ihre Absage ist nicht bekannt.",
+          "body": [
+            "HBO veranstaltet die Weltpremiere seiner „Harry Potter“-Serie am 16. Dezember am Leicester Square in London. J. K. Rowling wird nicht kommen. Sie habe das angedeutet, ohne Gründe zu nennen, berichtet Deadline, eine mit der Veranstaltung vertraute Person bestätigte die Absage.",
+            "Auf X schickte Rowling Glückwünsche an Besetzung und Team und teilte ein Bild ihres Agenten Neil Blair von den Vorbereitungen: „Herzlichen Glückwunsch an alle, die an dieser wunderbaren Produktion beteiligt sind. Habt eine tolle Zeit!“",
+            "Der Kontrast zu 2001 ist groß: Zur Premiere von „Harry Potter und der Stein der Weisen“ in London kam Rowling damals und gab auf dem roten Teppich Interviews. Für die HBO-Serie, bei der sie als ausführende Produzentin geführt wird, hat sie bisher kein einziges Presseinterview gegeben. Laut Deadline hat sie nicht einmal zentrale Darsteller wie John Lithgow (Dumbledore) und Nick Frost (Hagrid) getroffen.",
+            "HBO hat für die Premiere Sicherheitsvorkehrungen getroffen. Wegen Rowlings Haltung in der Debatte um Transrechte gab es zuletzt mehrfach Proteste bei „Harry Potter“-Veranstaltungen in London, etwa bei der Eröffnung eines Ladens in der Oxford Street im November. Im Oktober stürmten Demonstranten vor einer Galavorstellung von „Harry Potter und das verwunschene Kind“ den roten Teppich. Showrunnerin Francesca Gardiner betont, die Serie sei „für alle“ da: Hogwarts sei immer ein Ort gewesen, an den jeder gehöre, der sich als Außenseiter fühle."
+          ],
+          "highlight": "Für die HBO-Serie, bei der sie als ausführende Produzentin geführt wird, hat sie bisher kein einziges Presseinterview gegeben.",
+          "assessment": [
+            "Die Absage ist vermutlich das Beste, was HBO passieren konnte. Rowling auf dem roten Teppich hätte jede Berichterstattung über die Serie in eine Debatte über die Autorin verwandelt, und genau das will das Studio vermeiden.",
+            "Ihr Fernbleiben wirkt so wie die ganze Produktion: Ihr Name steht drauf, aber sie hält Abstand. Für die Darsteller ist das wohl eine Erleichterung, weil sie über ihre Arbeit reden können."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/jk-rowling-skip-hbo-harry-potter-series-premiere-london-1237246533/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-1193613715.jpg?w=1024",
+            "alt": "J. K. Rowling vor einer Schwarz-Weiß-Aufnahme der Großen Halle von Hogwarts",
+            "credit": "Getty/HBO",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/jk-rowling-skip-hbo-harry-potter-series-premiere-london-1237246533/"
+          }
+        },
+        {
+          "title": "Nachdrehs für „Superman 2“: Frank Grillo plaudert sie aus und spottet „Alle sind gefeuert“",
+          "lead": "Nach dem Aus von James Gunn als DC-Chef wird an „Man of Tomorrow“ wieder gedreht. Ob die neue Führung den Film umbaut, ist offen.",
+          "body": [
+            "Für „Superman 2: Man of Tomorrow“ entstehen neue Szenen. Frank Grillo, der in Gunns DC-Universum Rick Flag Sr. spielt, sagte dem Portal MovieWeb am Rande der Premiere seiner Serie „Frisco King“, er stehe am 10. und 11. Dezember in Atlanta für Zusatzaufnahmen vor der Kamera. Die eigentlichen Dreharbeiten waren im August 2026 abgeschlossen. Ob die Nachdrehs länger dauern, ist nicht bekannt.",
+            "Nachdem er die Nachdrehs verraten hatte, fragte Grillo noch: „Darf ich das überhaupt sagen?“ Seine eigene Antwort: „Wen kümmert's? Alle sind gefeuert!“ Vor rund einem Monat wurde bekannt, dass James Gunn und Peter Safran ihre Chefposten bei den DC Studios räumen müssen. Seit 1. Dezember leitet der frühere Marvel-Manager Jeremy Latcham das Studio.",
+            "Laut Filmstarts gibt es seit Mitte November Berichte, wonach „Man of Tomorrow“ stärker als eigenständiger Film funktionieren und Anspielungen auf die Zukunft des DC-Universums verlieren soll, sogar über das Streichen einzelner Figuren wird spekuliert. Gunn widersprach: Niemand aus der neuen Konzernführung bei Skydance habe den Film überhaupt gesehen. Ob es sich bei den Nachdrehs um von Gunn geplante Ergänzungen oder um Änderungswünsche der neuen Leitung handelt, lassen Grillos Aussagen offen. Bei Blockbustern dieser Größe sind Nachdrehs in der Postproduktion ohnehin üblich.",
+            "Grillo sagte außerdem, er spreche jeden Tag mit Gunn, und es seien weitere Dinge in Arbeit. Gunn selbst hatte erklärt, neben „Man of Tomorrow“ an einem weiteren DC-Drehbuch zu schreiben. Im Film muss sich Superman (David Corenswet) mit Lex Luthor (Nicholas Hoult) gegen Brainiac verbünden, den Lars Eidinger spielt. Der deutsche Kinostart ist für den 8. Juli 2027 geplant."
+          ],
+          "highlight": "Ob es sich bei den Nachdrehs um von Gunn geplante Ergänzungen oder um Änderungswünsche der neuen Leitung handelt, lassen Grillos Aussagen offen.",
+          "assessment": [
+            "Grillos Satz ist natürlich ein Witz, aber einer mit Wahrheitskern: Wenn ein Film nach einem Führungswechsel nachgedreht wird, liegt der Verdacht nahe, dass da jemand die Zukunft herausschneidet, die es nicht mehr geben wird.",
+            "Ich halte das für die realistischste Variante. Ein Superman-Film, der auf ein Universum hinarbeitet, das Skydance gerade abwickelt, wäre für das Studio wertlos. Gunns Film würde dadurch kleiner, aber vielleicht auch runder."
+          ],
+          "sources": [
+            {
+              "name": "Filmstarts",
+              "url": "https://www.filmstarts.de/nachrichten/1000236758.html"
+            }
+          ],
+          "image": {
+            "url": "https://de.web.img2.acsta.net/img/d7/83/d783269a523d4602bbdaefbb80cc23de.jpg",
+            "alt": "David Corenswet als Superman in einer Menschenmenge, hinter ihm filmt jemand mit dem Handy",
+            "credit": "Warner Bros.",
+            "license": "Artikelbild Filmstarts",
+            "source": "https://www.filmstarts.de/nachrichten/1000236758.html"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "Brot aus dem Boden: Indigene im Amazonas vergruben schon vor 750 Jahren Brotlaibe zum Gären",
+          "lead": "Was Forscher jahrzehntelang für Pilze hielten, sind tatsächlich Brote aus Maniok, Mais und Knollen. Eine Studie in Science zeigt, dass im Amazonasgebiet unabhängig vom Nahen Osten eine eigene Brotkultur entstand.",
+          "body": [
+            "Im brasilianischen Amazonasgebiet graben Menschen bis heute gelegentlich seltsame Klumpen aus dem Boden: dunkle, dünne Kruste, heller, teigiger Kern. Ortsansässige nennen sie pães-de-índio, „Indianerbrote“, und wissen seit Langem, dass es sich um alte Lebensmittel handelt. Die Wissenschaft sah das anders. Eine Untersuchung von 1981 hatte drei solcher Klumpen in feuchte Erde gelegt, Pilzwachstum beobachtet und sie als Pilzmasse eingeordnet. Ein internationales Team um die Archäologin Laura Furquim von der Universität São Paulo hat diese Deutung nun in der Fachzeitschrift Science widerlegt.",
+            "Zwischen 2022 und 2024 spürte das Team Brote in Museums- und Privatsammlungen auf, befragte Menschen, die solche Funde gemacht hatten, und erhielt von indigenen Forschern weitere Exemplare. Sogar die drei Stücke aus der Pilzstudie von 1981 wurden erneut untersucht. Die Radiokarbondatierung von sechs Broten ergab, dass die Technik älter ist als die europäische Kolonisierung: Das älteste Brot ist bis zu etwa 750 Jahre alt, das jüngste stammt womöglich aus der ersten Hälfte des 20. Jahrhunderts. Den Ausschlag gaben Stärkekörner im Inneren. Furquim sagte ScienceAlert, als man die vielen Stärkekörner gesehen habe, sei klar gewesen, dass es kein Pilz sein könne.",
+            "Über die Form der Stärkekörner ließen sich die Zutaten bestimmen: Maniok, Mais, Chili, Palmfrüchte, die Mairá-Kartoffel, die als „Riese des Waldes“ gilt, und wahrscheinlich Süßkartoffel und Yams. Ein Brot enthielt etwa gemahlenen, fermentierten Mais, Chili und eine Knolle. Spuren an den Körnern zeigen, dass die Zutaten gemahlen, erhitzt und fermentiert wurden. In den Krusten fanden die Forscher Holzkohlesplitter und teils erhitzten Ton, was auf langsames Backen oder Räuchern bei niedriger Temperatur vor dem Vergraben hindeutet. Abdrücke von Blättern lassen vermuten, dass die Laibe eingewickelt wurden, möglicherweise auch mit Latex überzogen.",
+            "Die Brote wurden vergraben, gärten im Boden und wurden teils erst Jahre später gegessen. Spanische und jesuitische Chronisten beschrieben schon 1542 und ein Jahrhundert später Brote aus Mais und Maniok und das Einlagern von Maniokteig in Erdsilos. Mitautor Carlos Augusto da Silva, ein indigener Archäologe von der Bundesuniversität Amazonas, nennt Wasser und Land des Amazonas „lebende Regale“, die Nahrung lange aufbewahren. Seine Großmutter und Urgroßmutter hätten Reste eines Brots namens beiju de marapatá vergraben, um sie später zu essen.",
+            "Die Autoren sehen darin einen Beleg dafür, dass Brot mehrfach und unabhängig erfunden wurde. Die ältesten Brotreste stammen aus dem Nahen Osten und sind rund 14.400 Jahre alt, die Geschichte des Brots wird aber meist entlang von Weizen, Gerste und Roggen erzählt. Eine der untersuchten Fundstellen, die „Punaenã-Bäckerei“, liegt in einem großen Paranussgehölz, das vermutlich früher von Indigenen bewirtschaftet wurde. Das Vergraben von Vorräten könnte zudem erklären, wie sich indigene Gemeinschaften in der Kolonialzeit während Vertreibung und Umsiedlung ernährten."
+          ],
+          "highlight": "Die Radiokarbondatierung von sechs Broten ergab, dass die Technik älter ist als die europäische Kolonisierung: Das älteste Brot ist bis zu etwa 750 Jahre alt, das jüngste stammt womöglich aus der ersten Hälfte des 20. Jahrhunderts.",
+          "assessment": [
+            "Meine Lieblingsmeldung der Woche, weil sie so schön zeigt, wie Wissen verloren geht, wenn niemand den Leuten vor Ort zuhört. Die Anwohner wussten, dass das Brot ist. Ein Experiment mit drei Klumpen in feuchter Erde reichte, um das mehr als 40 Jahre lang für Pilz zu halten, in einem Wald, in dem laut Furquim praktisch alles irgendwann Pilze trägt.",
+            "Mit 750 Jahren ist das Brot nicht spektakulär alt. Spannend ist eher, dass hier eine lebendige Technik über Jahrhunderte reicht, ohne Getreide auskommt und als Vorratshaltung funktionierte. Die Experimente zur Haltbarkeit, die das Team noch plant, würde ich gern sehen."
+          ],
+          "sources": [
+            {
+              "name": "ScienceAlert",
+              "url": "https://www.sciencealert.com/mysterious-ancient-bread-survived-for-centuries-buried-in-the-amazon-rainforest"
+            },
+            {
+              "name": "EurekAlert! (Max-Planck-Institut für Geoanthropologie)",
+              "url": "https://www.eurekalert.org/news-releases/1155205"
+            },
+            {
+              "name": "Archaeology Mag",
+              "url": "https://archaeologymag.com/2026/12/amazon-breads-750-year-old-food-tradition/"
+            }
+          ],
+          "image": {
+            "url": "https://www.sciencealert.com/images/2026/12/bread-1200x675.png",
+            "alt": "Eine Hand hält einen runden, braun gemusterten Brotlaib über einer Wiese",
+            "credit": "Gilton Mendes dos Santos",
+            "license": "Artikelbild ScienceAlert",
+            "source": "https://www.sciencealert.com/mysterious-ancient-bread-survived-for-centuries-buried-in-the-amazon-rainforest"
+          }
+        },
+        {
+          "title": "Vom Sklaven zum Priester, halb mumifiziert: Pompeji zeigt Marcus Venerius Secundio",
+          "lead": "Das Antiquarium von Pompeji hat drei neue Säle eröffnet. Im Mittelpunkt steht ein Freigelassener, dessen Leichnam in einem luftdicht verschlossenen Grab teilweise mumifiziert ist.",
+          "body": [
+            "Der Archäologische Park Pompeji hat im Antiquarium drei neue Themensäle eröffnet. Sie widmen sich den Bestattungsriten der Stadt, den Naturkatastrophen von 62 und 79 n. Chr. und der Wiederentdeckung Pompejis durch die ersten Ausgrabungen, berichtet das Kunstmagazin Finestre sull’Arte. Zu sehen sind unter anderem die Gipsabgüsse von Opfern des Vesuvausbruchs, die Reliefs aus dem Haus des Caecilius Iucundus, die die Schäden des Erdbebens von 62 zeigen, und zwölf Columellen, menschenförmige Grabsteine aus den Nekropolen.",
+            "Hauptfigur des ersten Saals ist Marcus Venerius Secundio, dessen monumentales Grab 2021 in der Nekropole vor der Porta Sarno entdeckt wurde. Er wurde als Sklave geboren, kam frei und stieg zum Priester des Kaiserkults auf, zum Augustalen. Er finanzierte unter anderem vier Tage Theateraufführungen auf Griechisch und Latein. Anders als in Pompeji üblich ließ er sich nicht verbrennen, sondern begraben, vermutlich nach östlichen Vorbildern, wie sie auch am Kaiserhof vorkamen, etwa bei der Bestattung Poppaeas durch Nero.",
+            "Weil die Grabkammer luftdicht verschlossen war, ist sein Körper teilweise natürlich mumifiziert, erhalten sind Haare und der Knorpel eines Ohrs. Die Überreste werden auf die Jahre zwischen 65 und 79 n. Chr. datiert. Analysen zufolge wurde er über 60 Jahre alt, stammte aus der Region des Kaukasus oder des Iran, hatte dunkle Haut, braune Augen und glatte schwarze Haare. Im selben Grabbezirk lag seine Frau Novia Amabilis. Sie wurde verbrannt, ihre Asche liegt in einer Glasurne zusammen mit der von zwei Kindern, vielleicht dem Nachwuchs des Paares. Die Urne ist mit Deckel und Bronzebehälter ebenfalls ausgestellt.",
+            "Die Präsentation des Leichnams war technisch aufwendig. Nach der Entdeckung lagerte er bei 7,5 Grad und 95 Prozent Luftfeuchtigkeit im Labor des Parks. Im Februar 2025 kam er an das Institut für Mumienforschung von Eurac Research in Bozen, wurde mikrobiologisch untersucht, schrittweise auf 50 Prozent Luftfeuchtigkeit gebracht und ohne invasive Eingriffe anatomisch wieder zusammengesetzt. Heute liegt er in einer sauerstofffreien, mit Argon gefüllten Vitrine, die auf zwei Patenten des Eurac-Forschers Marco Samadelli beruht und ohne Wartung auskommt. Die Außenhülle aus Tuff ahmt das Grab an der Porta Sarno nach, samt Kopie der Inschrift."
+          ],
+          "highlight": "Weil die Grabkammer luftdicht verschlossen war, ist sein Körper teilweise natürlich mumifiziert, erhalten sind Haare und der Knorpel eines Ohrs.",
+          "assessment": [
+            "Pompeji erzählt seine Geschichte gern über die Toten des Vulkanausbruchs. Secundio ist ein besserer Erzähler: ein Mann aus dem Kaukasus oder Iran, als Sklave in die Stadt gekommen, am Ende reich genug für ein Prachtgrab und eigene Theaterfestspiele. Mehr über die soziale Durchlässigkeit einer römischen Landstadt kann ein einzelner Fund kaum sagen.",
+            "Ob man einen halb mumifizierten Menschen ausstellen muss, darüber kann man streiten. Der Aufwand mit Argon-Vitrine und Grabnachbau zeigt aber, dass man sich in Pompeji ernsthaft Gedanken gemacht hat, wie das würdig und dauerhaft geht."
+          ],
+          "sources": [
+            {
+              "name": "Finestre sull’Arte",
+              "url": "https://www.finestresullarte.info/archeologia/pompei-apre-tre-nuove-sale-tematiche-all-antiquarium-anche-resti-semi-mummificati-di-un-uomo"
+            }
+          ],
+          "image": {
+            "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/pompei-nuove-sale-antiquarium.jpg",
+            "alt": "Skelettreste in einer Glasvitrine im Antiquarium von Pompeji",
+            "credit": "Parco Archeologico di Pompei",
+            "license": "Artikelbild Finestre sull’Arte",
+            "source": "https://www.finestresullarte.info/archeologia/pompei-apre-tre-nuove-sale-tematiche-all-antiquarium-anche-resti-semi-mummificati-di-un-uomo"
+          }
+        },
+        {
+          "title": "Eine Römerstadt ohne Spaten: Bei Avellino zeichnet sich womöglich ein Amphitheater ab",
+          "lead": "Forscher der Universität Salent haben unter Feldern in Irpinien eine fast 20 Hektar große römische Stadt kartiert, ganz ohne Grabung. Heute stellen sie die Ergebnisse in Flumeri vor.",
+          "body": [
+            "Unter Äckern bei Fioccaglia di Flumeri in der Provinz Avellino liegt eine römische Stadt, deren Grundriss Archäologen nun fast vollständig rekonstruiert haben. Neu ist der Hinweis auf ein Amphitheater: Magnetometermessungen zeigten eine gebogene Anomalie im Boden, Luftbilder ähnliche Spuren an der Oberfläche. Das Team der Universität Salent unter dem Topografen Giuseppe Ceraudo betont, dass die Deutung noch geprüft werden muss. Bekannt gemacht hat die Entdeckung die Denkmalbehörde für Salerno und Avellino.",
+            "In der zweiten Kampagne im Frühjahr und Sommer 2026 kamen Luftbilder, Drohnen mit Multispektralsensoren, LiDAR und geophysikalische Messungen zum Einsatz. Das Bild: eine Stadt von fast 20 Hektar mit rechtwinkligem Straßennetz und regelmäßigen Blöcken, umgeben von einem langen, unregelmäßig verlaufenden Graben. Erkennbar sind ein großes rechteckiges Forum, ein Theater, das schon in der vorigen Saison gefunden wurde, ein wahrscheinlicher Lebensmittelmarkt (Macellum), Läden, offenbar ein Bad und repräsentative Wohnhäuser. Schon in den 1980er-Jahren waren hier eine gepflasterte Hauptstraße und ein Haus mit Wandmalereien im Ersten Pompejanischen Stil ausgegraben worden.",
+            "Die Forscher halten die Stadt für eine geplante Gründung aus der zweiten Hälfte des 2. Jahrhunderts v. Chr., aus der Zeit der Landreformen der Gracchen. Sie liegt an einer der möglichen Trassen der Via Appia zwischen Aeclanum und dem Ofanto-Tal und war an die Via Aemilia angebunden, eine Straße, die mit dem Konsul Marcus Aemilius Lepidus verbunden wird. Offen ist, ob es sich um das antike Forum Aemilii handelt.",
+            "Ceraudo nennt das mögliche Amphitheater eine der überraschendsten Entwicklungen. Das wichtigste Ergebnis sei aber, dass man die Organisation einer ganzen römischen Stadt rekonstruiere, ohne graben zu müssen. Wozu der Graben um die Stadt diente und wann er entstand, ist noch unklar. Die Ergebnisse werden am heutigen Samstag, dem 12. Dezember, in Flumeri öffentlich vorgestellt, weitere zerstörungsfreie Untersuchungen sollen folgen."
+          ],
+          "highlight": "Das wichtigste Ergebnis sei aber, dass man die Organisation einer ganzen römischen Stadt rekonstruiere, ohne graben zu müssen.",
+          "assessment": [
+            "Das Amphitheater ist der Aufhänger, aber bisher nur eine gebogene Linie im Magnetogramm. Ich würde es so behandeln, wie die Forscher selbst es tun: als Möglichkeit. Der eigentliche Wert liegt im Gesamtplan einer Stadt, die seit den 1980ern nur aus Ausschnitten bekannt war.",
+            "Bemerkenswert finde ich, wie selbstverständlich in Italien inzwischen ganze Orte aus der Luft und mit Sensoren kartiert werden, bevor jemand einen Spaten ansetzt. Das schont den Boden und das Geld, und es macht spätere Grabungen gezielter."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology Mag",
+              "url": "https://archaeologymag.com/2026/12/roman-amphitheater-beneath-a-buried-town-in-italy/"
+            },
+            {
+              "name": "Finestre sull’Arte",
+              "url": "https://www.finestresullarte.info/archeologia/avellino-scoperto-possibile-anfiteatro-nella-citta-romana-fioccaglia-in-irpinia"
+            }
+          ],
+          "image": {
+            "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/veduta-aerea-sito-fioccaglia-di-flumeri-cover.jpg",
+            "alt": "Luftbild von Feldern und Höfen im Ufita-Tal bei Flumeri",
+            "credit": "Archiv LabTAF Unisalento / Soprintendenza Salerno e Avellino",
+            "license": "Artikelbild Finestre sull’Arte",
+            "source": "https://www.finestresullarte.info/archeologia/avellino-scoperto-possibile-anfiteatro-nella-citta-romana-fioccaglia-in-irpinia"
+          }
+        },
+        {
+          "title": "Mit Armreifen, Halskette und Zepter: Im Iran wurde vor 4000 Jahren eine junge Ziege wie ein Mensch bestattet",
+          "lead": "Auf einem bronzezeitlichen Friedhof im Nordosten des Iran lag ein Zicklein mit 28 Beigaben. Das Grab ist das westlichste seiner Art aus der Oxus-Kultur.",
+          "body": [
+            "Archäologen haben auf dem bronzezeitlichen Friedhof von Chalow nahe der Stadt Sankhast in der Provinz Nord-Chorasan das aufwendig gestaltete Grab einer jungen Ziege dokumentiert. Das Team um Ali Vahdati und Raffaele Biscione grub dort von 2011 bis 2015, die Ergebnisse erschienen am 4. Dezember in der Fachzeitschrift Anthropozoologica.",
+            "Das zwei bis zwölf Monate alte Tier lag auf der rechten Seite, den Blick nach Südwesten, das Skelett vollständig. Um ein Vorderbein trug es zwei Bronzearmreifen, um den Hals eine schwarz-weiße Steinkette. Ringsum standen 28 Beigaben, vor allem Schalen, Becher und Tüllengefäße, zwei davon mit Ziegenfleisch als Speiseopfer. Nahe der Schnauze lag ein elf Zentimeter langer bronzener Aufsatz mit Tulpenkopf und Holzresten darin, den die Forscher als Ende eines kleinen Zepters von unter 30 Zentimetern Länge deuten. Daneben fanden sie ein Steingefäß mit weißen Einlagen, gefüllt mit einer schwarzen Substanz, wohl dem Manganmineral Pyrolusit, und eine Bronzenadel zum Auftragen. Unter einem Gefäß lag ein Bronzemesser, das bei der Zeremonie vermutlich in den Bauch des Tiers gestoßen wurde.",
+            "Das Grab gehört zur Oxus-Zivilisation, auch Baktrisch-Margianischer Archäologiekomplex (BMAC) genannt. Vergleichbare Tulpenkopf-Objekte kennt man aus Gräbern in Jarkutan in Baktrien und Gonur in Margiana, früher hielt man sie für Keulenköpfe. Dafür ist die Bronze aber zu dünn und leicht. Chalow liegt rund 900 Kilometer von Jarkutan entfernt und ist damit der westlichste bekannte Ort mit solchen Tiergräbern. Die Metallobjekte gleichen denen aus Zentralasien, die Keramik wurde dagegen offenbar vor Ort hergestellt. Die Autoren schließen daraus, dass eher Vorstellungen als Waren die weite Strecke zurücklegten.",
+            "Auf demselben Friedhof gibt es weitere Gräber, die Menschen und Tiere verbinden. In Grab 28 hält ein 40 bis 45 Jahre alter Mann eine junge Ziege im Arm, die ebenfalls Halskette und vier Armreifen trägt. In Grab 40 lagen ein Mensch und ein zerlegter Esel. Wen die bestattete Ziege darstellte, ist offen: einen Ersatz für einen Menschen oder eine abwesende, gesellschaftlich wichtige Person. Das Ziegengrab selbst ist nicht datiert, drei andere Gräber des Friedhofs stammen aus der Zeit um 2031 bis 1729 v. Chr."
+          ],
+          "highlight": "Die Autoren schließen daraus, dass eher Vorstellungen als Waren die weite Strecke zurücklegten.",
+          "assessment": [
+            "Ein Zicklein mit Schmuck, Speisen und Zepter ist erst einmal kurios. Interessanter finde ich die Schlussfolgerung zur Verbreitung: Hier wanderte offenbar ein Bestattungsritual 900 Kilometer weit, während die Töpfe lokal blieben. Das ist eine nüchterne, gut begründete Beobachtung über die Reichweite der Oxus-Kultur.",
+            "Bei der Deutung als Menschenersatz bin ich skeptisch, solange es nur Vermutungen sind. Die Autoren lassen das zum Glück selbst offen."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology Mag",
+              "url": "https://archaeologymag.com/2026/12/bronze-age-goat-buried-like-a-person-in-iran/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/bronze-age-goat-in-iran-1.webp",
+            "alt": "Grünlich oxidierter Bronzeaufsatz mit Tulpenkopf neben einem gemusterten Steingefäß in der Erde",
+            "credit": "A. Vahdati, aus Vahdati et al., Anthropozoologica (2026)",
+            "license": "Artikelbild Archaeology Mag",
+            "source": "https://archaeologymag.com/2026/12/bronze-age-goat-buried-like-a-person-in-iran/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "SmackDown in Perth: Endlich ein würdiger Abschied von Bronson Reed, und CM Punk ist Rollins' Partner",
+          "lead": "WWE eröffnete die Show in Australien mit zehn Glockenschlägen und einem Video für den verstorbenen Bronson Reed. Danach löste Seth Rollins das Rätsel um seinen Wrestlepalooza-Partner auf, und Cody Rhodes besiegte Baron Corbin.",
+          "body": [
+            "SmackDown aus der RAC Arena in Perth begann mit einer Weitwinkelaufnahme des Publikums und einem Bild von Bronson Reed auf der Leinwand. Auf der Bühne versammelten sich die Wrestler zum Ten-Bell-Salute, darunter laut Cageside Seats die Australier Rhea Ripley und Grayson Waller. Es folgte ein Video mit Erinnerungen unter anderem von Becky Lynch, Chelsea Green, Seth Rollins und CM Punk, der sagte, er würde Reeds Platz einnehmen, wenn er könnte, weil Reed seine Kinder und seine Frau so geliebt habe. Die Fans riefen „Thank you, Bronson“. WWE war in den Tagen davor heftig kritisiert worden, weil der Tod des Australiers im Fernsehen kaum gewürdigt worden war.",
+            "Rollins kam im „Tsunami“-Shirt und erinnerte daran, dass er beim letzten Besuch in dieser Halle selbst Reeds Tsunami abbekommen hatte und das Publikum „One more time“ rief. Damals habe das nicht gut geklungen, „aber jetzt, was würde ich dafür geben“. Als Royce Keys mit The 946 aufmarschierte und spottete, Rollins habe keine Freunde, antwortete der, er halte seine Feinde eben nah bei sich. Ein Maskierter stürmte den Ring und räumte mit ihm auf, das Publikum erkannte ihn sofort: CM Punk. Beide gaben sich die Hand, Michael Cole bestätigte Punk danach als Partner gegen Carmelo Hayes und Cruz Montana bei Wrestlepalooza.",
+            "Die Ergebnisse: The Street Profits feierten ihr erstes Fernsehmatch seit Juli und besiegten The Miz und Kit Wilson nach rund neun Minuten, Montez Ford gewann mit dem Frog Splash. Paige schlug Blake Monroe per Einroller, nachdem sich Tiffany Stratton eingemischt hatte und Chelsea Green, die am Kommentatorentisch saß, auf Stratton losgegangen war. Im Hauptkampf gewann Cody Rhodes gegen Baron Corbin, der mit dem Motorrad und Jim Duggans Holzbalken erschienen war, mit Super Cody Cutter und Cross Rhodes.",
+            "Das angekündigte Match zwischen Damian Priest und Lil Yachty fand nicht statt. Yachty meldete sich per Video aus dem Tonstudio, er müsse einen sechsstelligen Deal abschließen, und schickte einen Ersatz: US-Meister Trick Williams stürmte zum Ring. Es blieb bei einer kurzen Prügelei, Priest blutete stark aus der Stirn.",
+            "Sami Zayn und Kevin Owens heizten ihr Titelmatch an. Owens, wie Zayns Begleiter Johnny Gargano und Candice LeRae mit Trauerbinde für Reed, erinnerte daran, dass der WWE-Titel noch nie in Australien den Besitzer gewechselt habe. Als Gargano ihn von hinten angreifen wollte, kassierte er einen Stunner, Zayn zog sich zurück."
+          ],
+          "highlight": "Ein Maskierter stürmte den Ring und räumte mit ihm auf, das Publikum erkannte ihn sofort: CM Punk.",
+          "assessment": [
+            "Die Würdigung für Reed kam spät, aber sie kam am richtigen Ort. Wade Keller schreibt treffend „besser spät als nie“, und man darf vermuten, dass der öffentliche Druck der vergangenen Tage mehr bewirkt hat als jede interne Einsicht. In Perth, vor australischem Publikum, war es trotzdem ein Moment mit echtem Gewicht.",
+            "Die Enthüllung von Punk ist die beste Idee der Woche: zwei Erzfeinde, die sich nicht ausstehen können, gegen eine Gruppe, die alle hassen. Warum WWE das Geheimnis einen Tag vor der Show auflöst, statt es bei Wrestlepalooza platzen zu lassen, bleibt allerdings rätselhaft. Rhodes gegen Corbin war dagegen genau so vorhersehbar, wie man befürchten musste."
+          ],
+          "sources": [
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/11/wwe-smackdown-results-12-11-kellers-report-on-tribute-to-bronson-reed-in-australia-cody-rhodes-vs-baron-corbin-priest-vs-yachty-more/"
+            },
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/491305/wwe-smackdown-recap-reactions-dec-11-2026-bronson-reed-tribute-seth-rollins-mystery-partner-cm-punk"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/Screenshot-2026-12-11-at-9.08.57-PM.png?quality=90&strip=all&crop=2.4372549019608,0,95.125490196078,100",
+            "alt": "Seth Rollins im Tsunami-Shirt und CM Punk mit Trauerbinden im Ring in Perth",
+            "credit": "WWE / Cageside Seats",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/491305/wwe-smackdown-recap-reactions-dec-11-2026-bronson-reed-tribute-seth-rollins-mystery-partner-cm-punk"
+          }
+        },
+        {
+          "title": "Wrestlepalooza heute ab 13 Uhr: Zayn gegen Owens eröffnet die Show",
+          "lead": "Das Premium Live Event aus Perth läuft heute Mittag deutscher Zeit bei Netflix. Ergebnisse gibt es erst in der nächsten Ausgabe.",
+          "body": [
+            "Wrestlepalooza findet heute in der RAC Arena in Perth statt, dort ist es dann Abend. Die Vorshow beginnt um 5 Uhr Ostküstenzeit, also um 11 Uhr deutscher Zeit, die eigentliche Show um 13 Uhr. In den USA läuft sie bei ESPN Unlimited, im Rest der Welt bei Netflix. Bis Redaktionsschluss hatte das Event noch nicht begonnen.",
+            "Kevin Owens fordert Sami Zayn um den Undisputed WWE Title. Laut Cageside Seats ist es das erste Mal, dass die beiden bei einem Premium Live Event im Einzelmatch um den wichtigsten Titel der Liga kämpfen, mehr als zehn Jahre nach ihrem Aufstieg in den Hauptkader. Das Match eröffnet allerdings die Show und ist kein Hauptkampf. Owens hatte Zayn im September bei SmackDown fast geschlagen, bis CM Punk eingriff.",
+            "Außerdem verteidigt Tiffany Stratton den WWE Women's Title gegen Chelsea Green, der sie den Titel im November in Saudi-Arabien per Money-in-the-Bank-Einlösung abgenommen hatte. CM Punk und Seth Rollins treffen auf Carmelo Hayes und Cruz Montana von The 946. Finn Bálor tritt als „The Demon“ gegen GUNTHER an, und Intercontinental Champion Ethan Page muss gegen Chad Gable ran, dessen Frau und Kinder Page in dieser Woche beleidigt hatte.",
+            "Offen bleibt, ob Rhea Ripley, die beim Gedenken für Bronson Reed bei SmackDown auf der Bühne stand, auch in einem Match oder Segment auftaucht. Am Samstagabend US-Zeit folgt dann NXT TLC mit Grayson Waller gegen Mason Rook um den NXT-Titel und Kelani Jordan gegen Kendal Grey im TLC-Match."
+          ],
+          "highlight": "Das Match eröffnet allerdings die Show und ist kein Hauptkampf.",
+          "assessment": [
+            "Zayn gegen Owens als Opener ist ein schlechtes Zeichen für alle, die auf einen Titelwechsel in Australien hoffen. Owens' Hinweis, der Titel habe dort noch nie den Besitzer gewechselt, klingt nach klassischem Köder. Ich tippe auf Zayn mit Hilfe von Gargano und LeRae, damit es Anfang 2027 ein Rematch mit Stipulation gibt.",
+            "Der heimliche Höhepunkt dürfte Punk und Rollins werden. Wie lange die beiden sich vertragen, ist spannender als die Frage, ob sie gewinnen."
+          ],
+          "sources": [
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/491335/wwe-wrestlepalooza-2026-preview-australia-sami-zayn-owens-rollins-punk-946-demon-rhea-ripley"
+            },
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/11/wwe-smackdown-results-12-11-kellers-report-on-tribute-to-bronson-reed-in-australia-cody-rhodes-vs-baron-corbin-priest-vs-yachty-more/"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/samizayn67.jpg?quality=90&strip=all&crop=0,2.2219895287958,100,52.356020942408",
+            "alt": "Sami Zayn schreit bei SmackDown ins Mikrofon",
+            "credit": "WWE",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/491335/wwe-wrestlepalooza-2026-preview-australia-sami-zayn-owens-rollins-punk-946-demon-rhea-ripley"
+          }
+        },
+        {
+          "title": "Neu zu „Worlds Collide: Doomsday“: Sechs Matches stehen, Rhodes und Owens in Dreikämpfen",
+          "lead": "WWE hat bei SmackDown die Karte für die Marvel-Sonderausgabe verkündet. Hauptkader, NXT und AAA treffen in lauter Mehrkämpfen aufeinander.",
+          "body": [
+            "Die Karte für „Worlds Collide: Doomsday“ steht. Aufgezeichnet wird am Dienstag, 15. Dezember, im ESPN Wide World of Sports Complex bei Orlando, ausgestrahlt am Tag darauf bei ESPN Unlimited und Disney+. Alle sechs Matches sind Mehrkämpfe zwischen Stars aus Raw und SmackDown, NXT und der mexikanischen AAA.",
+            "Kevin Owens trifft auf AAA-Legende La Parka und NXT-Talent Myles Borne. Gewinnt Owens heute bei Wrestlepalooza gegen Sami Zayn, käme er als neuer Undisputed WWE Champion nach Orlando. Cody Rhodes steigt in einen Dreikampf mit Tony D'Angelo und AAA Mega Champion El Grande Americano. Die Tag-Team-Weltmeister Penta und Je'Von Evans treffen auf Fraxiom (Nathan Frazer und Axiom) sowie Hank & Tank.",
+            "Danhausen und Mr. Iguana bilden ein Team gegen Otis und Akira Tozawa sowie Sean Legacy und Dorian Van Dux. Lainey Reid und Fallon Henley kämpfen gegen Las Toxicas (Lady Flammer und La Hiedra) und die NXT-Frauen Zaria und Lizzy Rain. Zum Abschluss treten Charlotte Flair und Finn Bálor in einem Mixed-Tag-Match gegen Johnny Gargano und Candice LeRae, Jackson Drake und Myka Lockwood sowie Dominik Mysterio und Women's World Champion Liv Morgan an.",
+            "Drake verteidigt schon am Samstag bei NXT TLC den North-American-Titel gegen Zilla Fatu. Die Show läuft am Mittwochabend zur selben Zeit wie AEW Dynamite."
+          ],
+          "highlight": "Alle sechs Matches sind Mehrkämpfe zwischen Stars aus Raw und SmackDown, NXT und der mexikanischen AAA.",
+          "assessment": [
+            "Sechs Mehrkämpfe ohne einen einzigen Titel auf dem Spiel: Das ist eine Spaßshow, und WWE versucht auch nicht, etwas anderes daraus zu machen. Für Disney-Publikum, das zufällig hineinschaltet, ist das vielleicht genau richtig, Hardcore-Fans werden eher zur AEW-Show bei Jim Ross greifen.",
+            "Spannend ist am ehesten der Marvel-Anstrich. Rhodes erwähnte bei SmackDown laut PWTorch, dass in seinem Dreikampf eine der beliebtesten Marvel-Figuren dargestellt wird. Wie ernst man das nehmen kann, zeigt sich am Mittwoch."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2343534/wwe-worlds-collide-doomsday-matches-announced/"
+            },
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/11/wwe-smackdown-results-12-11-kellers-report-on-tribute-to-bronson-reed-in-australia-cody-rhodes-vs-baron-corbin-priest-vs-yachty-more/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/wwe-worlds-collide-doomsday-matches-announced/l-intro-1797007537.jpg",
+            "alt": "Kevin Owens im schwarzen Tanktop vor blauem Hintergrund",
+            "credit": "Alex Bierens De Haan/Getty Images",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2343534/wwe-worlds-collide-doomsday-matches-announced/"
+          }
+        }
+      ]
+    }
+  ]
+}
