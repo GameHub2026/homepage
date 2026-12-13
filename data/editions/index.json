@@ -1,5 +1,41 @@
 [
   {
+    "nr": 66,
+    "date": "2026-12-13",
+    "updated": "2026-12-13T07:35:33+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 6,
+      "geschichte": 4,
+      "wwe": 2
+    },
+    "titles": [
+      "OpenAI verfehlt im November die meisten Umsatzziele, das Firmenkundengeschäft stockt",
+      "Aussteiger aus den Sicherheitsteams von Anthropic und OpenAI wollen ihre alten Arbeitgeber per Gesetz bremsen",
+      "Tetris als Falle: KI-Angreifer lassen sich von Videospielen vom Hacken abhalten",
+      "Ein Sesamkorn Wasser pro Frage: OpenAI legt Strom- und Wasserwerte für ChatGPT vor",
+      "Streit um Daten für China: Google legt die Zusammenarbeit mit Mercor auf Eis",
+      "Interne Umfrage: Xbox-Mitarbeiter vertrauen ihrer Führung immer weniger",
+      "Network N entlässt den Großteil der Redaktion von PCGamesN und Pocket Tactics",
+      "Game-Awards-Nachlese: „Resident Evil Veronica“, neues „Dead Rising“, „Spyro“ und ein Legolas-Spiel",
+      "IO Interactive meldet Rekorde: „007 First Light“ über fünf Millionen, „Hitman“ bei 88 Millionen Spielern",
+      "CD Projekt Red schreibt 18 Modder in den Abspann von „Cyberpunk 2077“",
+      "Ruhe vor „Dunesday“: Bibelfilm „Zero A.D.“ holt Angel Studios den ersten Spitzenplatz",
+      "Diese Woche ist „Dunesday“: Villeneuve sagt über „Dune 3“: „Wenn man adaptiert, tötet man“",
+      "Al Leong ist tot: Der Schurke aus „Stirb langsam“ und „Lethal Weapon“ wurde 74",
+      "„Bad Boys 5“ in dreieinhalb Wochen: Joe Carnahan schrieb das Drehbuch mit Claude als Assistent",
+      "Neu zu James Cameron: Er bestreitet „böses Blut“ mit Disney, The Wrap bleibt bei seinem Bericht",
+      "Tarantino vermisst „echte Männer“: Heutige Hauptdarsteller seien kein Vergleich zu Bronson und Marvin",
+      "Stuhl, Opfertisch, Kanopen: Bei Luxor taucht das unberührte Grab eines Gouverneurs aus der 17. Dynastie auf",
+      "Altäre, Lampen, ein tauchender Delfin: Bei Bolsena kommt ein großes etruskisches Heiligtum ans Licht",
+      "Eisen statt Bronze: Neben der Terrakotta-Armee lag Chinas älteste vollständige Eisenrüstung",
+      "Elche am Wasser: Riesige Felsbilder in Skandinavien waren womöglich Jagdwegweiser",
+      "Wrestlepalooza in Perth: Zayn bleibt Champion, Gable holt den IC-Titel, The 946 besiegt Punk und Rollins",
+      "NXT TLC: Kendal Grey holt sich den Titel im Leitermatch zurück, Waller bleibt Champion"
+    ]
+  },
+  {
     "nr": 65,
     "date": "2026-12-12",
     "updated": "2026-12-12T07:38:17+01:00",
