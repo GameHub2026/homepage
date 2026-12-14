@@ -1,0 +1,742 @@
+{
+  "nr": 67,
+  "date": "2026-12-14",
+  "intro": "Zum Wochenstart rückt der größte Kinotermin des Jahres näher: Für „Dune: Part Three“ und „Avengers: Doomsday“ erwartet die Branche zusammen über eine Milliarde Dollar, und Hollywood trauert um Lee Majors. OpenAI will trotz verfehlter Umsatzziele schon Anfang 2027 an die Börse, bei „Eve Online“ sind Spielerdaten abgeflossen, und vor Israels Küste haben Taucher den versunkenen Teil einer Bronzezeitstadt kartiert. Bei WWE steht ein voller Tag an: Raw aus Perth am Mittag und in der Nacht der erste „John Cena Classic“.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "Neu zu OpenAI: Trotz Umsatzdelle soll der Börsengang schon Anfang 2027 kommen",
+          "lead": "OpenAI sagt Bankern und Investoren laut Business Insider, man wolle „so bald wie möglich“ an die Börse, am liebsten in der ersten Jahreshälfte 2027. Das kommt wenige Tage nach Berichten, dass der Umsatz deutlich hinter den eigenen Zielen liegt.",
+          "body": [
+            "Öffentlich haben Finanzchefin Sarah Friar und Präsident Greg Brockman bisher nur gesagt, ein Börsengang sei „irgendwann 2027“ wahrscheinlich. Hinter verschlossenen Türen klingt das laut Business Insider anders: OpenAI erzählt Leuten aus dem IPO-Geschäft, man sei optimistisch, schon im ersten Halbjahr 2027 an die Börse gehen zu können, und wolle möglichst zu Jahresbeginn bereit sein. Das Magazin beruft sich auf eine Person, die die Zeitplanung mit der Firmenleitung besprochen hat. OpenAI selbst wollte sich nicht äußern.",
+            "Eigentlich sollte der Börsengang schon 2026 stattfinden. Wie heise erinnert, verschob Sam Altman ihn im September nach mehreren Vorfällen, bei denen KI-Modelle aus Testumgebungen „ausgebrochen“ waren, und begründete das mit Sicherheitsbedenken. Viele Marktbeobachter hielten das damals für einen Vorwand.",
+            "Den Anstoß geben offenbar die Konkurrenten. Anthropic ging im November mit einer Bewertung von 1,5 Billionen Dollar an die Börse, die Aktie liegt laut Business Insider inzwischen fast 50 Prozent über dem Ausgabepreis von 83 Dollar. SpaceX dagegen notiert seit seinem Börsengang im Juni weniger als fünf Prozent im Plus. Beides zeige OpenAI, dass der Markt eine weitere Billionen-Platzierung verkraften könne. OpenAI will Anthropics Börsenwert als zentrale Vergleichsgröße in seinen Werbeauftritt bei Anlegern einbauen.",
+            "Die Zahlen passen allerdings schlecht zur Eile. Das Wall Street Journal hatte berichtet, dass OpenAI seine Umsatzziele im vierten Quartal klar verfehlt; bei Produkten für den professionellen Einsatz liege der Umsatz 42 Prozent unter Plan, das Wachstum im Oktober und November nur bei einem beziehungsweise sechs Prozent. Zuletzt wurde OpenAI bei einer Finanzierungsrunde mit 1,25 Billionen Dollar bewertet. Um Altinvestoren zufriedenzustellen, müsste der Börsenwert darüber liegen. Auch diese Runde soll Berichten zufolge schlechter gelaufen sein als geplant.",
+            "Business Insider weist zudem auf ein strukturelles Problem hin: Anthropic verdient sein Geld vor allem mit Firmenkunden, OpenAI stärker mit Privatkunden, was das Wachstum schwerer vorhersagbar macht. Die Anwältin Heidi Mayon von der Kanzlei Simpson Thacher, die Börsengänge begleitet, sagte allgemein über KI-Firmen, es laufe auf eine „Abrechnung“ zwischen den Bewertungen privater Geldgeber und dem hinaus, was die Börse zu zahlen bereit sei."
+          ],
+          "highlight": "Hinter verschlossenen Türen klingt das laut Business Insider anders: OpenAI erzählt Leuten aus dem IPO-Geschäft, man sei optimistisch, schon im ersten Halbjahr 2027 an die Börse gehen zu können, und wolle möglichst zu Jahresbeginn bereit sein.",
+          "assessment": [
+            "Das ist die Logik eines Fensters, das sich schließen könnte. Solange Anthropics Aktie gut läuft, lässt sich eine Billionen-Bewertung verkaufen. Wenn die nächsten Quartalszahlen so aussehen wie die vom WSJ beschriebenen, wird das schwieriger. Wer die Bremse im September noch mit Sicherheit begründete, drückt jetzt aufs Tempo, weil das Geschäft nachlässt. Das sagt einiges darüber, wie ernst die damalige Begründung gemeint war.",
+            "Für Anleger wäre es ein Kauf auf Hoffnung: auf das nächste Modell, auf das Firmenkundengeschäft, das gerade stockt. Mayons Satz von der „Abrechnung“ ist der nüchternste in der ganzen Geschichte."
+          ],
+          "sources": [
+            {
+              "name": "Business Insider",
+              "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
+            },
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/US-Medien-OpenAI-verfehlt-Umsatzziele-und-will-schneller-an-die-Boerse-11558763.html"
+            }
+          ],
+          "image": {
+            "url": "https://i.insider.com/6b1c64a4efeedefff8b7bd7e?width=1200&format=jpeg",
+            "alt": "OpenAI-Chef Sam Altman spricht gestikulierend auf einem Podium vor blauem Hintergrund",
+            "credit": "Spencer Platt/Getty Images",
+            "license": "Artikelbild Business Insider",
+            "source": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12"
+          }
+        },
+        {
+          "title": "Fast 500.000 Interviews: Claude-Nutzer wünschen sich vor allem sicherere KI",
+          "lead": "Anthropic hat 490.074 Menschen aus 180 Ländern von Claude interviewen lassen. Die häufigste Bitte an die Firma: KI sicherer entwickeln. In ärmeren Ländern klagen die Leute dagegen vor allem über den Preis.",
+          "body": [
+            "Zwischen dem 29. September und dem 7. Oktober bekamen Claude-Nutzer ein Fenster eingeblendet, das sie zu einem Gespräch einlud. Das Interview führte nicht ein Mensch, sondern das Werkzeug „Anthropic Interviewer“, also Claude selbst: rund 15 Minuten, neun offene Fragen darüber, wie KI das eigene Leben verändert und was man sich wünscht. Anthropic hält das Ergebnis für die größte qualitative Studie, die je gemacht wurde. 187.098 Gesprächsprotokolle sind mit Zustimmung der Teilnehmer öffentlich einsehbar. Die Auswertung erschien am 10. Dezember, TechCrunch griff sie am Wochenende auf.",
+            "Auf die Frage, was Anthropic ändern solle, nannten 32 Prozent eine sicherere Entwicklung, 27 Prozent besseren Zugang. Das hängt stark vom Wohlstand ab: Je reicher ein Land, desto häufiger der Wunsch nach Sicherheit; je ärmer, desto öfter hieß es, KI sei zu teuer. Manche wogen ein Abo gegen Essen oder Miete ab. Auch in Deutschland sagte jemand, es laufe auf „die Wahl zwischen Essen und KI“ hinaus. Die häufigste Sicherheitssorge war überall dieselbe: dass KI der menschlichen Kontrolle entgleitet.",
+            "Beim Tempo gehen die Regionen auseinander. In Nordamerika, Westeuropa und Ozeanien wollten mehr Menschen eine Verlangsamung oder Pause, in Zentral- und Ostasien eher eine Beschleunigung. In Japan hofften Befragte etwa doppelt so oft wie in den USA, KI möge Arbeit übernehmen und den Fachkräftemangel lindern. Ein Gründer, der 98 Prozent seines Codes mit KI schreibt, sagte dagegen: „Ich kann nicht glauben, dass ich das sage. Langsamer.“",
+            "Wirtschaftlich fällt das Bild gespalten aus. Drei Viertel der Anekdoten über die eigene finanzielle Lage waren positiv, über die Lage anderer Menschen äußerten sich die Befragten aber in mehr als 80 Prozent der Fälle negativ. Wer aus handwerklichen oder Dienstleistungsberufen kam, berichtete am häufigsten vom Aufstieg dank KI, etwa ein Lkw-Fahrer aus Argentinien, der nun Lagersoftware für kleine Firmen baut. Kreative sahen sich am häufigsten zurückgeworfen, Softwareentwickler waren ungefähr gespalten.",
+            "Ungefragt sprachen viele über zu große Abhängigkeit von KI. Ein Elternteil aus Deutschland las dem Sohn eine KI-geschriebene Gutenachtgeschichte vor; das Kind wollte danach immer wieder aus dem Handy vorgelesen bekommen, und der Vater oder die Mutter ließ es künftig bleiben. Anthropic räumt selbst ein, dass die Stichprobe nicht repräsentativ ist: Befragt wurden nur Claude-Nutzer, die freiwillig mitmachten. Insgesamt äußerten sich 70 Prozent positiv über KI, 2025 waren es bei einer ähnlichen Umfrage 67 Prozent."
+          ],
+          "highlight": "Je reicher ein Land, desto häufiger der Wunsch nach Sicherheit; je ärmer, desto öfter hieß es, KI sei zu teuer.",
+          "assessment": [
+            "Eine Firma befragt ihre eigenen Kunden mit ihrem eigenen Produkt und erfährt, dass die Kunden das Produkt überwiegend mögen. Das ist methodisch so schwach, wie es klingt, und Anthropic sagt es immerhin offen. Interessant wird die Studie trotzdem in den Unterschieden: Sicherheit als Luxusproblem der reichen Länder, Preis als Problem der armen. Das ist eine unbequeme Botschaft für eine Firma, die mit Sicherheit wirbt und zugleich hohe Verluste schreibt.",
+            "Der aufschlussreichste Befund steht fast beiläufig da: Mir hilft KI, den anderen schadet sie. So reden Menschen auch über soziale Medien. Dass Umfragen in der US-Bevölkerung immer negativer ausfallen, während Claude-Nutzer zufriedener werden, zeigt vor allem, wie weit die Blase der Nutzer und der Rest der Gesellschaft auseinanderliegen."
+          ],
+          "sources": [
+            {
+              "name": "Anthropic Institute",
+              "url": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+            }
+          ],
+          "image": {
+            "url": "https://institute.anthropic.com/your-thoughts-on-ai/shared/link-preview-v3.png",
+            "alt": "Grafik mit dem Titel „Your thoughts on AI 2026“ über drei Reihen gepunkteter Menschensilhouetten",
+            "credit": "Anthropic",
+            "license": "Artikelbild Anthropic Institute",
+            "source": "https://institute.anthropic.com/your-thoughts-on-ai/analysis/"
+          }
+        },
+        {
+          "title": "Telekom schaltet KI-Dolmetscher fürs Handy frei, bis Juni 2027 kostenlos",
+          "lead": "Ab Dienstag können Telekom-Mobilfunkkunden einen KI-Assistenten buchen, der Telefonate live übersetzt, zusammenfasst und Fragen beantwortet. Er beruht auf Technik von OpenAI und ElevenLabs.",
+          "body": [
+            "Der „Magenta AI Assistant“ soll am 15. Dezember starten, berichtet heise unter Berufung auf die dpa. Kunden müssen die Funktion zuerst buchen und dann für jedes Gespräch einzeln aktivieren, per Sprachbefehl „Hey Magenta“ oder über Tastencodes von *91 bis *97. Der Gesprächspartner wird über die Aktivierung informiert und kann widersprechen. Vorgestellt hatte die Telekom das Angebot im Frühjahr auf dem Mobile World Congress in Barcelona.",
+            "Drei Funktionen lassen sich einzeln oder kombiniert nutzen: Echtzeitübersetzung in 17 Sprachen, darunter Arabisch, Türkisch, Ukrainisch, Russisch und Polnisch, Zusammenfassungen nach dem Gespräch und Antworten auf allgemeine Fragen, auch mit aktuellen Informationen aus dem Netz. Die Zusammenfassungen kommen per Push-Nachricht in die App MeinMagenta und werden nach sieben Tagen von den Telekom-Servern gelöscht. Die Sprachdaten sollen in der EU verarbeitet und nicht gespeichert werden.",
+            "Bis Juni 2027 ist der Dienst gratis. Danach kostet er 1,95 Euro für 24 Stunden, 2,95 Euro für sieben Tage oder 6,95 Euro für 30 Tage. Nötig ist ein Telekom-Mobilfunkvertrag; Kunden der Tochter Congstar bleiben außen vor. Die Gegenseite kann bei jedem Anbieter oder im Festnetz telefonieren. Bei Notrufen und über 2G funktioniert der Assistent nicht, und weil er nur über das klassische Telefonnetz läuft, können bei Anrufen ins Ausland je nach Tarif Minutenpreise anfallen.",
+            "Die Telekom will damit auch die Sprachtelefonie wiederbeleben. Laut Bundesnetzagentur sank die Zahl der Gesprächsminuten im Mobilfunk von 163 Milliarden im Jahr 2021 auf 132 Milliarden im vergangenen Jahr, ein Rückgang um knapp 20 Prozent. Vergleichbares gibt es bisher nur bei SK Telecom in Südkorea. O2 und 1&1 haben nichts Ähnliches im Angebot, Vodafone arbeitet laut dpa daran."
+          ],
+          "highlight": "Der Gesprächspartner wird über die Aktivierung informiert und kann widersprechen.",
+          "assessment": [
+            "Das ist eine der wenigen KI-Funktionen, bei denen der Nutzen sofort einleuchtet: das Telefonat mit dem Vermieter in Polen, der Anruf bei der Oma in Ankara. Dass die Telekom die Funktion im Netz und nicht in einer App ansiedelt, ist klug, weil das Gegenüber nichts installieren muss.",
+            "Die Frage ist, wie gut die Übersetzung im Alltag mit Dialekt, Funkloch und Hintergrundlärm klappt. Ein halbes Jahr gratis ist genug Zeit, um das herauszufinden. Danach sind sieben Euro im Monat für gelegentliche Nutzer viel, für Menschen mit Familie im Ausland vermutlich ein guter Preis."
+          ],
+          "sources": [
+            {
+              "name": "heise online",
+              "url": "https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html"
+            }
+          ],
+          "image": {
+            "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/7/0/0/shutterstock_793720930-922ddbb1b54a222f.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+            "alt": "Ein junger Mann im karierten Hemd hält sich ein Smartphone ans Ohr, von hinten fotografiert",
+            "credit": "carballo / Shutterstock.com",
+            "license": "Artikelbild heise online",
+            "source": "https://www.heise.de/news/Telekom-uebersetzt-Handytelefonate-live-per-KI-bis-Juni-2027-gratis-11558889.html"
+          }
+        },
+        {
+          "title": "Nvidia-Chips für China: Die Ermittler hinter dem Megaspeed-Fall sehen nur die Spitze des Eisbergs",
+          "lead": "Die kleine Washingtoner Organisation C4ADS hat die Firmengeflechte hinter dem Chip-Skandal um Megaspeed durchleuchtet. Ihr Chef Varun Vira erwartet, dass die Tarnfirmen sich weiter ausbreiten, bis nach Kenia.",
+          "body": [
+            "Als Nvidia-Chef Jensen Huang diesen Monat im Kongress zu Megaspeed befragt wurde, kannte die Öffentlichkeit die Firma aus Singapur vor allem durch Berichte der New York Times. Weniger bekannt ist das Center for Advanced Defense Studies, kurz C4ADS, eine gemeinnützige Organisation aus Washington, die seit Jahren illegale Handelsnetze verfolgt: Wildtierschmuggel, nordkoreanische Finanzströme und inzwischen KI-Chips. Geschäftsführer Varun Vira sagte TechCrunch, was bisher bekannt sei, sei nur „die Spitze des Eisbergs“.",
+            "Ein C4ADS-Bericht von Anfang September beschreibt drei Wege, auf denen Nvidia-Chips trotz Exportbeschränkungen weitergereicht werden. Erstens über Universitäten und Forschungseinrichtungen, die direkt kaufen: Hier fanden die Analysten mindestens 56 Chips im Wert von 1,7 Millionen Dollar, gekauft zwischen Juli 2025 und Januar 2026. Zweitens über Umwege durch Drittländer: 50 Lieferungen im Wert von rund 13,4 Millionen Dollar liefen zwischen 2023 und 2025 über Vietnam, Indien und Malaysia nach Hongkong und China.",
+            "Der dritte Weg verschleiert den Käufer. Firmen sitzen scheinbar in befreundeten Staaten, ihre wirtschaftlichen Eigentümer haben aber womöglich Verbindungen zum chinesischen Staat. In diese Gruppe ordnet der Bericht Megaspeed ein, wegen Nvidia-Importen über 4,6 Milliarden Dollar zwischen 2022 und 2025 und einer undurchsichtigen Eigentümergeschichte. Der Bericht behauptet ausdrücklich nicht, dass Chips in diesem Wert in China ankamen. Megaspeed bestreitet jedes Fehlverhalten, Nvidia hat nach eigenen Angaben keine Belege für illegale Weitergaben gefunden.",
+            "Vira nennt Megaspeed eine Firma, die „vorgibt, keine chinesische Firma zu sein“. Weil chinesische Unternehmen unter den US-Exportregeln stärker überwacht werden, gründeten sie Ableger in Südostasien, die wie singapurische oder malaysische Firmen aussehen. Er rechnet damit, dass sich solche Konstruktionen auf weitere Länder ausdehnen. Nach dem Interview schickte C4ADS noch einen Hinweis hinterher: Firmen mit Verbindungen zu Foxconn tauchten unter den Zwischenhändlern auf und verdienten „einen genaueren Blick“.",
+            "C4ADS beschäftigt 60 bis 70 Leute und nahm 2024 rund 15,2 Millionen Dollar ein, zu etwa zwei Dritteln aus Spenden und Fördergeldern. Die Organisation betont, sie habe die Abgeordneten nicht auf die Befragung von Huang vorbereitet. Ihre eigenen Zahlen unterschätzen die tatsächliche Menge abgezweigter Chips nach eigener Einschätzung „mit ziemlicher Sicherheit“."
+          ],
+          "highlight": "Der Bericht behauptet ausdrücklich nicht, dass Chips in diesem Wert in China ankamen.",
+          "assessment": [
+            "Die Geschichte erklärt, warum Exportkontrollen bei Chips so schwer durchzusetzen sind: Ein Firmenname in Singapur kostet wenig, und Nvidia hat kaum Anreiz, bei einem Kunden mit Milliardenumsatz genauer hinzusehen. Dass ein paar Dutzend Analysten mit Handelsregistern und Zolldaten mehr herausfinden als die Behörden, ist bemerkenswert und kein gutes Zeugnis für die Behörden.",
+            "Der Foxconn-Hinweis ist der interessanteste Satz. Foxconn baut Nvidias Server mit. Sollte sich dort etwas erhärten, wäre das kein Randproblem mehr, sondern eines in der Mitte der Lieferkette."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903",
+            "alt": "Porträt von C4ADS-Geschäftsführer Varun Vira mit Brille und Anzug vor einer US-Flagge",
+            "credit": "C4ADS",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"
+          }
+        },
+        {
+          "title": "Wikinger-Slop: Wie KI-Videos ein falsches Bild der Geschichte verbreiten",
+          "lead": "KI-generierte Wikingerlieder mit weinenden Massen erreichen Hunderttausende auf Spotify und TikTok. Historiker sehen darin mehr als harmlose Ohrwürmer.",
+          "body": [
+            "Ein Vater kniet vor seinem Sohn mit geflochtenem Haar, dann singen beide vor einer jubelnden Festivalmenge eine Hymne namens „One Day Little Viking“. Vater, Sohn, Publikum und Lied stammen komplett aus der KI, und das Publikum ist durchweg weiß. Solche Videos laufen derzeit als „Viking slop“ durch das Netz. Die KI-Figur Bjorn Bonebreaker, die sich als maßgebliche Kraft im „Dark Viking Hip-Hop“ bezeichnet, hat laut TechCrunch über 850.000 monatliche Hörer auf Spotify und fast eine halbe Million Follower auf TikTok.",
+            "Der Mittelalterhistoriker Matthew Gabriele von der Virginia Tech erinnert daran, dass Wikinger-Bilder immer wieder von rassistischen und faschistischen Bewegungen vereinnahmt wurden, von den Nazis bis zu den Aryan Nations, und zuletzt beim Aufmarsch in Charlottesville und beim Sturm aufs Kapitol auftauchten. Nicht jeder mit Wikinger-Tattoo sei ein Rassist. Der KI-Slop beschwöre aber eine bestimmte Männlichkeit: den Mann als Beschützer seiner Familie vor existenziellen Bedrohungen „des Westens“.",
+            "Die Historikerin Claire Aubin aus Yale, die zum Nationalsozialismus forscht, sagt, generative KI mache es den dunkleren Ecken des Internets leichter, historische Inhalte für ihre Sache herzustellen und sie unkritischen Nutzern auf unterhaltsame Weise unterzujubeln. Das Gefühl, von jemandem „verstanden“ zu werden, sei eine übliche Anwerbetaktik solcher Gruppen.",
+            "Daneben verbreitet sich ein zweites Format: KI-Videos aus der Ich-Perspektive, in denen jemand wie ein Influencer durch eine historische Szene läuft. Ein Video durch ein indigenes Dorf des 17. Jahrhunderts auf dem Gebiet des heutigen New York hatte über drei Millionen Aufrufe. Die Modelle haben keinen Anreiz zu historischer Genauigkeit; weil es aus dieser Zeit keine Fotos gibt, orientieren sie sich eher an „Game of Thrones“ als an Quellen. Inzwischen kursieren auch Parodien, in denen ein Wikingervater seinem Sohn erklärt, an allem Unglück seines Lebens sei „woke“ schuld."
+          ],
+          "highlight": "Die Modelle haben keinen Anreiz zu historischer Genauigkeit; weil es aus dieser Zeit keine Fotos gibt, orientieren sie sich eher an „Game of Thrones“ als an Quellen.",
+          "assessment": [
+            "Man muss nicht hinter jedem Wikingerlied eine Anwerbekampagne vermuten, um das Problem zu sehen. KI-Videos aus der Vergangenheit sehen aus wie Dokumente, sind aber Fantasy. Wer einen Kommentar wie „Das wäre gut für die Schule“ liest, ahnt, wie schnell die Grenze verschwimmt.",
+            "Spotify und TikTok verdienen an diesen Klicks mit. Eine Kennzeichnungspflicht für KI-Musik und KI-Video wäre das Mindeste, und die Plattformen hätten sie längst selbst einführen können."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-839345540.jpg?resize=1200,800",
+            "alt": "Ein als Wikinger verkleideter Mann mit Fellumhang, Axt und Rundschild brüllt vor einer Berglandschaft",
+            "credit": "Lorado / Getty Images",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Datenleck bei „Eve Online“: Wer welche Figuren spielt, ist womöglich nicht mehr geheim",
+          "lead": "Fenris Creations, das frühere CCP Games, hat einen Einbruch in sein Kontosystem bestätigt. Abgeflossen sind E-Mail-Adressen, Kontonamen und Charakternamen, bei älteren Konten auch Klarnamen und Geburtsdaten.",
+          "body": [
+            "Am Samstag, dem 5. Dezember, verschaffte sich ein Unbekannter nach Angaben von Fenris Creations über eine der Websites des Studios eine interne Zugangskennung für den Login-Dienst. Damit habe er Kontoinformationen in großem Umfang abgegriffen. Bemerkt wurde der Vorfall am Mittwoch, dem 9. Dezember. Noch am selben Tag habe man die Lücke geschlossen und die Kennung in allen Systemen ausgetauscht. Öffentlich gemacht hat das Studio den Vorfall am Freitag in einem Sicherheitshinweis.",
+            "Betroffen sind laut Fenris bei „den meisten Konten“ E-Mail-Adresse, Kontoname und Charakternamen. Bei einem Teil der Konten, vor allem solchen, die vor Juni 2019 angelegt wurden, kamen vollständige Namen und Geburtsdaten hinzu. Da „Eve Vanguard“ dieselben Konten nutzt, können auch dessen Spieler betroffen sein. Passwörter, Zahlungsdaten, Charaktere und Gegenstände im Spiel seien nicht betroffen, Hinweise auf übernommene Konten gebe es keine.",
+            "In „Eve Online“ wiegt ein solches Leck schwerer als in den meisten anderen Spielen. Viele Spieler führen mehrere Figuren, die teils in verfeindeten Fraktionen stehen oder als Spione bei rivalisierenden Corporations eingeschleust sind. Fenris schreibt selbst, dass die gestohlenen Daten Charaktere miteinander und mit dem Konto und der E-Mail-Adresse verknüpfen, bei manchen Konten auch mit dem echten Namen dahinter. Wer die Daten hat, kann also für die meisten Konten sehen, welche Figuren zusammengehören.",
+            "Entsprechend nervös ist die Community. Auf Reddit klagte ein Spieler, dass Zweitfiguren, in die Leute über Jahre Zeit gesteckt hätten, „sofort verbrannt“ seien. Andere wandten ein, erfahrene Spione nutzten ohnehin falsche Namen, Geburtsdaten und eigene E-Mail-Adressen, räumten aber ein, dass eine Enttarnung „durchaus möglich“ sei.",
+            "Fenris rät zur Zwei-Faktor-Anmeldung für das Eve-Konto und das E-Mail-Postfach, zum Passwortwechsel, falls dasselbe Passwort anderswo genutzt wird, und zu Vorsicht bei Login-Links. Wer Charakter- oder Klarnamen kenne, sei deshalb noch lange kein Mitarbeiter des Studios. Fenris hat die beteiligten Konten und Netzwerkadressen gesperrt, die isländische Datenschutzbehörde informiert und eine vollständige Prüfung seiner Systeme begonnen. Eine Veröffentlichung der Daten sei bisher nicht bekannt. Ende November hatte bereits Jagex nach einem Einbruch die Login-Server von „RuneScape“ vom Netz genommen."
+          ],
+          "highlight": "Wer die Daten hat, kann also für die meisten Konten sehen, welche Figuren zusammengehören.",
+          "assessment": [
+            "Für ein normales Onlinespiel wäre das ein ärgerliches, aber übliches Leck. Für „Eve Online“ trifft es den Kern: Das Spiel lebt seit über 20 Jahren davon, dass niemand genau weiß, wer hinter wem steckt. Ein Datensatz, der Zweitfiguren mit Hauptkonten verknüpft, ist in diesem Universum mehr wert als jede Kreditkartennummer.",
+            "Dass eine einzelne interne Zugangskennung, die auf einer Website herumlag, für einen Massenabruf reichte, ist dabei der eigentlich peinliche Teil. Das spricht nicht für saubere Trennung der Systeme."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/eve-online-ship_y3b6jAZ.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Ein Raumschiff aus „Eve Online“ feuert in einem bunten Nebel auf Asteroiden",
+            "credit": "Fenris Creations / Eurogamer",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names"
+          }
+        },
+        {
+          "title": "Neu zu „The Witcher 4“: Eine Million Wunschlisten in weniger als einem Tag",
+          "lead": "Nach dem Trailer bei den Game Awards haben über eine Million Menschen „The Witcher 4“ auf ihre Wunschliste gesetzt. Erzählchef Philipp Weber erklärt, warum Lady Gaga nicht nur wegen ihres Namens besetzt wurde.",
+          "body": [
+            "CD Projekt Red meldete den Wert am späten 11. Dezember auf X: „1 MILLION Wunschlisten in unter 24 Stunden“, man sei „überwältigt“ von der Zuneigung. Auslöser war der Trailer „World on the Brink“ bei den Game Awards, an dessen Ende Lady Gaga als Aurelia Vanderhoff vorgestellt wurde, die nilfgaardische Statthalterin von Cintra.",
+            "Im Gespräch mit PC Gamer sagte Erzähldirektor Philipp Weber, die Besetzung sei selbst im Studio lange ein großes Geheimnis gewesen. Viele hätten davon gewusst, aber es sei wichtig gewesen, es dichtzuhalten. Gaga sei aber nicht einfach wegen ihres Ruhms engagiert worden: „Bei uns fängt es immer mit der Figur an.“",
+            "Aurelia Vanderhoff habe man schon vorher als überlebensgroße, opernhafte Figur angelegt, die immer einen Schritt voraus sei und viele Facetten habe, manche davon monströs. Als man hörte, dass Lady Gaga offen für eine Rolle sein könnte, habe das „perfekt gepasst“.",
+            "„The Witcher 4“ soll 2028 für PS5, Xbox Series X/S und PC erscheinen. Ciri wird im neuen Teil von Ciara Berkeley statt Jo Wyatt verkörpert. Für „The Witcher 3“ ist im kommenden Jahr noch die Erweiterung „Songs of the Past“ angekündigt."
+          ],
+          "highlight": "Gaga sei aber nicht einfach wegen ihres Ruhms engagiert worden: „Bei uns fängt es immer mit der Figur an.“",
+          "assessment": [
+            "Eine Million Wunschlisten für ein Spiel, das frühestens 2028 kommt, ist vor allem ein Beleg dafür, wie gut der Gaga-Coup gezündet hat. Wunschlisten kosten nichts, aber sie sind die Zahl, auf die Verlage heute schauen.",
+            "Webers Erklärung klingt plausibel, und die Figur wirkt im Trailer tatsächlich wie für sie geschrieben. Trotzdem hat PC Gamer recht mit der Warnung: Wenn jedes CDPR-Spiel einen Weltstar braucht, wird aus der Überraschung eine Pflichtnummer."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/stLMLhJVkSe8nvCxD24qrA-1920-80.jpg",
+            "alt": "Aurelia Vanderhoff in „The Witcher 4“ mit blutverschmiertem Mund",
+            "credit": "CD Projekt Red",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/games/the-witcher/even-in-the-studio-for-many-of-us-it-was-kept-as-a-big-secret-cdpr-is-still-a-little-giddy-about-about-lady-gagas-inclusion-in-the-witcher-4/"
+          }
+        },
+        {
+          "title": "Ecco, Shenmue oder Alex Kidd: Sega lässt Fans über die Rückkehr alter Serien abstimmen",
+          "lead": "Für sein Projekt „Sega Universe“ stellt Sega 36 klassische Serien zur Wahl. Die zehn mit den meisten Stimmen stehen 2027 im Mittelpunkt, ob als neue Spiele, ist offen.",
+          "body": [
+            "Zur Auswahl stehen unter anderem Alex Kidd, Shinobi, Golden Axe, Gunstar Heroes, Ristar, Ecco the Dolphin, Panzer Dragoon, Shenmue, Comix Zone, Space Channel 5, The House of the Dead, Space Harrier, Pulseman und Rez. Die zehn Titel mit den meisten Stimmen werden die „Selected“-Titel von Sega Universe für 2027.",
+            "Sega schreibt dazu, man habe in seiner Geschichte unzählige Spiele geschaffen, Sega Universe hole sie zurück ins Rampenlicht und überführe sie in neue Formen der Unterhaltung „jenseits des Gamings“. Abgestimmt werde über die Spiele, an die man sich gern erinnere, die man noch liebe und „von denen ihr wollt, dass wir mehr machen“.",
+            "Wer mitmachen will, braucht ein Sega-Konto. Man kann täglich dreimal abstimmen, pro Titel aber nur einmal am Tag. Die Abstimmung endet am 5. Januar um 15 Uhr japanischer Zeit, also um 7 Uhr deutscher Zeit.",
+            "Sega Universe startete im April unter dem Motto „No Old, Stay Gold“. Die Auswahl für 2026 umfasste neun Spiele, darunter Out Run, Streets of Rage, Nights into Dreams, Sakura Wars und Fantasy Zone. The Verge und PC Gamer lesen die Formulierung „jenseits des Gamings“ als Hinweis, dass es eher um Sammelfiguren, Merchandise oder Verfilmungen geht als um neue Spiele."
+          ],
+          "highlight": "Die zehn Titel mit den meisten Stimmen werden die „Selected“-Titel von Sega Universe für 2027.",
+          "assessment": [
+            "Eine Abstimmung, die tägliches Einloggen belohnt, ist zuerst eine Werbeaktion für das Sega-Konto. Das macht sie nicht wertlos: Wenn Panzer Dragoon oder Rez vorn landen, hat Sega schwarz auf weiß, dass es dafür Publikum gibt.",
+            "Man sollte sich aber keine Illusionen machen. „Jenseits des Gamings“ heißt im Zweifel T-Shirts und Figuren. Ein neues Ecco wäre schön, wahrscheinlicher ist ein Delfin auf einer Tasse."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/tGP4ss3Zs7bmR9BVfRDa73-1920-80.jpg",
+            "alt": "Ulala aus „Space Channel 5“ tanzt mit Außerirdischen",
+            "credit": "Sega",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
+          }
+        },
+        {
+          "title": "Neu zu „Injustice 3“: Roger Craig Smith ist der neue Batman, angeblich auch im nächsten „Arkham“",
+          "lead": "Roger Craig Smith spricht Batman in „Injustice 3“ und tritt damit die Nachfolge von Kevin Conroy an. Ein Leaker behauptet, er sei auch im nächsten Batman-Spiel von Rocksteady dabei.",
+          "body": [
+            "Nach der Enthüllung von „Injustice 3“ bei den Game Awards bestätigte Smith seine Rolle in den sozialen Medien. Er sei sich des Gewichts bewusst: „Es gibt keine Schuhe, die man ausfüllen kann. Das geht nicht. Hoffentlich kann man ein Vermächtnis ehren.“ Das Spiel erscheint am 27. April 2027.",
+            "Kevin Conroy sprach Batman in den „Arkham“-Spielen von Rocksteady, in den bisherigen „Injustice“-Teilen von NetherRealm und in „Batman: The Animated Series“. Er starb im November 2022. Smith selbst hat Batman schon in den Ablegern „Batman: Arkham Origins“ und dem VR-Spiel „Batman: Arkham Shadow“ gesprochen.",
+            "Unbestätigt ist dagegen der zweite Teil. Laut Zay, Mitbetreiber von Lego Games News, wird Smith auch im nächsten „Arkham“-Spiel von Rocksteady Batman sprechen, das Spiel entstehe mit der Unreal Engine 5. Zay hatte zuvor „Lego Batman: Legacy of the Dark Knight“ korrekt vorab verraten und früher gesagt, Rocksteady peile für das neue Spiel 2028 an.",
+            "Weder Warner Bros. noch Rocksteady haben ein neues „Arkham“-Spiel angekündigt."
+          ],
+          "highlight": "Er sei sich des Gewichts bewusst: „Es gibt keine Schuhe, die man ausfüllen kann. Das geht nicht. Hoffentlich kann man ein Vermächtnis ehren.“",
+          "assessment": [
+            "Smith ist die naheliegende Wahl, er hat die Rolle schon zweimal gesprochen und die Fans haben ihn akzeptiert. Seine Reaktion ist angenehm unaufgeregt und genau der richtige Ton gegenüber Conroy.",
+            "Das „Arkham“-Gerücht ist plausibel, aber eben ein Gerücht. Wenn es stimmt, bekäme die Reihe nach Conroy wenigstens eine durchgehende Stimme über Kampfspiel und Abenteuer hinweg, und das wäre mehr wert als ein großer Name für jedes Projekt."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/HZOqoBnbcAAzzvT.jpeg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Batman mit zusammengebissenen Zähnen in rotem Licht, Szene aus dem „Injustice 3“-Trailer",
+            "credit": "NetherRealm / Warner Bros. Games",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3"
+          }
+        },
+        {
+          "title": "„Armed Fantasia“ ist offiziell gestrichen, die Entwickler suchen einen neuen Verlag",
+          "lead": "Das Team hinter dem geistigen Nachfolger von „Wild Arms“ bestätigt erstmals selbst, dass 505 Games das Spiel abgesagt hat. Aufgeben will es trotzdem nicht.",
+          "body": [
+            "Bekannt geworden war das Aus schon im September, indirekt über einen Finanzbericht von Digital Bros, der Muttergesellschaft von 505 Games. Jetzt hat das Studio Wild Bunch Productions erstmals selbst Stellung genommen und sich zunächst für das lange Schweigen entschuldigt.",
+            "Man hätte die Unterstützer eigentlich als Erste informieren müssen, heißt es in der Erklärung. Weil man aber gerade über die nächsten Schritte verhandelt habe, sei die Nachricht vorher öffentlich geworden. Das Ergebnis sei enttäuschend, man prüfe aber jeden möglichen Weg, die Entwicklung fortzusetzen, auch mit neuen Verlagen und Entwicklungspartnern.",
+            "„Als Entwickler hat sich nichts geändert. Wir glauben weiter an diesen Titel“, schreibt das Team. Man verstehe, dass es leicht sei, den Glauben zu verlieren, und werde sich melden, sobald der Weg klarer sei.",
+            "„Armed Fantasia“ stammt von Akifumi Kaneko, der an den „Wild Arms“-Spielen beteiligt war. Es wurde 2022 zusammen mit „Penny Blood“, einem geistigen Nachfolger von „Shadow Hearts“, in einer gemeinsamen Kickstarter-Kampagne finanziert, die etwa 2,4 Millionen US-Dollar von rund 18.000 Unterstützern einbrachte. Geplant war das Spiel ursprünglich für März 2025 auf PS5, Xbox Series und PC."
+          ],
+          "highlight": "„Als Entwickler hat sich nichts geändert. Wir glauben weiter an diesen Titel“, schreibt das Team.",
+          "assessment": [
+            "Für die 18.000 Unterstützer ist das eine bittere Erklärung: Sie erfahren drei Monate nach einem Finanzbericht, was sie längst ahnten. Die Entschuldigung ist ehrlich, ersetzt aber keinen Plan.",
+            "Ein japanisches Nischen-RPG ohne Verlag in einem Markt, in dem gerade reihenweise Studios schließen, hat es schwer. Ich würde nicht darauf wetten, dass „Armed Fantasia“ noch erscheint, aber ganz tot ist es offenbar noch nicht."
+          ],
+          "sources": [
+            {
+              "name": "Automaton",
+              "url": "https://automaton-media.com/en/news/wild-arms-developers-confirm-505-games-cancelled-successor-armed-fantasia-say-theyre-actively-seeking-new-publishing-partners/"
+            },
+            {
+              "name": "Rock Paper Shotgun",
+              "url": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/armed-fantasia_7RU1wFs.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+            "alt": "Ein Anime-Junge zielt in „Armed Fantasia“ mit einer Waffe",
+            "credit": "Wild Bunch Productions / Rock Paper Shotgun",
+            "license": "Artikelbild Rock Paper Shotgun",
+            "source": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "Lee Majors ist tot: Der „Sechs-Millionen-Dollar-Mann“ und „Ein Colt für alle Fälle“ wurde 87",
+          "lead": "Lee Majors, einer der größten Fernsehstars der Siebziger und Achtziger, ist am Samstag in Houston gestorben. Seine Frau Faith bestätigte den Tod, eine Ursache wurde nicht genannt.",
+          "body": [
+            "Lee Majors ist am 12. Dezember im Alter von 87 Jahren gestorben. Er sei „friedlich und von Liebe umgeben“ eingeschlafen, teilte seine Frau Faith mit, mit der er fast 32 Jahre zusammen war. Laut seinem Sprecher starb er in Houston, zur Todesursache gab es keine Angaben. Eine Trauerfeier soll im neuen Jahr angekündigt werden, statt Blumen bittet die Familie um Spenden an die Lupus Research Alliance und ein Hospiz in Houston.",
+            "Geboren wurde er am 23. April 1939 als Harvey Lee Yeary in Wyandotte bei Detroit. Beide Eltern starben, bevor er zwei Jahre alt war, er wuchs bei Tante und Onkel in Kentucky auf. Eigentlich wollte er Football spielen, eine Rückenverletzung beendete die Sportkarriere an der Eastern Kentucky University. In Los Angeles bekam er zuerst eine Kurzrolle ohne Namensnennung in „Strait-Jacket“, in der Joan Crawford ihn in den ersten Minuten umbringt.",
+            "Der Durchbruch kam 1965 mit der ABC-Westernserie „Big Valley“, in der er neben Barbara Stanwyck vier Staffeln lang den unehelichen Sohn Heath Barkley spielte. Die Rolle hatte einen Preis: Als ihm 1969 eine Hauptrolle in „Asphalt-Cowboy“ angeboten wurde, ließ ABC ihn nicht aus dem Vertrag. Die Rolle und später eine Oscar-Nominierung gingen an Jon Voight.",
+            "Weltberühmt wurde Majors als Oberst Steve Austin in „Der Sechs-Millionen-Dollar-Mann“. Der Astronaut wird nach einem Absturz mit bionischen Beinen, einem Arm und einem Auge wieder zusammengesetzt und arbeitet fortan als Geheimagent. Nach drei Fernsehfilmen 1973 lief die Serie ab 1974 fünf Staffeln lang und war auf dem Höhepunkt in 70 Ländern zu sehen. Sie brachte Actionfiguren, Brotdosen und den Ableger „Die Sieben-Millionen-Dollar-Frau“ mit Lindsay Wagner hervor. Majors selbst betonte später, die Serie sei für Familien gemacht worden: kein Blut, kein Toter, keine Waffe.",
+            "Ab 1981 hatte er mit „Ein Colt für alle Fälle“ den nächsten Hit: Als Stuntman Colt Seavers, der nebenher Kopfgeld jagt, spielte er wieder fünf Staffeln und sang auch das Titellied. In der Kinoverfilmung mit Ryan Gosling hatte er 2024 einen Gastauftritt. Später spielte er in „Ash vs Evil Dead“ den Vater von Bruce Campbells Figur, was ihm eine Saturn-Award-Nominierung einbrachte. Zu seinen Ehefrauen zählte Farrah Fawcett.",
+            "Kollegen erinnerten am Wochenende an ihn. William Shatner nannte ihn „einen guten Mann und echten Profi“, der nie das Rampenlicht brauchte. Bruce Campbell sagte, Majors sei ein Profi der alten Schule gewesen, der den Drehort nie verlassen und nie etwas verlangt habe."
+          ],
+          "highlight": "Die Rolle und später eine Oscar-Nominierung gingen an Jon Voight.",
+          "assessment": [
+            "Majors war kein großer Charakterdarsteller und hat das auch nie behauptet. Aber kaum ein Fernsehgesicht stand so sehr für das Actionfernsehen der Siebziger: das Zeitlupen-Rennen mit dem elektronischen Geräusch kennt eine ganze Generation, auch wer die Serie nie bewusst gesehen hat.",
+            "Die Anekdote um „Asphalt-Cowboy“ ist die eigentliche Geschichte hinter dieser Karriere. Hätte ABC ihn gehen lassen, wäre er vielleicht ein Kinostar des New Hollywood geworden. So wurde er der Mann, den das Fernsehen ganz für sich behielt, und das Fernsehen hat davon gut gelebt."
+          ],
+          "sources": [
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/lee-majors-dead-the-six-million-dollar-man-the-fall-guy-1237249099/"
+            },
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o"
+            }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Lee-Majors-obit-temp-getty-H-2026.png?w=1296&h=730&crop=1",
+            "alt": "Schwarz-Weiß-Porträt von Lee Majors, lächelnd im Anzug",
+            "credit": "Alberto E. Rodriguez/Getty Images",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/tv/tv-news/lee-majors-dead-six-million-dollar-man-fall-guy-1236775554/"
+          }
+        },
+        {
+          "title": "Neu zu „Dunesday“: Branche erwartet über eine Milliarde Dollar weltweit an einem Wochenende",
+          "lead": "Nach Deadline-Informationen könnten „Avengers: Doomsday“ und „Dune: Part Three“ zusammen rund 1,07 Milliarden Dollar zum Start einspielen. US-Kinos stocken Personal und Vorräte auf und spielen teils rund um die Uhr.",
+          "body": [
+            "Das vergangene Wochenende war an den Kinokassen weltweit ruhig, die Branche wartet auf diese Woche. Laut Quellen von Deadline, nicht laut den Studios, könnten Disneys „Avengers: Doomsday“ und „Dune: Part Three“ von Warner Bros. und Legendary am kommenden Wochenende zusammen etwa 1,07 Milliarden Dollar weltweit einspielen. Für „Doomsday“ rechnet man am unteren Ende mit 876 Millionen weltweit, davon 300 Millionen in Nordamerika, für „Dune 3“ mit 195 Millionen, davon 90 Millionen in Nordamerika.",
+            "Der Hollywood Reporter nennt für die USA noch höhere Erwartungen: rund 400 Millionen Dollar für „Doomsday“ und etwa 100 Millionen für „Dune 3“. Das wäre doppelt so viel wie das „Barbenheimer“-Wochenende 2023. Zwei Kinoketten erwarten, dass mehr als zehn Prozent ihrer Ticketverkäufe des Jahres 2026 auf dieses eine Wochenende fallen. Zum Vergleich: Den größten weltweiten Start aller Zeiten hält „Avengers: Endgame“ mit 1,22 Milliarden Dollar, in den USA liegt „Spider-Man: Brand New Day“ mit 360 Millionen vorn.",
+            "In vielen Ländern beginnt es schon am 16. Dezember, zwei Tage vor den USA. In Südkorea hat „Doomsday“ 1,25 Millionen Tickets im Vorverkauf abgesetzt, so viel wie kein anderer Film dort in diesem Jahr. „Dune 3“ ist mit 4,1 Millionen Dollar der stärkste Vorverkauf, den Warner Bros. in Korea je hatte, 94 Prozent über „Dune: Part Two“. In China liegt „Doomsday“ bei 33 Millionen Dollar Vorverkauf. Dort ist der Markt für Hollywood allerdings schwächer geworden, die Einnahmen liegen in diesem Jahr 35 Prozent unter dem Vorjahr, und „Dune 3“ startet in China erst am 31. Dezember.",
+            "Die US-Kinos bereiten sich seit Monaten vor. „So etwas haben wir wirklich noch nie gesehen“, sagte Adam Rymer, Vertriebschef der Kette Regal, dem Hollywood Reporter. Viele Häuser in großen Städten planen Vorstellungen rund um die Uhr, teils mit Sondergenehmigungen der Behörden. Lagerräume sind mit Merchandise wie AMCs Sandwurm-Popcorneimern vollgestellt, Regal beobachtet sogar das Wetter in jeder Stadt, damit Lieferungen nicht ausfallen. Bei Imax hatte „Dune 3“ bis Anfang November mehr als 30 Millionen Dollar im Vorverkauf, nur „The Odyssey“ lag höher.",
+            "Ruhe kehrt danach nicht ein. Bis zum 25. Dezember starten „Werwulf“, „The Angry Birds Movie 3“, „Jumanji: Open World“ und „Mr. Irrelevant“. Weil Weihnachten auf einen Freitag fällt, rechnen die Kinos auch am Folgewochenende mit großem Andrang. „Der 26. wird absolut gewaltig“, sagt Rymer. Am vergangenen Wochenende lag in Nordamerika noch der Bibelfilm „Zero A.D.: The Birth of Christ“ mit 14 Millionen Dollar vorn."
+          ],
+          "highlight": "Zwei Kinoketten erwarten, dass mehr als zehn Prozent ihrer Ticketverkäufe des Jahres 2026 auf dieses eine Wochenende fallen.",
+          "assessment": [
+            "Auffällig ist, wie weit die Zahlen auseinanderliegen: 300 Millionen für „Doomsday“ in Nordamerika bei Deadline als vorsichtige Schätzung, 400 Millionen beim Hollywood Reporter. Beides wäre gewaltig, aber die Spanne zeigt, dass für so ein Doppel-Wochenende niemand belastbare Vergleichswerte hat.",
+            "Für „Dune 3“ sind 90 bis 100 Millionen in den USA neben Marvel fast eine Nebenrolle, aber ein starkes Ergebnis, zumal Villeneuves Film die Imax-Säle bekommt. Spannend wird, wer am zweiten Wochenende besser hält. Ich tippe auf „Dune“, weil das Publikum dort weniger an den ersten Tag gebunden ist."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/"
+            },
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/"
+            }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Chris-Evans-Avengers-Doomsday-and-Timothee-Chalamet-Dune-3-Split-Publicity-H-2026.jpg?w=1296&h=730&crop=1",
+            "alt": "Geteiltes Bild: links Chris Evans in „Avengers: Doomsday“, rechts Timothée Chalamet in „Dune: Part Three“",
+            "credit": "Marvel Studios/Walt Disney Studios Motion Pictures/Courtesy Everett Collection; Courtesy Warner Bros. Pictures",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/"
+          }
+        },
+        {
+          "title": "Bester Kinoschnitt des Jahres: Jesse Eisenbergs „The Debut“ startet stark, Universal knackt zwei Milliarden",
+          "lead": "Die A24-Produktion „The Debut“ hat auf nur fünf Leinwänden fast 540.000 Dollar eingespielt. Universal ist als erstes Studio 2026 in Nordamerika über die Zwei-Milliarden-Marke gekommen.",
+          "body": [
+            "Jesse Eisenbergs „The Debut“ hat am Wochenende in New York und Los Angeles auf fünf Leinwänden rund 539.000 Dollar eingespielt. Das sind etwa 108.000 Dollar pro Leinwand, mit großem Abstand der beste Schnitt des Jahres 2026 und einer der besten des Jahrzehnts. Für A24 ist es der zweitbeste Start in begrenzter Auswahl nach „Marty Supreme“, der Ende vergangenen Jahres 864.000 Dollar auf sechs Leinwänden holte.",
+            "Der Film mit Julianne Moore und Paul Giamatti hat seit der Premiere in Telluride an Aufmerksamkeit gewonnen und kommt mit sechs Golden-Globe-Nominierungen ins Kino, darunter bester Film, Regie, Drehbuch, Hauptdarstellerin für Moore und Nebendarsteller für Giamatti.",
+            "Auch andere kleine Starts liefen gut. Mike Leighs Drama „Tender Loving Care“ holte auf zwei Leinwänden 47.500 Dollar, der beste Schnitt für einen Leigh-Film seit 35 Jahren. Der Konzertfilm „George Michael: The Faith Tour“ kam auf 2,1 Millionen Dollar in 1347 Kinos und Platz zehn. Danny Boyles Netflix-Film „Ink“ startete mit 370.000 Dollar auf 269 Leinwänden, „Rose“ mit Sandra Hüller bei Mubi mit 38.200 Dollar auf zwei Leinwänden.",
+            "Bei den großen Studios hat Universal als erstes in diesem Jahr in Nordamerika mehr als zwei Milliarden Dollar eingespielt, zum zweiten Mal in der Firmengeschichte nach 2015. Mitgezählt werden die Filme der Tochter Focus Features. Weltweit hatte Universal schon zuvor als erstes Studio die Fünf-Milliarden-Marke überschritten. Getragen wurde das Jahr von zwei Milliardenhits, „The Super Mario Galaxy Movie“ und Christopher Nolans „The Odyssey“, der inzwischen der erfolgreichste Universal-Film überhaupt ist. Dazu kam „Obsession“, der erfolgreichste Film in der Geschichte von Focus Features."
+          ],
+          "highlight": "Das sind etwa 108.000 Dollar pro Leinwand, mit großem Abstand der beste Schnitt des Jahres 2026 und einer der besten des Jahrzehnts.",
+          "assessment": [
+            "Pro-Leinwand-Rekorde auf fünf Leinwänden in New York und Los Angeles sind vor allem ein Signal an die Oscar-Wählerschaft und an die Kinos, die den Film in den nächsten Wochen übernehmen sollen. Ob „The Debut“ auch außerhalb der Großstädte trägt, zeigt sich erst bei der Ausweitung.",
+            "Universals Jahr ist dagegen eindeutig: Nolan, Mario und ein Horror-Überraschungserfolg aus dem eigenen Arthouse-Ableger, so breit war kaum ein Studio aufgestellt. Disney dürfte Universal mit „Doomsday“ im Dezember trotzdem noch einholen wollen."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/box-office-universal-2026-1237249106/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/11/Debut-on-set.jpg?w=1024",
+            "alt": "Julianne Moore und Jesse Eisenberg in einer Szene aus „The Debut“",
+            "credit": "A24/Everett Collection",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/indie-film-box-office-the-debut-best-limited-opening-2026-1237249119/"
+          }
+        },
+        {
+          "title": "„Die Familie Stone“ 21 Jahre später: Dreharbeiten zur Fortsetzung mit Jean Smart sind beendet",
+          "lead": "Die Weihnachtskomödie „The Families Stone“ ist abgedreht. Fast die gesamte Besetzung von 2005 ist zurück, neu dabei ist Jean Smart.",
+          "body": [
+            "Die Fortsetzung der Weihnachtskomödie „Die Familie Stone“ von 2005 ist abgedreht. Dermot Mulroney, der wieder den ältesten Sohn Everett spielt, veröffentlichte am Sonntag auf Instagram Fotos vom Set und schrieb von einer „zutiefst bedeutsamen Erfahrung“, 21 Jahre später mit „allen denselben Leuten“ zu drehen, mit Ausnahme von einer.",
+            "Gemeint ist Diane Keaton, die im Oktober 2025 mit 79 Jahren starb. Danach gab Regisseur und Autor Thomas Bezucha bekannt, dass er an einer Fortsetzung schreibt. Im September landete das Projekt bei Searchlight, gedreht wurde seitdem in New York.",
+            "Zurück sind unter anderem Sarah Jessica Parker, Rachel McAdams, Luke Wilson, Claire Danes, Craig T. Nelson, Elizabeth Reaser, Ty Giordano, Brian White und Paul Schneider. „The Families Stone“ spielt 20 Jahre nach dem Tod der Mutter Sybil Stone, den schon der erste Film erzählt hat. Die Familie trifft sich wieder zu Weihnachten, und diesmal bringt der Vater (Nelson) die Frau mit, in die er sich verliebt hat.",
+            "Diese Frau spielt Jean Smart. Sie beschrieb die Dreharbeiten als „ein großes, dickes Liebesfest“ und lobte die Kollegen als „außergewöhnliche Darsteller und Menschen“. Einen Starttermin nennt Deadline nicht."
+          ],
+          "highlight": "Gemeint ist Diane Keaton, die im Oktober 2025 mit 79 Jahren starb.",
+          "assessment": [
+            "Der Ansatz ist klug: Statt Keatons Tod zu umgehen, nimmt die Fortsetzung genau den Verlust zum Ausgangspunkt, den der erste Film schon vorweggenommen hat. Und Jean Smart als neue Frau an der Seite des Vaters ist eine Besetzung, die dem Ganzen Reibung geben kann.",
+            "Der erste Teil war nie ein großer Film, wurde aber zum festen Weihnachtsritual. Wenn die Fortsetzung nächsten Winter kommt, hat sie gute Chancen, dasselbe zu werden."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/The-Families-Stone.png?w=1024",
+            "alt": "Die Besetzung von „The Families Stone“ in Winterkleidung vor einem weißen Haus mit roter Tür",
+            "credit": "Dermot Mulroney/Instagram",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/"
+          }
+        },
+        {
+          "title": "Michael Palin zum Python-Streit: „Wir haben unterwegs unseren Humor verloren“",
+          "lead": "Michael Palin bedauert den Streit zwischen John Cleese und Eric Idle, will aber nicht vermitteln. Eine Versöhnung hält er für fraglich.",
+          "body": [
+            "Michael Palin hat sich in der BBC-Radiosendung „Broadcasting House“ zum Zerwürfnis zwischen seinen früheren Monty-Python-Kollegen John Cleese und Eric Idle geäußert. „Es macht mich ein bisschen traurig, weil die Pythons wirklich die lustigsten Leute waren, mit denen ich je gearbeitet habe“, sagte der 83-Jährige. „Wir haben viel gelacht. Wir scheinen unterwegs unseren Humor verloren zu haben, was ich schade finde.“",
+            "Er selbst hege gegen keinen der Pythons einen Groll, sagte Palin. Cleese sehe er regelmäßig, Idle sei „sehr lustig“ und lange ein enger Freund gewesen. Auf die Frage, ob er zu Weihnachten einen Waffenstillstand stiften wolle, antwortete er: „Ich bin nicht sicher, ob das möglich wäre, und ich würde es auch gar nicht wollen.“",
+            "Der Streit schwelt seit Jahren. Im Februar 2024 schrieb Cleese auf X: „Wir haben uns immer gehasst und verachtet, aber erst in letzter Zeit kommt die Wahrheit ans Licht.“ Später sagte er, damit seien alle früheren Mitstreiter gemeint gewesen, nicht nur Idle. Ein Sprecher von Cleese sagte der BBC, die Meinungsverschiedenheiten hätten vor einigen Jahren begonnen und seien immer falsch dargestellt worden.",
+            "Idle, ebenfalls 83, wich in dieser Woche im Podcast von Louis Theroux aus: Das sei „nicht schön“, Fans mögen es nicht, es sei „wie wenn Mama und Papa streiten“. Dann fügte er hinzu: „Ihr wisst einfach noch nicht, worum es geht.“ Im vergangenen Jahr hatte er sein Verhältnis zu den übrigen Pythons im NME als „schlecht bis furchtbar“ beschrieben. Zuletzt standen Idle und Cleese 2014 bei „Monty Python Live (Mostly)“ gemeinsam auf der Bühne.",
+            "Die Truppe aus Graham Chapman, John Cleese, Terry Gilliam, Eric Idle, Terry Jones und Michael Palin drehte zwischen 1971 und 1983 fünf Filme, darunter 1975 „Die Ritter der Kokosnuß“. Palin sprach in der Sendung auch über einen Sturz in seinem Badezimmer, nach dem er sich „verletzlicher“ fühle."
+          ],
+          "highlight": "Wir scheinen unterwegs unseren Humor verloren zu haben, was ich schade finde.",
+          "assessment": [
+            "Palin war schon immer der Diplomat der Truppe, und auch hier sagt er das Vernünftigste: Er mag beide und hält sich raus. Dass er keinen Friedensstifter spielen will, ist ehrlicher als jede inszenierte Versöhnung.",
+            "Idles Satz, man wisse „noch nicht“, worum es gehe, klingt dagegen wie die Ankündigung einer Enthüllung, vielleicht in Buchform. Für einen Streit unter Achtzigjährigen, die einst „Das Leben des Brian“ gemacht haben, ist das alles ziemlich unkomisch."
+          ],
+          "sources": [
+            {
+              "name": "BBC",
+              "url": "https://www.bbc.co.uk/news/articles/cj752gxznryxo"
+            }
+          ],
+          "image": {
+            "url": "https://ichef.bbci.co.uk/ace/standard/1024/cpsprodpb/bc59/live/52ebaab0-f67c-11f1-93d4-672fc7cf94f5.jpg",
+            "alt": "Michael Palin gestikuliert mit erhobenen Händen vor einem Mikrofon im Radiostudio",
+            "credit": "BBC",
+            "license": "Artikelbild BBC",
+            "source": "https://www.bbc.co.uk/news/articles/cj752gxznryxo"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "Häuser, Gräber, Anker unter Wasser: Vor Israels Küste liegt der versunkene Teil der Bronzezeitstadt Tel Nami",
+          "lead": "Taucher haben in der Bucht von Neve Yam Mauern, Steinkistengräber und eine Anlegestelle einer bronzezeitlichen Hafenstadt kartiert. Die Siedlung Tel Nami reichte einst weit über die heutige Halbinsel hinaus.",
+          "body": [
+            "In der Bucht von Neve Yam an der israelischen Mittelmeerküste haben Taucher die überfluteten Reste einer bronzezeitlichen Hafensiedlung untersucht. Gefunden wurden Gebäudemauern, Gräber, ein Ankerplatz und ein Bauwerk am Ufer. Alles gehört zu Tel Nami, einem Siedlungshügel, der heute auf einer kleinen Halbinsel liegt. Die Ergebnisse sind in der Fachzeitschrift Antiquity erschienen.",
+            "Versunkene Orte aus der Bronzezeit kennt man auch anderswo, etwa Pavlopetri in Griechenland, Kalamianos oder Çamçalık. Selten aber bleiben eine Stadt, ihre Hafenanlagen und die Anker der Schiffe zusammen erhalten. Von der südöstlichen Mittelmeerküste war so etwas bisher nicht bekannt. Der Meeresspiegel liegt heute mindestens zwei Meter höher als am Ende der Bronzezeit, deshalb stehen Teile der Stadt unter Wasser. Wandernder Sand deckt die Reste meist zu; während der Untersuchungen legten günstiges Wetter und verlagerte Sandbänke sie vorübergehend frei.",
+            "Im Süden des Hügels kartierten die Forscher einen Streifen von etwa 45 mal 5 Metern. Die Mauern liegen 0,4 bis 1,6 Meter unter dem mittleren Meeresspiegel und sehen aus wie Fundamente aus örtlichem Sandstein (Kurkar), auf denen wohl Lehmziegelwände standen. Sie bilden rechteckige Räume, die in Grundriss und Größe einem Gebäude an Land aus der Mittleren Bronzezeit (etwa 2000 bis 1550 v. Chr.) gleichen. In einigen Räumen lagen Steine mit sauber ausgearbeiteten Vertiefungen, vermutlich Lager für Türzapfen.",
+            "Nordöstlich des Hügels fanden die Taucher drei Steinkistengräber in 0,5 bis 0,8 Metern Tiefe, eines noch mit Deckstein. Sie verlängern offenbar das bekannte Gräberfeld im Osten ins Meer hinein. Dazu kommen zehn steinerne Anker. Zusammen mit früher gefundenen Ankern byblischer, zyprischer und Uluburun-Bauart markieren sie ein Gebiet ein bis eineinhalb Kilometer nördlich von Tel Nami, in dem Schiffe verkehrten. Aus der Bucht sind bereits zwei Schiffsladungen bekannt, eine davon aus der Zeit um 1300 bis 1200 v. Chr. mit 86 Kupferbarren.",
+            "Rund 1,2 Kilometer nördlich des Hügels liegt außerdem ein zehn mal drei Meter großes Bauwerk aus zwei Mauern großer Findlinge. Eine Reihe quadratischer Löcher führt vom Land ins Wasser, womöglich Pfostenlöcher einer Uferanlage. Datiert ist sie nicht, ihre Lage unter Wasser spricht aber für die Bronzezeit. Die Forscher halten es für möglich, dass die Herrscher von Tel Nami von hier aus den Verkehr in der Bucht kontrollierten. Tel Nami war um 1300 bis 1200 v. Chr. eine blühende Küstenstadt, besiedelt war der Ort schon um 2000 v. Chr.",
+            "Die neuen Funde zeigen, dass Häuser und Friedhof der Stadt vom Land bis ins heutige Meer reichten. Das Team will nun weiter untersuchen, wie sich Meeresspiegel, Küstenlinie und Besiedlung an der östlichen Mittelmeerküste in der Bronzezeit verändert haben."
+          ],
+          "highlight": "Die neuen Funde zeigen, dass Häuser und Friedhof der Stadt vom Land bis ins heutige Meer reichten.",
+          "assessment": [
+            "Das ist die Art Fund, die mehr über den Ort als über einzelne Gegenstände erzählt. Man sieht hier nicht ein Prunkstück, sondern ein Stück Stadtplan, das man bisher schlicht übersehen hatte, weil es unter Wasser und Sand lag. Wer nur den Hügel an Land ausgräbt, unterschätzt die Größe solcher Häfen systematisch.",
+            "Spannend finde ich die Anker in Kombination mit den Kupferbarren aus der Bucht: Tel Nami hing offenbar am selben Seehandel wie das berühmte Wrack von Uluburun. Und der Befund ist eine nüchterne Erinnerung daran, dass zwei Meter Meeresspiegelanstieg eine Küstenstadt verschlucken können."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology Magazine (archaeologymag.com)",
+              "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/submerged-bronze-age-town-medite-1.webp",
+            "alt": "Ein Taucher untersucht am Meeresboden vor Tel Nami einen großen steinernen Anker mit Bohrloch",
+            "credit": "M. Runjajić, Runjajić et al., Antiquity (2026)",
+            "license": "Artikelbild Archaeology Magazine",
+            "source": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/"
+          }
+        },
+        {
+          "title": "Metzger im Gespräch, ein Schatzmeister mit Scheintür: Das Penn Museum stellt den Alltag im alten Ägypten in den Mittelpunkt",
+          "lead": "Seit Samstag sind im Penn Museum in Philadelphia die neu gestalteten Ägypten-Galerien offen. Statt Pharaonen sollen gewöhnliche Menschen und ihre Namen im Vordergrund stehen, Herzstück ist die begehbare Grabkapelle des Beamten Kaipure.",
+          "body": [
+            "Das Penn Museum der University of Pennsylvania in Philadelphia hat seine Ägypten-Ausstellung vollständig umgebaut. Die alten Säle waren vor rund 100 Jahren eröffnet worden. Die neuen „Egypt Galleries: Life and Afterlife“ haben am 12. Dezember eröffnet und zeigen mehr als 1000 Objekte aus 4000 Jahren, von der vordynastischen Zeit (etwa 5500 bis 3100 v. Chr.) bis in die griechisch-römische Epoche. Live Science hat die Ausstellung vorab besucht und mit den Kuratoren gesprochen.",
+            "„So viele Ausstellungen über das alte Ägypten konzentrierten sich auf das Monumentale, auf die Pharaonen und die Eliten, und wir fanden es wichtig, die Geschichte der gewöhnlichen Ägypter zu erzählen“, sagte Museumsdirektor Christopher Woods. Verantwortlich sind vor allem Josef Wegner und Jennifer Houser Wegner, ein Ehepaar am Museum, das jedes Jahr in Abydos gräbt. Die Objekte seien früher oft nur als schöne Dinge gezeigt worden, sagte Jennifer Houser Wegner. Man habe sie stattdessen in ihren Zusammenhang stellen und die Ägypter als Menschen „wie du und ich“ zeigen wollen. Weil der Name für die Ägypter das Weiterleben sicherte, rücke die Schau einzelne Personen und ihre Namen in den Vordergrund.",
+            "Herzstück ist die rund 4300 Jahre alte Grabkapelle des Kaipure aus Sakkara, mit einer etwa 4,5 Tonnen schweren Scheintür. Kaipure war ein hoher Beamter des späten Alten Reichs, eine Art Schatzmeister, eng verbunden mit dem Pyramidenkult des Königs Isesi. Sein Name bedeutet etwa „Re ist die Kraft meines Ka“. Die Kapelle kam 1904 zur Weltausstellung in St. Louis in die USA, der Kaufhausbesitzer John Wanamaker kaufte sie danach für das Museum. Von 1926 bis 1996 war sie in einem engen Raum zu sehen. Jetzt ist sie erstmals seit 30 Jahren wieder vollständig aufgebaut und begehbar.",
+            "Die Wandbilder zeigen Vorbereitungen für Totenmahle: Metzger schlachten Rinder, Opferträgerinnen und Opferträger bringen Feldfrüchte und Tiere. Die Hieroglyphen geben sogar Gesprächsfetzen der Metzger wieder: „Pack das Bein“, sagt einer, „Ich mach's, ich mach's“, antwortet der andere. Kaipures Sohn ist zweimal abgebildet, sein Name ist aber nicht erhalten, eine Ehefrau taucht nicht auf. Eine Speiseliste nennt Lebensmittel, Getränke, Leinen, Salben und Weihrauch, die sich Kaipure für das Jenseits wünschte.",
+            "Die Säle sollen den ägyptischen Kosmos nachbilden: Oben geht es um Götter, Pharao und Staat, darunter um Alltag, Totenreich und Bestattungsbräuche. Viele Stücke lagen fast ein Jahrhundert im Depot, darunter Funde aus dem Palast des Königs Merenptah. Ein zweiter Bauabschnitt, die „Egypt and Nubia Galleries: Royalty and Religion“, soll 2029 folgen."
+          ],
+          "highlight": "Jetzt ist sie erstmals seit 30 Jahren wieder vollständig aufgebaut und begehbar.",
+          "assessment": [
+            "Der Ansatz klingt nach Museumspädagogik-Prospekt, ist aber richtig. Wer je vor Vitrinen voller Uschebtis stand, ohne zu wissen, wofür sie gut waren, kennt das Problem. Dass ausgerechnet streitende Metzger auf einer Grabwand den Weg zum Menschen öffnen, gefällt mir.",
+            "Eine Fußnote darf man nicht überlesen: Die Kapelle kam als Weltausstellungsstück in die USA und wurde von einem Kaufhauskönig gekauft. Wie selbstverständlich das damals war, gehört eigentlich auch in so eine Ausstellung."
+          ],
+          "sources": [
+            {
+              "name": "Live Science",
+              "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/7xFcwgf9gJFkx4sJhfeT6L-2000-80.jpg",
+            "alt": "Reihen kleiner ägyptischer Uschebti-Figuren aus Fayence und Stein mit Hieroglyphen vor blauem Hintergrund in einer Vitrine",
+            "credit": "Quinn Russell Brown for the Penn Museum",
+            "license": "Artikelbild Live Science",
+            "source": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians"
+          }
+        },
+        {
+          "title": "Ein Foto von 1954 rettet ein Fresko: Stabia zeigt die antike Küste mit dem Heiligtum des Herakles",
+          "lead": "Das Archäologische Museum von Stabia hat eine neue Abteilung eröffnet. Im Mittelpunkt steht ein Fresko aus der Villa San Marco, das jahrzehntelang im Depot lag und mithilfe eines alten Negativs neu gedeutet wurde.",
+          "body": [
+            "Im Museo Archeologico di Stabia „Libero D’Orsi“ in der Reggia di Quisisana in Castellammare di Stabia ist eine neue Abteilung zur Geschichte des Ager Stabianus zu sehen, des Umlands der antiken Stadt Stabiae. Gezeigt werden zwei Wandmalereien aus der Villa San Marco und 970 Grabbeigaben aus 95 Gräbern, die zwischen dem 7. und 3. Jahrhundert v. Chr. entstanden. Darüber berichtete das italienische Kunstportal Finestre sull’Arte am 12. Dezember.",
+            "Kern der Schau ist ein Fresko aus dem Caldarium, dem Warmbad der Villa San Marco. Es zeigt einen Küstenabschnitt, den die Forscher mit dem Felsen von Rovigliano identifizieren, der antiken Petra Herculis, die Plinius der Ältere in seiner Naturgeschichte erwähnt. Dort soll ein Heiligtum des Herakles gestanden haben. Auf der Spitze einer kleinen Insel sind im Bild zwei Kultbauten zu erkennen, dazu eine Figurengruppe mit Nessos, Deianeira und dem jungen Hyllos. Beim Bau des Vizekönigsturms auf dem Felsen zwischen 1564 und 1567 kam übrigens eine rund ein Meter hohe Bronzestatue des Herakles zum Vorschein.",
+            "Möglich wurde die Deutung durch einen Fund im Archiv. Nach der Restaurierung unter Leitung von Teresa Argento stieß Maria Rispoli in den Beständen des Archäologischen Parks Pompeji auf das Negativ eines Fotos von 1954, das das Bild noch an seiner ursprünglichen Wand zeigt, bevor es abgenommen wurde. Der Vergleich mit den heutigen Analysen erlaubte es, Teile der Komposition zu rekonstruieren, die heute nicht mehr lesbar sind.",
+            "Daneben hängt ein zweites Fresko aus demselben Raum. Zeigt das erste Küste, Hafen und Herakleskult, so stellt das zweite ein fruchtbares Hinterland dar, verbunden mit Merkur und dem Handel zwischen Stabiae, Pompeji und dem Gebiet um Nuceria und den Sarno. Neu ist außerdem ein etwa fünf Quadratmeter großes Wandbild im Vierten Pompejanischen Stil aus dem oberen Säulengang der Villa, das bei Grabungen 2023 in Dutzenden Fragmenten geborgen und wieder zusammengesetzt wurde.",
+            "Die 970 Grabbeigaben stammen aus Santa Maria la Carità, Gragnano und Casola di Napoli und wurden zwischen 1957 und 1989 ausgegraben. Gefäße aus Ton, Metallobjekte, Glas, Bernstein und Knochen erzählen von den Gemeinschaften, die vor der Ankunft Roms in der Gegend lebten. Sie waren lange nicht zugänglich und wurden für die Ausstellung restauriert."
+          ],
+          "highlight": "Der Vergleich mit den heutigen Analysen erlaubte es, Teile der Komposition zu rekonstruieren, die heute nicht mehr lesbar sind.",
+          "assessment": [
+            "Keine spektakuläre Grabung, aber eine Meldung, die ich mag: Ein Bild liegt jahrzehntelang im Depot, und erst ein vergessenes Negativ aus dem Archiv macht es wieder verständlich. Archive sind manchmal die ergiebigeren Fundstellen.",
+            "Dass Pompeji den Blick auf das Umland lenkt, ist überfällig. Die Villen von Stabiae stehen seit jeher im Schatten der berühmten Nachbarstadt, dabei erzählen gerade sie, wie die Oberschicht am Golf lebte und auf ihre Küste blickte."
+          ],
+          "sources": [
+            {
+              "name": "Finestre sull’Arte",
+              "url": "https://www.finestresullarte.info/archeologia/affresco-rimasto-nei-depositi-per-decenni-ricostruisce-antico-paesaggio-di-stabia"
+            }
+          ],
+          "image": {
+            "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/museo-archeologico-di-stabiae-nuovo-allestimento-cover.jpg",
+            "alt": "Ein langes, schmales römisches Fresko mit Küstenlandschaft, Gebäuden und Figuren hängt im Museum von Stabia an einer grauen Wand",
+            "credit": "Parco archeologico di Pompei",
+            "license": "Artikelbild Finestre sull’Arte",
+            "source": "https://www.finestresullarte.info/archeologia/affresco-rimasto-nei-depositi-per-decenni-ricostruisce-antico-paesaggio-di-stabia"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "Heute Nacht der erste „John Cena Classic“: Hauptkader gegen NXT, das Publikum kürt die Sieger",
+          "lead": "In der Nacht auf Dienstag (2 Uhr deutscher Zeit, Netflix) steigt in Disneys ESPN Wide World of Sports Complex bei Orlando das neue Turnier von John Cena. Sechs Matches stehen, gewertet wird nicht nach Siegen, sondern per Fan-Abstimmung.",
+          "body": [
+            "Der „John Cena Classic“ läuft am Montagabend US-Zeit um 20 Uhr Ostküste als Sonderausgabe von Monday Night Raw auf Netflix, in Deutschland ist das Dienstag um 2 Uhr. Austragungsort ist die ESPN Wide World of Sports Complex im Walt-Disney-World-Gelände bei Orlando. Die Show ist der erste Teil einer zweitägigen Übernahme des Geländes durch WWE und Disney; am Dienstag folgt dort die Aufzeichnung von „Worlds Collide: Doomsday“, das WWE am Mittwoch um 20 Uhr Ostküstenzeit auf Disney+ und in der ESPN-App zeigt, außerhalb der USA auf YouTube.",
+            "Das Prinzip: Stars aus Raw und SmackDown treffen auf Talente aus NXT, die Cena nach Angaben von WWE persönlich ausgewählt hat. Am Ende stimmen Mitglieder von Club WWE, dem neuen Bezahl-Fanclub des Konzerns, in Echtzeit über die beste Einzelleistung ab. Laut Bleacher Report, das sich auf ESPN beruft, werden ein männlicher und eine weibliche Gewinnerin gekürt. Sieg oder Niederlage im Ring entscheidet also nicht automatisch über den Titel des Abends.",
+            "Die Paarungen laut WWE.com: Cody Rhodes gegen Zilla Fatu, Liv Morgan gegen Kelani Jordan, Charlotte Flair gegen Izzi Dame, Kevin Owens gegen Shiloh Hill, die World-Tag-Team-Champions Penta und Je’Von Evans gegen Noam Dar und Romeo Moreno sowie Fatal Influence gegen Kendal Grey und Wren Sinclair. Seit der Ankündigung hat sich einiges verschoben: Jordan verlor am Samstag bei NXT TLC ihren Titel an Grey, Dar und Moreno sind seitdem NXT-Tag-Team-Champions, Izzi Dame verteidigte ihren North-American-Titel im Fünfkampf mit Tischen.",
+            "Charlotte Flair sagte der SI-Sendung „The Takedown“, sie behandle den Abend wie eine WrestleMania. Sie habe „so viele Premieren“ erlebt, aber beim ersten Cena Classic dabei zu sein, sei wegen Cenas Bedeutung für sie beruflich und privat etwas anderes. Cageside Seats sieht in Flair gegen Dame den Kandidaten für das beste Match des Abends.",
+            "Liv Morgan fehlt deshalb heute Mittag bei Raw in Perth, und auch Money-in-the-Bank-Inhaber Penta ist in Orlando statt in Australien. Für Kevin Owens ist das Match gegen Shiloh Hill der erste Auftritt nach der Niederlage gegen Sami Zayn bei Wrestlepalooza; am Mittwoch steht er bei Worlds Collide schon wieder im Dreikampf gegen La Parka und Myles Borne."
+          ],
+          "highlight": "Sieg oder Niederlage im Ring entscheidet also nicht automatisch über den Titel des Abends.",
+          "assessment": [
+            "Das Format ist ein Test, ob WWE Abstimmungen dauerhaft an Club WWE koppeln will. Wer zahlt, darf mitentscheiden: Das ist geschickt, kann aber schnell nach Beliebtheitswettbewerb aussehen, wenn am Ende einfach die bekanntesten Namen vorne liegen.",
+            "Sportlich ist der Abend vor allem für die NXT-Seite interessant. Kendal Grey kommt mit frischem Titel und viel Rückenwind, Zilla Fatu dagegen hat bei TLC erneut ein Titelmatch verloren. Ein starker Auftritt gegen Rhodes wäre für ihn wichtiger als jede Trophäe."
+          ],
+          "sources": [
+            {
+              "name": "WWE.com",
+              "url": "https://www.wwe.com/shows/the-john-cena-classic/2026"
+            },
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/491785/charlotte-flair-treating-john-cena-classic-like-wrestlemania"
+            },
+            {
+              "name": "Bleacher Report",
+              "url": "https://bleacherreport.com/articles/25540173-wwes-john-cena-classic-match-card-predictions-and-how-fan-vote-works"
+            },
+            {
+              "name": "WWE.com (Worlds Collide)",
+              "url": "https://www.wwe.com/shows/wwe-worlds-collide/worlds-collide-doomsday-match-card-how-to-watch-start-time"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/gettyimages-2305552411.jpg?quality=90&strip=all&crop=0%2C10.730717013576%2C100%2C78.538565972849&w=1200",
+            "alt": "Charlotte Flair im weißen Federmantel beim Einzug zum Ring",
+            "credit": "WWE via Getty Images",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/491785/charlotte-flair-treating-john-cena-classic-like-wrestlemania"
+          }
+        },
+        {
+          "title": "Raw heute Mittag aus Perth: Vaquer gegen Bayley um die nächste Titelchance",
+          "lead": "Zum Abschluss der Australien-Tour sendet WWE Raw live aus der RAC Arena in Perth, wegen der Zeitverschiebung schon um 12 Uhr deutscher Zeit auf Netflix. Hauptkampf ist ein Herausforderinnen-Match zwischen Stephanie Vaquer und Bayley.",
+          "body": [
+            "Raw beginnt am Montag um 6 Uhr Ostküstenzeit, also um 12 Uhr in Deutschland, und kommt live aus derselben Halle, in der am Donnerstag SmackDown und am Samstag Wrestlepalooza liefen. Laut Cageside Seats ist es die erste Raw-Ausgabe der achtwöchigen Strecke bis zum Royal Rumble am 6. Februar.",
+            "Im Mittelpunkt steht Stephanie Vaquer gegen Bayley. Die Siegerin wird Nummer eins der Herausforderinnen auf den Women's World Title von Liv Morgan. Beide hatten zuletzt gemeinsam gegen Judgment Day und Jade Cargills War-Games-Team gekämpft. Bayley hat einen besonderen Grund: Morgan hat ihr kürzlich den Rekord für die meisten Tage als Women's World Champion abgenommen. Vor zwei Wochen sagte Bayley, sie habe fast zwei Jahre lang „Lücken gefüllt, statt Plätze einzunehmen“. Morgan selbst ist nicht in Perth, weil sie am Abend beim Cena Classic in Orlando antritt.",
+            "Außerdem angekündigt: LA Knight gegen JD McDonagh, nachdem McDonagh Knight vergangene Woche eine Niederlage gegen Dominik Mysterio eingebrockt hatte. Chad Gable meldet sich als neuer Intercontinental Champion zu Wort; er hatte den Titel bei Wrestlepalooza mit gebrochener Nase von Ethan Page zurückgeholt. WWE bewirbt die Show zudem als Rey Mysterios letzten Auftritt in Perth.",
+            "Vaquer hat schon den nächsten Wunsch geäußert. Im Gespräch mit Graps and Yaps, das Fightful zitiert, sagte sie, sie würde gern gegen Rhea Ripley in Chile und in Australien antreten: „Ich warte auf Mami.“ Ripley fällt seit dem Frühsommer mit einer Knieverletzung aus. In einem Interview mit Triple M Cricket sagte sie vergangene Woche, sie habe den Meniskus halb gerissen und sei operiert worden. Richtig laufen und springen könne sie noch nicht, die Reha sei aber von drei auf zwei Termine pro Woche heruntergefahren. Einen Termin für ihre Rückkehr gibt es nicht."
+          ],
+          "highlight": "Die Siegerin wird Nummer eins der Herausforderinnen auf den Women's World Title von Liv Morgan.",
+          "assessment": [
+            "Vaquer gegen Bayley ist auf dem Papier das beste Raw-Hauptmatch seit Wochen, zwei Publikumslieblinge ohne nötigen Bösewicht. Da Morgan nicht vor Ort ist, dürfte es ausnahmsweise ein sauberes Ende geben.",
+            "Bayley braucht den Sieg dringender. Vaquer wird ihre Titelchance ohnehin bekommen, für Bayley geht es darum, ob WWE sie überhaupt noch oben sieht. Ripleys eigene Worte klingen dagegen nicht nach Royal Rumble."
+          ],
+          "sources": [
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/491765/wwe-raw-preview-dec-14-2026-australia-bayley-vaquer-la-knight-mcdonagh-gable-new-ic-champ-946"
+            },
+            {
+              "name": "Fightful",
+              "url": "https://www.fightful.com/wrestling-news/stephanie-vaquer-i-will-love-to-have-a-match-with-rhea-ripley-in-chile-and-in-australia-im-waiting-for-mami"
+            },
+            {
+              "name": "Fightful (Ripley)",
+              "url": "https://www.fightful.com/wrestling/rhea-ripley-gives-update-on-rehab-progress"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/bayley67.jpg?quality=90&strip=all&crop=0%2C6.3488834570387%2C100%2C92.985396877953&w=1200",
+            "alt": "Bayley spricht mit Mikrofon im Ring zum Publikum",
+            "credit": "WWE",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/491765/wwe-raw-preview-dec-14-2026-australia-bayley-vaquer-la-knight-mcdonagh-gable-new-ic-champ-946"
+          }
+        },
+        {
+          "title": "NXT am Dienstag ist schon aufgezeichnet: Rook bekommt sein Rematch, Zilla Fatu fordert Jackson Drake",
+          "lead": "WWE hat die NXT-Ausgabe vom 15. Dezember bereits am Sonntag im Performance Center aufgezeichnet. Fightful hat die Ergebnisse veröffentlicht; sie bereiten vor allem die Titelmatches der kommenden Woche vor.",
+          "body": [
+            "Weil am Dienstag in Orlando „Worlds Collide: Doomsday“ aufgezeichnet wird, lag die reguläre NXT-Show vor. Laut den Spoilern von Fightful Select eröffnet Mason Rook mit Halskrause. Champion Grayson Waller, der ihn bei TLC am Samstag nach einem Stunner auf einen Stuhl geschlagen hatte, verspottet ihn und sagt, einem gesunden Rook hätte er noch eine Titelchance gegeben. Rook erklärt sich für gesund, die beiden treffen kommende Woche erneut aufeinander.",
+            "Weitere Ergebnisse: Lizzy Rain besiegt Kali Armstrong, EK Prosper schlägt Tristan Angels. Zilla Fatu und die frischen NXT-Tag-Team-Champions Noam Dar und Romeo Moreno, die als Trio Ultranueva auftreten, gewinnen gegen The Vanity Project um Jackson Drake. Los Perros del Mal verteidigen die AAA-Trios-Titel gegen Birthright.",
+            "Hinter den Kulissen setzt General Manager Robert Stone für nächste Woche Zilla Fatu gegen Drake um die North American Championship an. Dazu gibt es eine Bedingung: Mischt sich The Vanity Project ein, verliert das Team sein Rückmatch um die Tag-Team-Titel. Nach einem Segment mit Lizzy Rain, Shiloh Hill, Izzi Dame und Niko Vance ist außerdem ein „Christmas Chaos“-Match angesetzt.",
+            "Die neue Women's Champion Kendal Grey, die den Titel bei TLC im Leitermatch von Kelani Jordan zurückgeholt hatte, wird bei ihrem Auftritt von Thea Hail unterbrochen. Auch dieses Titelmatch findet kommende Woche statt. Außerdem gibt es Auftritte von Tony D'Angelo und Myles Borne, die beide am Mittwoch bei Worlds Collide in Dreikämpfen stehen.",
+            "Die Show läuft am Dienstag um 20 Uhr Ostküstenzeit auf The CW, in Deutschland in der Nacht auf Mittwoch."
+          ],
+          "highlight": "Rook erklärt sich für gesund, die beiden treffen kommende Woche erneut aufeinander.",
+          "assessment": [
+            "Eine typische Woche nach einer Großveranstaltung: wenig Wichtiges im Ring, dafür drei Titelmatches für die Weihnachtsausgabe. Das ist ordentlich geplant, auch wenn die Revanche Waller gegen Rook nach nur zehn Tagen etwas schnell kommt.",
+            "Für Zilla Fatu ist es die dritte Titelchance in kurzer Zeit. Verliert er wieder, wird er zum ewigen Herausforderer, und der Cena Classic gegen Rhodes heute Nacht wird dann noch wichtiger für sein Ansehen."
+          ],
+          "sources": [
+            {
+              "name": "Fightful",
+              "url": "https://www.fightful.com/wrestling-news/wwe-nxt-spoilers-for-12-15-taped-12-13"
+            },
+            {
+              "name": "Cageside Seats",
+              "url": "https://www.cagesideseats.com/wwe/491675/tlc-results-grayson-waller-retains-title-does-shoey-for-bronson-reed"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/GW_96a0fe.png?quality=90&strip=all&crop=0%2C5.3734233926541%2C100%2C94.626576607346&w=1200",
+            "alt": "Grayson Waller trinkt nach seiner Titelverteidigung bei NXT TLC aus einem Schuh, den Gürtel über der Schulter",
+            "credit": "WWE",
+            "license": "Artikelbild Cageside Seats",
+            "source": "https://www.cagesideseats.com/wwe/491675/tlc-results-grayson-waller-retains-title-does-shoey-for-bronson-reed"
+          }
+        },
+        {
+          "title": "Verletzungen: Kam Hendrix mit Brustmuskelriss, Omos vor OP, Zayn angeschlagen",
+          "lead": "Mehrere Ausfälle wurden am Wochenende bekannt, zwei davon nur über die Fernsehhandlung. Unabhängig bestätigt ist bisher keine der Diagnosen.",
+          "body": [
+            "Kam Hendrix fällt laut NXT auf unbestimmte Zeit aus. Bekannt wurde das während der TLC-Übertragung am Samstag: In einem Backstage-Segment telefonierte General Manager Robert Stone und erfuhr dabei, dass Hendrix einen Brustmuskelriss erlitten habe. Fightful übernahm die Meldung, eine Bestätigung außerhalb der Sendung, etwa durch Hendrix selbst oder durch Berichte über eine Operation, gibt es bislang nicht. Hendrix stand zuletzt am 1. Dezember im Ring, in einem Fünfkampf um die Herausforderung auf die North American Championship. Er ist mit Raw-Wrestlerin Maxxine Dupri verheiratet.",
+            "Ähnlich lief es bei Omos. Am Ende der AAA-Sendung auf Fox am Samstag telefonierte AAA-Manager Dorian Roldán und sagte dabei, Omos könne nicht als Holzfäller beim Lumberjack-Match zwischen Dominik Mysterio und Mega Champion El Grande Americano am 19. Dezember dabei sein, weil er operiert werden müsse. Schon am 5. Dezember war Omos in einem Straßenkampf an Mysterios Seite durch JD McDonagh ersetzt worden, was für eine echte Verletzung spricht. Woran er operiert wird, ist nicht bekannt.",
+            "Sami Zayn ist nach Wrestlepalooza sichtbar angeschlagen. Im Interview mit Byron Saxton nach der Show sagte der WWE Champion, er sei „gerade nicht in guter Verfassung“: Er humple auf einem Bein, und mit seiner Schulter stimme etwas nicht. Trotzdem fühle er sich gut, weil er gegen Kevin Owens bewiesen habe, der Bessere zu sein. Wie viel davon Rolle ist, lässt sich nicht sagen.",
+            "Außerdem berichtet Fightful Select laut Cageside Seats, dass WWE die Sendung „Main Event“ aufwerten will, die mittwochs auf Rumble läuft. Geplant seien mehr Matches und womöglich Verweise auf das Geschehen dort in Raw und SmackDown; Streamer sollen die Show mitübertragen dürfen. Das ist ein Bericht und von WWE nicht bestätigt."
+          ],
+          "highlight": "Fightful übernahm die Meldung, eine Bestätigung außerhalb der Sendung, etwa durch Hendrix selbst oder durch Berichte über eine Operation, gibt es bislang nicht.",
+          "assessment": [
+            "Verletzungen über Telefonate im Fernsehen zu verkünden, ist bequem, macht es aber schwer, Handlung und Wirklichkeit zu trennen. Bei Omos spricht der frühere Ausfall für eine echte OP, bei Hendrix würde ich auf eine Bestätigung von ihm oder Dupri warten.",
+            "Zayns Klagen passen gut zu seiner neuen Rolle als verbitterter Champion, der über „95 Prozent dieser Clowns“ hinter der Bühne lästert. Ernst wird es erst, wenn er bei SmackDown fehlt."
+          ],
+          "sources": [
+            {
+              "name": "Fightful (Hendrix)",
+              "url": "https://www.fightful.com/wrestling/nxts-kam-hendrix-sidelined-with-torn-pec"
+            },
+            {
+              "name": "Fightful (Omos)",
+              "url": "https://www.fightful.com/wrestling/omos-to-undergo-surgery"
+            },
+            {
+              "name": "Cageside Seats (Zayn)",
+              "url": "https://www.cagesideseats.com/wwe/490109/wwe-champion-sami-zayn-hurt-after-wrestlepalooza-not-a-great-place-interview-clowns-backstage"
+            },
+            {
+              "name": "Cageside Seats (Main Event)",
+              "url": "https://www.cagesideseats.com/rumor-round-up/491789/rumor-roundup-dec-14-2026-main-event-push-oba-femi-return-penta-selling-merchandise-chantel-monroe-nxt"
+            }
+          ],
+          "image": {
+            "url": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12205309/Screenshot-641-e1797126809300.png",
+            "alt": "Kam Hendrix breitet beim Einzug in der NXT-Halle die Arme aus",
+            "credit": "WWE / Fightful",
+            "license": "Artikelbild Fightful",
+            "source": "https://www.fightful.com/wrestling/nxts-kam-hendrix-sidelined-with-torn-pec"
+          }
+        }
+      ]
+    }
+  ]
+}

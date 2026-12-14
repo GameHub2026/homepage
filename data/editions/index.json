@@ -1,5 +1,41 @@
 [
   {
+    "nr": 67,
+    "date": "2026-12-14",
+    "updated": "2026-12-14T07:36:12+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 5,
+      "geschichte": 3,
+      "wwe": 4
+    },
+    "titles": [
+      "Neu zu OpenAI: Trotz Umsatzdelle soll der Börsengang schon Anfang 2027 kommen",
+      "Fast 500.000 Interviews: Claude-Nutzer wünschen sich vor allem sicherere KI",
+      "Telekom schaltet KI-Dolmetscher fürs Handy frei, bis Juni 2027 kostenlos",
+      "Nvidia-Chips für China: Die Ermittler hinter dem Megaspeed-Fall sehen nur die Spitze des Eisbergs",
+      "Wikinger-Slop: Wie KI-Videos ein falsches Bild der Geschichte verbreiten",
+      "Datenleck bei „Eve Online“: Wer welche Figuren spielt, ist womöglich nicht mehr geheim",
+      "Neu zu „The Witcher 4“: Eine Million Wunschlisten in weniger als einem Tag",
+      "Ecco, Shenmue oder Alex Kidd: Sega lässt Fans über die Rückkehr alter Serien abstimmen",
+      "Neu zu „Injustice 3“: Roger Craig Smith ist der neue Batman, angeblich auch im nächsten „Arkham“",
+      "„Armed Fantasia“ ist offiziell gestrichen, die Entwickler suchen einen neuen Verlag",
+      "Lee Majors ist tot: Der „Sechs-Millionen-Dollar-Mann“ und „Ein Colt für alle Fälle“ wurde 87",
+      "Neu zu „Dunesday“: Branche erwartet über eine Milliarde Dollar weltweit an einem Wochenende",
+      "Bester Kinoschnitt des Jahres: Jesse Eisenbergs „The Debut“ startet stark, Universal knackt zwei Milliarden",
+      "„Die Familie Stone“ 21 Jahre später: Dreharbeiten zur Fortsetzung mit Jean Smart sind beendet",
+      "Michael Palin zum Python-Streit: „Wir haben unterwegs unseren Humor verloren“",
+      "Häuser, Gräber, Anker unter Wasser: Vor Israels Küste liegt der versunkene Teil der Bronzezeitstadt Tel Nami",
+      "Metzger im Gespräch, ein Schatzmeister mit Scheintür: Das Penn Museum stellt den Alltag im alten Ägypten in den Mittelpunkt",
+      "Ein Foto von 1954 rettet ein Fresko: Stabia zeigt die antike Küste mit dem Heiligtum des Herakles",
+      "Heute Nacht der erste „John Cena Classic“: Hauptkader gegen NXT, das Publikum kürt die Sieger",
+      "Raw heute Mittag aus Perth: Vaquer gegen Bayley um die nächste Titelchance",
+      "NXT am Dienstag ist schon aufgezeichnet: Rook bekommt sein Rematch, Zilla Fatu fordert Jackson Drake",
+      "Verletzungen: Kam Hendrix mit Brustmuskelriss, Omos vor OP, Zayn angeschlagen"
+    ]
+  },
+  {
     "nr": 66,
     "date": "2026-12-13",
     "updated": "2026-12-13T07:35:33+01:00",
