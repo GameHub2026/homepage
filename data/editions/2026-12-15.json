@@ -1,0 +1,844 @@
+{
+  "nr": 68,
+  "date": "2026-12-15",
+  "intro": "Heft 68 beginnt mit einem Einbruch in US-Behörden: Angreifer mit KI-Unterstützung sind bei NASA, Energieministerium und Atomforschern eingedrungen. Dazu Google, das seinen Gemini-Agenten für alle freischaltet, die Premiere von „Avengers: Doomsday“ mit gemischten ersten Stimmen und der erste Trailer zu „Die Jagd nach Gollum“. Bei WWE stehen die Ergebnisse des ersten John Cena Classic und von Raw in Perth im Heft, dazu die Termine für WrestleMania 43. Aus der Archäologie kommen eine phönizische Stadtmauer unter einer Düne in Spanien und eine neue Deutung des Derveni-Papyrus.",
+  "sections": [
+    {
+      "category": "ki",
+      "items": [
+        {
+          "title": "NemesIIS: KI-gestützte Angreifer brechen bei NASA, Energieministerium und Atomforschern ein",
+          "lead": "Eine kritische Lücke im Windows-Webserver IIS wird seit dem Patchday massenhaft ausgenutzt. Am Wochenende kamen Dutzende US-Regierungsseiten dazu, mutmaßlich angegriffen mit dem KI-Hackwerkzeug Artex.",
+          "body": [
+            "Die Schwachstelle trägt den Namen NemesIIS und die Kennung CVE-2026-142748. Sie steckt in IIS, dem Webserver, der zu Windows gehört, und erlaubt es Angreifern, ohne Zugangsdaten Schadcode auf dem Server auszuführen. Die Schwere ist mit 9,8 von 10 Punkten bewertet. Microsoft hat am 8. Dezember im Rahmen des monatlichen Patchdays ein Update veröffentlicht, doch die Angriffe begannen laut Ars Technica schon wenige Stunden danach. Bis Donnerstag zählte die Sicherheitsfirma Huntress mehr als 3.000 betroffene Server bei 2.724 Kundenorganisationen. Fachleute raten inzwischen: Wer den Patch nicht in den ersten Stunden eingespielt hat, sollte seinen Server als kompromittiert betrachten.",
+            "Seit Freitag fanden Forscher weitere Opfer. Nach Berichten, die Ars Technica auswertet, haben die Angreifer bis zu 90 .gov-Seiten in den USA mit Webshells versehen, die ihnen dauerhaft Administratorzugriff geben. Ein weiterer Bericht spricht von fast 600 solcher Webshells auf Servern von Firmen, Hochschulen, Behörden und Gesundheitseinrichtungen. Die Sicherheitsfirmen SOCRadar und InfraWatch zählten laut TechCrunch mindestens 80 angegriffene Regierungssysteme.",
+            "Aufgeflogen sind die Angreifer durch eine eigene Nachlässigkeit: Sie hatten ihre Arbeitsumgebungen ohne Passwort im Netz stehen lassen. Darin sahen die Forscher die Zielliste und Notizen in vereinfachtem Chinesisch. Die Werkzeuge deuten darauf hin, dass die Gruppe Artex benutzt, ein quelloffenes Framework, mit dem KI-Agenten Angriffsketten weitgehend selbstständig abarbeiten. TechCrunch beschreibt das Prinzip so, dass solche Werkzeuge Tarnung gegen Tempo tauschen: Sie suchen einfache Lücken und überziehen Netze mit großen Mengen an Anfragen.",
+            "Welche Behörden betroffen sind, nennen die Sicherheitsfirmen nicht. Nach Angaben von Reuters gehören die NASA, das Energieministerium, der National Park Service und das Patentamt dazu, außerdem das Oak Ridge National Laboratory und die Nevada National Security Site, auf der die USA früher Atomwaffen testeten. Das Patentamt bestätigte einen „sehr begrenzten“ Einbruch. Der Sicherheitsforscher Anurag Sen sagte TechCrunch, dass noch mindestens 1.800 Server unter .gov ungepatcht seien, darunter Polizei- und Notrufsysteme, Konsolen für Katastrophenwarnungen, Gesundheitsportale und Hunderte Mailserver.",
+            "Zusätzlich meldete ESET am Montag einen Wurm, der große Teile des Internets nach verwundbaren IIS-Servern absucht und sie automatisch angreift; auch dessen Urheber schreiben vereinfachtes Chinesisch. Parallel dazu mussten sieben US-Bundesstaaten nach Angriffen auf ihre Arbeitslosensysteme die Portale vom Netz nehmen, Maryland rief den Notstand aus. Die Sozialversicherungsbehörde kappte deshalb einige Verbindungen zu den Bundesstaaten. Ob NemesIIS dabei eine Rolle spielt, ist offen: Diese Angriffe begannen laut AP schon am 4. Dezember, vier Tage vor dem Patch."
+          ],
+          "highlight": "Fachleute raten inzwischen: Wer den Patch nicht in den ersten Stunden eingespielt hat, sollte seinen Server als kompromittiert betrachten.",
+          "assessment": [
+            "Das ist der Ernstfall, vor dem seit Monaten gewarnt wird: Zwischen Patch und Masseneinbruch liegen keine Wochen mehr, sondern Stunden, weil KI-Agenten die Fleißarbeit übernehmen. Für Behörden mit langsamen Wartungsfenstern ist das kaum zu schaffen. Dass ausgerechnet Atomforschungsstandorte darunter sind, macht die Sache nicht besser.",
+            "Fast schon komisch ist, dass die Angreifer selbst über offen stehende Server gestolpert sind. Darauf sollte man sich aber nicht verlassen; die nächste Gruppe räumt vielleicht besser auf."
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711",
+            "alt": "Nächtlicher Start der NASA-Rakete Artemis I (Archivbild)",
+            "credit": "NASA/Joel Kowsky",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+          }
+        },
+        {
+          "title": "Skydive: ChatGPT bedient den Mac per Sprache, 17-mal schneller als bisher",
+          "lead": "OpenAI hat mit Skydive eine Funktion für die ChatGPT-Desktop-App vorgestellt, die den Computer auf Zuruf steuert. Sie ist schnell, teuer und vorerst nur für Pro-Kunden außerhalb Europas zu haben.",
+          "body": [
+            "Skydive ist Teil der ChatGPT-App für macOS. Man spricht mit dem Modell, und es klickt sich durch Programme, bearbeitet Dateien und arbeitet im Browser. OpenAI gibt an, das sei 17-mal schneller als die bisherige Computersteuerung. Im Benchmark OSWorld 2.1 brauchte Skydive laut The Verge für eine Aufgabe etwa zwei Minuten, das alte System elf. Im schnellsten Modus schafft Skydive nach Angaben des OpenAI-Forschers Hanson Wang 300 Klicks pro Minute.",
+            "Technisch ist der Unterschied, dass das Modell keine Abfolge von Bildschirmfotos mehr auswertet, sondern einen Live-Videostrom des Bildschirms bekommt und die Stimme direkt verarbeitet. Welches Modell genau dahintersteht, beschreiben die Berichte unterschiedlich: The Verge nennt GPT-6.1 Terra, bei TechCrunch ist von einem leistungsfähigen Modell wie Astra die Rede. „Das Modell, das Netzwerk und der Client müssen alle unglaublich schnell sein“, sagte Ryan Hileman aus dem Skydive-Team. „Wenn einer davon langsam ist, bremst das das ganze System.“",
+            "Neu ist auch, dass Skydive auf dem Bildschirm zeigen kann, was es meint: Es blendet Text, Zeichnungen und Markierungen ein und kreist etwa die Stelle ein, an der man in einem Bildbearbeitungsprogramm klicken muss. Man kann zusehen, eingreifen, das Tempo des Cursors einstellen und mit einem Stopp-Knopf oder zweimal Escape abbrechen. Vor heiklen Schritten wie dem Senden einer Nachricht oder dem endgültigen Löschen von Dateien fragt Skydive nach.",
+            "Weil die Interaktion in Echtzeit läuft, hat OpenAI ein eigenes Sicherheitssystem gebaut. Eine Sonde prüft die internen Aktivierungen des Modells und markiert mögliches Fehlverhalten, ein zweites System überprüft das dann. Bilder, Videos und Ton werden laut OpenAI nie gespeichert; bei markierten Aktionen kann das Unternehmen aber ein Transkript, eine Textbeschreibung des Bildschirms oder ein Protokoll der Aktionen aufbewahren.",
+            "Billig ist das nicht. Skydive verbraucht viele Token: Im 100-Dollar-Abo reicht das Kontingent laut TechCrunch für etwa fünf Stunden pro Woche, im 500-Dollar-Abo für 25 Stunden. Die Funktion steht allen Pro-Nutzern und Business-Premium-Kunden offen, ausgenommen sind der Europäische Wirtschaftsraum, die Schweiz und Großbritannien. Eine Windows-Version ist laut Bloomberg geplant. OpenAI hebt auch die Barrierefreiheit hervor und zeigte ein Video, in dem der an Muskeldystrophie erkrankte Schauspieler Danny Kurtzman per Stimme Videos schneidet."
+          ],
+          "highlight": "Die Funktion steht allen Pro-Nutzern und Business-Premium-Kunden offen, ausgenommen sind der Europäische Wirtschaftsraum, die Schweiz und Großbritannien.",
+          "assessment": [
+            "Computersteuerung durch KI war bisher vor allem eine Geduldsprobe; man konnte meist schneller selbst klicken. Wenn Skydive hält, was die Demo zeigt, ändert sich das, und für Menschen, die keine Maus bedienen können, ist das ein echter Gewinn.",
+            "Die Preise zeigen aber, wie teuer diese Geschwindigkeit in Rechenleistung ist. Und dass Deutschland wieder außen vor bleibt, ist man von OpenAI inzwischen gewohnt."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+            }
+          ],
+          "image": {
+            "url": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024",
+            "alt": "Mann am Schreibtisch in einem hellen Loft, darüber der Schriftzug „Introducing Skydive“",
+            "credit": "OpenAI",
+            "license": "Artikelbild TechCrunch",
+            "source": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+          }
+        },
+        {
+          "title": "Google antwortet auf Muse: Der Gemini-Agent kommt für alle, auch kostenlos",
+          "lead": "Google baut die Gemini-App zu einem Agenten um, der in einem einzigen Gesprächsfaden Aufgaben über Gmail, Kalender und Web hinweg erledigt. Der Start läuft in vier Ländern, Europa muss warten.",
+          "body": [
+            "Der neue Gemini-Agent sitzt in einem eigenen Reiter „Agent“ und führt eine einzige, fortlaufende Unterhaltung über Handy, Web, macOS und Windows hinweg. Man kann dort Fragen stellen und Aufgaben abgeben, per Text oder Live-Sprache. Er ruft bei Geschäften an, um Preise oder Verfügbarkeit zu erfragen, bucht Termine, erstellt und bearbeitet Dokumente und meldet sich auch von selbst, etwa mit dem Hinweis auf eine offene Rechnung, bevor eine Mahngebühr fällig wird. Laut TechCrunch arbeitet er weiter, wenn das Handy gesperrt ist.",
+            "Googles Vorteil ist der Zugriff auf die eigenen Dienste. Über die freiwillige Funktion Personal Intelligence kann der Agent Mails lesen und senden, auf Drive-Dateien zugreifen und den Kalender verwalten. Auf Android lässt er sich in den USA an Google Messages anbinden, um Chats zusammenzufassen und Antworten zu schicken. Stößt er auf eine Anmeldeseite, kann er nach Rückfrage Zugangsdaten aus dem Google-Passwortmanager eintragen, und mit Google Pay kauft er auf Anweisung ein oder wenn ein Preis unter eine festgelegte Grenze fällt. Die Verarbeitung läuft laut Google in abgeschotteten virtuellen Maschinen.",
+            "Für Google ist das ein zweiter Anlauf. Anfang des Jahres kam der Agent Spark, der zunächst nur im teuren Ultra-Abo verfügbar war und später als „Tasks“ kostenlos in die App wanderte. Meta hat mit seinem kostenlosen Agenten Muse deutlich mehr Aufsehen erregt. Optisch lehnt sich Google an Muse an: Oben im Chat sitzt ein animiertes Gemini-Symbol, das sich je nach Aufgabe in ein Flugzeug oder ein Gmail-Logo verwandelt.",
+            "Der Agent steht allen Konten offen, vom kostenlosen bis zum Ultra-Abo. Er teilt sich aber die Rechenlimits mit den übrigen Gemini-Funktionen, sodass Gratis- und Plus-Nutzer bei aufwendigen Aufgaben an Tages- oder Wochengrenzen stoßen können. Gestartet wird in den USA, Kanada, Australien und Südkorea, weitere Länder sollen im kommenden Jahr folgen. Anrufe und Google Pay gibt es vorerst nur in den USA. Auch die neuen Hintergrundfunktionen von Gemini Live, die etwa aus einem Video eine Inventarliste erstellen, sind in Großbritannien und Europa noch nicht verfügbar.",
+            "TechCrunch weist darauf hin, dass Googles Angebot unübersichtlich wird: Es gibt bereits einen Gemini-Agenten für Unternehmen, die Anfang Dezember vorgestellten „Minis“ mit eigener Mailadresse und Tasks für Automatisierungen. Viele Funktionen überschneiden sich."
+          ],
+          "highlight": "Der Agent steht allen Konten offen, vom kostenlosen bis zum Ultra-Abo.",
+          "assessment": [
+            "Technisch hat Google die besten Karten, weil der Agent ohne Einrichtung an Mail, Kalender und Passwörter kommt. Genau das ist aber auch der Haken: Ein Assistent, der selbstständig einkauft und sich mit gespeicherten Passwörtern anmeldet, braucht sehr viel Vertrauen.",
+            "Dass Google inzwischen vier verschiedene Agenten anbietet, zeigt eher Hektik als Plan. Der kostenlose Zugang ist trotzdem das stärkste Argument gegen Muse."
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&strip=all&crop=0%2C2.8868126464378%2C100%2C94.226374707124&w=1200",
+            "alt": "Smartphone mit der neuen Gemini-Agent-Oberfläche und dem Gemini-Symbol oben im Chat",
+            "credit": "Google",
+            "license": "Artikelbild The Verge",
+            "source": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+          }
+        },
+        {
+          "title": "Oracle sieht seinen KI-Ausbau bis 2030 finanziert, verbrennt aber 24 Milliarden Dollar im Quartal",
+          "lead": "Oracle hat bei seinen Quartalszahlen versucht, Zweifel am KI-Boom zu zerstreuen. Der Umsatz wächst kräftig, der freie Cashflow ist tief im Minus, und Microsoft hat einen großen GPU-Vertrag auslaufen lassen.",
+          "body": [
+            "„Oracle bestätigt, dass der Investitionszyklus der Geschäftsjahre 2027 bis 2030 vollständig finanziert ist, ohne die Refinanzierung bestehender Schulden“, teilte der Konzern am Montag mit. Zugleich meldete er die Fertigstellung des Rechenzentrumscampus im texanischen Abilene, der eine Leistung im Gigawattbereich hat, früher als geplant. Im zweiten Quartal des Geschäftsjahres 2027 stieg der Umsatz um 38 Prozent auf 22,1 Milliarden Dollar, Analysten hatten 21,3 Milliarden erwartet. Der Gewinn lag knapp unter 5 Milliarden Dollar, 19 Prozent weniger als im Vorjahr, das von einem Einmalertrag aus dem Verkauf der Ampere-Beteiligung profitiert hatte.",
+            "Die vertraglich zugesagten, aber noch nicht verbuchten Umsätze (RPO) liegen bei 638 Milliarden Dollar, 115 Milliarden mehr als vor einem Jahr. Einige Analysten hatten 689 Milliarden erwartet. Ein großer Teil hängt an OpenAI, das mit Oracle einen Vertrag über rund 300 Milliarden Dollar geschlossen hat. Zweifel, ob OpenAI das bezahlen kann, und der wachsende Widerstand gegen Rechenzentren in den USA haben die Aktie alle Gewinne des Vorjahres gekostet. Sie notiert laut TechCrunch weiter nahe dem 52-Wochen-Tief.",
+            "Die Finanzierung ist aufwendig. Oracle hat in diesem Jahr 20 Milliarden Dollar zusätzlich aufgenommen, je zur Hälfte als Schulden und Eigenkapital. Weitere rund 110 Milliarden Dollar an Vorauszahlungen will der Konzern verschieben: 40 Milliarden über Vorauszahlungen von Kunden, 45 Milliarden über von Kunden gestellte Hardware und 25 Milliarden über Lieferantenfinanzierung. Finanzchefin Hilary Maxson kündigte eine Kreditlinie eines Lieferanten über 15,7 Milliarden Dollar an, nannte aber nicht, von wem sie stammt. Trotz allem lag der freie Cashflow im Quartal bei minus 24,4 Milliarden Dollar.",
+            "In der Telefonkonferenz bestätigte Co-Chef Clay Magouyrk, dass Microsoft einen großen Vertrag nicht verlängert hat, wie Bloomberg im November berichtet hatte. Microsoft hatte vor drei Jahren für Bing einen damals sehr großen GPU-Cluster gemietet. „Bevor die GPUs überhaupt zurückgegeben waren, haben wir den Cluster mit 12 Prozent Aufschlag auf das weiterverkauft, was Microsoft uns gezahlt hat“, sagte Magouyrk. Der neue, nicht genannte Kunde habe den Cluster nach 6,5 Stunden übernommen. Im Quartal habe Oracle zudem neue Verträge über 42 Milliarden Dollar unterschrieben, unter anderem mit Google und Meta."
+          ],
+          "highlight": "Trotz allem lag der freie Cashflow im Quartal bei minus 24,4 Milliarden Dollar.",
+          "assessment": [
+            "Oracle ist zum Fieberthermometer des KI-Booms geworden, und die Werte sind gemischt. Die Nachfrage nach Rechenleistung ist offensichtlich da, sonst wäre der Microsoft-Cluster nicht in Stunden weg gewesen.",
+            "Wenn ein Konzern aber Kunden und Lieferanten die Hardware vorfinanzieren lässt und den Geldgeber einer 15,7-Milliarden-Linie nicht nennen will, klingt „vollständig finanziert“ eher nach Beschwörung. Solange OpenAI seine Umsatzziele verfehlt, bleibt Oracle eine Wette auf OpenAI."
+          ],
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"
+            }
+          ],
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Oracle_Campus_in_Austin_2018.jpg/1280px-Oracle_Campus_in_Austin_2018.jpg",
+            "alt": "Beleuchtetes Bürogebäude auf dem Oracle-Campus in Austin bei Nacht",
+            "credit": "DronePhotographer",
+            "license": "CC0 1.0",
+            "source": "https://commons.wikimedia.org/w/index.php?curid=159722882"
+          }
+        },
+        {
+          "title": "Apple verschiebt Siri Recap und Live Rewind, die Mithörfunktionen der Apple Watch",
+          "lead": "Mit dem Update auf Version 27.3 bekommt Siri neue KI-Funktionen, aber nicht die umstrittenen Gesprächszusammenfassungen auf der Apple Watch. Apple will sie nach Kritik weiter überarbeiten.",
+          "body": [
+            "Siri Recap und Live Rewind gehören zu einer Funktionsgruppe, die Apple „Audio Intelligence“ nennt. Siri Recap fasst Gespräche, die die Apple Watch mithört, per KI zu Stichpunkten oder Aufgaben zusammen. Live Rewind zeigt eine Abschrift der letzten 15 Sekunden auf der Uhr. Beides ist freiwillig und setzt eine Apple Watch Series 12 oder Ultra 4 voraus, weil der Datenschutz auf einem abgesicherten Bereich im S11-Chip beruht. Die Aufnahmen werden nach der Verarbeitung gelöscht, die Zusammenfassungen ordnen Aussagen keinen Personen zu, und Live Rewind spielt einen Ton und zeigt eine Animation.",
+            "„Wir verschieben die öffentliche Veröffentlichung von Siri Recap und Live Rewind, während wir sie weiter verfeinern und auf Rückmeldungen von Kunden und der breiteren Öffentlichkeit eingehen“, erklärte Apple-Sprecherin Nikki Rothberg gegenüber The Verge. In den Entwickler- und öffentlichen Betaversionen bleiben die Funktionen erhalten, Apple wolle sie „bald“ mehr Nutzern bringen.",
+            "Die Funktionen hatten eine Debatte über Privatsphäre ausgelöst, die an die Kritik an Überwachungskameras von Flock und an smarten Brillen anschloss. Dazu kommen praktische Mängel: Im Test von The Verge hielt Siri Recap den Ton von TikTok-Videos für ein Gespräch, das sich zusammenzufassen lohnt, und das Warnsignal von Live Rewind geht in lauter Umgebung leicht unter. TechCrunch bemängelte, dass man aus einer Zusammenfassung nur schwer einzelne Teile behalten und den Rest verwerfen kann.",
+            "Das Update 27.3, das seit Montag verteilt wird, bringt trotzdem einiges für Siri. Die Sprachassistentin kann nun in Apples eigenen Apps wie Kalender, Mail, Fotos, Notizen, Karten und Health Aktionen ausführen, etwa Urlaubsfotos ordnen oder Mails in einen Ordner verschieben. Neu sind die Sprachen traditionelles Chinesisch, Norwegisch, Türkisch und Vietnamesisch. Siri kommt außerdem auf den HomePod mini 2 und in die Kamera-App des iPad, und mit dem Apple Pencil lassen sich Dinge auf dem Bildschirm einkreisen, um Fragen dazu zu stellen, ähnlich wie bei Googles „Circle to Search“."
+          ],
+          "highlight": "In den Entwickler- und öffentlichen Betaversionen bleiben die Funktionen erhalten, Apple wolle sie „bald“ mehr Nutzern bringen.",
+          "assessment": [
+            "Eine Uhr, die dauerhaft mithört und Gespräche zusammenfasst, ist eine Idee, bei der die Technik zuletzt das Problem ist. Gefragt werden die Menschen, die mitgeschnitten werden, ja nicht. Dass Apple bremst, ist richtig, auch wenn die Funktion in der Beta weiterlebt und damit eher vertagt als überdacht wirkt.",
+            "Die übrigen Neuerungen sind das, was man von Siri seit Jahren erwartet: Sie versteht endlich die eigenen Apps."
+          ],
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+            },
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/"
+            }
+          ],
+          "image": {
+            "url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "alt": "Finger tippt auf das Kontrollzentrum einer Apple Watch Ultra",
+            "credit": "Amelia Holowaty Krales / The Verge",
+            "license": "Artikelbild The Verge",
+            "source": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind"
+          }
+        }
+      ]
+    },
+    {
+      "category": "gaming",
+      "items": [
+        {
+          "title": "Gesperrt wegen eines Erfolgs: Xbox nimmt Strafen nach GTA-6-Achievement zurück",
+          "lead": "Wer auf der Xbox das zweite Kapitel von „GTA VI“ abschloss, riskierte eine zweitägige Sperre. Der Grund war der derbe Name eines Erfolgs, den Trolls massenhaft meldeten. Microsoft spricht von einem Fehler und hebt die Sperren auf.",
+          "body": [
+            "Der Erfolg heißt „Tits Ass Drug Money“ und spielt auf einen Satz der Figur Boobie in Kapitel 2 an. Spieler bekommen ihn automatisch, sobald sie die Hauptmissionen dieses Kapitels abgeschlossen haben. Auf den meisten Xbox-Konten wird so ein Erfolg standardmäßig im öffentlichen Aktivitätsfeed gepostet. Wer das nicht will, muss es in den Datenschutzeinstellungen abschalten.",
+            "Seit etwa einer Woche berichteten Spieler laut VGC von zweitägigen Sperren, deren Ursache sie sich nicht erklären konnten. Die automatische Mitteilung lautete, das Konto habe gegen die Community-Standards verstoßen und sei „automatischen Durchsetzungsmaßnahmen“ unterworfen. Solange die Sperre läuft, kann man nicht mit anderen kommunizieren, keine Multiplayer-Partien beitreten und keine Medien hochladen. Warum es manche traf und andere nicht, blieb zunächst offen.",
+            "Die Erklärung: Der Feed-Eintrag allein führt zu nichts. Erst wenn ein anderer Nutzer ihn als unangemessen meldet, greifen nach Darstellung von Ars Technica offenbar Microsofts Filter und verhängen eine zweitägige Sperre, gegen die man keinen Einspruch einlegen kann. The Verge zufolge zählt sie zudem als Verwarnung auf dem Weg zu einer dauerhaften Sperre. Microsofts System erkannte also nicht, dass gemeldet wurde, was die Konsole selbst gepostet hatte, und nicht etwas, das der Spieler geschrieben hatte.",
+            "Als sich das am Wochenende herumsprach, meldeten Trolls laut Ars Technica so viele dieser Einträge wie möglich. Betroffen war unter anderem Tom Warren von The Verge, dazu der Co-Host des XB2-Podcasts und zahlreiche Nutzer auf Reddit.",
+            "In der Nacht zum Montag reagierte der Xbox-Support auf X: Einige Konten seien „von unseren Systemen fälschlich gesperrt“ worden, nachdem Erfolge mit Schimpfwörtern automatisch geteilt und von anderen Spielern gemeldet worden seien. „Wir haben inzwischen eine Korrektur veröffentlicht und begonnen, alle aus diesem Grund verhängten Sperren aufzuheben.“ Wer vorsorglich nichts mehr teilen will, findet die Option laut VGC unter Profil & System > Einstellungen > Einstellungen > Aktivitätsfeed.",
+            "Ob dabei KI-Moderation im Spiel war, wie manche vermuten, ist laut Ars Technica unklar. Die Xbox-Regeln verlangen zwar, Inhalte „sauber“ und für alle Altersgruppen geeignet zu halten, drehen sich aber vor allem um Belästigung, Mobbing und Drohungen."
+          ],
+          "highlight": "Microsofts System erkannte also nicht, dass gemeldet wurde, was die Konsole selbst gepostet hatte, und nicht etwas, das der Spieler geschrieben hatte.",
+          "assessment": [
+            "Ein Lehrstück darüber, was passiert, wenn man Meldungen automatisch in Strafen übersetzt. Dass die Konsole im Namen des Spielers ein Schimpfwort postet und den Spieler dann dafür sperrt, wäre in einem Sketch zu dick aufgetragen. Und dass Trolls so etwas binnen Stunden ausnutzen, hätte jeder vorhersagen können, der schon einmal ein Meldesystem betreut hat.",
+            "Gut ist, dass Microsoft schnell reagiert hat. Die eigentliche Frage bleibt aber: Warum gibt es bei einer Strafe, die als Verwarnung in der Akte landet, keinen Einspruch? Das sollte nach dieser Geschichte als Nächstes repariert werden."
+          ],
+          "sources": [
+            {
+              "name": "Ars Technica",
+              "url": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/"
+            },
+            {
+              "name": "VGC",
+              "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/"
+            },
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg",
+            "alt": "Gezeichnete Figur aus GTA VI mit Basecap, Sonnenbrille und Hawaiihemd vor einer Autobahnbrücke",
+            "credit": "Ars Technica",
+            "license": "Artikelbild Ars Technica",
+            "source": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/"
+          }
+        },
+        {
+          "title": "Nintendo räumt den eShop auf: Neue Regeln gegen Ramsch und Nachahmer ab 6. Januar",
+          "lead": "Nintendo hat neue Richtlinien für den eShop veröffentlicht, die sich gegen minderwertige, irreführende und kopierte Spiele richten. Wer wiederholt auffällt, kann seinen gesamten Katalog verlieren.",
+          "body": [
+            "Die Richtlinien stehen im Entwicklerportal von Nintendo, öffentlich gemacht hat sie Simon Carless, Gründer des Analysedienstes GameDiscoverCo, auf LinkedIn. Sie gelten laut Nintendo ab dem 6. Januar 2027 „für alle Inhalte, die zu diesem Zeitpunkt und danach auf Nintendo-Plattformen verfügbar sind“, also auch für Spiele, die schon im Shop stehen. Ziel sei, dass Kunden die Qualität finden, die sie erwarten, und Missverständnisse im eShop vermieden werden.",
+            "Verboten sind künftig Spiele mit „erheblicher Wiederholung von Assets“ aus mangelnder Qualitätskontrolle und Titel, die so wenig bieten, dass kein „sinnvolles Spielerlebnis“ entsteht. Ebenso untersagt sind Spiele, die Assets oder Spielmechanik aus anderen Titeln ohne nennenswerte Änderungen übernehmen, ausdrücklich auch dann, wenn beide vom selben Publisher stammen. Dazu kommen Spiele und Portierungen mit erheblichen ungelösten Fehlern.",
+            "Auch Trittbrettfahrer sind gemeint: Spiele, die ein anderes Spiel oder eine Marke imitieren oder deren Bekanntheit ohne Zustimmung des Rechteinhabers ausnutzen, Shopseiten, die das Spiel falsch darstellen, und Titel oder Beschreibungen, die vor allem Kunden verwirren oder die Suchplatzierung manipulieren sollen. Außerdem nimmt Nintendo Publisher ins Visier, die wiederholt nahezu gleiche oder irreführende Inhalte veröffentlichen, auf eine Weise, die auf „Massenproduktion ohne angemessene kreative Entwicklung oder Qualitätssicherung“ hindeute.",
+            "Die Strafen sind abgestuft. Nintendo kann Spiele zeitweise oder dauerhaft aus den Rubriken „Neuerscheinungen“ und „Angebote“ nehmen, sie aus der Suche entfernen oder ganz löschen. Das Konto eines Publishers im Entwicklerportal und seinen Vertriebsvertrag kann Nintendo aussetzen oder kündigen, was laut den Richtlinien zur Entfernung aller Inhalte des Publishers führen kann, „unabhängig davon, ob diese Inhalte gegen diese Richtlinien verstoßen oder nicht“. Das gilt auch für Spiele, die Nintendos Prüfung (Lotcheck) bereits bestanden haben, und für Publisher, bei denen Nintendo „vernünftigerweise annimmt“, dass sie mit einem bereits bestraften Publisher verbunden sind.",
+            "Nintendo Life spricht von „eSlop“: billig produzierte Shovelware, die oft stark auf generative KI setzt. Nintendo hatte schon zuvor den Shop so umgebaut, dass solche Titel weniger sichtbar sind. Ein Blick in die Bereiche „Demnächst“ und „Neuerscheinungen“ zeige aber, dass weiterhin fast täglich Schrott hinzukomme."
+          ],
+          "highlight": "Das Konto eines Publishers im Entwicklerportal und seinen Vertriebsvertrag kann Nintendo aussetzen oder kündigen, was laut den Richtlinien zur Entfernung aller Inhalte des Publishers führen kann, „unabhängig davon, ob diese Inhalte gegen diese Richtlinien verstoßen oder nicht“.",
+          "assessment": [
+            "Überfällig. Wer in letzter Zeit durch den Switch-eShop gescrollt hat, kennt die Flut an Uhren-Apps, Pseudo-Puzzlespielen und Titeln, die bekannten Marken verdächtig ähnlich sehen. Dass Nintendo jetzt nicht nur einzelne Spiele, sondern die Absender ins Visier nimmt, ist der richtige Hebel, denn diese Firmen leben von der Masse.",
+            "Die Sippenhaft-Klausel für verbundene Publisher und die Löschung ganzer Kataloge sind allerdings scharfe Werkzeuge, und Begriffe wie „sinnvolles Spielerlebnis“ lassen viel Spielraum. Kleine Entwickler mit ungewöhnlichen Ideen sollten hoffen, dass Nintendo das mit Augenmaß anwendet. Offen ist auch, was mit gekauften Spielen passiert, die verschwinden."
+          ],
+          "sources": [
+            {
+              "name": "GamesIndustry.biz",
+              "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january"
+            },
+            {
+              "name": "Nintendo Life",
+              "url": "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop"
+            }
+          ],
+          "image": {
+            "url": "https://images.nintendolife.com/f6ca499578e88/1280x720.jpg",
+            "alt": "Mario springt mit geballten Fäusten vor einer unscharfen Ansicht des Nintendo eShops",
+            "credit": "Nintendo Life",
+            "license": "Artikelbild Nintendo Life",
+            "source": "https://www.nintendolife.com/news/2026/12/nintendo-publishes-new-guidelines-to-crack-down-on-low-effort-eslop"
+          }
+        },
+        {
+          "title": "Nach dem Ausflug ins NFT-Geschäft: Power-Rangers-Studio nWay schließt",
+          "lead": "Das Studio hinter dem Prügelspiel „Power Rangers: Battle for the Grid“ macht nach 15 Jahren dicht. Zum Jahresende werden auch die Server seiner letzten beiden Spiele abgeschaltet.",
+          "body": [
+            "Anfang Dezember hatte nWay angekündigt, „Battle for the Grid“ aus den Shops zu nehmen und die Online-Dienste einzustellen, ohne einen Grund zu nennen. Jetzt ist klar, warum: Das ganze Studio hört auf. Firmenchef Steve Kuroki schrieb auf LinkedIn: „Nach 15 Jahren schließt nWay seine Türen, und bis Ende des Jahres werden unsere letzten beiden Spiele, Power Rangers: Legacy Wars und Battle for the Grid, ihre Online-Dienste ebenfalls einstellen.“",
+            "nWay wurde 2011 gegründet und wollte nach eigener Beschreibung den Spaß von Echtzeit-Multiplayer über Plattformgrenzen hinweg bringen. „Battle for the Grid“ von 2019 war für PC-Spieler das bekannteste Spiel des Studios: ein klassisch gebautes Prügelspiel mit Power Rangers und Schurken aus vielen Staffeln, das für seine Figurenauswahl und überraschend tiefe Kampfmechanik gelobt wurde.",
+            "2020 kaufte Animoca Brands das Studio, danach wandte sich nWay laut PC Gamer konsequent Web3 und NFT-Spielen zu. Zu den Projekten der letzten Jahre gehörten ein NFT-Spiel zu den Olympischen Spielen 2022 und das Blockchain-Prügelspiel „Wreck League“ nach dem Play-to-earn-Prinzip. Die eigene Web3-Plattform nWayPlay wurde bereits im vergangenen Jahr eingestellt.",
+            "Ob dieser Kurswechsel nWay geschadet hat, ist nicht belegt. PC Gamer merkt aber an, dass der NFT-Markt schon 2022 zusammenbrach und inzwischen vom KI-Boom verdrängt wurde, was dem Studio kaum geholfen haben dürfte.",
+            "Kurios: „Battle for the Grid“ sollte eigentlich am 4. Dezember aus dem Steam-Shop verschwinden, am 8. Dezember verschob nWay das auf den 11. Dezember. Auch dieser Termin ist verstrichen, und das Spiel samt DLC war beim Schreiben des PC-Gamer-Artikels am Montag noch zu kaufen. Die Online-Dienste enden weiterhin am 31. Dezember."
+          ],
+          "highlight": "2020 kaufte Animoca Brands das Studio, danach wandte sich nWay laut PC Gamer konsequent Web3 und NFT-Spielen zu.",
+          "assessment": [
+            "Eine traurige, aber nicht überraschende Geschichte. nWay hatte mit „Battle for the Grid“ etwas Seltenes geschafft: ein Lizenzspiel, das Fighting-Game-Fans ernst nahmen. Statt darauf aufzubauen, ging es nach der Übernahme in Richtung Blockchain, genau in dem Moment, als dieser Markt in sich zusammenfiel.",
+            "Wer das Spiel noch haben will, sollte schnell zugreifen. Nach dem 31. Dezember bleibt ohnehin nur der Offline-Teil, und das Schicksal von „Legacy Wars“ als reinem Online-Spiel ist damit besiegelt. Ein weiteres Beispiel dafür, wie schnell Spiele verschwinden, wenn sie von Servern abhängen."
+          ],
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/gPHmnukusrWZfqPT2WnCxZ-1920-80.jpg",
+            "alt": "Lord Zedd mit Stab und drei Putties vor rot leuchtendem Hintergrund aus „Power Rangers: Battle for the Grid“",
+            "credit": "nWay Games",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/"
+          }
+        },
+        {
+          "title": "„Path of Exile 2“ startet als 1.0 und knackt fast die Million",
+          "lead": "Nach zwei Jahren Early Access ist „Path of Exile 2“ fertig. Zum Start am Wochenende spielten bis zu 958.000 Menschen gleichzeitig, so viele wie nie zuvor.",
+          "body": [
+            "Grinding Gear Games meldete für das Startwochenende 958.000 gleichzeitige Spieler, vermutlich über PC, PS5 und Xbox Series X/S zusammen. Allein auf Steam waren es knapp 700.000. Das ist laut Eurogamer ein Rekord für das Spiel auf Steam und übertrifft den Start des Early Access vor zwei Jahren um mehr als 100.000 gleichzeitige Spieler.",
+            "Ganz vergleichbar sind die Zahlen nicht. Die Vollversion ist kostenlos spielbar, für den Early Access musste man noch bezahlen, faktisch kaufte man damals ein Paket Spielwährung.",
+            "Mit 1.0 ist das Spiel inhaltlich vollständig: Alle sechs Akte der Kampagne sind enthalten, zum Start des Early Access waren es drei. Von den zwölf geplanten Klassen sind elf spielbar, eine soll noch folgen. Eigentlich wollte Grinding Gear alle zwölf zum Start fertig haben, kam aber wegen der Arbeit am Balancing und am Ausbau des Endgames nicht dazu.",
+            "„Path of Exile 2“ ist ein Action-Rollenspiel in der Art von „Diablo“, aber mit mehr Tiefe und höherem Schwierigkeitsgrad. Eurogamer sieht darin auch etwas von einem Soulslike, weil man Bosse meist mehrfach versuchen muss. Eine Wertung will das Magazin erst im neuen Jahr liefern."
+          ],
+          "highlight": "Allein auf Steam waren es knapp 700.000.",
+          "assessment": [
+            "Beeindruckend, gerade in einem Monat, in dem „GTA VI“ alles andere an die Wand spielt. Dass ein anspruchsvolles Action-RPG drei Wochen nach Rockstars Start fast eine Million Leute gleichzeitig an den Bildschirm holt, zeigt, wie treu die Stammkundschaft von Grinding Gear ist.",
+            "Der Free-to-play-Start hilft natürlich bei den Zahlen. Spannender wird sein, wie viele nach ein paar Wochen noch dabei sind, und ob die zwölfte Klasse bald kommt. Für Blizzard ist das jedenfalls kein angenehmes Signal."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam"
+            }
+          ],
+          "image": {
+            "url": "https://assetsio.gnwcdn.com/path-of-exile-2_SYf71x8.jpg?width=1200&height=630&fit=crop&enable=upscale&format=jpg",
+            "alt": "Vermummte Gestalt mit leuchtend blauen Augen in einem steinernen Gewölbe, Artwork aus „Path of Exile 2“",
+            "credit": "Grinding Gear Games",
+            "license": "Artikelbild Eurogamer",
+            "source": "https://www.eurogamer.net/path-of-exile-poe-2-launch-player-numbers-steam"
+          }
+        },
+        {
+          "title": "„Escape from Tarkov“ ist offline, die Wartung läuft „auf unbestimmte Zeit“",
+          "lead": "Battlestate Games hat die Server seines Extraction-Shooters am Sonntag überraschend abgeschaltet. Aus geplanten sechs Stunden wurde eine Wartung ohne Ende, die Gründe nennt das Studio nicht.",
+          "body": [
+            "Am Sonntagnachmittag kündigte Battlestate auf X an, die Server von „Escape from Tarkov“ für technische Wartungsarbeiten vorübergehend abzuschalten. Veranschlagt waren etwa sechs Stunden, mit dem Hinweis, dass es auch länger dauern könne. Wenige Stunden später hieß es, die Wartung werde „auf unbestimmte Zeit“ verlängert: Während der Arbeiten sei es nötig geworden, „zusätzliche Maßnahmen“ umzusetzen, damit das Spiel nach dem Neustart reibungslos laufe.",
+            "Was genau passiert ist, sagt Battlestate nicht. Das Studio entschuldigte sich und versprach, alle Spieler für die Ausfallzeit zu entschädigen. Man werde den Zugang wiederherstellen, sobald alle Systeme sicher korrekt funktionierten. Spieldirektor Nikita Buyanov schrieb auf X, die Profile der Spieler seien gesichert: „Alles ist in Ordnung und sicher.“ Man führe die Wartung durch, um so etwas künftig zu vermeiden.",
+            "Am Montagabend war das Spiel laut Eurogamer weiterhin nicht spielbar, zehn Stunden nach der Verlängerung. Die Zahl der Spieler auf Steam fiel nach Daten von SteamDB auf rund 1.000. Wie in den meisten Extraction-Shootern braucht man eine Serververbindung, selbst die Offline-Modi verlangen eine erste Verbindung. Buyanov postete zwischenzeitlich ein Video mit dem Satz „Waiting for the servers to go up“, was PC Gamer entweder als Zeichen für einen baldigen Neustart oder als Scherz deutet.",
+            "Der Zeitpunkt ist ungünstig. Seit dem 11. Dezember läuft das Event „Hold the Point“ mit bekannten Streamern und Twitch-Drops, bei dem Dreierteams gegen Wellen von KI-Gegnern und Bossen antreten. Es soll bis zum 18. Dezember dauern. Außerdem hat Battlestate gerade ein Steam-Paket mit dem Konkurrenten „Gray Zone Warfare“ gestartet, das ebenfalls bis zum 18. Dezember läuft."
+          ],
+          "highlight": "Wenige Stunden später hieß es, die Wartung werde „auf unbestimmte Zeit“ verlängert",
+          "assessment": [
+            "Eine Wartung ohne Enddatum und ohne Begründung ist immer ein schlechtes Zeichen. Buyanovs Hinweis, die Profile seien sicher, und der Satz, man wolle so etwas „künftig vermeiden“, klingen eher nach einem Sicherheits- oder Datenproblem als nach einem gewöhnlichen Patch. Nach den Lecks bei Eve Online und RuneScape in den letzten Wochen liegt der Verdacht nahe, ist aber reine Spekulation.",
+            "Battlestate täte gut daran, bald zu sagen, was los ist. Die Tarkov-Community hat dem Studio schon einiges verziehen, aber Schweigen bei einem Totalausfall kommt selten gut an."
+          ],
+          "sources": [
+            {
+              "name": "Eurogamer",
+              "url": "https://www.eurogamer.net/escape-from-tarkov-servers-down-indefinitely"
+            },
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.mos.cms.futurecdn.net/yCvVpTt3ZcgiJjr85uqvaj-1920-80.jpg",
+            "alt": "Soldat mit Totenkopfmaske und Headset greift im Regen nach einem Gewehr, Artwork aus „Escape from Tarkov“",
+            "credit": "Battlestate Games",
+            "license": "Artikelbild PC Gamer",
+            "source": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "film",
+      "items": [
+        {
+          "title": "„Avengers: Doomsday“ feiert Premiere: Die ersten Stimmen sind gespalten",
+          "lead": "Nach der Weltpremiere in Los Angeles durften Kritiker und Influencer erste Kurzurteile posten. Die Bandbreite reicht von „Triumph einer Generation“ bis „schlimmster MCU-Film“. Die vollständigen Kritiken folgen in der Nacht auf Mittwoch.",
+          "body": [
+            "„Avengers: Doomsday“ hatte am Montagabend Ortszeit im Intuit Dome in Los Angeles Weltpremiere. Wie inzwischen üblich, erlaubten Marvel und Disney direkt danach kurze Reaktionen in sozialen Netzwerken, die ausführlichen Kritiken sind bis 15 Uhr Pacific Time am 15. Dezember gesperrt, also bis Mitternacht deutscher Zeit. Weltweit startet der 39. Film des Marvel Cinematic Universe am 18. Dezember, am selben Tag wie „Dune: Part Three“.",
+            "Der Hollywood Reporter fasste die Stimmung als „noch ein Kassenmonster“ zusammen. Die von ihm gesammelten Posts zeigen allerdings ein uneinheitliches Bild. Die ersten Stimmen nach der Premiere fallen deutlich gemischter aus, als es diese Zusammenfassung vermuten lässt. Mehrfach gelobt wird Robert Downey Jr. als Doctor Doom, einer schrieb, die Figur sei schon jetzt besser als Thanos, für dessen Aufbau Marvel ein Jahrzehnt gebraucht habe. Andere heben Chris Evans, Ian McKellen, Paul Rudd, Florence Pugh, Chris Hemsworth und Vanessa Kirby hervor. Der Film sei düsterer und brutaler als „Infinity War“ und habe einen schockierenden dritten Akt.",
+            "Die Gegenstimmen sind ebenso deutlich: Von viel Exposition, einer verworrenen Handlung, die ohne Kenntnis der Serien kaum zu durchschauen sei, und zu viel Fanservice ist die Rede. Ein Kritiker verglich den Film mit dem Royal Rumble, ein anderer mit „The Rise of Skywalker“, ein dritter nannte ihn „dünn, billig, unverdient“. Ein Beitrag beschreibt einen „anstrengenden dreistündigen Kraftakt“, den der Autor zugleich gehasst und geliebt habe, und sieht ihn als Ereignis im Format von 2,8 Milliarden Dollar.",
+            "Bei der Premiere zeigte Marvel außerdem ein Video zu Ehren von Patrick Stewart, der am 28. Oktober gestorben ist und in „Doomsday“ ein letztes Mal Professor X spielt. Darin sagt Stewart über seine Rolle: „Charles seit 1999 zu spielen, war eine wunderbare und unterhaltsame Erfahrung, und ich hoffe, für uns alle wird es ein Vermächtnis sein.“ Kevin Feige nannte es einen der Höhepunkte seiner Laufbahn, mit Stewart am Set gewesen zu sein.",
+            "Kommerziell ist die Ausgangslage gut. Die Kinokette AMC meldet für „Doomsday“ und „Dune: Part Three“ zusammen weltweit mehr als 100 Millionen Dollar an Vorverkäufen, nach eigenen Angaben ein Rekord in der Firmengeschichte. AMC hält für das Startwochenende in den USA über 12 Millionen Plätze bereit, mehr als 60 Kinos sollen mindestens einen Tag lang rund um die Uhr spielen, und 250.000 Abonnenten haben bereits Karten für beide Filme. Bei den Prognosen gehen die Zahlen auseinander: Der Hollywood Reporter nennt für Nordamerika ein Tracking von 270 Millionen Dollar, IndieWire hält bis zu 400 Millionen für möglich, für „Dune 3“ knapp unter 100 Millionen."
+          ],
+          "highlight": "Die ersten Stimmen nach der Premiere fallen deutlich gemischter aus, als es diese Zusammenfassung vermuten lässt.",
+          "assessment": [
+            "Premierenreaktionen sind in der Regel Jubel von Leuten, die gerade einen Abend auf Disneys Kosten verbracht haben. Wenn dort schon Wörter wie „Desaster“ und „erschöpfend“ fallen, ist das ein Warnzeichen. Ich rechne mit Kritiken, die Downeys Doom loben und das Drehbuch zerpflücken.",
+            "An der Kasse wird das kaum etwas ändern, das Startwochenende ist praktisch verkauft. Spannend wird das zweite Wochenende über Weihnachten: Wenn die Mundpropaganda so geteilt ausfällt wie diese Posts, dürfte „Dune 3“ auf längere Sicht besser dastehen, als die Prognosen nahelegen."
+          ],
+          "sources": [
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/"
+            },
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/marvel-tribute-patrick-stewart-avengers-doomsday-movie-release-1237250439/"
+            },
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/news/breaking-news/avengers-doomsday-dune-3-sold-100-million-amc-tickets-1235236163/"
+            }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Avengers_TrailerPull-H-2026.jpg?w=1296&h=730&crop=1",
+            "alt": "Robert Downey Jr. als Doctor Doom in „Avengers: Doomsday“",
+            "credit": "Courtesy of Marvel",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/"
+          }
+        },
+        {
+          "title": "Erster Trailer zu „Die Jagd nach Gollum“: Jamie Dornan als Aragorn, Kate Winslet als Hobbit",
+          "lead": "Warner Bros. hat den ersten Teaser zum neuen „Herr der Ringe“-Film veröffentlicht. Andy Serkis führt Regie und spielt wieder Gollum, der Kinostart ist am 16. Dezember 2027.",
+          "body": [
+            "Gut ein Jahr vor dem Start gibt es den ersten Trailer zu „The Hunt for Gollum“, auf Deutsch „Der Herr der Ringe: Die Jagd nach Gollum“. Warner Bros. stellte den Teaser am Montag auf seinen offiziellen YouTube-Kanal. In die Kinos kommt der Film am 16. Dezember 2027. Der letzte Mittelerde-Realfilm, „Der Hobbit: Die Schlacht der fünf Heere“, lief 2014, „Die Gefährten“ kam vor 25 Jahren ins Kino.",
+            "Regie führt Andy Serkis, der wie in Peter Jacksons Filmen per Motion Capture Gollum spielt. Das Drehbuch stammt von Phoebe Gittins und Arty Papageorgiou, Fran Walsh und Philippa Boyens, die an Jacksons Trilogie mitgeschrieben haben, wirkten an der Geschichte mit. Die Handlung spielt laut IndieWire in der Zeit, die in „Die Gefährten“ in den ersten 30 Minuten übersprungen wird: Gandalf hat erkannt, dass Bilbos Ring der Eine Ring ist, und lässt Gollum suchen, um ihn zu befragen. Daneben erzählt der Film aus der Zeit, als Gollum noch Sméagol hieß.",
+            "Der Trailer zeigt zum ersten Mal Jamie Dornan als jungen Aragorn, der die Suche anführt. Ian McKellen kehrt als Gandalf zurück, Lee Pace als Elbenkönig Thranduil. Neu sind Kate Winslet als Hobbit-Dame Marigol, Anya Taylor-Joy als Sindar-Elbin Seren und Leo Woodall als Waldläufer Halvard. Elijah Wood, der wieder Frodo spielt, ist im Teaser noch nicht zu sehen.",
+            "IndieWire erinnert daran, dass Peter Jackson Kate Winslet einst als Mund Saurons besetzen wollte. Nun kommt sie in einer „bescheideneren, deutlich hobbitartigeren“ Rolle nach Mittelerde."
+          ],
+          "highlight": "Der Trailer zeigt zum ersten Mal Jamie Dornan als jungen Aragorn, der die Suche anführt.",
+          "assessment": [
+            "Ein Prequel, das in eine Lücke der „Gefährten“ passt, ist erzählerisch eine kleine Idee. Dass Serkis selbst inszeniert und Walsh und Boyens beteiligt sind, macht trotzdem Hoffnung, dass hier nicht nur Markenpflege betrieben wird.",
+            "Die eigentliche Probe ist Dornan. Viggo Mortensen ist für viele Aragorn, und ein Teaser verrät wenig über eine Darstellung. Kate Winslet als Hobbit ist dagegen die beste Besetzungsidee des Projekts."
+          ],
+          "sources": [
+            {
+              "name": "IndieWire",
+              "url": "https://www.indiewire.com/news/trailers/the-hunt-for-gollum-trailer-andy-serkis-lord-of-the-rings-1235236227/"
+            },
+            {
+              "name": "Filmstarts",
+              "url": "https://www.filmstarts.de/nachrichten/1000237190.html"
+            },
+            {
+              "name": "Trailer: The Hunt for Gollum",
+              "url": "https://www.youtube.com/watch?v=xzusELQ8lJU"
+            }
+          ],
+          "image": {
+            "url": "https://www.indiewire.com/wp-content/uploads/2026/12/THFG-T1-0047.jpg?w=1600",
+            "alt": "Szenenbild aus „The Hunt for Gollum“",
+            "credit": "Warner Bros.",
+            "license": "Artikelbild IndieWire",
+            "source": "https://www.indiewire.com/news/trailers/the-hunt-for-gollum-trailer-andy-serkis-lord-of-the-rings-1235236227/"
+          }
+        },
+        {
+          "title": "Alex Kurtzman verlässt „Star Trek“, HBO plant eine neue Serie",
+          "lead": "Nach 15 Jahren endet die Zusammenarbeit von Alex Kurtzman mit CBS Studios. Am selben Tag berichtet Deadline, dass HBO mit Autoren über eine neue „Star Trek“-Serie spricht, ohne Kurtzman.",
+          "body": [
+            "Alex Kurtzman verlässt CBS Studios, wenn sein jüngster Vertrag, ein Generaldeal im neunstelligen Bereich, Ende Dezember ausläuft. Kurtzman hatte „Star Trek“ ab 2017 mit „Discovery“ fürs Fernsehen zurückgebracht und danach „Picard“, „Short Treks“, „Lower Decks“, „Section 31“ (am Ende als Film umgesetzt), „Prodigy“, „Strange New Worlds“ und „Starfleet Academy“ verantwortet. Laut Deadline verhandelt er bereits über einen neuen Film- und Fernsehvertrag bei einem anderen Studio.",
+            "Überraschend kommt der Schritt nicht. Kurtzman hatte CBS Studios schon im Sommer mitgeteilt, dass er sich auf dem Markt umsehen wolle, obwohl das Studio zu einem neuen Vertrag bereit war. Er wolle über „Star Trek“ und das Fernsehen hinaus arbeiten. Als ausführender Produzent bleibt er bei den letzten Staffeln von „Strange New Worlds“ (Staffel 5) und „Starfleet Academy“ (Staffel 2) an Bord, die 2027 bei Paramount+ laufen. In einem Statement dankte er CBS-Chef George Cheeks und Studiopräsident David Stapf: „Ich hatte fünfzehn Jahre. Ich werde ihnen nie genug danken können.“",
+            "Parallel arbeitet HBO an einer eigenen Neuauflage. Seit das Team um Casey Bloys nach Paramounts Übernahme von Warner Bros. Discovery für 110 Milliarden Dollar auch das Programm von Paramount+ verantwortet, hat es die Neuerfindung von „Star Trek“ zur Priorität gemacht. Die Serie wäre für HBO gedacht, nicht für Paramount+. Federführend ist laut Deadline Francesca Orsi, Präsidentin für Dramaserien und Filme bei HBO, die unter anderem „House of the Dragon“, „A Knight of the Seven Kingdoms“ und „The Last of Us“ entwickelt hat.",
+            "Orsis Team trifft sich laut Deadline seit einiger Zeit mit vor allem etablierten Autoren, darunter erfahrene Science-Fiction-Leute und ungewöhnlichere Kandidaten. Kurtzman gehört nicht dazu. Beteiligt ist Chris Parnell, bei Paramount+ für Eigenproduktionen zuständig und als Trek-Kenner bekannt. CBS Studios, das die Fernsehrechte hält und bisher alle Serien produziert hat, war an den Gesprächen noch nicht beteiligt, soll aber einsteigen. „Star Trek“ wird in diesem Jahr 60."
+          ],
+          "highlight": "Die Serie wäre für HBO gedacht, nicht für Paramount+.",
+          "assessment": [
+            "Die Kommentarspalte bei Deadline ist voller „Good riddance“, und das sagt viel über die Stimmung unter Fans. Ganz fair ist das nicht: Ohne Kurtzman gäbe es weder „Lower Decks“ noch „Strange New Worlds“, die beiden besten Trek-Serien seit langem. Aber „Discovery“ und „Picard“ haben vielen das Franchise verleidet.",
+            "Dass „Star Trek“ zu HBO wandert, ist die eigentliche Nachricht. Dort zählen Prestige und Autorenhandschrift. Ein Trek mit dem Anspruch von „The Last of Us“ wäre etwas Neues, könnte aber auch das Optimistische verlieren, das die Reihe ausmacht."
+          ],
+          "sources": [
+            {
+              "name": "Deadline (Kurtzman)",
+              "url": "https://deadline.com/2026/12/alex-kurtzman-leaving-cbs-studios-star-trek-whats-next-1237248890/"
+            },
+            {
+              "name": "Deadline (HBO)",
+              "url": "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/The-Startrek-Enterprise.jpg?w=1024",
+            "alt": "Das Raumschiff Enterprise aus der Originalserie „Star Trek“",
+            "credit": "Everett Collection",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/star-trek-series-hbo-development-1237248859/"
+          }
+        },
+        {
+          "title": "„The Walking Dead“: „Dead City“ endet, dafür kommen Anime, Negan-Western und eine Gen-Z-Serie",
+          "lead": "AMC beendet „The Walking Dead: Dead City“ nach drei Staffeln. Programmchef Dan McDermott kündigt drei neue Ableger an, darunter eine in Tokio spielende Anime-Serie mit zwei Staffeln.",
+          "body": [
+            "„The Walking Dead: Dead City“ bekommt keine vierte Staffel. Das bestätigte Dan McDermott, Programmchef von AMC Global Media und Präsident der AMC Studios, in einem Interview mit Deadline. „Wir machen Staffel 4 aus vielen Gründen nicht, keiner davon ist negativ“, sagte er. Die Geschichte sei zu einem natürlichen Ende gekommen, die Darsteller wollten Neues machen. Lauren Cohan dreht gerade die Amazon-Serie „Stillwater“. Die dritte Staffel des Ablegers mit Cohan als Maggie und Jeffrey Dean Morgan als Negan im postapokalyptischen New York lief im September aus.",
+            "Morgan bleibt dem Franchise erhalten. AMC entwickelt eine Serie mit ihm als alleiniger Hauptfigur, die McDermott als „eine Art Frontier-Version von ‚Erbarmungslos‘“ beschreibt: Negan hat seine harten Zeiten hinter sich und versucht ein anständiges Leben zu führen, bis etwas passiert, das ihn wieder aktiviert. Eine direkte Fortsetzung von „Dead City“ sei das „nicht unbedingt“, die Handlung setze nach einem Zeitsprung ein.",
+            "Bereits in Produktion ist eine Anime-Serie mit Bestellung für zwei Staffeln. Sie wird in Japan produziert und spielt in Tokio während der Pandemie. Den Ausschlag gab laut McDermott die große Beliebtheit der Reihe in Japan: Norman Reedus sei bei Dreharbeiten dort überall von Fans belagert worden. Die Kernzielgruppe von Anime sei zwischen 12 und 30 Jahre alt, viele davon waren beim Start von „The Walking Dead“ noch nicht geboren.",
+            "Ebenfalls in Entwicklung ist eine Serie mit komplett neuer Besetzung, die 16 bis 18 Jahre nach dem Ausbruch spielt. Ihre Figuren kennen keine andere Welt. „Ich glaube, wir sind in einer Phase, in der die Beißer einfach nicht mehr gruselig sind“, sagte McDermott. Neue Serien müssten weit über die Frage hinausgehen, ob die Horde bis Mitternacht da ist. Niemand solle sich erst durch 177 Folgen der Hauptserie arbeiten müssen, um einzusteigen. Bekannte Figuren, etwa Glenns und Maggies Sohn, könnten als Anspielungen auftauchen."
+          ],
+          "highlight": "„Ich glaube, wir sind in einer Phase, in der die Beißer einfach nicht mehr gruselig sind“, sagte McDermott.",
+          "assessment": [
+            "Ein ehrlicher Satz von einem Senderchef: Die Zombies sind auserzählt. Konsequent wäre es, die Marke ruhen zu lassen. AMC macht das Gegenteil und setzt auf drei Projekte, weil „The Walking Dead“ eine der wenigen Marken ist, die der Sender besitzt.",
+            "Der Anime ist die interessanteste der drei Ideen. Tokio während des Ausbruchs ist ein neuer Schauplatz, und die japanische Animation hat im Horror mehr Spielraum als jede US-Serie. Der Negan-Western dagegen klingt nach dem, was „Dead City“ schon war."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/the-walking-dead-dead-city-canceled-anime-negan-genz-series-1237248891/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/TWDDC_305_RC_04903-RT.jpg?w=1024",
+            "alt": "Jeffrey Dean Morgan als Negan in „The Walking Dead: Dead City“",
+            "credit": "Robert Clark/AMC",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/the-walking-dead-dead-city-canceled-anime-negan-genz-series-1237248891/"
+          }
+        },
+        {
+          "title": "Neu zu „The Pitt“: Warner zieht im Streit mit den Crichton-Erben vor den Obersten Gerichtshof Kaliforniens",
+          "lead": "Nach zwei Niederlagen will Warner Bros. Television verhindern, dass die Klage der Erben von Michael Crichton vor Gericht kommt. Das Studio warnt, sonst drohe jedem neuen Film und jeder Serie ein ähnlicher Prozess.",
+          "body": [
+            "Warner Bros. Television (WBTV), inzwischen im Besitz von Skydance, hat am Montag beim California Supreme Court eine Überprüfung beantragt. Ziel ist, die Klage der Crichton-Erben gegen „The Pitt“ zu stoppen, bevor es zur Beweisaufnahme und zum Prozess kommt. Zuvor hatten die Richterin Wendy Chang am Superior Court in Los Angeles und im November ein dreiköpfiges Berufungsgericht einstimmig den Antrag des Studios abgelehnt, die Klage nach dem kalifornischen Anti-SLAPP-Gesetz früh abzuweisen.",
+            "Die Erben und die Witwe Sherri Crichton werfen Warner vor, „The Pitt“ sei ein verkapptes Remake von „Emergency Room“. Sie berufen sich nicht auf klassisches Urheberrecht, sondern auf eine „Frozen Rights“-Klausel im Vertrag von 1994, die Produktionen auf Basis von „ER“ ohne Zustimmung verbietet. Laut den Erben verhandelte Warner ein Jahr über eine moderne „ER“-Fassung mit Noah Wyle, John Wells und R. Scott Gemmill. Nach dem Scheitern der Gespräche habe dasselbe Team binnen 48 Stunden „The Pitt“ „erschaffen“. Das Berufungsgericht hatte Wells, Wyle und Gemmill im November persönlich aus dem Verfahren entlassen.",
+            "In seinem 43-seitigen Antrag argumentiert WBTV, das Berufungsgericht habe die Unterschiede der Serien nicht geprüft: andere Figuren, andere Krankenhäuser, andere Notfälle, keine gemeinsame Handlung. Das Urteil drohe „die kreative Freiheit in ganz Kalifornien abzuwürgen“. Wenn eine mutige neue Serie durch haltlose Klagen gezerrt werde, könne die Branche „ängstlicher, eher zur Selbstzensur geneigt“ werden. Vertreten wird das Studio von Theodore Boutrous und Ilissa Samplin von der Kanzlei Gibson Dunn.",
+            "Die Gegenseite reagierte scharf. Nach vier Richtern, die gegen das Studio entschieden hätten, versuche Warner verzweifelt, die Beweisaufnahme hinauszuzögern, erklärte der Anwalt der Erben, Robert Klieger. Warner habe „das Grab von Michael Crichton ausgeraubt, ohne Nennung oder Bezahlung seiner Erben“. Nun muss das oberste Gericht entscheiden, ob es den Fall annimmt. Ein Prozesstermin in Los Angeles steht noch nicht fest, erwartet wird er für 2027. Die dritte Staffel von „The Pitt“ wird gerade abgedreht und startet im Januar bei HBO Max."
+          ],
+          "highlight": "Das Urteil drohe „die kreative Freiheit in ganz Kalifornien abzuwürgen“.",
+          "assessment": [
+            "Deadline nennt den Antrag zu Recht auch ein Spiel auf Zeit. Solange der Supreme Court prüft, gibt es keine Beweisaufnahme und damit keine internen E-Mails, die öffentlich werden könnten. Genau die fürchtet Warner wohl mehr als ein Urteil.",
+            "Das Argument mit der Kreativität in ganz Hollywood ist überzogen. Hier geht es nicht um eine vage Ähnlichkeit, sondern um denselben Star, denselben Produzenten und denselben Autor, die kurz zuvor über ein „ER“-Revival verhandelt hatten. Ein Vergleich wäre für beide Seiten die vernünftigste Lösung."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/the-pitt-crichton-lawsuit-latest-1237250039/"
+            },
+            {
+              "name": "The Hollywood Reporter",
+              "url": "https://www.hollywoodreporter.com/business/business-news/warner-bros-warns-the-pitt-lawsuit-could-chill-hollywoods-creative-process-1236776725/"
+            }
+          ],
+          "image": {
+            "url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/08/14AFEA-Drama-The-Pitt-Main-2026.jpg?w=1296&h=730&crop=1",
+            "alt": "Shawn Hatosy, Noah Wyle und Ken Kirby in einer Szene aus „The Pitt“",
+            "credit": "Courtesy of HBO",
+            "license": "Artikelbild The Hollywood Reporter",
+            "source": "https://www.hollywoodreporter.com/business/business-news/warner-bros-warns-the-pitt-lawsuit-could-chill-hollywoods-creative-process-1236776725/"
+          }
+        },
+        {
+          "title": "Gore Verbinski inszeniert „The Saint“ neu",
+          "lead": "Der Regisseur von „Fluch der Karibik“ und „Rango“ soll für Paramount eine neue Version des Gentleman-Ganoven Simon Templar drehen. Das Drehbuch schreibt Patrick Aison („Prey“).",
+          "body": [
+            "Gore Verbinski ist als Regisseur einer völlig neuen Fassung von „The Saint“ für Paramount vorgesehen. Das berichtet Deadline exklusiv. Die Idee stammt von Verbinski selbst, er hat sie dem Studio vorgeschlagen. Das Drehbuch schreibt Patrick Aison, der „Prey“ und „Predator: Badlands“ geschrieben hat. Produzenten sind Lorenzo di Bonaventura, der gerade seinen Erstzugriffsvertrag mit dem Skydance-Studio verlängert hat, Mark Vahradian und Brad Krevoy.",
+            "Das Projekt steht noch am Anfang. Eine Besetzung gibt es nicht, zur Handlung ist nichts bekannt. Die Vorlage sind die Romane von Leslie Charteris über Simon Templar, einen Ermittler, der außerhalb des Gesetzes und unter wechselnden Namen arbeitet und als „The Saint“ bekannt ist.",
+            "Die Figur hat eine lange Film- und Fernsehgeschichte. Zwischen 1938 und 1954 entstanden mehrere Kinofilme, dazu lief von 1945 bis 1951 eine Radioserie. Bekannt wurde Templar vor allem durch die NBC-Serie mit Roger Moore, die von 1962 bis 1969 in 118 Folgen lief, gefolgt von „The Return of the Saint“ mit Ian Ogilvy. Die bisher letzte Kinofassung drehte Phillip Noyce 1997 mit Val Kilmer, sie spielte weltweit 118 Millionen Dollar ein. 2017 erschien noch ein Film direkt fürs Heimkino.",
+            "Verbinski hatte nach zehn Jahren Pause zuletzt die apokalyptische Komödie „Good Luck, Have Fun, Don't Die“ gedreht. Für Paramount inszenierte er den Animationsfilm „Rango“, der den Oscar gewann. Seine drei „Fluch der Karibik“-Filme mit Johnny Depp spielten zwischen 2003 und 2007 zusammen 2,68 Milliarden Dollar ein."
+          ],
+          "highlight": "Die Idee stammt von Verbinski selbst, er hat sie dem Studio vorgeschlagen.",
+          "assessment": [
+            "„The Saint“ ist eine dieser Marken, die alle zwanzig Jahre wiederbelebt werden und dann wieder verschwinden. Mit Verbinski bekommt sie zum ersten Mal seit Langem einen Regisseur mit eigener Handschrift.",
+            "Verbinski kann verspielte Abenteuer wie kaum ein anderer, das hat er mit „Fluch der Karibik“ bewiesen. Wenn er Templar so leichtfüßig anlegt wie Jack Sparrow und nicht als weiteren grimmigen Agenten, könnte daraus mehr werden als eine Neuauflage."
+          ],
+          "sources": [
+            {
+              "name": "Deadline",
+              "url": "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/"
+            }
+          ],
+          "image": {
+            "url": "https://deadline.com/wp-content/uploads/2026/12/Gore-Verbinski-The-Saint.jpg?w=1024",
+            "alt": "Collage aus einem Porträt von Gore Verbinski und einem Motiv zu „The Saint“",
+            "credit": "Sela Shiloni/Paramount",
+            "license": "Artikelbild Deadline",
+            "source": "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/"
+          }
+        }
+      ]
+    },
+    {
+      "category": "geschichte",
+      "items": [
+        {
+          "title": "52 Meter Stadtmauer unter einer Düne: In La Fonteta tauchen phönizische Türme auf",
+          "lead": "An der spanischen Mittelmeerküste bei Guardamar del Segura hat die Universität Alicante einen weiteren Abschnitt der phönizischen Stadtmauer von La Fonteta freigelegt, samt zwei Türmen. Eine Sanddüne hat die Mauer über Jahrhunderte geschützt.",
+          "body": [
+            "Archäologen der Universität Alicante haben im Oktober im Südwesten der Fundstätte La Fonteta nahe Guardamar del Segura einen rund 52 Meter langen Abschnitt einer phönizischen Stadtmauer ausgegraben, zusammen mit zwei quadratischen Türmen. Die Arbeiten liefen gemeinsam mit den örtlichen Behörden.",
+            "Jahrhundertelang lag eine Sanddüne über den Resten. Deshalb ist die Mauer ungewöhnlich hoch erhalten, an manchen Stellen noch 2,68 Meter. Die Türme messen etwa fünf mal fünf Meter und stehen bis zu 2,30 Meter hoch. Fachleute zählen die Anlage zu den besten Beispielen eisenzeitlicher Stadtbefestigung auf der Iberischen Halbinsel.",
+            "Die Hauptmauer ist 2,40 bis drei Meter breit. Außen wurde eine schräge Verkleidung angesetzt, unten gut 70 Zentimeter breit, innen eine senkrechte Schale von 1,35 bis 2,80 Metern. Stellenweise ist das Bauwerk damit fünf Meter dick. Gebaut wurde es aus massiven Kastenabschnitten, von denen einige einem Maß von acht Ellen folgen, bei einer Elle von 52 Zentimetern. Diese Maßeinheit stammt aus östlicher Tradition und findet sich auch in den Häusern von La Fonteta. Die beiden neuen Türme stehen 12,48 Meter auseinander, genau 24 Ellen. Grabungsleiter Alberto Lorrio, Professor für Vorgeschichte in Alicante, hält es für möglich, dass dieser geringe Abstand mit dem Haupttor der Siedlung zusammenhängt. Im Südosten der Stätte war auf 90 Metern Mauer bisher nur ein einziger Eckturm bekannt. Im westlichen Turm stecken viele wiederverwendete Steinblöcke, womöglich von einem älteren Monumentalbau.",
+            "Die Mauer wurde auf älteren Siedlungsschichten errichtet, teils sogar außerhalb der späteren Stadtgrenze. Bewohnt war der Ort im 8. und 7. Jahrhundert vor Christus. Um 600 oder 590 vor Christus begann eine große Neuordnung der Verteidigungsanlagen, um 530 oder 525 vor Christus wurde die Stadt verlassen. Nach Radiokarbondaten entstand La Fonteta in der ersten Hälfte des 8. Jahrhunderts vor Christus und war die nördlichste phönizische Siedlung an Spaniens Mittelmeerküste, ein Bindeglied zwischen den Häfen Andalusiens mit Málaga als Zentrum, Ibiza und dem zentralen Mittelmeer. Die Bewohner verarbeiteten Eisen, Kupfer, Blei und silberhaltigen Bleiglanz.",
+            "Unter den Funden sind phönizische Krüge und Tafelgeschirr, meist aus der Gegend von Málaga, dazu Lampen, Straußeneier, Skarabäen, Elfenbein und Metallobjekte sowie griechische und italische Weinamphoren. In den Dörfern der einheimischen Bevölkerung ringsum fehlen solche Importe. Die Forscher schließen daraus, dass nur die Führungsschicht von La Fonteta Zugang zu diesen Prestigegütern hatte.",
+            "Grabungen gab es hier schon 1988 sowie 2001 und 2002. Der Südwesten blieb aber beim Ausbau der Stätte für Besucher zwischen 2018 und 2021 außen vor. Nach der Grabung im Oktober wurden die Reste im November gesichert, dazu kamen ein Steg und eine Aussichtsplattform. Der neue Abschnitt gehört jetzt zum Rundgang, den jährlich rund 11.000 Menschen besuchen. Die Arbeiten sind Teil eines vierjährigen Forschungsprojekts von 2026 bis 2029, finanziert von der Regionalregierung Valencias und dem spanischen Wissenschaftsministerium."
+          ],
+          "highlight": "Jahrhundertelang lag eine Sanddüne über den Resten.",
+          "assessment": [
+            "Mir gefällt an dieser Meldung das Detail mit der Elle. Eine Maßeinheit aus dem östlichen Mittelmeer, sauber angewandt an der Küste bei Alicante: Daran sieht man, dass die Phönizier nicht nur Waren, sondern ganze Bautraditionen über das Meer brachten.",
+            "Und die Grabung ist schon begehbar, wenige Wochen nach dem letzten Spatenstich. Das ist bei Ausgrabungen eher die Ausnahme. Wer im Frühjahr an der Costa Blanca ist, hat hier ein lohnendes Ziel, das weniger überlaufen ist als die üblichen Strände."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology News Online Magazine (archaeologymag.com)",
+              "url": "https://archaeologymag.com/2026/12/sand-dune-preserved-phoenician-wall-in-spain/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/sand-dune-phoenician-wall-1.webp",
+            "alt": "Neu freigelegter Abschnitt der phönizischen Stadtmauer von La Fonteta",
+            "credit": "Universität Alicante",
+            "license": "Artikelbild Archaeology News Online Magazine",
+            "source": "https://archaeologymag.com/2026/12/sand-dune-preserved-phoenician-wall-in-spain/"
+          }
+        },
+        {
+          "title": "Europas ältestes Buch brannte mit Absicht: Neue Deutung des Derveni-Papyrus",
+          "lead": "Der Derveni-Papyrus überlebte nur, weil er auf dem Scheiterhaufen eines makedonischen Adligen verkohlte. Ein Forscher aus Liverpool argumentiert jetzt, dass die Trauernden die Schriftrolle bewusst ins Feuer legten, als Wegweiser für die Seele des Toten.",
+          "body": [
+            "Vor rund 2300 Jahren legte jemand eine Papyrusrolle auf den Scheiterhaufen, auf dem ein makedonischer Aristokrat verbrannt wurde. Die Flammen fraßen jeweils die untere Hälfte der Textspalten und erloschen, bevor sie fertig waren. So blieb erhalten, was heute als ältestes Buch Europas gilt: der Derveni-Papyrus. Gefunden wurde er beim Ausbau der Straße zwischen Thessaloniki und Kavala Anfang der 1960er-Jahre, auf den Deckplatten von Grab A in Derveni, etwa zehn Kilometer von Thessaloniki entfernt. Erhalten sind 26 Spalten. Die Rolle liegt im Archäologischen Museum Thessaloniki und steht seit 2015 im UNESCO-Register „Memory of the World“.",
+            "Datiert wird der Text auf die Zeit zwischen 340 und 320 vor Christus, also die Ära Philipps II. und Alexanders des Großen. Der vollständige Text erschien erst 2006. Inhaltlich ist er ein philosophischer Kommentar zu einem Gedicht, das Orpheus zugeschrieben wurde. Der Verfasser, laut Wojciech Mazur wahrscheinlich ein Athener, liest die Verse als Rätsel über den Aufbau des Kosmos. Lange hieß es, das Verbrennen sei Nachlässigkeit gewesen oder die Rolle habe als Anzünder gedient.",
+            "Mazur von der University of Liverpool widerspricht in einem Aufsatz in der Fachzeitschrift Karanos. Die Idee vom Papyrus als Brennmaterial stütze sich auf einen Brauch der römischen Zeit, für das Griechenland des 4. Jahrhunderts vor Christus gebe es dafür keine Belege. Die Rolle sei zudem höchstens 30 Jahre alt gewesen, also kein Altpapier, und neben ihr lagen auf den Deckplatten weitere wertvolle Beigaben. Mazur schließt daraus, dass das Verbrennen beabsichtigt war.",
+            "Bücher im Grab waren in Makedonien nichts Ungewöhnliches. In Grab III von Vergina, dem antiken Aigai, lagen vier Schriftrollen, eine weitere in Grab II des Großen Tumulus. Grabbilder zeigen Männer beim Lesen, etwa einen Antigonos in Aigai. Seit König Archelaos holten die makedonischen Herrscher Gelehrte wie Aristoteles und Euripides an den Hof, und der Adel stellte Bildung zur Schau. Mazur deutet das auch als Antwort auf die Südgriechen, die die Makedonen als Barbaren ansahen. Orpheus wiederum wurde in Makedonien als Held verehrt, sein angebliches Grab in Pierien war ein Pilgerort. Elf goldene Totenpässe aus makedonischen Gräbern zeugen von dieser religiösen Strömung.",
+            "Der Text selbst gibt dem Feuer eine zentrale Rolle. Die Luft, die der Verfasser mit Zeus gleichsetzt, ordnet mit dem Feuer das Universum, die Seelen der Toten werden zu Daimonen, Helfern der Gerechtigkeit, die etwa die Sonne in ihren Grenzen halten. Mazur vermutet deshalb, die Trauernden legten die Rolle ins Feuer, damit der Verstorbene ihr Wissen mit in sein neues Dasein nehmen konnte. Zwei Augen aus Elfenbein, wohl von einer Maske oder einem Bildnis, stützen für ihn die Annahme, dass der Tote über seinen Rang erhoben werden sollte.",
+            "Mazur hält die Frage nicht für erledigt. Unklar bleibt, warum bei vielen makedonischen Feuerbestattungen ein Teil der Beigaben gar nicht verbrannt wurde, und auch über die Daimonen im Papyrus sind sich die Fachleute uneins. Die fünf anderen Rollen aus makedonischen Gräbern sind so zerstört, dass niemand weiß, ob sie überhaupt Literatur enthielten. Der Derveni-Papyrus bleibt damit die einzige bekannte Schriftrolle, die mit ihrem Besitzer verbrannte."
+          ],
+          "highlight": "Mazur vermutet deshalb, die Trauernden legten die Rolle ins Feuer, damit der Verstorbene ihr Wissen mit in sein neues Dasein nehmen konnte.",
+          "assessment": [
+            "Eine schöne Ironie: Ausgerechnet das Feuer, das den Text zerstören sollte oder durfte, hat ihn für uns gerettet. Ohne Scheiterhaufen wäre die Rolle im Boden längst zerfallen.",
+            "Mazurs Deutung ist plausibel, aber sie bleibt eine Indizienkette. Ein einziger Fund lässt sich nicht mit anderen vergleichen, und das räumt er selbst ein. Überzeugend finde ich vor allem das Argument mit dem Alter der Rolle: Ein frisches, fehlerfrei kopiertes Luxusexemplar wirft niemand aus Versehen in die Flammen."
+          ],
+          "sources": [
+            {
+              "name": "Archaeology News Online Magazine (archaeologymag.com)",
+              "url": "https://archaeologymag.com/2026/12/macedonian-nobles-scroll-burned-on-his-funeral-pyre/"
+            },
+            {
+              "name": "La Brújula Verde",
+              "url": "https://www.labrujulaverde.com/en/2026/12/europes-oldest-book-survived-because-it-was-burned-on-a-macedonian-noblemans-pyre-in-the-age-of-alexander-the-great/"
+            }
+          ],
+          "image": {
+            "url": "https://archaeologymag.com/wp-content/uploads/macedonian-derveni-papyrus-1.webp",
+            "alt": "Abschnitt des verkohlten Derveni-Papyrus im Archäologischen Museum Thessaloniki",
+            "credit": "Katolophyromai / Wikimedia Commons (CC BY 4.0)",
+            "license": "Artikelbild Archaeology News Online Magazine",
+            "source": "https://archaeologymag.com/2026/12/macedonian-nobles-scroll-burned-on-his-funeral-pyre/"
+          }
+        },
+        {
+          "title": "Ferkel über dem Hund: Bei Madrid liegt womöglich die erste Siedlung der Alanen in Spanien",
+          "lead": "Von den Alanen, die 409 mit Vandalen und Sueben nach Hispanien kamen, fehlte bisher jede sichere Spur. Ein Team aus Madrid stellt nun eine Siedlung in Parla vor, deren Hütten und Gräber zu den Reiternomaden aus der Steppe passen könnten.",
+          "body": [
+            "Im Jahr 409, ein Jahr bevor Alarich Rom plünderte, überquerten drei Völker die Pyrenäen: Sueben, Vandalen und Alanen. Sueben und Westgoten haben in Spanien eine Geschichte und eine Fachliteratur hinterlassen, von den Alanen blieb fast nichts. Keine Stadt, kein eindeutig alanisches Gräberfeld, kein Objekt, das alle Archäologen ohne Streit als alanisch anerkennen würden. Die Alanen waren Nomaden iranischer Herkunft aus der Steppe nördlich des Schwarzen Meeres, berühmt als Reiter; ihre Nachfahren leben heute als Osseten im Kaukasus. Bei der Aufteilung Hispaniens erhielten sie Lusitanien und die Carthaginiensis, zu der auch das Gebiet um Madrid gehörte. Ihr König Ataces regierte ab etwa 412 von Mérida aus und starb 418, danach verschwanden die Alanen als eigenes Reich.",
+            "Jorge Morín de Pablos von der Madrider Grabungsfirma AUDEMA, Isabel Sánchez Ramos von der Universidad Pablo de Olavide in Sevilla und Rafael Barroso Cabrera glauben nun, eine alanische Siedlung gefunden zu haben. In der Zeitschrift Post-Classical Archaeologies beschreiben sie den Fundplatz El Salmoral in Parla. Entdeckt wurde er beim Bau eines Logistikzentrums; zwischen 2022 und 2026 untersuchte das Team mehr als 50 Hektar und grub rund 10.000 Quadratmeter aus.",
+            "Die Archäologen dokumentierten 15 Grubenhäuser, Holzhütten mit eingetieftem Boden. Solche Bauten sind in Mittel- und Osteuropa, England und Nordfrankreich verbreitet, in Spanien kennt man sie vor der Ankunft dieser Zuwanderer nicht. Die Menschen lebten vor allem von Viehzucht: Pollen und Pilzsporen zeigen stark beweidete Flächen, gefunden wurden Knochen von Schafen, Ziegen, Rindern, Pferden, Eseln und vor allem Hunden. Pferdeartige machen etwa 17 Prozent der verzehrten Tiere aus. Die Bevölkerung war sehr jung, kaum jemand wurde älter als 25. Ein Skelett zeigt Spuren von Brucellose, einer Krankheit, die von Nutztieren übertragen wird. Unter den Funden von 2022 sticht ein Stück chinesisches Proto-Porzellan in Form eines Ebers oder Schweins hervor, das nach Ansicht der Autoren über die Seidenstraße gekommen sein könnte.",
+            "Am auffälligsten ist das Gräberfeld. Acht Kammergräber, in den Hang gegraben, umgeben eine Opfergrube. Oben in der Grube lag ein weniger als vier Monate altes Ferkel, darunter ein Gefäß mit Kohl- und Weizensamen, ganz unten ein Hund an der Ostwand. Die Autoren deuten das als Nachleben der porca praesentanea, eines indoeuropäischen Reinigungsritus, bei dem vor dem Toten ein Schwein geopfert wurde. Manche Kammern haben eine Seitennische für die Reste des Totenmahls, ein Merkmal alanischer Gräber in Mitteleuropa. Die christlichen Goten bestatteten dagegen in Ost-West ausgerichteten Steinkisten wie die Hispanorömer.",
+            "Die Autoren selbst formulieren vorsichtig. Sie wollen die Siedlung mit den Gruppen verbinden, die 409 kamen, „wahrscheinlich die Alanen“. Kein einziges Objekt beweist das, alles beruht auf einer Kombination von Indizien. Ein Radiokarbondatum aus einer Hütte ergibt zudem eine Spanne von 427 bis 574 nach Christus, später als das frühe 5. Jahrhundert, das die Autoren annehmen. Sie erklären das mit einer späteren Wiederbesiedlung. Mehr als 400 Vorratsgruben, Öfen und Töpferwerkstätten sind noch nicht datiert."
+          ],
+          "highlight": "Oben in der Grube lag ein weniger als vier Monate altes Ferkel, darunter ein Gefäß mit Kohl- und Weizensamen, ganz unten ein Hund an der Ostwand.",
+          "assessment": [
+            "Ich finde die Geschichte spannend, gerade weil sie so unsicher ist. Ein Volk, das nicht einmal 20 Jahre lang ein eigenes Reich auf der Iberischen Halbinsel hatte, hinterlässt naturgemäß wenig. Wer es sucht, muss mit Indizien arbeiten, und die Autoren tun das erkennbar offen.",
+            "Das widersprüchliche Radiokarbondatum ist allerdings kein Detail, sondern der wunde Punkt. Bevor weitere Proben die Chronologie absichern, würde ich El Salmoral eher als „womöglich alanisch“ im Hinterkopf behalten. Die Frage am Ende des Berichts ist trotzdem gut: Wer sonst hat vor den Toren Madrids Hunde unter Ferkeln begraben?"
+          ],
+          "sources": [
+            {
+              "name": "La Brújula Verde",
+              "url": "https://www.labrujulaverde.com/en/2026/12/1600-year-old-alan-settlement-discovered-near-madrid-with-evidence-of-the-ancient-indo-european-ritual-of-the-porca-praesentanea/"
+            }
+          ],
+          "image": {
+            "url": "https://cdn.labrujulaverde.com/en/wp-content/uploads/2026/12/el-salmoral-labrujulaverde.com-1.webp",
+            "alt": "Grabungsbefund mit Tierknochen in der Siedlung El Salmoral bei Madrid",
+            "credit": "J. Morín de Pablos et al. 2026",
+            "license": "Artikelbild La Brújula Verde",
+            "source": "https://www.labrujulaverde.com/en/2026/12/1600-year-old-alan-settlement-discovered-near-madrid-with-evidence-of-the-ancient-indo-european-ritual-of-the-porca-praesentanea/"
+          }
+        },
+        {
+          "title": "Nach fast 30 Jahren fertig: Sechs Bände mit allen Inschriften aus dem antiken Judäa und Palästina",
+          "lead": "Das Corpus Inscriptionum Iudaeae/Palaestinae ist abgeschlossen. Auf rund 10.000 Seiten versammelt es Inschriften aus tausend Jahren, von Alexander dem Großen bis zur arabischen Eroberung, in mehr als einem Dutzend Sprachen und Schriften.",
+          "body": [
+            "Namen, Widmungen und kurze Botschaften auf Stein, Metall und Keramik zeigen einen Teil des antiken Alltags, der in der Literatur kaum vorkommt. Das Corpus Inscriptionum Iudaeae/Palaestinae, kurz CIIP, sollte möglichst alle bekannten Inschriften aus dem Gebiet des heutigen Israel versammeln, aus der Zeit von Alexander dem Großen im 4. Jahrhundert vor Christus bis zur arabischen Eroberung im 7. Jahrhundert nach Christus. Mit dem sechsten Band ist das Werk nun abgeschlossen, wie die Universität zu Köln mitteilt. Es umfasst rund 10.000 Seiten, ist auf Englisch verfasst und bei De Gruyter Brill erschienen.",
+            "Neben Griechisch und Latein erfasst die Sammlung Hebräisch, Aramäisch, samaritanische, syrische und nabatäische Sprachformen sowie Phönizisch, Armenisch und Georgisch. Sprache und Schrift mussten dabei nicht zusammenpassen: Aramäische Wandinschriften aus einem antiken Ritualbad in Jerusalem sind in hebräischer Schrift geschrieben. In einer Höhle im Wadi Jaraba fand sich eine aramäische Inschrift in griechischen Buchstaben. Jonathan Price und Shlomo Naeh erwogen, dass sie und eine benachbarte griechische Inschrift Schreibübungen waren, vielleicht von einer aramäischsprachigen Nonne. Der Neutestamentler Clint Burnett bezweifelt wegen unterschiedlicher Buchstabenverbindungen, dass beide Texte von derselben Hand stammen.",
+            "Die ersten fünf Bände behandeln Jerusalem, Caesarea Maritima und den mittleren Küstenstreifen, die Südküste, das Binnenland von Jericho bis Hebron sowie das Gebiet nördlich des Karmel und Galiläa. Der Abschlussband führt in den Negev bis Eilat. Er enthält mehr als 1230 Texte von über 50 Fundorten, darunter Beerscheba, Elusa und Nessana. Die meisten sind griechisch, lateinische Inschriften stammen vor allem aus dem Militär. Dazu kommen mehr als 870 Nachträge zu den früheren Bänden, neue Angaben zu rund 150 bereits erfassten Einträgen und ein Personenverzeichnis für alle sechs Bände.",
+            "Lücken räumen die Herausgeber selbst ein. Die palästinensisch verwalteten Gebiete und die Golanhöhen konnten sie nicht wie geplant einbeziehen. Von den thamudischen Felsinschriften im Negev nahmen sie nur bereits veröffentlichte Texte auf, und aus Geldmangel entfielen aramäisch beschriftete Tonscherben aus Idumäa.",
+            "Angestoßen hat das Projekt 1997 der Kölner Althistoriker Werner Eck mit Hannah M. Cotton von der Hebrew University und Benjamin Isaac von der Universität Tel Aviv. Ende 1999 begann die Arbeit, beteiligt war auch die Bar-Ilan-Universität. Zehn Herausgeber in Israel und Köln arbeiteten durchgehend daran. Geld kam unter anderem von der German-Israeli Foundation, der Deutschen Forschungsgemeinschaft, der Fritz Thyssen Stiftung und weiteren Stiftungen, einige Herausgeber steuerten private Mittel bei. Eck, inzwischen emeritiert, sagt, das Corpus schaffe „einen bisher nie möglichen Zugang zur Geschichte, Bevölkerung, Religion, Kultur und Wirtschaft der gesamten Region“."
+          ],
+          "highlight": "Sprache und Schrift mussten dabei nicht zusammenpassen: Aramäische Wandinschriften aus einem antiken Ritualbad in Jerusalem sind in hebräischer Schrift geschrieben.",
+          "assessment": [
+            "Kein spektakulärer Fund, aber vermutlich die Meldung mit der längsten Wirkung in diesem Heft. Solche Corpora sind die Grundlage, auf der in den nächsten Jahrzehnten viele Einzelstudien aufbauen werden, und sie entstehen nur, wenn Leute fast 30 Jahre lang durchhalten.",
+            "Bemerkenswert finde ich, wie offen die Herausgeber die Lücken benennen, von der politischen Lage bis zum Geldmangel. Und das Bild, das die Inschriften zeichnen, ist ein Gegenmittel gegen jede einfache Erzählung über diese Region: Hier lebten Menschen, die selbstverständlich zwischen Sprachen, Schriften und Religionen wechselten."
+          ],
+          "sources": [
+            {
+              "name": "scinexx",
+              "url": "https://www.scinexx.de/news/archaeologie/antike-inschriften-zeigen-die-sprachliche-vielfalt-judaeas-und-palaestinas/"
+            }
+          ],
+          "image": {
+            "url": "https://www.scinexx.de/wp-content/uploads/U/n/Unter-griechischer-und-roemischer-Herrschaft-begegneten-sich-in-Judaea-und-Palaestina-viele-Sprachen.webp",
+            "alt": "Antike Inschrift aus Judäa und Palästina",
+            "credit": "Universität zu Köln",
+            "license": "Artikelbild scinexx",
+            "source": "https://www.scinexx.de/news/archaeologie/antike-inschriften-zeigen-die-sprachliche-vielfalt-judaeas-und-palaestinas/"
+          }
+        },
+        {
+          "title": "Aus über 200 Bruchstücken: Canovas „Cavallo colossale“ steht wieder in Bassano del Grappa",
+          "lead": "Fast 60 Jahre lang galt das riesige Gipsmodell eines Pferdes von Antonio Canova als verloren. Seit dem 12. Dezember steht es restauriert unter der Kuppel des Museo Civico in Bassano del Grappa.",
+          "body": [
+            "Seit Samstag, dem 12. Dezember, ist der „Cavallo colossale“ von Antonio Canova wieder im Museo Civico von Bassano del Grappa zu sehen. Die monumentale Gipsskulptur, entstanden zwischen 1819 und 1821, steht nun in der Mitte des achteckigen Saals im Hauptgeschoss, direkt unter der großen Kuppel. Von der Gründung des Museums bis zum Zweiten Weltkrieg gehörte sie zu seinen bekanntesten Stücken, danach verschwand sie für fast sechs Jahrzehnte aus den Ausstellungsräumen.",
+            "Museumsdirektorin Barbara Guidi beschreibt das Werk als das größte Gipsmodell für ein Reiterdenkmal, das je gebaut wurde. Es überstand die Bombardierungen von 1945, stand danach ein Vierteljahrhundert verborgen hinter einer Trennwand und wartete auf einen neuen Platz. Schließlich wurde es abgebaut und dabei in Stücke zerlegt. Die Bruchstücke ließen eine Rettung lange unmöglich erscheinen.",
+            "Restaurator Giordano Passarella und seine Firma setzten in knapp zwei Jahren mehr als 200 Fragmente wieder zusammen, gemeinsam mit dem Ingenieurbüro R.S. Ingegneria aus Padua. Die Restaurierung kostete 340.500 Euro, getragen unter anderem vom Kulturministerium, von Intesa Sanpaolo über das Programm „Restituzioni“ und vom Venice in Peril Fund. Zum ersten Mal war das Pferd nach der Restaurierung in einer Neoklassizismus-Ausstellung in den Gallerie d’Italia in Mailand zu sehen. Für Umbau, Deckenverstärkung und Transport zurück nach Bassano stellte die Stadt weitere 358.937,66 Euro bereit, denn der Boden des Saals musste für das Gewicht eigens verstärkt werden.",
+            "Mit der Rückkehr des Pferdes endet die Neuordnung der Dauerausstellung im Hauptgeschoss, entworfen vom Architekten Antonio Ravalli. Ein alter Durchgang wurde wieder geöffnet, der Rundgang folgt nun einer chronologischen Ordnung, näher an der ursprünglichen Konzeption der Sammlung. Ravalli erklärt, das Licht aus der Kuppel erinnere an einen Platz, also an den Ort, für den ein Reiterstandbild gedacht ist; deshalb steht das Pferd auf einem erhöhten Sockel. Bürgermeister Nicola Ignazio Finco zitiert den Neoklassizismus-Experten Fernando Mazzocca, der von der „Restaurierung des Jahrhunderts“ sprach.",
+            "Parallel öffnet die Dokumentationsschau „Cavallo colossale. Rinascita di un capolavoro“ mit historischen Fotos, einem Video über die Restaurierung und einem Touchscreen zu Bauweise und Details. Ein zweisprachiger Band bei Alemanni erzählt die Geschichte des Werks. Das Projekt ist für die European Heritage Awards nominiert und Teil der Bewerbung Bassanos als italienische Kulturhauptstadt 2029."
+          ],
+          "highlight": "Restaurator Giordano Passarella und seine Firma setzten in knapp zwei Jahren mehr als 200 Fragmente wieder zusammen, gemeinsam mit dem Ingenieurbüro R.S. Ingegneria aus Padua.",
+          "assessment": [
+            "Die eigentliche Pointe dieser Geschichte ist nicht der Krieg, sondern die Nachkriegszeit. Das Pferd überstand die Bomben von 1945 und ging dann bei einem Umbau zu Bruch, weil niemand einen Platz dafür fand. Das sagt viel darüber, wie wenig Gipsmodelle lange Zeit galten, obwohl sie oft näher an der Hand des Künstlers sind als der fertige Marmor oder die Bronze.",
+            "Die Kosten von zusammen rund 700.000 Euro wirken angesichts dessen fast bescheiden. Dass die Stadt das Ganze in ihre Kulturhauptstadt-Bewerbung einbaut, ist erwartbar, aber hier liegt immerhin etwas Handfestes vor."
+          ],
+          "sources": [
+            {
+              "name": "Finestre sull’Arte",
+              "url": "https://www.finestresullarte.info/musei/cavallo-colossale-canova-torna-esposto-dopo-quasi-60-anni-al-museo-civico-bassano-del-grappa"
+            }
+          ],
+          "image": {
+            "url": "https://www.finestresullarte.info/rivista/immagini/2026/fn/cavallo-colossale-canova-museo-civico-bassano-del-grappa-3.jpg",
+            "alt": "Canovas restauriertes Gipspferd im Museo Civico von Bassano del Grappa, links seine Selbstbildnis-Büste",
+            "credit": "Joan Porcel Studio",
+            "license": "Artikelbild Finestre sull’Arte",
+            "source": "https://www.finestresullarte.info/musei/cavallo-colossale-canova-torna-esposto-dopo-quasi-60-anni-al-museo-civico-bassano-del-grappa"
+          }
+        }
+      ]
+    },
+    {
+      "category": "wwe",
+      "items": [
+        {
+          "title": "John Cena Classic: NXT verliert fünf von sechs Matches, die Titel gehen trotzdem an Zilla Fatu und Kelani Jordan",
+          "lead": "Die erste Raw-Sonderausgabe unter Cenas Namen lief in der Nacht aus Orlando. Auf dem Papier gewann fast immer der Hauptkader, die neuen Titelgürtel vergab aber das Publikum per Abstimmung, und es wählte zwei Verlierer.",
+          "body": [
+            "Sechs Matches, sechsmal Hauptkader gegen NXT: So sah das Konzept des ersten „John Cena Classic“ aus, einer Raw-Sonderausgabe am Montagabend Ortszeit in Orlando, die in Deutschland in der Nacht auf Dienstag lief. Laut PWTorch hatte WrestleTix bis zum Showtag 6.722 Tickets gezählt, die Halle war für 7.113 Plätze aufgebaut. Am Kommentatorentisch saßen Joe Tessitore, Corey Graves und Booker T, Stephanie McMahon meldete sich mit Vic Joseph von einem eigenen Tisch abseits des Rings. Im Publikum zeigte die Regie AJ Styles, Santino Marella und Lita.",
+            "Liv Morgan eröffnete gegen Kelani Jordan, verweigerte den Handschlag und gewann nach 13 Minuten mit Oblivion. PWTorch-Chef Wade Keller nannte es ein gutes Match, in dem die Halle auf der Seite der Außenseiterin stand. Danach schlugen Penta und Je'Von Evans die NXT-Tag-Team-Meister Ultranueva (Noam Dar und Romeo Moreno), Evans siegte mit einem Cutter vom obersten Seil. Charlotte Flair besiegte Izzi Dame nach 14 Minuten mit einem Einroller, bei dem sie an der Hose zog, inklusive einer Brückensequenz, die an Ric Flair gegen Ricky Steamboat erinnern sollte. Kevin Owens gewann gegen Shiloh Hill, den Sieger der zweiten „LFG“-Staffel, mit dem Stunner, hob ihm danach den Arm und rief: „Er ist, was wir brauchen!“",
+            "Den einzigen NXT-Erfolg holten Wren Sinclair und Kendal Grey gegen Fatal Influence (Fallon Henley und Lainey Reid). Grey, die am Samstag bei TLC den NXT-Damentitel zurückgewonnen hatte, siegte mit ihrem Shades of Grey aus dem Nichts. Im Hauptkampf ging Zilla Fatu vor dem Gong auf Cody Rhodes los, warf ihn gegen den Ringpfosten und führte lange. Rhodes setzte sich nach rund zwölf Minuten mit Cross Rhodes durch. Nach dem Match griff The Vanity Project Fatu an, Rhodes kehrte zurück und räumte mit ihm den Ring.",
+            "Gewonnen hat am Ende trotzdem nicht der Hauptkader. Die Gürtel wurden per Abstimmung im Bezahlbereich Club WWE vergeben, die Wahl war schon vor dem ersten Match offen, und die Stimme ließ sich den ganzen Abend über ändern. Cena verkündete zum Schluss Kelani Jordan als Siegerin bei den Frauen und Zilla Fatu bei den Männern. Cage Side Seats hält fest, dass niemand wissen kann, ob die Abstimmung echt war. Keller fiel auf, wie oft Tessitore daran erinnerte, man könne seine Stimme „nach so einer Leistung“ noch ändern, und schrieb schon während des Hauptkampfs, man wolle offenbar Fatu durchbringen.",
+            "Nebenbei verkündete Cena per Einspieler die Termine für WrestleMania 43, ein Spot warb für Saturday Night's Main Event am 6. März 2027 in Orlando, und Graves machte Werbung für „Worlds Collide: Doomsday“, das am Mittwoch zu sehen ist. Cena sagte zum Abschluss, er hoffe, das Turnier im nächsten Jahr zu wiederholen.",
+            "Keller fasste die Show als „Wohlfühl“-Abend zusammen: solide bis gute Matches, nichts Herausragendes, und Cena selbst hielt sich bis auf Anfang und Ende angenehm im Hintergrund."
+          ],
+          "highlight": "Die Gürtel wurden per Abstimmung im Bezahlbereich Club WWE vergeben, die Wahl war schon vor dem ersten Match offen, und die Stimme ließ sich den ganzen Abend über ändern.",
+          "assessment": [
+            "Ein Turnier, bei dem die Ergebnisse im Ring egal sind, ist eine merkwürdige Idee, und genau so fühlte es sich an. Dass ausgerechnet Fatu gewinnt, der im Hauptkampf am meisten Sendezeit bekam und den der Kommentar fast schon offen anpries, macht den „Fan-Entscheid“ nicht glaubwürdiger. Wer dafür auch noch Club-WWE-Mitglied sein musste, darf sich zu Recht veräppelt fühlen.",
+            "Sportlich war der Abend trotzdem ein Gewinn für NXT. Kelani Jordan, Shiloh Hill und Izzi Dame sahen gegen große Namen gut aus, und Owens' Satz über Hill ist mehr wert als jeder Pappgürtel. Wenn WWE das wirklich jedes Jahr macht, sollte man die Abstimmung abschaffen und die Siege zählen lassen."
+          ],
+          "sources": [
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/14/wwe-john-cena-classic-raw-results-12-14-kellers-report-on-cody-rhodes-vs-zilla-fatu-kevin-owens-vs-shiloh-hill-liv-morgan-vs-kelani-jordan-charlotte-vs-izzy-dame/"
+            },
+            {
+              "name": "Cage Side Seats",
+              "url": "https://www.cagesideseats.com/wwe/492003/kelani-jordan-zilla-fatu-john-cena-classic-champions-wwe"
+            },
+            {
+              "name": "Fightful",
+              "url": "https://www.fightful.com/wrestling-news/zilla-fatu-wins-mens-john-cena-classic-championship"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/KJZF.png?quality=90&strip=all&crop=0%2C3.0287701696559%2C100%2C93.942459660688&w=1200",
+            "alt": "John Cena reißt die Arme von Kelani Jordan und Zilla Fatu hoch, beide halten ihre neuen Titelgürtel",
+            "credit": "WWE/YouTube via Cage Side Seats",
+            "license": "Artikelbild Cage Side Seats",
+            "source": "https://www.cagesideseats.com/wwe/492003/kelani-jordan-zilla-fatu-john-cena-classic-champions-wwe"
+          }
+        },
+        {
+          "title": "Raw in Perth: Bayley wird Herausforderin, Ethan Page überfällt Chad Gable, die Bloodline kehrt zurück",
+          "lead": "Die zweite Raw-Ausgabe des Montags lief mittags deutscher Zeit aus der RAC Arena in Perth. Bayley schlug Stephanie Vaquer und bekommt das nächste Titelmatch gegen Liv Morgan, der Hauptkampf endete mit einer Disqualifikation und einem Überraschungsauftritt.",
+          "body": [
+            "Raw begann mit einem Zehn-Glocken-Gruß für Bronson Reed, das gesamte Personal stand dafür auf der Bühne. Danach lief derselbe Tributfilm wie am Freitag bei SmackDown, die Fans sangen Reeds Namen und riefen „Thank you, Bronson!“. Cage Side Seats, das WWE zuvor für die verspätete Würdigung kritisiert hatte, schrieb, man habe das Video gern ein zweites Mal gesehen.",
+            "Seth Rollins holte The 946 in den Ring, die ihn und CM Punk bei Wrestlepalooza besiegt hatte. Statt Prügel gab es Respekt: Rollins verglich die Gruppe mit The Shield, sagte, er kenne das Gefühl, „in NXT festzustecken“, und erklärte Royce Keys, er müsse den Titel, den er mit sich herumträgt, erst selbst gewinnen. Keys trägt den World-Heavyweight-Gürtel, den er Roman Reigns gestohlen hat, während der Teilzeit-Champion pausiert. Das Publikum antwortete mit „9-4-Shit“-Sprechchören, Rollins meinte dazu, Netflix hasse das vermutlich, ihm gefalle es. Keys forderte daraufhin bei General Manager Adam Pearce ein Match gegen Rollins und bekam den Hauptkampf.",
+            "Im ersten Match besiegte Bayley Stephanie Vaquer nach 19 Minuten mit einem Einroller und ist nun Nummer-eins-Herausforderin auf Liv Morgans Damentitel. Kommentator Michael Cole wies darauf hin, dass Bayley wegen einer vor kurzem gebrochenen Hand eine Schiene trug. Cruz Montana und Carmelo Hayes von The 946 schlugen Los Americanos nach überraschend ausgeglichenem Kampf, LA Knight gewann trotz angeschlagenen Knöchels gegen JD McDonagh mit dem BFT. Becky Lynch tauchte im Clubhaus von Judgment Day auf und stichelte gegen Roxanne Perez, Raquel Rodriguez will für nächste Woche ein Match gegen Lynch.",
+            "Der neue Intercontinental-Champion Chad Gable feierte seinen Titelgewinn und kündigte an, seine gebrochene Nase nie richten zu lassen, weil er umso besser ringe, je hässlicher er werde. Als er sich an Frau und Kinder zu Hause wenden wollte, griff ihn Ethan Page von hinten an. Page trat ihm gegen die Nase, schlug ihn mit einem Werkzeugkasten, rieb sein Gesicht über die Stahltreppe und drückte ihm die Spannschraube eines Ringpfostens gegen den Hals, bis Pearce und Jamie Noble ihn wegrissen.",
+            "Im Hauptkampf warf Keys Rollins unter anderem über die Absperrung in den Bereich des Zeitnehmers. Rollins zeigte als Verbeugung vor Reed dessen Tsunami vom obersten Seil, was den lautesten Jubel des Abends brachte. Als Jaida Parker den Gürtel in den Ring schob und Rollins ihn sich schnappte, stürmte der Rest von The 946 den Ring, das Match endete mit einer Disqualifikation zugunsten von Rollins. Rey Mysterio kam zu Hilfe, wurde aber überrannt, bis zur Musik der Usos Jey Uso und Solo Sikoa herausstürmten, laut PWTorch zusammen mit Jacob Fatu. Sie vertrieben The 946 bis auf Keys, wollten ihn mit Handschellen an die Seile ketten, doch seine Leute zogen ihn in Sicherheit.",
+            "Keller ordnete die Rückkehr der Bloodline-Mitglieder als Grund ein, warum sich die Show trotz des halben Kaders in Orlando nicht wie Füllmaterial anfühlte. Cage Side Seats sah dagegen viel Leerlauf. Raw beginnt nächste Woche ausnahmsweise schon um 19 Uhr Ostküstenzeit, also um 1 Uhr nachts deutscher Zeit. Für Mittwoch bewarb Cole außerdem „Worlds Collide: Doomsday“ mit sechs Mehrmann-Tag-Team-Matches."
+          ],
+          "highlight": "Im ersten Match besiegte Bayley Stephanie Vaquer nach 19 Minuten mit einem Einroller und ist nun Nummer-eins-Herausforderin auf Liv Morgans Damentitel.",
+          "assessment": [
+            "Der Gable-Überfall war das Beste an der Show. Page wirkt endlich gefährlich, und ein Rückkampf um den IC-Titel hat jetzt eine richtige Geschichte. Dass Gable als Publikumsliebling mit kaputter Nase plötzlich funktioniert, hätte vor einem Jahr niemand gedacht.",
+            "Weniger überzeugt mich das Rollins-Segment. Wer eine Gruppe als skrupellose Schläger aufbaut, sollte sie nicht zehn Minuten lang höflich zuhören und dann unverrichteter Dinge abziehen lassen. Die Bloodline als Retter ist ein netter Knalleffekt, aber dass Keys den Gürtel am Ende trotzdem behält, lässt die Rückkehrer etwas dumm dastehen."
+          ],
+          "sources": [
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/14/wwe-raw-results-12-14-kellers-report-on-chad-gables-celebration-stephanie-vaquer-vs-bayley-la-knight-vs-jd-mcdonagh/"
+            },
+            {
+              "name": "Cage Side Seats",
+              "url": "https://www.cagesideseats.com/wwe/491836/wwe-raw-recap-reactions-dec-14-2026-tlc-fallout-bloodline-return-save-seth-rollins-946"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/12/gettyimages-2309269349.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+            "alt": "Zwei Bloodline-Mitglieder springen in Perth über das Ringseil auf Gegner, im Hintergrund das volle Publikum",
+            "credit": "Rich Freeda/WWE via Getty Images",
+            "license": "Artikelbild Cage Side Seats",
+            "source": "https://www.cagesideseats.com/wwe/491836/wwe-raw-recap-reactions-dec-14-2026-tlc-fallout-bloodline-return-save-seth-rollins-946"
+          }
+        },
+        {
+          "title": "WrestleMania 43 am 10. und 11. April: Cena nennt die Termine, Saudi-Arabien erwähnt er nicht",
+          "lead": "WWE hat endlich die Daten für WrestleMania 43 bekanntgegeben. Die Show läuft an einem Wochenende mit AEWs Großveranstaltung im SoFi Stadium und laut Startzeit offenbar zeitversetzt.",
+          "body": [
+            "John Cena gab die Termine während des John Cena Classic per Einspieler bekannt: WrestleMania 43 findet am Samstag, 10. April, und Sonntag, 11. April 2027 statt. Beide Abende sind für 17 Uhr Ostküstenzeit angesetzt, das entspricht 23 Uhr deutscher Zeit. In den USA zeigt ESPN die Show, international Netflix. Cena sprach von „zwei Nächten, um Geschichte zu schreiben“.",
+            "Den Austragungsort erwähnte weder Cena noch die Grafik noch Kommentator Joe Tessitore. WrestleMania 43 findet in Riad statt, als erste WrestleMania außerhalb Nordamerikas. Fightful-Reporter Sean Ross Sapp ließ sich laut Wrestling Inc von WWE bestätigen, dass Saudi-Arabien weiterhin der Ort ist.",
+            "Auffällig ist die Uhrzeit. WWE-Großveranstaltungen in Saudi-Arabien liefen bisher meist zwischen 12 und 14 Uhr Ostküstenzeit. Wrestling Inc folgert aus dem 17-Uhr-Start, dass die Show zeitversetzt ausgestrahlt werden könnte. TKO-Finanzberater Andrew Schleimer hatte Investoren im November gesagt, WrestleMania werde zur besten Sendezeit laufen. Ob die Abende live sind, sagte Cena nicht, auch die Grafik schweigt dazu. Unklar ist nach Wrestling Inc auch, ob ESPN wie bei anderen Großveranstaltungen nur die erste Stunde im linearen Fernsehen zeigt und den Rest im Streamingangebot.",
+            "Am selben Samstag veranstaltet AEW seine Revolution 2027 im SoFi Stadium in Los Angeles, Beginn laut Fightful 19 Uhr Ostküstenzeit. Nach früheren Berichten war WWE von dieser Ankündigung überrascht worden, wollte WrestleMania aber nicht verlegen, um nicht schwach auszusehen. Cage Side Seats schrieb trocken, man habe die Termine dank AEW ohnehin schon gekannt."
+          ],
+          "highlight": "Wrestling Inc folgert aus dem 17-Uhr-Start, dass die Show zeitversetzt ausgestrahlt werden könnte.",
+          "assessment": [
+            "Eine WrestleMania anzukündigen, ohne den Ort zu nennen, ist bemerkenswert. WWE weiß offenbar, dass Riad beim heimischen Publikum keine Begeisterung auslöst, und versteckt es lieber. Das passt zum zögerlichen Umgang mit dem Thema seit Monaten.",
+            "Für Zuschauer in Deutschland ist 23 Uhr eigentlich angenehm. Sollte die Show tatsächlich aufgezeichnet sein, nimmt das einer WrestleMania aber genau das, was sie ausmacht. Und wer am selben Abend live aus Los Angeles sendet, hat dann einen echten Vorteil."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2346196/john-cena-wwe-wrestlemania-43-dates-times-saudi-arabia/"
+            },
+            {
+              "name": "Fightful",
+              "url": "https://www.fightful.com/wrestling-news/dates-and-start-time-announced-for-wwe-wrestlemania-43"
+            },
+            {
+              "name": "Cage Side Seats",
+              "url": "https://www.cagesideseats.com/wwe/491980/wwe-announces-wrestlemania-43-dates-during-john-cena-classic"
+            }
+          ],
+          "image": {
+            "url": "https://platform.cagesideseats.com/wp-content/uploads/sites/54/2026/07/gettyimages-2283081494.jpg?quality=90&strip=all&crop=0%2C10.852336924521%2C100%2C78.295326150957&w=1200",
+            "alt": "Fans in Riad mit leuchtenden Handys hinter einem Banner „All Roads Lead to WrestleMania“",
+            "credit": "WWE via Getty Images",
+            "license": "Artikelbild Cage Side Seats",
+            "source": "https://www.cagesideseats.com/wwe/491980/wwe-announces-wrestlemania-43-dates-during-john-cena-classic"
+          }
+        },
+        {
+          "title": "„Ringleader“: Vierteilige Doku über Vince McMahon startet am 5. Januar mit Janel Grant",
+          "lead": "Investigation Discovery und HBO Max zeigen ab Januar eine Dokuserie über die Vorwürfe gegen den WWE-Gründer. Zu Wort kommen Janel Grant, frühere „Ring Boys“ und die Schwester von Nancy Argentino.",
+          "body": [
+            "Die Serie heißt „Ringleader: Vince McMahon and the Dark World of Wrestling“, stammt von der Produktionsfirma Blackfin und hat vier Teile. Laut Wrestling Inc läuft sie ab dem 5. Januar auf dem Sender ID von 21 bis 23 Uhr Ostküstenzeit und parallel bei HBO Max, wöchentlich bis zum 26. Januar, also elf Tage vor dem Royal Rumble. PWTorch nennt einen leicht abweichenden Ablauf mit zwei Folgen zum Auftakt. Zuerst hatten Variety und The Hollywood Reporter über das Projekt berichtet.",
+            "Laut Variety zeichnet die Serie den Aufstieg des Wrestlings seit den 1980er Jahren nach und will „ein detailliertes Porträt der Vorwürfe von Missbrauch und Ausbeutung“ gegen McMahon liefern, dazu die Machtstrukturen, die das mutmaßliche Fehlverhalten aus der Öffentlichkeit hielten. Janel Grant gibt ein ausführliches Interview, dazu kommen weitere Anklägerinnen und Ankläger. Grant hatte 2024 McMahon, WWE und den früheren Manager John Laurinaitis verklagt und ihnen unter anderem sexuelle Übergriffe und Menschenhandel vorgeworfen. Wrestling Inc schreibt, der Fall sei im Juli geschlossen und in ein privates Schiedsverfahren überführt worden, Variety spricht von einem Vergleich.",
+            "Der Trailer zeigt außerdem einen Mann, der sagt, er sei „gerade 13 Jahre alt“ gewesen, dazu Fotos des früheren Ringsprechers Mel Phillips und von Pat Patterson. Gemeint ist der „Ring Boy“-Skandal aus den 1980er Jahren. Mehrere frühere Ring Boys verklagen McMahon, seine Frau, US-Bildungsministerin Linda McMahon, sowie WWE und TKO. Sie werfen den McMahons vor, nichts gegen den Missbrauch durch Phillips, Patterson und Terry Garvin unternommen zu haben. Das Verfahren ruht wegen einer privaten Mediation. Auch Paul Roma, der WWE-Verantwortlichen öffentlich Fehlverhalten vorwirft, kommt zu Wort.",
+            "Ein weiteres Kapitel behandelt den Tod von Nancy Argentino 1983, der Freundin von „Superfly“ Jimmy Snuka. Im Trailer spricht ihre Schwester Louise Argentino-Upham. Snuka war wegen ihres Todes angeklagt worden, das Verfahren wurde aber wenige Tage vor seinem Tod 2017 eingestellt.",
+            "Variety erinnert zudem daran, dass das Justizministerium unter Joe Biden ab 2022 wegen der Menschenhandelsvorwürfe gegen McMahon ermittelt hatte und die Ermittlungen nach der Wiederwahl von McMahons Freund Donald Trump eingestellt wurden. Der Trailer endet mit Grants Satz: „Gerechtigkeit ist jetzt. Das ist Gerechtigkeit.“"
+          ],
+          "highlight": "Mehrere frühere Ring Boys verklagen McMahon, seine Frau, US-Bildungsministerin Linda McMahon, sowie WWE und TKO.",
+          "assessment": [
+            "Für WWE kommt die Serie zur ungünstigsten Zeit: mitten in der Road to WrestleMania und kurz vor dem Royal Rumble, wenn möglichst viele Gelegenheitszuschauer einschalten sollen. Die Firma wird vermutlich schweigen und hoffen, dass die Serie im Januarprogramm untergeht.",
+            "Inhaltlich dürfte für Kenner vieles bekannt sein, aber neue Interviews mit Grant und Betroffenen der Ring-Boy-Affäre sind mehr als Aufwärmen. ID hat mit der Andrew-Tate-Serie gezeigt, dass es solche Stoffe ernsthaft erzählen kann."
+          ],
+          "sources": [
+            {
+              "name": "Wrestling Inc",
+              "url": "https://www.wrestlinginc.com/2345474/wwe-janel-grant-vince-mcmahon-ringleader-involved-documentary-series/"
+            },
+            {
+              "name": "PWTorch",
+              "url": "https://www.pwtorch.com/site/2026/12/14/new-four-part-docu-series-on-vince-mcmahon-coming-to-hbo-max-and-id-next-month-promises-new-interviews-about-high-profile-scandals/"
+            }
+          ],
+          "image": {
+            "url": "https://www.wrestlinginc.com/img/gallery/janel-grant-involved-in-upcoming-vince-mcmahon-documentary-series/l-intro-1797268945.jpg",
+            "alt": "Vince McMahon spricht an einem Mikrofon vor einem WrestleMania-Logo",
+            "credit": "Michael N. Todaro/Getty Images",
+            "license": "Artikelbild Wrestling Inc",
+            "source": "https://www.wrestlinginc.com/2345474/wwe-janel-grant-vince-mcmahon-ringleader-involved-documentary-series/"
+          }
+        }
+      ]
+    }
+  ]
+}

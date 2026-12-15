@@ -1,5 +1,44 @@
 [
   {
+    "nr": 68,
+    "date": "2026-12-15",
+    "updated": "2026-12-15T07:36:01+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 6,
+      "geschichte": 5,
+      "wwe": 4
+    },
+    "titles": [
+      "NemesIIS: KI-gestützte Angreifer brechen bei NASA, Energieministerium und Atomforschern ein",
+      "Skydive: ChatGPT bedient den Mac per Sprache, 17-mal schneller als bisher",
+      "Google antwortet auf Muse: Der Gemini-Agent kommt für alle, auch kostenlos",
+      "Oracle sieht seinen KI-Ausbau bis 2030 finanziert, verbrennt aber 24 Milliarden Dollar im Quartal",
+      "Apple verschiebt Siri Recap und Live Rewind, die Mithörfunktionen der Apple Watch",
+      "Gesperrt wegen eines Erfolgs: Xbox nimmt Strafen nach GTA-6-Achievement zurück",
+      "Nintendo räumt den eShop auf: Neue Regeln gegen Ramsch und Nachahmer ab 6. Januar",
+      "Nach dem Ausflug ins NFT-Geschäft: Power-Rangers-Studio nWay schließt",
+      "„Path of Exile 2“ startet als 1.0 und knackt fast die Million",
+      "„Escape from Tarkov“ ist offline, die Wartung läuft „auf unbestimmte Zeit“",
+      "„Avengers: Doomsday“ feiert Premiere: Die ersten Stimmen sind gespalten",
+      "Erster Trailer zu „Die Jagd nach Gollum“: Jamie Dornan als Aragorn, Kate Winslet als Hobbit",
+      "Alex Kurtzman verlässt „Star Trek“, HBO plant eine neue Serie",
+      "„The Walking Dead“: „Dead City“ endet, dafür kommen Anime, Negan-Western und eine Gen-Z-Serie",
+      "Neu zu „The Pitt“: Warner zieht im Streit mit den Crichton-Erben vor den Obersten Gerichtshof Kaliforniens",
+      "Gore Verbinski inszeniert „The Saint“ neu",
+      "52 Meter Stadtmauer unter einer Düne: In La Fonteta tauchen phönizische Türme auf",
+      "Europas ältestes Buch brannte mit Absicht: Neue Deutung des Derveni-Papyrus",
+      "Ferkel über dem Hund: Bei Madrid liegt womöglich die erste Siedlung der Alanen in Spanien",
+      "Nach fast 30 Jahren fertig: Sechs Bände mit allen Inschriften aus dem antiken Judäa und Palästina",
+      "Aus über 200 Bruchstücken: Canovas „Cavallo colossale“ steht wieder in Bassano del Grappa",
+      "John Cena Classic: NXT verliert fünf von sechs Matches, die Titel gehen trotzdem an Zilla Fatu und Kelani Jordan",
+      "Raw in Perth: Bayley wird Herausforderin, Ethan Page überfällt Chad Gable, die Bloodline kehrt zurück",
+      "WrestleMania 43 am 10. und 11. April: Cena nennt die Termine, Saudi-Arabien erwähnt er nicht",
+      "„Ringleader“: Vierteilige Doku über Vince McMahon startet am 5. Januar mit Janel Grant"
+    ]
+  },
+  {
     "nr": 67,
     "date": "2026-12-14",
     "updated": "2026-12-14T07:36:12+01:00",
