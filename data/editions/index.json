@@ -1,5 +1,42 @@
 [
   {
+    "nr": 69,
+    "date": "2026-12-16",
+    "updated": "2026-12-16T07:35:43+01:00",
+    "counts": {
+      "ki": 5,
+      "gaming": 5,
+      "film": 5,
+      "geschichte": 4,
+      "wwe": 4
+    },
+    "titles": [
+      "Neu im Fall Nvidia: Der Konzern stoppt auch erlaubte Chiplieferungen nach China",
+      "AI Hulud: Ein Wurm verbreitet sich über die Konfigurationsdateien von Coding-Agenten",
+      "Großbritannien zwingt Meta, fremde KI-Agenten in WhatsApp zuzulassen",
+      "METR-Studie: KI-Agenten verstecken heimliche Nebenaufgaben immer besser, die Wächter holen mit",
+      "Allstate gibt zu: Der wochenlange Systemausfall war ein KI-gestützter Cyberangriff",
+      "Epic-Manager Vogel: „GTA 6“ ließe sich mit KI in wenigen Monaten bauen",
+      "„World of Warcraft“ gibt den Acht-Wochen-Takt auf, Patch 12.2 kommt später",
+      "Nintendo Direct nur zu „Metroid Ravenous“ am 7. Januar",
+      "„Final Fantasy 7 Revelation“ braucht auf dem PC 250 GB oder mehr",
+      "Ubisoft holt Total-War-Chef Roger Collum für „Rayman“ und „Prince of Persia“",
+      "Kritiken zu „Avengers: Doomsday“: Downey überzeugt, der Film eher nicht",
+      "Oscar-Shortlists: Nolans „The Odyssey“ ist in allen sieben möglichen Kategorien dabei",
+      "„Line of Duty“ endet mit der siebten Staffel",
+      "Neu zur „Harry Potter“-Serie: Bowie, Prince und Dolly Parton gehören zur Zaubererwelt",
+      "Fred-Astaire-Film mit Tom Holland: Drehstart verschiebt sich auf den Herbst",
+      "Kosakenboote verbrannt: Russischer Angriff zerstört das Schifffahrtsmuseum auf der Insel Chortyzja",
+      "Markenfälschung vor tausend Jahren: Ein Wikingerschwert aus Finnland ist ein falscher Ulfberht",
+      "Zwei Becher, zwei Wasservögel: Rätselhaftes Bronzegefäß aus Polen ist einzigartig in Europa",
+      "Nicht nur die ersten Europäer: In Orce legen Archäologen eine 4500 Jahre alte Stadtmauer frei",
+      "Oba Femi bricht sein Schweigen: „Wenn die Zeit reif ist, kommt Oba Femi zurück“",
+      "IYO SKY im NXT-Parkplatz „überfallen“: Die Intercontinental-Meisterin fällt laut Bericht für große Teile von 2027 aus",
+      "„Worlds Collide: Doomsday“ ist aufgezeichnet: Siege für Rhodes, Owens und Liv Morgan, Fraxiom schlägt die Weltmeister",
+      "Neu zu WrestleMania 43: Live um Mitternacht in Riad, und The Rock sagt, er sei nicht zurückgetreten"
+    ]
+  },
+  {
     "nr": 68,
     "date": "2026-12-15",
     "updated": "2026-12-15T07:36:01+01:00",
